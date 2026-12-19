@@ -2,14 +2,13 @@
   "schema": 1,
   "id": "device/usb-drive",
   "family": "device",
-  "title": "USB Drive",
-  "description": "Portable flash drive with exposed precision metal connector tongue and matte casing.",
+  "title": "USB Flash Drive",
+  "description": "Anodized cobalt flash drive with machined metallic USB plug, recessed collar, and lanyard slot.",
   "source": "artwork.svg",
   "layers": {
-    "connector": { "material": "satin-metal", "palette": "titanium" },
-    "body": { "material": "matte", "palette": "cobalt", "shadow": "ground" },
-    "collar": { "material": "satin-metal", "palette": "titanium" }
+    "plug": { "preserveGeometryPaint": true },
+    "body": { "material": "satin-metal", "palette": "cobalt", "shadow": "ground" }
   },
   "provenance": "original",
-  "keywords": ["usb", "flash", "removable", "drive"]
+  "keywords": ["usb", "flash-drive", "removable", "storage"]
 }

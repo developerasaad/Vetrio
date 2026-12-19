@@ -1,15 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="arc-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E7D8C0"/>
+      <stop offset="1" stop-color="#CDB696"/>
+    </linearGradient>
+    <linearGradient id="arc-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9B08E"/>
+      <stop offset="1" stop-color="#9A805E"/>
+    </linearGradient>
+    <linearGradient id="arc-zip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A423A"/>
+      <stop offset="1" stop-color="#2E2924"/>
+    </linearGradient>
+    <linearGradient id="arc-pull" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#F2F5F9"/>
+      <stop offset="0.55" stop-color="#C7D0DC"/>
+      <stop offset="1" stop-color="#8B96A6"/>
+    </linearGradient>
+    <filter id="arc-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="3.5" result="ob"/>
+      <feFlood flood-color="#2A1F12" flood-opacity="0.32" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Architectural rigid linen-sand archive folio parcel (NO cartoon orange ribbon) -->
   <g id="box">
-    <rect x="36" y="76" width="184" height="142" rx="20"/>
+    <path d="M 60 36 L 196 36 C 210 36 220 46 220 60 L 220 198 C 220 212 208.8 224 194 224 L 62 224 C 47.2 224 36 212 36 198 L 36 60 C 36 46 46 36 60 36 Z" fill="url(#arc-front)"/>
   </g>
+  <!-- Angled upper compression lid panel with cast shadow seam -->
   <g id="lid">
-    <path d="M 52 46 L 204 46 C 213 46 220 53 220 62 L 220 96 C 220 100 217 104 212 104 L 44 104 C 39 104 36 100 36 96 L 36 62 C 36 53 43 46 52 46 Z"/>
+    <path d="M 60 36 L 196 36 C 210 36 220 46 220 60 L 220 96 C 220 103 214.5 108 208 108 L 48 108 C 41.5 108 36 103 36 96 L 36 60 C 36 46 46 36 60 36 Z" fill="url(#arc-top)"/>
+    <line x1="36" y1="109" x2="220" y2="109" stroke="#59452E" stroke-opacity="0.38" stroke-width="2.5"/>
+    <line x1="36" y1="111.5" x2="220" y2="111.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
   </g>
+  <!-- Precision vertical compression zipper track (alternating machined teeth) -->
   <g id="strap">
-    <rect x="110" y="46" width="36" height="172" rx="4"/>
+    <rect x="115" y="36" width="26" height="188" fill="url(#arc-zip)" fill-opacity="0.88"/>
+    <g fill="#E6DED2" fill-opacity="0.80">
+      <rect x="118" y="44" width="9" height="4.5" rx="2"/>
+      <rect x="129" y="52" width="9" height="4.5" rx="2"/>
+      <rect x="118" y="60" width="9" height="4.5" rx="2"/>
+      <rect x="129" y="68" width="9" height="4.5" rx="2"/>
+      <rect x="118" y="76" width="9" height="4.5" rx="2"/>
+      <rect x="129" y="84" width="9" height="4.5" rx="2"/>
+      <rect x="118" y="92" width="9" height="4.5" rx="2"/>
+      <rect x="129" y="100" width="9" height="4.5" rx="2"/>
+      <rect x="118" y="156" width="9" height="4.5" rx="2"/>
+      <rect x="129" y="164" width="9" height="4.5" rx="2"/>
+      <rect x="118" y="172" width="9" height="4.5" rx="2"/>
+      <rect x="129" y="180" width="9" height="4.5" rx="2"/>
+      <rect x="118" y="188" width="9" height="4.5" rx="2"/>
+      <rect x="129" y="196" width="9" height="4.5" rx="2"/>
+      <rect x="118" y="204" width="9" height="4.5" rx="2"/>
+      <rect x="129" y="212" width="9" height="4.5" rx="2"/>
+    </g>
   </g>
-  <g id="clasp">
-    <rect x="104" y="128" width="48" height="32" rx="8"/>
+  <!-- Sculpted brushed-titanium zipper slider & pull clasp -->
+  <g id="clasp" filter="url(#arc-sh)">
+    <rect x="112" y="108" width="32" height="22" rx="6" fill="url(#arc-pull)"/>
+    <path d="M 116 124 L 140 124 C 143 124 145 126.5 145 129.5 L 145 152 C 145 158 140 163 134 163 L 122 163 C 116 163 111 158 111 152 L 111 129.5 C 111 126.5 113 124 116 124 Z" fill="url(#arc-pull)"/>
+    <rect x="121" y="140" width="14" height="14" rx="4.5" fill="#464E5C"/>
+    <line x1="115" y1="111" x2="141" y2="111" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="1.2"/>
   </g>
-  <rect x="122" y="138" width="12" height="12" rx="3" fill="#2B2217" fill-opacity="0.45"/>
+  <!-- Subtle architectural label notch bottom-left -->
+  <rect x="54" y="186" width="38" height="20" rx="5" fill="#6E5B42" fill-opacity="0.22"/>
+  <rect x="61" y="193.5" width="24" height="4.5" rx="2.25" fill="#54432D" fill-opacity="0.45"/>
 </svg>

@@ -1,221 +1,221 @@
 {
   "schema": 1,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "colorSpace": "sRGB",
-  "description": "Original Vetrio palette roles and semantic colour definitions. All values are first-party library decisions.",
+  "description": "Refined Vetrio palette roles and semantic colour definitions with sharper dark, clear, and tinted contrast.",
   "palettes": {
     "cobalt": {
-      "light": "#5B8EC9",
-      "mid": "#2E5E99",
-      "dark": "#1B3B66",
-      "rimLight": "#A8CCF2",
-      "rimDark": "#0F2442",
+      "light": "#4F8CD6",
+      "mid": "#275CA6",
+      "dark": "#16386B",
+      "rimLight": "#B8D8FA",
+      "rimDark": "#0C2142",
       "ink": "#FFFFFF"
     },
     "cerulean": {
-      "light": "#79B6E0",
-      "mid": "#3D82B8",
-      "dark": "#23547E",
-      "rimLight": "#C5E4F7",
-      "rimDark": "#14344F",
+      "light": "#6FB7EB",
+      "mid": "#3484C2",
+      "dark": "#1E5382",
+      "rimLight": "#CBE8FC",
+      "rimDark": "#113352",
       "ink": "#FFFFFF"
     },
     "teal": {
-      "light": "#5BB3A9",
-      "mid": "#2A7C77",
-      "dark": "#184E4B",
-      "rimLight": "#A9E0DA",
-      "rimDark": "#0D2F2D",
+      "light": "#56B8AC",
+      "mid": "#25807A",
+      "dark": "#15524F",
+      "rimLight": "#B2E6DF",
+      "rimDark": "#0B2E2C",
       "ink": "#FFFFFF"
     },
     "sage": {
-      "light": "#74B88A",
-      "mid": "#3C8458",
-      "dark": "#235236",
-      "rimLight": "#B9E3C7",
-      "rimDark": "#143320",
+      "light": "#6DBE88",
+      "mid": "#358756",
+      "dark": "#1E5434",
+      "rimLight": "#BCE8C9",
+      "rimDark": "#11331F",
       "ink": "#FFFFFF"
     },
     "amber": {
-      "light": "#E8BA61",
-      "mid": "#C48426",
-      "dark": "#8A5612",
-      "rimLight": "#F7DFAA",
-      "rimDark": "#563307",
-      "ink": "#2A1B08"
+      "light": "#F2BF5C",
+      "mid": "#D48824",
+      "dark": "#985810",
+      "rimLight": "#FDE6B3",
+      "rimDark": "#593306",
+      "ink": "#2A1A06"
     },
     "terracotta": {
-      "light": "#E08D72",
-      "mid": "#B8533A",
-      "dark": "#7B3120",
-      "rimLight": "#F5C2B1",
-      "rimDark": "#4A1C11",
+      "light": "#E68D6E",
+      "mid": "#C25638",
+      "dark": "#84321E",
+      "rimLight": "#F8C8B7",
+      "rimDark": "#4F1B0F",
       "ink": "#FFFFFF"
     },
     "crimson": {
-      "light": "#DF6B6B",
-      "mid": "#B5393D",
-      "dark": "#7A1F24",
-      "rimLight": "#F4B4B6",
-      "rimDark": "#4A1014",
+      "light": "#E56569",
+      "mid": "#BD323B",
+      "dark": "#801B23",
+      "rimLight": "#F7B5B8",
+      "rimDark": "#4A0D12",
       "ink": "#FFFFFF"
     },
     "indigo": {
-      "light": "#7C86C9",
-      "mid": "#4A5298",
-      "dark": "#2C3163",
-      "rimLight": "#C1C7EB",
-      "rimDark": "#181B3B",
+      "light": "#7682D4",
+      "mid": "#454FA3",
+      "dark": "#272E69",
+      "rimLight": "#C5CCFA",
+      "rimDark": "#14183B",
       "ink": "#FFFFFF"
     },
     "plum": {
-      "light": "#AD7FB8",
-      "mid": "#764A84",
-      "dark": "#4A2B54",
-      "rimLight": "#D9BEE0",
-      "rimDark": "#2C1733",
+      "light": "#B17EC2",
+      "mid": "#79488C",
+      "dark": "#4B2859",
+      "rimLight": "#DFC0EA",
+      "rimDark": "#2A1433",
       "ink": "#FFFFFF"
     },
     "graphite": {
-      "light": "#5A6270",
-      "mid": "#2E3440",
-      "dark": "#171B22",
-      "rimLight": "#9CA4B3",
-      "rimDark": "#0B0D11",
-      "ink": "#EEF2F7"
+      "light": "#424B5B",
+      "mid": "#212631",
+      "dark": "#11151C",
+      "rimLight": "#8D97A8",
+      "rimDark": "#06080C",
+      "ink": "#F0F4FA"
     },
     "slate": {
-      "light": "#9DA7B8",
-      "mid": "#687385",
-      "dark": "#3E4654",
-      "rimLight": "#D2D8E2",
-      "rimDark": "#232830",
+      "light": "#93A0B5",
+      "mid": "#5D6B80",
+      "dark": "#36404F",
+      "rimLight": "#D0D8E5",
+      "rimDark": "#1B212A",
       "ink": "#FFFFFF"
     },
     "titanium": {
-      "light": "#E3E7ED",
-      "mid": "#B9C1CE",
-      "dark": "#7C8594",
+      "light": "#ECEFF4",
+      "mid": "#C4CCD8",
+      "dark": "#8792A3",
       "rimLight": "#FFFFFF",
-      "rimDark": "#4D5563",
-      "ink": "#1E242E"
+      "rimDark": "#4B5463",
+      "ink": "#1C232E"
     },
     "alabaster": {
       "light": "#FFFFFF",
-      "mid": "#F1F3F7",
-      "dark": "#D5DAE3",
+      "mid": "#F4F6FA",
+      "dark": "#D9DFEA",
       "rimLight": "#FFFFFF",
-      "rimDark": "#9AA3B2",
-      "ink": "#1F2630"
+      "rimDark": "#94A0B2",
+      "ink": "#1D2430"
     },
     "paper": {
       "light": "#FFFFFF",
-      "mid": "#F6F7FA",
-      "dark": "#DFE4EC",
+      "mid": "#F9FAFC",
+      "dark": "#E6EAF2",
       "rimLight": "#FFFFFF",
-      "rimDark": "#AEB6C4",
-      "ink": "#252D3A"
+      "rimDark": "#AAB4C4",
+      "ink": "#202836"
     },
     "sand": {
-      "light": "#E8DCC8",
-      "mid": "#C7B293",
-      "dark": "#8F7858",
-      "rimLight": "#F6EFE2",
-      "rimDark": "#594830",
-      "ink": "#2B2217"
+      "light": "#EDE0CC",
+      "mid": "#CCB594",
+      "dark": "#917959",
+      "rimLight": "#FAF2E5",
+      "rimDark": "#594832",
+      "ink": "#2B2116"
     }
   },
   "colors": {
-    "foreground-strong": "#1F2630",
-    "foreground-muted": "#5E6878",
-    "foreground-inverse": "#F5F7FA",
-    "foreground-inverse-muted": "#C2CAD6",
-    "accent-info": "#2E6BB0",
-    "accent-success": "#2D7F53",
-    "accent-warning": "#C47D1A",
-    "accent-error": "#B8373C",
-    "terminal-prompt": "#78D1A3",
-    "paper-line": "#C2C9D6",
-    "paper-line-strong": "#7E8899",
-    "screen-dark": "#19202B",
-    "screen-glow": "#304766"
+    "foreground-strong": "#1C2430",
+    "foreground-muted": "#5C6779",
+    "foreground-inverse": "#F5F8FC",
+    "foreground-inverse-muted": "#C4CDD9",
+    "accent-info": "#2C6BB5",
+    "accent-success": "#298253",
+    "accent-warning": "#CC8218",
+    "accent-error": "#C0343B",
+    "terminal-prompt": "#5CE0A4",
+    "paper-line": "#C5CCD9",
+    "paper-line-strong": "#7E899B",
+    "screen-dark": "#151B24",
+    "screen-glow": "#2D4A6E"
   },
   "appearances": {
     "default": {
       "description": "Primary authored full-colour appearance for light and general desktop surfaces."
     },
     "dark": {
-      "description": "Intentionally lowered luminance and controlled edge contrast for dark desktop surfaces.",
-      "surfaceDarken": 0.34,
-      "highlightScale": 0.72,
-      "edgeLightOpacity": 0.42,
-      "edgeDarkOpacity": 0.65,
-      "shadowOpacity": 0.42,
+      "description": "Balanced dark-mode luminance with preserved chromatic clarity and crisp specular edge definition.",
+      "surfaceDarken": 0.28,
+      "highlightScale": 0.82,
+      "edgeLightOpacity": 0.48,
+      "edgeDarkOpacity": 0.62,
+      "shadowOpacity": 0.38,
       "paperOverride": {
-        "light": "#616C7E",
-        "mid": "#47505E",
-        "dark": "#2F3642",
-        "rimLight": "#93A0B4",
-        "rimDark": "#14181E",
-        "ink": "#EEF3F8"
+        "light": "#5F6C82",
+        "mid": "#444F62",
+        "dark": "#2C3442",
+        "rimLight": "#9FB0C9",
+        "rimDark": "#121720",
+        "ink": "#F0F5FC"
       },
       "titaniumOverride": {
-        "light": "#7A8494",
-        "mid": "#525B69",
-        "dark": "#303743",
-        "rimLight": "#ABB5C4",
-        "rimDark": "#161A20",
-        "ink": "#F0F4F8"
+        "light": "#8490A3",
+        "mid": "#586375",
+        "dark": "#333B4A",
+        "rimLight": "#C2CCD9",
+        "rimDark": "#141922",
+        "ink": "#F2F6FC"
       },
       "alabasterOverride": {
-        "light": "#7B8698",
-        "mid": "#5B6474",
-        "dark": "#3C4452",
-        "rimLight": "#B3BDCB",
-        "rimDark": "#191E26",
-        "ink": "#F2F6FA"
+        "light": "#8592A6",
+        "mid": "#606C80",
+        "dark": "#3E4757",
+        "rimLight": "#C5D0DF",
+        "rimDark": "#161B24",
+        "ink": "#F4F8FC"
       }
     },
     "monochrome": {
       "description": "Single-ink neutral luminance hierarchy preserving silhouette and state geometry.",
-      "inkLight": "#2A313D",
-      "inkDark": "#E6ECF5",
+      "inkLight": "#252C38",
+      "inkDark": "#E8EEF7",
       "basePalette": {
-        "light": "#8E96A4",
-        "mid": "#5D6573",
-        "dark": "#3A404B",
-        "rimLight": "#C7CDD6",
-        "rimDark": "#1E2229",
+        "light": "#939CAA",
+        "mid": "#5F6878",
+        "dark": "#39404D",
+        "rimLight": "#D2D7E0",
+        "rimDark": "#1C2129",
         "ink": "#FFFFFF"
       }
     },
     "clear-light": {
-      "description": "Restrained static translucent light glass treatment with crisp darkened keylines.",
-      "opacityMultiplier": 0.78,
-      "tintBase": "#DFE6F0",
-      "edgeDark": "#4A596E",
+      "description": "High-definition static translucent light glass with crisp darkened perimeter and clear subject contrast.",
+      "opacityMultiplier": 0.84,
+      "tintBase": "#D6E0ED",
+      "edgeDark": "#3F4F66",
       "edgeLight": "#FFFFFF",
-      "subjectColor": "#1E2633"
+      "subjectColor": "#1A2230"
     },
     "clear-dark": {
-      "description": "Restrained static translucent dark glass treatment with crisp specular edges.",
-      "opacityMultiplier": 0.68,
-      "tintBase": "#2B323E",
-      "edgeDark": "#0B0E14",
-      "edgeLight": "#C7D2E3",
-      "subjectColor": "#F0F4FA"
+      "description": "High-definition static translucent dark glass with luminous upper specular rim.",
+      "opacityMultiplier": 0.78,
+      "tintBase": "#2B3444",
+      "edgeDark": "#080B10",
+      "edgeLight": "#D2DCEB",
+      "subjectColor": "#F2F6FC"
     },
     "tinted-light": {
-      "description": "Curated slate-cobalt tint profile for light backgrounds.",
-      "tintColor": "#3C6E9F",
-      "surfaceMix": 0.58,
+      "description": "Curated slate-cobalt tint profile for light backgrounds with preserved layer separation.",
+      "tintColor": "#33699E",
+      "surfaceMix": 0.54,
       "subjectColor": "#FFFFFF"
     },
     "tinted-dark": {
-      "description": "Curated slate-cobalt tint profile for dark backgrounds.",
-      "tintColor": "#5F96C9",
-      "surfaceMix": 0.52,
-      "subjectColor": "#0E1A28"
+      "description": "Curated slate-cobalt tint profile for dark backgrounds with crisp highlight separation.",
+      "tintColor": "#5E98CF",
+      "surfaceMix": 0.50,
+      "subjectColor": "#0D1927"
     }
   }
 }

@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="code-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EEF2F8"/>
+      <stop offset="1" stop-color="#E2E8F2"/>
+    </linearGradient>
+  </defs>
   <g id="sheet">
     <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
   </g>
@@ -8,11 +14,23 @@
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <g id="brackets" fill="none" stroke="#2E6BB0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 102 114 L 78 136 L 102 158"/>
-    <path d="M 154 114 L 178 136 L 154 158"/>
-    <line x1="136" y1="108" x2="120" y2="164"/>
-  </g>
-  <rect x="74" y="186" width="54" height="8" rx="4" fill="#7E8899" fill-opacity="0.5"/>
-  <rect x="136" y="186" width="44" height="8" rx="4" fill="#3C8458" fill-opacity="0.45"/>
+  <!-- Recessed pale syntax panel -->
+  <rect x="64" y="76" width="128" height="114" rx="12" fill="url(#code-bg)"/>
+  <rect x="64" y="76" width="128" height="114" rx="12" fill="none" stroke="#8F9EB5" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Structured indented semantic code tokens -->
+  <rect x="78" y="92" width="26" height="6" rx="3" fill="#4A54A8"/>
+  <rect x="110" y="92" width="42" height="6" rx="3" fill="#2B8A82"/>
+  <rect x="158" y="92" width="18" height="6" rx="3" fill="#9AA7BA"/>
+  <!-- Center indented block -->
+  <rect x="92" y="109" width="32" height="6" rx="3" fill="#B86B35"/>
+  <rect x="130" y="109" width="46" height="6" rx="3" fill="#8C99AD"/>
+  <!-- Crisp bracket hero accent -->
+  <path d="M 98 130 L 82 143 L 98 156" fill="none" stroke="#2D6EB5" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 158 130 L 174 143 L 158 156" fill="none" stroke="#2D6EB5" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 135 124 L 121 162" fill="none" stroke="#4A54A8" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Closing token lines -->
+  <rect x="78" y="170" width="22" height="6" rx="3" fill="#4A54A8" fill-opacity="0.78"/>
+  <rect x="106" y="170" width="38" height="6" rx="3" fill="#2B8A82" fill-opacity="0.65"/>
+  <!-- Quiet status footer -->
+  <rect x="68" y="204" width="52" height="4.5" rx="2.25" fill="#B8C3D4"/>
 </svg>

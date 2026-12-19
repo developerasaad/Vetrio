@@ -2,15 +2,14 @@
   "schema": 1,
   "id": "document/source-code",
   "family": "document",
-  "title": "Source Code",
-  "description": "Source code document sheet featuring crisp geometric angle brackets and slash.",
+  "title": "Source Code Document",
+  "description": "Document sheet with recessed syntax panel, indented token bars, and geometric code brackets.",
   "source": "artwork.svg",
   "layers": {
     "sheet": { "material": "paper", "palette": "paper", "shadow": "ground" },
-    "fold-shadow": { "color": "foreground-strong", "opacity": 0.08 },
-    "fold": { "material": "paper", "palette": "alabaster" },
-    "brackets": { "color": "accent-info" }
+    "fold-shadow": { "color": "#263245", "opacity": 0.14 },
+    "fold": { "material": "paper", "palette": "alabaster" }
   },
   "provenance": "original",
-  "keywords": ["code", "source", "script", "programming"]
+  "keywords": ["code", "source", "script", "programming", "document"]
 }

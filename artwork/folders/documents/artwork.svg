@@ -1,17 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="fldd-lip-sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B223C" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#0B223C" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="fldd-band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
   <g id="back">
     <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
   </g>
   <g id="sheet">
     <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
   </g>
+  <rect x="29" y="84" width="198" height="10" fill="url(#fldd-lip-sh)"/>
   <g id="front">
     <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
   </g>
+  <path d="M 36 91 L 220 91 C 228 91 235 97.5 236 107 L 236 122 L 20 122 L 20 107 C 21 97.5 28 91 36 91 Z" fill="url(#fldd-band)"/>
+  <line x1="36" y1="91.4" x2="220" y2="91.4" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1"/>
+  <line x1="28" y1="204" x2="228" y2="204" stroke="#0C2440" stroke-opacity="0.14" stroke-width="1.1"/>
+  <!-- Soft debossed specular under-edge + solid tonal document emblem -->
+  <g transform="translate(0,1.5)" opacity="0.24" fill="#FFFFFF">
+    <path d="M 106 122 L 138 122 L 154 138 L 154 180 C 154 183.3 151.3 186 148 186 L 106 186 C 102.7 186 100 183.3 100 180 L 100 128 C 100 124.7 102.7 122 106 122 Z"/>
+  </g>
   <g id="mark">
-    <path d="M 106 122 L 138 122 L 152 136 L 152 180 C 152 184 149 187 145 187 L 106 187 C 102 187 99 184 99 180 L 99 129 C 99 125 102 122 106 122 Z" fill="none" stroke="#F5F7FA" stroke-width="5.5" stroke-linejoin="round"/>
-    <path d="M 138 122 L 138 136 L 152 136" fill="none" stroke="#F5F7FA" stroke-width="5" stroke-linejoin="round"/>
-    <line x1="112" y1="152" x2="139" y2="152" stroke="#F5F7FA" stroke-width="5" stroke-linecap="round"/>
-    <line x1="112" y1="168" x2="132" y2="168" stroke="#F5F7FA" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 106 122 L 138 122 L 154 138 L 154 180 C 154 183.3 151.3 186 148 186 L 106 186 C 102.7 186 100 183.3 100 180 L 100 128 C 100 124.7 102.7 122 106 122 Z M 136 128 L 136 140 L 148 140 Z M 112 150 L 142 150 L 142 155 L 112 155 Z M 112 162 L 142 162 L 142 167 L 112 167 Z M 112 174 L 132 174 L 132 179 L 112 179 Z" fill="#102C52" fill-rule="evenodd"/>
   </g>
 </svg>

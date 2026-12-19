@@ -1,20 +1,74 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="tr-cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B0BAC9"/>
+      <stop offset="0.22" stop-color="#F2F5FA"/>
+      <stop offset="0.48" stop-color="#CFD7E4"/>
+      <stop offset="0.78" stop-color="#A7B2C4"/>
+      <stop offset="1" stop-color="#7B879B"/>
+    </linearGradient>
+    <linearGradient id="tr-cavity" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A5466"/>
+      <stop offset="1" stop-color="#1E2530"/>
+    </linearGradient>
+    <linearGradient id="tr-rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D2DAE6"/>
+      <stop offset="0.32" stop-color="#FFFFFF"/>
+      <stop offset="0.7" stop-color="#DCE3EE"/>
+      <stop offset="1" stop-color="#9CA7B8"/>
+    </linearGradient>
+    <linearGradient id="tr-paper-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EEF2F8"/>
+      <stop offset="1" stop-color="#BCC8DA"/>
+    </linearGradient>
+    <linearGradient id="tr-paper-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AC6F2"/>
+      <stop offset="1" stop-color="#5B8EC7"/>
+    </linearGradient>
+    <filter id="tr-sh" x="-20%" y="-15%" width="140%" height="145%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
+      <feOffset in="b" dx="0" dy="6" result="ob"/>
+      <feFlood flood-color="#0A111D" flood-opacity="0.20" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <ellipse cx="128" cy="222" rx="56" ry="8" fill="#0B1321" fill-opacity="0.16"/>
+  <!-- Deep shadowed wastebasket interior cavity -->
   <g id="rim-back">
-    <ellipse cx="128" cy="64" rx="70" ry="18"/>
+    <ellipse cx="128" cy="54" rx="68" ry="16" fill="url(#tr-cavity)"/>
   </g>
-  <g id="contents">
-    <polygon points="78,72 98,18 140,36 126,74"/>
-    <polygon points="116,74 152,20 188,48 164,76"/>
+  <!-- Distinct full-state sculpted creased paper sheets emerging organically -->
+  <g id="contents" stroke="#364A66" stroke-opacity="0.24" stroke-width="0.9" stroke-linejoin="round">
+    <polygon points="74,60 96,24 130,38 118,74" fill="url(#tr-paper-a)"/>
+    <polygon points="96,24 108,58 130,38" fill="#A9B7CC" fill-opacity="0.80"/>
+    <polygon points="118,62 144,16 178,36 164,74" fill="url(#tr-paper-b)"/>
+    <polygon points="144,16 148,54 178,36" fill="#4E7EB5" fill-opacity="0.72"/>
+    <polygon points="104,70 132,32 158,52 144,78" fill="#E6ECF5"/>
+    <polygon points="132,32 134,62 158,52" fill="#B6C4D8"/>
   </g>
-  <g id="body">
-    <path d="M 58 64 L 74 206 C 76 220 98 228 128 228 C 158 228 180 220 182 206 L 198 64 Z"/>
+  <!-- Tapered brushed-aluminum fluted receptacle body -->
+  <g id="body" filter="url(#tr-sh)">
+    <path d="M 60 54 L 196 54 L 180 208 C 179.2 215.5 162 222 128 222 C 94 222 76.8 215.5 76 208 Z" fill="url(#tr-cyl)"/>
+    <!-- Delicate cylindrical fluting ribs -->
+    <g stroke-linecap="round">
+      <line x1="83" y1="78" x2="94" y2="202" stroke="#6E7A8E" stroke-opacity="0.28" stroke-width="5"/>
+      <line x1="84.5" y1="78" x2="95.5" y2="202" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
+      <line x1="106" y1="80" x2="112" y2="206" stroke="#6E7A8E" stroke-opacity="0.22" stroke-width="5"/>
+      <line x1="107.5" y1="80" x2="113.5" y2="206" stroke="#FFFFFF" stroke-opacity="0.50" stroke-width="2"/>
+      <line x1="128" y1="82" x2="128" y2="208" stroke="#6E7A8E" stroke-opacity="0.24" stroke-width="5"/>
+      <line x1="129.5" y1="82" x2="129.5" y2="208" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="2"/>
+      <line x1="150" y1="80" x2="144" y2="206" stroke="#5A667A" stroke-opacity="0.26" stroke-width="5"/>
+      <line x1="151.5" y1="80" x2="145.5" y2="206" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.8"/>
+      <line x1="173" y1="78" x2="162" y2="202" stroke="#4F5A6D" stroke-opacity="0.34" stroke-width="5"/>
+      <line x1="174.5" y1="78" x2="163.5" y2="202" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1.6"/>
+    </g>
+    <!-- Subtle top lip cast shadow -->
+    <path d="M 60 54 C 60 66 88 73 128 73 C 168 73 196 66 196 54 L 195 62 C 195 74 167 81 128 81 C 89 81 61 74 61 62 Z" fill="#4B5668" fill-opacity="0.24"/>
   </g>
-  <g stroke="#4D5563" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round">
-    <line x1="94" y1="98" x2="100" y2="200"/>
-    <line x1="128" y1="100" x2="128" y2="204"/>
-    <line x1="162" y1="98" x2="156" y2="200"/>
-  </g>
+  <!-- Crisp machined top collar rim -->
   <g id="rim-front">
-    <path d="M 58 64 C 58 76 89 84 128 84 C 167 84 198 76 198 64 C 198 58 190 54 184 52 C 192 56 188 74 128 74 C 68 74 64 56 72 52 C 66 54 58 58 58 64 Z"/>
+    <path d="M 60 54 C 60 64 90 70 128 70 C 166 70 196 64 196 54" fill="none" stroke="url(#tr-rim)" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M 60 54 C 60 44 90 38 128 38 C 166 38 196 44 196 54" fill="none" stroke="url(#tr-rim)" stroke-width="4" stroke-linecap="round" opacity="0.86"/>
   </g>
 </svg>

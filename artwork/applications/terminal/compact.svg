@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <!-- Compact optical variant: heavier prompt strokes and simplified chrome for 16-24px. -->
+  <!-- Compact 16-24px terminal profile: bolder bezel contrast and oversized prompt/cursor for crisp legibility. -->
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="screen">
-    <rect x="38" y="38" width="180" height="180" rx="34"/>
+    <rect x="36" y="36" width="184" height="184" rx="34"/>
   </g>
   <g id="prompt">
-    <path d="M 68 94 L 114 128 L 68 162" fill="none" stroke="#78D1A3" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 66 86 L 120 128 L 66 170" fill="none" stroke="#5CE0A4" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <g id="cursor">
-    <rect x="126" y="148" width="60" height="22" rx="11" fill="#F5F7FA"/>
+    <rect x="128" y="152" width="64" height="22" rx="11" fill="#F5F8FC"/>
   </g>
 </svg>

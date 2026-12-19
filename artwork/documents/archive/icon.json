@@ -2,15 +2,15 @@
   "schema": 1,
   "id": "document/archive",
   "family": "document",
-  "title": "Archive",
-  "description": "Compressed archive represented by an original structured parcel box with strap and clasp.",
+  "title": "Archive Document",
+  "description": "Rigid linen-sand archive parcel with precision dark zipper track and brushed titanium pull clasp.",
   "source": "artwork.svg",
   "layers": {
     "box": { "material": "matte", "palette": "sand", "shadow": "ground" },
-    "lid": { "material": "paper", "palette": "sand" },
-    "strap": { "material": "matte", "palette": "amber" },
-    "clasp": { "material": "satin-metal", "palette": "titanium" }
+    "lid": { "preserveGeometryPaint": true },
+    "strap": { "preserveGeometryPaint": true },
+    "clasp": { "preserveGeometryPaint": true }
   },
   "provenance": "original",
-  "keywords": ["archive", "zip", "tar", "compressed", "package"]
+  "keywords": ["archive", "zip", "tar", "compressed", "bundle"]
 }

@@ -44,13 +44,13 @@ Stop after the verified final candidate is delivered. Publication, licensing, re
 CURRENT CHECKPOINT
 
 Authorized work: Phase 1 complete; stopped at mandatory owner approval gate.
-Source/specification revision: Design v1.0.0, Vetrio pipeline v0.1.0 (37 canonical descriptors covering 35 baseline entries + 3 justified family additions).
+Source/specification revision: Design v1.1.0 (visual redesign), Vetrio pipeline v0.1.0 (37 canonical descriptors covering 35 baseline entries + 3 justified family additions).
 Research evidence: research/apple-design-study.md (official Apple .md routes and WWDC25/26 transcripts retrieved 2026-12-19).
-Implementation/artwork: design/, artwork/, compatibility/, pipeline/, tests/test_pipeline.py, dist/ (local reproducible build).
-Verification results and artifacts: research/phase1-verification.md — vetrio validate (37 icons, 182 selections), pytest (7 passed), vetrio build (708 artifacts: icns 22, ico 22, png 435, svg 185, webp 44; opt maxDiff 0.00; librsvg maxMeanAbsDiff 1.26 at 128px). Visual contact sheets inspected in dist/previews/.
-Approved visual baseline: Pending explicit owner approval.
-Outstanding decisions or blockers: QtSvg (libqt6svg6) not installed in container and therefore unverified. Owner review and approval of Phase 1 required before Phase 2.
-Next action: Wait for explicit owner review/approval of Phase 1 before beginning Phase 2.
+Implementation/artwork: design/ (v1.1.0), artwork/ (full illustrative & symbol redesign), compatibility/, pipeline/ (clipped inner specular rims + inline appearance harmonization), tests/test_pipeline.py, dist/ (local reproducible build).
+Verification results and artifacts: research/phase1-verification.md — vetrio validate (37 icons, 182 selections), pytest (7 passed, 0 warnings), vetrio build (708 artifacts: icns 22, ico 22, png 435, svg 185, webp 44; opt maxDiff 0.00; librsvg 128px illustrative diffs < 2.6, 24px max 8.67 stroke AA). Visual contact sheets re-inspected in dist/previews/.
+Approved visual baseline: Pending explicit owner approval (v1.0.0 rejected; v1.1.0 submitted for review).
+Outstanding decisions or blockers: QtSvg (libqt6svg6) not installed in container and therefore unverified. Owner review and approval of revised Phase 1 visual foundation required before Phase 2.
+Next action: Wait for explicit owner review/approval of Phase 1 v1.1.0 before proceeding directly into Phase 2.
 
 TRACKER MAINTENANCE
 

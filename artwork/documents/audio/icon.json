@@ -3,14 +3,13 @@
   "id": "document/audio",
   "family": "document",
   "title": "Audio Document",
-  "description": "Audio media file represented by balanced harmonic waveform bars on a document sheet.",
+  "description": "Document sheet featuring a recessed acoustic track panel, tapered waveform bars, and timeline.",
   "source": "artwork.svg",
   "layers": {
     "sheet": { "material": "paper", "palette": "paper", "shadow": "ground" },
-    "fold-shadow": { "color": "foreground-strong", "opacity": 0.08 },
-    "fold": { "material": "paper", "palette": "alabaster" },
-    "wave": { "material": "clear-glass", "palette": "teal" }
+    "fold-shadow": { "color": "#263245", "opacity": 0.14 },
+    "fold": { "material": "paper", "palette": "alabaster" }
   },
   "provenance": "original",
-  "keywords": ["audio", "sound", "music", "media"]
+  "keywords": ["audio", "sound", "music", "waveform", "document"]
 }

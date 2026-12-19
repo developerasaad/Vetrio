@@ -11,7 +11,7 @@ from typing import Any
 from lxml import etree
 
 from .catalogue import ensure_within, load_xml_file
-from .color import mix_hex, transform_color, transform_palette
+from .color import mix_hex, transform_artwork_color, transform_color, transform_palette
 from .model import DesignSystem, LayerBinding, PaletteRamp, ResolvedSelection, VetrioError
 
 SVG_NS = "http://www.w3.org/2000/svg"
@@ -237,7 +237,7 @@ def _apply_material_to_element(
             elem.set("stroke", _resolve_color_token(binding.stroke_color, design, appearance))
         return
 
-    # gradient-rim recipe: emit deterministic gradient + dual edge separation (dark keyline + specular rim).
+    # gradient-rim recipe: emit deterministic gradient + razor-sharp outer keyline + strictly clipped inner specular rim.
     opacity_mult = float(app_cfg.get("opacityMultiplier", 1.0)) if appearance in ("clear-light", "clear-dark") else 1.0
     grad_id = f"fill-{layer_id}"
     stops: list[tuple[float, str, float]] = []
@@ -245,32 +245,36 @@ def _apply_material_to_element(
         col = getattr(ramp, st["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
         op = float(st.get("opacity", 1.0)) * mat.fill_opacity * opacity_mult
         stops.append((float(st["offset"]), col, min(1.0, op)))
+    # Differentiate vertical paper/metal falloff from subtle upper-left glass lighting.
+    mat_raw = design.materials[binding.material].raw if hasattr(design.materials[binding.material], "raw") else {}
     _add_gradient(defs, grad_id, gx1, gy1, gx2, gy2, stops)
+    _ = mat_raw
 
-    # Identify primary target shapes inside this layer.
+    # Identify primary target shapes inside this layer (skip shapes marked data-role='detail').
     targets = [elem] if elem.tag in _BASIC_SHAPES else [
-        c for c in list(elem) if c.tag in _BASIC_SHAPES
+        c for c in list(elem) if c.tag in _BASIC_SHAPES and c.get("data-role") != "detail"
     ]
     if not targets:
-        targets = [c for c in elem.iter() if c.tag in _BASIC_SHAPES]
+        targets = [c for c in elem.iter() if c.tag in _BASIC_SHAPES and c.get("data-role") != "detail"]
 
     for idx, shape in enumerate(targets):
         shape.set("fill", f"url(#{grad_id})")
-        # Add crisp outer darkened keyline directly on the base shape.
+        # Add subtle outer darkened keyline directly on the base shape (no thick halo).
         if mat.outer_keyline:
             kd_role = mat.outer_keyline["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark")
             kd_col = getattr(ramp, kd_role)
             kd_op = float(mat.outer_keyline["opacity"])
             if appearance == "dark":
-                kd_op = min(0.85, float(app_cfg.get("edgeDarkOpacity", kd_op)))
+                kd_op = min(0.72, float(app_cfg.get("edgeDarkOpacity", kd_op)))
             shape.set("stroke", kd_col)
             shape.set("stroke-width", f"{float(mat.outer_keyline['width']):.2f}")
             shape.set("stroke-opacity", f"{kd_op:.3f}")
             shape.set("stroke-linejoin", "round")
 
-        # Add directional upper-left specular rim overlay cloned from the same geometry.
+        # Add strictly INSIDE-CLIPPED directional upper-left specular rim so edges stay razor-crisp.
         if mat.rim_stroke:
             rim_grad_id = f"rim-{layer_id}-{idx}"
+            clip_id = f"clip-{layer_id}-{idx}"
             rs = mat.rim_stroke
             c_start = getattr(ramp, rs["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
             c_end = getattr(ramp, rs["endRole"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
@@ -280,7 +284,7 @@ def _apply_material_to_element(
                 hl_scale = 1.15
             elif appearance == "clear-dark":
                 c_start = "#DCE6F5"
-                hl_scale = 1.0
+                hl_scale = 0.95
             _add_gradient(
                 defs,
                 rim_grad_id,
@@ -290,18 +294,26 @@ def _apply_material_to_element(
                 gy2,
                 [
                     (0.0, c_start, min(1.0, float(rs["opacityStart"]) * hl_scale)),
-                    (0.45, mix_hex(c_start, c_end, 0.45), float(rs["opacityMid"]) * hl_scale),
+                    (0.38, mix_hex(c_start, c_end, 0.35), min(1.0, float(rs["opacityMid"]) * hl_scale)),
                     (1.0, c_end, float(rs["opacityEnd"])),
                 ],
             )
+            clip_el = etree.SubElement(defs, f"{{{SVG_NS}}}clipPath", id=clip_id)
+            clip_shape = copy.deepcopy(shape)
+            for strip_attr in ("id", "fill", "stroke", "stroke-width", "stroke-opacity", "stroke-linejoin", "filter", "opacity", "clip-path"):
+                clip_shape.attrib.pop(strip_attr, None)
+            clip_el.append(clip_shape)
+
             rim_clone = copy.deepcopy(shape)
             rim_clone.attrib.pop("id", None)
             rim_clone.attrib.pop("filter", None)
             rim_clone.set("fill", "none")
             rim_clone.set("stroke", f"url(#{rim_grad_id})")
-            rim_clone.set("stroke-width", f"{float(rs['width']):.2f}")
+            # Double width because inner clip keeps exactly the inward half — zero outward bleed!
+            rim_clone.set("stroke-width", f"{float(rs['width']) * 2.0:.2f}")
             rim_clone.set("stroke-opacity", "1")
             rim_clone.set("stroke-linejoin", "round")
+            rim_clone.set("clip-path", f"url(#{clip_id})")
             parent = shape.getparent()
             if parent is not None:
                 parent.insert(parent.index(shape) + 1, rim_clone)
@@ -350,6 +362,35 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
 
     defs = _ensure_defs(out_root)
 
+    # Transform authored inline fills/strokes/gradient stops for non-default appearances
+    # BEFORE applying declared token bindings so bound layers resolve exactly once.
+    if selection.family.kind == "illustrative" and selection.appearance != "default":
+        app_cfg = design.appearances[selection.appearance]
+        bound_ids = {
+            lid for lid, b in selection.effective_layers.items()
+            if lid not in selection.hidden_layers and not b.preserve_geometry_paint
+        }
+        protected_nodes: set[etree._Element] = set()
+        for lid in bound_ids:
+            for m in out_root.xpath(".//*[@id=$lid]", lid=lid):
+                protected_nodes.add(m)
+                if m.tag not in _BASIC_SHAPES:
+                    for sub in m.iter():
+                        if sub.get("data-role") != "detail":
+                            protected_nodes.add(sub)
+        for el in out_root.iter():
+            if el in protected_nodes:
+                continue
+            if el.tag == f"{{{SVG_NS}}}stop":
+                sc = el.get("stop-color")
+                if sc and sc.startswith("#"):
+                    el.set("stop-color", transform_artwork_color(sc, selection.appearance, app_cfg))
+            else:
+                for attr in ("fill", "stroke"):
+                    val = el.get(attr)
+                    if val and val.startswith("#"):
+                        el.set(attr, transform_artwork_color(val, selection.appearance, app_cfg))
+
     # Apply declared layer material/palette/color bindings.
     for layer_id, binding in selection.effective_layers.items():
         if layer_id in selection.hidden_layers:
@@ -397,6 +438,10 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
             out_root.remove(child)
             mirror_g.append(child)
         out_root.append(mirror_g)
+
+    # Strip authoring-only attributes before serialization.
+    for el in out_root.iter():
+        el.attrib.pop("data-role", None)
 
     # Drop empty <defs> to keep standalone SVG minimal.
     if len(defs) == 0:

@@ -1,16 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <g id="connector">
-    <rect x="92" y="28" width="72" height="58" rx="8"/>
+  <defs>
+    <linearGradient id="usb-metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#AAB4C4"/>
+      <stop offset="0.34" stop-color="#F2F5FA"/>
+      <stop offset="0.68" stop-color="#CFD7E4"/>
+      <stop offset="1" stop-color="#8B96A8"/>
+    </linearGradient>
+    <linearGradient id="usb-body-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E2547" stop-opacity="0.30"/>
+      <stop offset="0.32" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.65" stop-color="#FFFFFF" stop-opacity="0.0"/>
+      <stop offset="1" stop-color="#08162C" stop-opacity="0.38"/>
+    </linearGradient>
+    <linearGradient id="usb-collar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3C4657"/>
+      <stop offset="1" stop-color="#1E242E"/>
+    </linearGradient>
+  </defs>
+  <!-- Machined stainless USB-A connector plug -->
+  <g id="plug">
+    <path d="M 98 22 L 158 22 C 161.3 22 164 24.7 164 28 L 164 86 L 92 86 L 92 28 C 92 24.7 94.7 22 98 22 Z" fill="url(#usb-metal)"/>
+    <rect x="92" y="22" width="72" height="64" rx="6" fill="none" stroke="#4D5768" stroke-opacity="0.32" stroke-width="1"/>
+    <!-- Recessed locking cutouts -->
+    <rect x="104" y="38" width="16" height="14" rx="2.5" fill="#2A323F"/>
+    <rect x="136" y="38" width="16" height="14" rx="2.5" fill="#2A323F"/>
+    <!-- Crisp gold contact glint deep inside cutouts -->
+    <rect x="106" y="48" width="12" height="2.5" rx="1" fill="#C9A255" fill-opacity="0.72"/>
+    <rect x="138" y="48" width="12" height="2.5" rx="1" fill="#C9A255" fill-opacity="0.72"/>
+    <!-- Anodized collar ring -->
+    <rect x="86" y="78" width="84" height="12" rx="4" fill="url(#usb-collar)"/>
   </g>
-  <rect x="106" y="46" width="16" height="18" rx="3" fill="#2E3440" fill-opacity="0.58"/>
-  <rect x="134" y="46" width="16" height="18" rx="3" fill="#2E3440" fill-opacity="0.58"/>
+  <!-- Sculpted cobalt-anodized body with tapered chamfered shoulders -->
   <g id="body">
-    <path d="M 88 86 L 168 86 C 178 86 186 94 186 104 L 186 196 C 186 214 172 228 154 228 L 102 228 C 84 228 70 214 70 196 L 70 104 C 70 94 78 86 88 86 Z"/>
+    <path d="M 90 88 L 166 88 C 176 88 184 96 184 106 L 184 196 C 184 218.1 166.1 236 144 236 L 112 236 C 89.9 236 72 218.1 72 196 L 72 106 C 72 96 80 88 90 88 Z"/>
   </g>
-  <g id="collar">
-    <rect x="76" y="84" width="104" height="14" rx="5"/>
-  </g>
-  <circle cx="128" cy="198" r="9" fill="#FFFFFF" fill-opacity="0.28"/>
-  <rect x="102" y="130" width="52" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.22"/>
-  <rect x="110" y="148" width="36" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.16"/>
+  <!-- Cylindrical brushed sheen overlay -->
+  <path d="M 90 88 L 166 88 C 176 88 184 96 184 106 L 184 196 C 184 218.1 166.1 236 144 236 L 112 236 C 89.9 236 72 218.1 72 196 L 72 106 C 72 96 80 88 90 88 Z" fill="url(#usb-body-sheen)"/>
+  <!-- Precision engraved grip grooves & subtle emblem line -->
+  <rect x="96" y="114" width="64" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="108" y="128" width="40" height="4" rx="2" fill="#0B1E38" fill-opacity="0.32"/>
+  <rect x="108" y="140" width="40" height="4" rx="2" fill="#0B1E38" fill-opacity="0.24"/>
+  <!-- Tiny machined lanyard slot at base -->
+  <rect x="111" y="206" width="34" height="12" rx="6" fill="#0F203B" fill-opacity="0.72"/>
+  <rect x="111" y="206" width="34" height="12" rx="6" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
 </svg>

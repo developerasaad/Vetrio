@@ -3,15 +3,12 @@
   "id": "device/headphones",
   "family": "device",
   "title": "Headphones",
-  "description": "Brand-neutral over-ear acoustic headphones with satin metal band and matte cushions.",
+  "description": "Studio over-ear headphones with padded headband, brushed-metal stems, and angled acoustic ear cushions.",
   "source": "artwork.svg",
   "layers": {
-    "band": { "material": "satin-metal", "palette": "titanium", "shadow": "contact" },
-    "cup-left": { "material": "matte", "palette": "graphite", "shadow": "ground" },
-    "cup-right": { "material": "matte", "palette": "graphite", "shadow": "ground" },
-    "pad-left": { "material": "frosted-glass", "palette": "slate" },
-    "pad-right": { "material": "frosted-glass", "palette": "slate" }
+    "band": { "preserveGeometryPaint": true },
+    "earcups": { "preserveGeometryPaint": true }
   },
   "provenance": "original",
-  "keywords": ["headphones", "audio", "headset", "sound"]
+  "keywords": ["headphones", "audio", "headset", "music"]
 }

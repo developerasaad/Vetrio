@@ -3,14 +3,14 @@
   "id": "folder/documents",
   "family": "folder",
   "title": "Documents Folder",
-  "description": "Documents category folder with recessed miniature page emblem on the front flap.",
+  "description": "Cobalt folder with debossed tonal page imprint indicating text and document storage.",
   "source": "artwork.svg",
   "layers": {
     "back": { "material": "matte", "palette": "cobalt", "shadow": "ground" },
     "sheet": { "material": "paper", "palette": "paper" },
-    "front": { "material": "frosted-glass", "palette": "cerulean" },
-    "mark": { "color": "foreground-inverse", "opacity": 0.92 }
+    "front": { "material": "frosted-glass", "palette": "cobalt" },
+    "mark": { "color": "#102D54", "opacity": 0.44 }
   },
   "provenance": "original",
-  "keywords": ["documents", "folder", "text", "files"]
+  "keywords": ["documents", "folder", "files", "papers"]
 }

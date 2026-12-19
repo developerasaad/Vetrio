@@ -3,12 +3,12 @@
   "id": "settings/wifi",
   "family": "settings",
   "title": "Wi-Fi Settings",
-  "description": "Illustrative settings feature icon for wireless networking preferences.",
+  "description": "Cerulean settings tile featuring stepped translucent signal arcs above a luminous emitter core.",
   "source": "artwork.svg",
   "layers": {
-    "tile": { "material": "clear-glass", "palette": "cerulean", "shadow": "ground" },
-    "arcs": { "color": "foreground-inverse" }
+    "body": { "material": "clear-glass", "palette": "cerulean", "shadow": "ground" },
+    "waves": { "preserveGeometryPaint": true }
   },
   "provenance": "original",
-  "keywords": ["wifi", "wireless", "network", "settings"]
+  "keywords": ["wifi", "network", "wireless", "settings"]
 }

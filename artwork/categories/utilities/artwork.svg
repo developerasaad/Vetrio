@@ -1,11 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <g id="tile">
+  <defs>
+    <linearGradient id="ut-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.52" stop-color="#DDE4EF"/>
+      <stop offset="1" stop-color="#9CA8BA"/>
+    </linearGradient>
+    <linearGradient id="ut-handle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3E4757"/>
+      <stop offset="1" stop-color="#1A202A"/>
+    </linearGradient>
+    <filter id="ut-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
+      <feOffset in="b" dx="0" dy="4.5" result="ob"/>
+      <feFlood flood-color="#3D170B" flood-opacity="0.34" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="body">
     <rect x="34" y="34" width="188" height="188" rx="42"/>
   </g>
-  <g id="rule">
-    <rect x="86" y="72" width="84" height="112" rx="14" transform="rotate(-12 128 128)"/>
-  </g>
-  <g id="wrench">
-    <path d="M 98 164 L 146 116 C 143 102 152 88 166 86 C 172 85 177 87 181 90 L 166 105 L 175 114 L 190 99 C 194 111 189 125 177 131 C 169 135 160 135 153 131 L 109 175 C 105 179 99 179 95 175 C 91 171 91 165 95 161 Z"/>
+  <!-- Crossed precision workshop instruments: satin-metal driver + sculpted open-end wrench -->
+  <g id="tools" filter="url(#ut-sh)">
+    <!-- Diagonal screwdriver shaft & dark ribbed handle (bottom-left to top-right) -->
+    <g transform="rotate(45 128 128)">
+      <!-- Steel blade -->
+      <rect x="123" y="48" width="10" height="86" rx="3" fill="url(#ut-metal)"/>
+      <path d="M 121 46 L 135 46 L 133 60 L 123 60 Z" fill="#C4CEDE"/>
+      <!-- Ferrule collar -->
+      <rect x="119" y="126" width="18" height="10" rx="3" fill="#B5C0D1"/>
+      <!-- Ergonomic dark ribbed handle -->
+      <rect x="113" y="134" width="30" height="66" rx="14" fill="url(#ut-handle)"/>
+      <line x1="122" y1="146" x2="122" y2="188" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="134" y1="146" x2="134" y2="188" stroke="#0C0F14" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Diagonal brushed-titanium open-end wrench (top-left to bottom-right) -->
+    <g transform="rotate(-45 128 128)">
+      <path d="M 118 82 L 138 82 L 138 176 C 138 184 148 188 148 202 C 148 214 139 222 128 222 C 117 222 108 214 108 202 C 108 188 118 184 118 176 Z" fill="url(#ut-metal)"/>
+      <!-- Upper sculpted open jaw -->
+      <path d="M 103 68 C 103 50 116 40 128 40 C 140 40 153 50 153 68 C 153 84 142 94 128 94 C 114 94 103 84 103 68 Z M 119 42 L 119 66 C 119 71 123 75 128 75 C 133 75 137 71 137 66 L 137 42 Z" fill="url(#ut-metal)" fill-rule="evenodd"/>
+      <!-- Center recessed shaft groove -->
+      <rect x="124.5" y="102" width="7" height="66" rx="3.5" fill="#8B96A8" fill-opacity="0.38"/>
+      <!-- Small hanging ring hole at bottom tail -->
+      <circle cx="128" cy="204" r="6" fill="#9E3C24" fill-opacity="0.88"/>
+    </g>
   </g>
 </svg>

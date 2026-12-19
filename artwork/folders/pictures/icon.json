@@ -3,13 +3,13 @@
   "id": "folder/pictures",
   "family": "folder",
   "title": "Pictures Folder",
-  "description": "Pictures category folder with minimal framed landscape mark on the front flap.",
+  "description": "Indigo folder with debossed tonal landscape frame emblem on the front leaf.",
   "source": "artwork.svg",
   "layers": {
     "back": { "material": "matte", "palette": "indigo", "shadow": "ground" },
     "sheet": { "material": "paper", "palette": "paper" },
     "front": { "material": "frosted-glass", "palette": "indigo" },
-    "mark": { "color": "foreground-inverse", "opacity": 0.92 }
+    "mark": { "color": "#191F52", "opacity": 0.44 }
   },
   "provenance": "original",
   "keywords": ["pictures", "photos", "images", "folder"]

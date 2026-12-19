@@ -3,22 +3,22 @@
   "id": "system-object/trash",
   "family": "system-object",
   "title": "Trash",
-  "description": "Fluted desk waste receptacle with distinct empty and full states indicated by folded paper contents.",
+  "description": "Fluted brushed-aluminum waste receptacle with sculpted rim and distinct empty/full folded-paper states.",
   "source": "artwork.svg",
   "defaultState": "empty",
   "layers": {
-    "rim-back": { "material": "matte", "palette": "slate" },
-    "contents": { "material": "paper", "palette": "paper" },
-    "body": { "material": "satin-metal", "palette": "titanium", "shadow": "ground" },
-    "rim-front": { "material": "satin-metal", "palette": "alabaster" }
+    "rim-back": { "preserveGeometryPaint": true },
+    "contents": { "preserveGeometryPaint": true },
+    "body": { "preserveGeometryPaint": true },
+    "rim-front": { "preserveGeometryPaint": true }
   },
   "states": {
     "empty": {
-      "description": "Empty trash receptacle with open interior.",
+      "description": "Empty trash receptacle with open shadowed cavity.",
       "hideLayers": ["contents"]
     },
     "full": {
-      "description": "Full trash receptacle with visibly protruding folded paper sheets.",
+      "description": "Full trash receptacle with visibly protruding creased paper sheets.",
       "showLayers": ["contents"]
     }
   },

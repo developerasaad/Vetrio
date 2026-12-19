@@ -62,14 +62,15 @@ def transform_palette(
                 rim_dark=ov["rimDark"],
                 ink=ov["ink"],
             )
-        darken = float(appearance_cfg.get("surfaceDarken", 0.32))
+        darken = float(appearance_cfg.get("surfaceDarken", 0.28))
+        # Preserve chroma and vertical tonal contrast instead of muddying into flat charcoal.
         return PaletteRamp(
-            light=mix_hex(ramp.light, "#141820", darken * 0.85),
-            mid=mix_hex(ramp.mid, "#0F131A", darken),
-            dark=mix_hex(ramp.dark, "#0A0D12", darken * 0.75),
-            rim_light=mix_hex(ramp.rim_light, "#9EA9BA", 0.35),
-            rim_dark=mix_hex(ramp.rim_dark, "#06080C", 0.45),
-            ink=mix_hex(ramp.ink, "#F2F5FA", 0.5) if luminance(ramp.ink) > 0.4 else "#EEF2F7",
+            light=mix_hex(ramp.light, "#1D2430", darken * 0.52),
+            mid=mix_hex(ramp.mid, "#121720", darken * 0.78),
+            dark=mix_hex(ramp.dark, "#090C12", darken * 0.85),
+            rim_light=mix_hex(ramp.rim_light, "#E8EFF9", 0.24),
+            rim_dark=mix_hex(ramp.rim_dark, "#04060A", 0.52),
+            ink=mix_hex(ramp.ink, "#F4F7FC", 0.55) if luminance(ramp.ink) > 0.4 else "#EEF2F7",
         )
 
     if appearance == "monochrome":
@@ -77,21 +78,21 @@ def transform_palette(
         l_mid = luminance(ramp.mid)
         if l_mid >= 0.72:
             return PaletteRamp(
-                light="#F2F4F7",
-                mid="#DCE1E9",
-                dark="#B9C1CE",
+                light="#F6F8FB",
+                mid="#DFE4EC",
+                dark="#B7C0CE",
                 rim_light="#FFFFFF",
-                rim_dark="#6E7786",
-                ink="#1E242E",
+                rim_dark="#646F80",
+                ink="#1B212B",
             )
         if l_mid <= 0.25:
             return PaletteRamp(
-                light="#59616E",
-                mid="#343A44",
-                dark="#1D2128",
-                rim_light="#8C95A3",
-                rim_dark="#0D1014",
-                ink="#F0F3F8",
+                light="#5A6373",
+                mid="#323945",
+                dark="#1B1F27",
+                rim_light="#9AA4B5",
+                rim_dark="#0C0F14",
+                ink="#F2F5FA",
             )
         return PaletteRamp(
             light=base["light"],
@@ -104,10 +105,11 @@ def transform_palette(
 
     if appearance == "clear-light":
         base = appearance_cfg["tintBase"]
+        # Crisp architectural frosted glass: clear figure-ground contrast, no milky washout.
         return PaletteRamp(
-            light=mix_hex(base, "#FFFFFF", 0.55),
-            mid=mix_hex(base, ramp.mid, 0.14),
-            dark=mix_hex("#C2CCD9", ramp.dark, 0.16),
+            light=mix_hex("#FFFFFF", ramp.light, 0.14),
+            mid=mix_hex(base, ramp.mid, 0.26),
+            dark=mix_hex("#9AA8BC", ramp.dark, 0.30),
             rim_light=appearance_cfg["edgeLight"],
             rim_dark=appearance_cfg["edgeDark"],
             ink=appearance_cfg["subjectColor"],
@@ -116,9 +118,9 @@ def transform_palette(
     if appearance == "clear-dark":
         base = appearance_cfg["tintBase"]
         return PaletteRamp(
-            light=mix_hex(base, "#6B7688", 0.36),
-            mid=mix_hex(base, ramp.mid, 0.14),
-            dark=mix_hex("#141922", ramp.dark, 0.16),
+            light=mix_hex(base, "#8C9AB0", 0.42),
+            mid=mix_hex(base, ramp.mid, 0.22),
+            dark=mix_hex("#0E131B", ramp.dark, 0.22),
             rim_light=appearance_cfg["edgeLight"],
             rim_dark=appearance_cfg["edgeDark"],
             ink=appearance_cfg["subjectColor"],
@@ -126,23 +128,23 @@ def transform_palette(
 
     if appearance in ("tinted-light", "tinted-dark"):
         tint = appearance_cfg["tintColor"]
-        mix = float(appearance_cfg.get("surfaceMix", 0.55))
+        mix = float(appearance_cfg.get("surfaceMix", 0.52))
         if appearance == "tinted-light":
             return PaletteRamp(
-                light=mix_hex(ramp.light, mix_hex(tint, "#FFFFFF", 0.35), mix),
-                mid=mix_hex(ramp.mid, tint, mix + 0.18),
-                dark=mix_hex(ramp.dark, mix_hex(tint, "#0C1826", 0.35), mix + 0.2),
-                rim_light=mix_hex(tint, "#FFFFFF", 0.65),
-                rim_dark=mix_hex(tint, "#0A1420", 0.55),
+                light=mix_hex(ramp.light, mix_hex(tint, "#FFFFFF", 0.55), mix * 0.85),
+                mid=mix_hex(ramp.mid, tint, mix * 0.92),
+                dark=mix_hex(ramp.dark, mix_hex(tint, "#0A1624", 0.48), min(0.88, mix + 0.18)),
+                rim_light=mix_hex(tint, "#FFFFFF", 0.78),
+                rim_dark=mix_hex(tint, "#09131F", 0.62),
                 ink=appearance_cfg["subjectColor"],
             )
         return PaletteRamp(
-            light=mix_hex(ramp.light, mix_hex(tint, "#182433", 0.25), mix),
-            mid=mix_hex(ramp.mid, mix_hex(tint, "#0E1722", 0.45), mix + 0.18),
-            dark=mix_hex(ramp.dark, "#0A111A", mix + 0.18),
-            rim_light=mix_hex(tint, "#DCE9F7", 0.42),
-            rim_dark=mix_hex(tint, "#05090E", 0.68),
-            ink="#F0F5FB",
+            light=mix_hex(ramp.light, mix_hex(tint, "#2B435E", 0.35), mix * 0.82),
+            mid=mix_hex(ramp.mid, mix_hex(tint, "#111E2E", 0.52), mix),
+            dark=mix_hex(ramp.dark, "#070C14", min(0.90, mix + 0.22)),
+            rim_light=mix_hex(tint, "#E4EFFC", 0.52),
+            rim_dark=mix_hex(tint, "#04080D", 0.74),
+            ink="#F2F6FC",
         )
 
     raise VetrioError(f"Unsupported appearance: {appearance}")
@@ -154,30 +156,93 @@ def transform_color(
     appearance_cfg: dict[str, Any],
 ) -> str:
     """Resolve an individual colour token for the selected appearance."""
-    if color_hex == "currentColor":
+    if not color_hex or color_hex in ("currentColor", "none") or not color_hex.startswith("#"):
+        return color_hex
+    if len(color_hex.strip()) != 7:
         return color_hex
     if appearance == "default":
         return color_hex
     lum = luminance(color_hex)
     if appearance == "dark":
-        if lum < 0.25:
-            return mix_hex(color_hex, "#E4EAF3", 0.72)
-        if lum > 0.85:
-            return mix_hex(color_hex, "#DFE6F0", 0.25)
+        if lum < 0.22:
+            return mix_hex(color_hex, "#E8EEF7", 0.76)
+        if lum > 0.88:
+            return mix_hex(color_hex, "#E4EAF3", 0.20)
         return color_hex
     if appearance == "monochrome":
-        if lum >= 0.78:
-            return "#F0F3F7"
-        if lum <= 0.30:
+        if lum >= 0.80:
+            return "#F2F5F9"
+        if lum <= 0.22:
             return appearance_cfg["inkLight"]
-        gray = int(round(lum * 255))
+        gray = int(round((0.12 + lum * 0.78) * 255))
         return format_hex((gray, gray, gray))
     if appearance == "clear-light":
-        return appearance_cfg["subjectColor"] if lum > 0.65 or lum < 0.35 else mix_hex(color_hex, appearance_cfg["subjectColor"], 0.65)
+        subj = appearance_cfg["subjectColor"]
+        if lum > 0.82:
+            return "#FFFFFF"
+        if lum < 0.30:
+            return subj
+        return mix_hex(color_hex, subj, 0.52)
     if appearance == "clear-dark":
-        return appearance_cfg["subjectColor"] if lum > 0.65 or lum < 0.35 else mix_hex(color_hex, appearance_cfg["subjectColor"], 0.62)
+        subj = appearance_cfg["subjectColor"]
+        if lum > 0.70:
+            return subj
+        if lum < 0.22:
+            return mix_hex("#0F141D", color_hex, 0.25)
+        return mix_hex(color_hex, subj, 0.55)
     if appearance == "tinted-light":
-        return "#FFFFFF" if lum > 0.65 else mix_hex(appearance_cfg["tintColor"], "#0E1C2D", 0.45)
+        tint = appearance_cfg["tintColor"]
+        if lum > 0.72:
+            return "#F7FBFF"
+        if lum < 0.25:
+            return mix_hex(tint, "#0A1726", 0.55)
+        return mix_hex(color_hex, tint, 0.62)
     if appearance == "tinted-dark":
-        return mix_hex(appearance_cfg["tintColor"], "#E6F0FA", 0.55) if lum > 0.55 else "#0F1D2E"
+        tint = appearance_cfg["tintColor"]
+        if lum > 0.68:
+            return mix_hex(tint, "#EDF5FF", 0.62)
+        if lum < 0.25:
+            return mix_hex(tint, "#07101A", 0.72)
+        return mix_hex(color_hex, mix_hex(tint, "#122133", 0.35), 0.65)
+    return color_hex
+
+
+def transform_artwork_color(
+    color_hex: str,
+    appearance: str,
+    appearance_cfg: dict[str, Any],
+) -> str:
+    """Transform authored inline gradient/fill colours smoothly while preserving luminance hierarchy."""
+    if not color_hex or color_hex in ("currentColor", "none") or not color_hex.startswith("#"):
+        return color_hex
+    if len(color_hex.strip()) != 7 or appearance == "default":
+        return color_hex
+    lum = luminance(color_hex)
+    if appearance == "dark":
+        if lum > 0.82:
+            return mix_hex(color_hex, "#5E6B80", 0.52)
+        if lum > 0.55:
+            return mix_hex(color_hex, "#222936", 0.34)
+        return mix_hex(color_hex, "#090D14", 0.22)
+    if appearance == "monochrome":
+        gray = int(round((0.10 + lum * 0.84) * 255))
+        return format_hex((gray, gray, gray))
+    if appearance == "clear-light":
+        target = mix_hex("#FFFFFF", "#4B5A70", max(0.0, min(1.0, 1.0 - lum)))
+        return mix_hex(color_hex, target, 0.74)
+    if appearance == "clear-dark":
+        target = mix_hex("#111722", "#B8C7DC", max(0.0, min(1.0, lum * 0.88)))
+        return mix_hex(color_hex, target, 0.74)
+    if appearance == "tinted-light":
+        tint = appearance_cfg["tintColor"]
+        ramp_dark = mix_hex(tint, "#0A1828", 0.60)
+        ramp_light = mix_hex(tint, "#F2F7FD", 0.82)
+        target = mix_hex(ramp_dark, ramp_light, lum)
+        return mix_hex(color_hex, target, 0.76)
+    if appearance == "tinted-dark":
+        tint = appearance_cfg["tintColor"]
+        ramp_dark = mix_hex(tint, "#070E18", 0.82)
+        ramp_light = mix_hex(tint, "#B7D4F2", 0.62)
+        target = mix_hex(ramp_dark, ramp_light, lum)
+        return mix_hex(color_hex, target, 0.76)
     return color_hex

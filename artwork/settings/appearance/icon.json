@@ -3,13 +3,11 @@
   "id": "settings/appearance",
   "family": "settings",
   "title": "Appearance Settings",
-  "description": "Illustrative settings feature icon depicting balanced light and dark surface polarity.",
+  "description": "Split daylight and midnight tile representing light, dark, and adaptive desktop appearance modes.",
   "source": "artwork.svg",
   "layers": {
-    "tile": { "material": "matte", "palette": "slate", "shadow": "ground" },
-    "disc-light": { "material": "paper", "palette": "alabaster" },
-    "disc-dark": { "material": "smoked-glass", "palette": "graphite" }
+    "body": { "preserveGeometryPaint": true }
   },
   "provenance": "original",
-  "keywords": ["appearance", "theme", "light", "dark", "settings"]
+  "keywords": ["appearance", "theme", "dark-mode", "light-mode"]
 }

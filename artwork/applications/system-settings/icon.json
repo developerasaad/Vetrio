@@ -3,16 +3,11 @@
   "id": "application/system-settings",
   "family": "application",
   "title": "System Settings",
-  "description": "Precision dual horizontal sliders representing system configuration and preferences.",
+  "description": "Precision titanium control console with recessed anodized bay and dual calibrated slider controls.",
   "source": "artwork.svg",
   "layers": {
-    "body": { "material": "satin-metal", "palette": "slate", "shadow": "ground" },
-    "plate": { "material": "matte", "palette": "graphite" },
-    "track-active-top": { "material": "clear-glass", "palette": "cerulean" },
-    "track-active-bot": { "material": "clear-glass", "palette": "teal" },
-    "knob-top": { "material": "paper", "palette": "alabaster", "shadow": "contact" },
-    "knob-bot": { "material": "paper", "palette": "alabaster", "shadow": "contact" }
+    "body": { "material": "satin-metal", "palette": "titanium", "shadow": "ground" }
   },
   "provenance": "original",
-  "keywords": ["settings", "preferences", "control", "configuration"]
+  "keywords": ["settings", "preferences", "system", "controls"]
 }

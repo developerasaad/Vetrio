@@ -1,18 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="am-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172430"/>
+      <stop offset="1" stop-color="#0E1720"/>
+    </linearGradient>
+    <linearGradient id="am-wave-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#48D6AE" stop-opacity="0.38"/>
+      <stop offset="0.65" stop-color="#2BA89C" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#2BA89C" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="am-wave-stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4CA6D8"/>
+      <stop offset="0.48" stop-color="#4EE3B5"/>
+      <stop offset="1" stop-color="#7AF0CA"/>
+    </linearGradient>
+    <radialGradient id="am-pulse" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#89F7D4" stop-opacity="0.72"/>
+      <stop offset="0.45" stop-color="#42D9AE" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#42D9AE" stop-opacity="0.0"/>
+    </radialGradient>
+    <clipPath id="am-screen-clip">
+      <rect x="40" y="40" width="176" height="176" rx="32"/>
+    </clipPath>
+  </defs>
+  <!-- Dark brushed slate-graphite chassis -->
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="chart-bg">
-    <rect x="46" y="64" width="164" height="128" rx="22" opacity="0.22"/>
-  </g>
-  <g stroke="#5BB3A9" stroke-opacity="0.24" stroke-width="2">
-    <line x1="60" y1="96" x2="196" y2="96"/>
-    <line x1="60" y1="128" x2="196" y2="128"/>
-    <line x1="60" y1="160" x2="196" y2="160"/>
-  </g>
-  <path d="M 52 146 L 82 146 L 98 112 L 116 172 L 136 82 L 154 146 L 170 128 L 204 128 L 204 180 C 204 188 197 192 189 192 L 66 192 C 58 192 52 186 52 178 Z" fill="#5BB3A9" fill-opacity="0.26"/>
-  <g id="pulse">
-    <path d="M 52 146 L 82 146 L 98 112 L 116 172 L 136 82 L 154 146 L 170 128 L 204 128" fill="none" stroke="#78D1A3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="136" cy="82" r="7" fill="#FFFFFF"/>
+  <!-- Recessed calibrated oscilloscope screen -->
+  <g clip-path="url(#am-screen-clip)">
+    <rect x="40" y="40" width="176" height="176" rx="32" fill="url(#am-bg)"/>
+    <!-- Subtle precision graticule grid -->
+    <g stroke="#6496BA" stroke-opacity="0.16" stroke-width="1">
+      <line x1="40" y1="84" x2="216" y2="84"/>
+      <line x1="40" y1="128" x2="216" y2="128"/>
+      <line x1="40" y1="172" x2="216" y2="172"/>
+      <line x1="84" y1="40" x2="84" y2="216"/>
+      <line x1="128" y1="40" x2="128" y2="216"/>
+      <line x1="172" y1="40" x2="172" y2="216"/>
+    </g>
+    <!-- Translucent gradient area fill beneath telemetry wave -->
+    <path d="M 40 144 L 74 144 L 90 116 L 106 164 L 128 76 L 148 156 L 166 122 L 182 138 L 216 138 L 216 216 L 40 216 Z" fill="url(#am-wave-fill)"/>
+    <!-- Secondary quiet reference baseline trace -->
+    <path d="M 40 156 L 78 156 C 98 156 106 132 128 132 C 150 132 160 156 184 156 L 216 156" fill="none" stroke="#5287B8" stroke-opacity="0.34" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Primary razor-crisp telemetry waveform -->
+    <path d="M 40 144 L 74 144 L 90 116 L 106 164 L 128 76 L 148 156 L 166 122 L 182 138 L 200 138" fill="none" stroke="url(#am-wave-stroke)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Quiet active telemetry indicator dot + halo -->
+    <circle cx="200" cy="138" r="14" fill="url(#am-pulse)"/>
+    <circle cx="200" cy="138" r="5" fill="#C9FFEC"/>
+    <!-- Subtle inner header telemetry bars -->
+    <rect x="60" y="58" width="26" height="5" rx="2.5" fill="#88A8C4" fill-opacity="0.45"/>
+    <rect x="60" y="68" width="16" height="4" rx="2" fill="#88A8C4" fill-opacity="0.24"/>
+    <rect x="174" y="58" width="22" height="5" rx="2.5" fill="#4BE3B4" fill-opacity="0.65"/>
+    <!-- Screen inner recessed rim -->
+    <rect x="40" y="40" width="176" height="176" rx="32" fill="none" stroke="#080D14" stroke-opacity="0.68" stroke-width="2.5"/>
+    <rect x="41.5" y="41.5" width="173" height="173" rx="30.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
   </g>
 </svg>

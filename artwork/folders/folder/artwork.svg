@@ -1,12 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="fld-lip-sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B223C" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#0B223C" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="fld-band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
   <g id="back">
     <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
   </g>
   <g id="sheet">
     <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
   </g>
+  <!-- Crisp shadow tucked beneath the front flap lip onto the peeking paper folio -->
+  <rect x="29" y="84" width="198" height="10" fill="url(#fld-lip-sh)"/>
   <g id="front">
     <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
   </g>
-  <path d="M 38 110 L 218 110" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="2" stroke-linecap="round"/>
+  <!-- Smooth diffused top lip sheen and subtle bottom crease -->
+  <path d="M 36 91 L 220 91 C 228 91 235 97.5 236 107 L 236 122 L 20 122 L 20 107 C 21 97.5 28 91 36 91 Z" fill="url(#fld-band)"/>
+  <line x1="36" y1="91.4" x2="220" y2="91.4" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1"/>
+  <line x1="28" y1="204" x2="228" y2="204" stroke="#0C2440" stroke-opacity="0.14" stroke-width="1.1"/>
 </svg>

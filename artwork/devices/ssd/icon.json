@@ -2,15 +2,13 @@
   "schema": 1,
   "id": "device/ssd",
   "family": "device",
-  "title": "SSD",
-  "description": "Precision anodized solid-state storage enclosure with recessed channel and port.",
+  "title": "Solid-State Drive",
+  "description": "Chamfered titanium external NVMe drive with fluted thermal inlay and subtle status LED.",
   "source": "artwork.svg",
   "layers": {
-    "chassis": { "material": "satin-metal", "palette": "slate", "shadow": "ground" },
-    "top-plate": { "material": "matte", "palette": "graphite" },
-    "trim": { "material": "satin-metal", "palette": "titanium" },
-    "led": { "color": "terminal-prompt" }
+    "body": { "material": "satin-metal", "palette": "titanium", "shadow": "ground" },
+    "face": { "preserveGeometryPaint": true }
   },
   "provenance": "original",
-  "keywords": ["ssd", "drive", "storage", "disk"]
+  "keywords": ["ssd", "drive", "storage", "disk", "nvme"]
 }

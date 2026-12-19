@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <path d="M 10.7 4.2 C 11.3 3.2 12.7 3.2 13.3 4.2 L 21.1 18.0 C 21.7 19.0 21.0 20.3 19.8 20.3 L 4.2 20.3 C 3.0 20.3 2.3 19.0 2.9 18.0 Z" fill="#C47D1A" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
-  <line x1="12" y1="8.8" x2="12" y2="13.8" stroke="#FFFFFF" stroke-width="2.0" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="emb-warn-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E29A2A"/>
+      <stop offset="1" stop-color="#B56B0F"/>
+    </linearGradient>
+  </defs>
+  <path d="M 10.6 4.1 C 11.2 3.0 12.8 3.0 13.4 4.1 L 21.1 18.0 C 21.7 19.1 20.9 20.4 19.7 20.4 L 4.3 20.4 C 3.1 20.4 2.3 19.1 2.9 18.0 Z" fill="url(#emb-warn-bg)" stroke="#FFFFFF" stroke-width="1.15" stroke-linejoin="round"/>
+  <line x1="12" y1="8.7" x2="12" y2="13.7" stroke="#FFFFFF" stroke-width="1.95" stroke-linecap="round"/>
   <circle cx="12" cy="16.9" r="1.1" fill="#FFFFFF"/>
 </svg>

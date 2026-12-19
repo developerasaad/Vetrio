@@ -1,4 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="img-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A86C8"/>
+      <stop offset="0.55" stop-color="#87BCE8"/>
+      <stop offset="1" stop-color="#E7D8C5"/>
+    </linearGradient>
+    <linearGradient id="img-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4B6E9C"/>
+      <stop offset="1" stop-color="#2D4A70"/>
+    </linearGradient>
+    <linearGradient id="img-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E7B74"/>
+      <stop offset="1" stop-color="#194B49"/>
+    </linearGradient>
+    <radialGradient id="img-sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF7DC"/>
+      <stop offset="0.65" stop-color="#F7C974"/>
+      <stop offset="1" stop-color="#F7C974" stop-opacity="0.0"/>
+    </radialGradient>
+    <clipPath id="img-frame-clip">
+      <rect x="64" y="74" width="128" height="106" rx="10"/>
+    </clipPath>
+  </defs>
   <g id="sheet">
     <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
   </g>
@@ -8,12 +31,18 @@
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <g id="sky">
-    <rect x="66" y="96" width="124" height="92" rx="12"/>
+  <!-- Editorial framed landscape illustration -->
+  <g clip-path="url(#img-frame-clip)">
+    <rect x="64" y="74" width="128" height="106" fill="url(#img-sky)"/>
+    <circle cx="96" cy="108" r="24" fill="url(#img-sun)"/>
+    <circle cx="96" cy="108" r="10.5" fill="#FFF8E3"/>
+    <!-- Far layered ridge -->
+    <path d="M 60 156 L 94 128 C 101 122 108 122 115 129 L 138 152 L 158 134 C 165 128 172 128 179 135 L 198 154 L 198 184 L 60 184 Z" fill="url(#img-far)"/>
+    <!-- Foreground sculpted hill -->
+    <path d="M 60 166 C 84 148 112 146 138 164 C 158 150 178 148 198 162 L 198 184 L 60 184 Z" fill="url(#img-near)"/>
   </g>
-  <circle cx="96" cy="124" r="10" fill="#F7DFAA"/>
-  <g id="hills">
-    <path d="M 68 176 L 106 138 L 134 166 L 154 146 L 188 176 C 188 182 183 187 177 187 L 79 187 C 73 187 68 182 68 176 Z"/>
-  </g>
-  <rect x="74" y="202" width="64" height="8" rx="4" fill="#7E8899" fill-opacity="0.45"/>
+  <rect x="64" y="74" width="128" height="106" rx="10" fill="none" stroke="#1F3047" stroke-opacity="0.18" stroke-width="1.2"/>
+  <!-- Quiet editorial caption bars below image -->
+  <rect x="68" y="196" width="76" height="5.5" rx="2.75" fill="#8C99AD" fill-opacity="0.72"/>
+  <rect x="68" y="209" width="46" height="4.5" rx="2.25" fill="#C2CBD9"/>
 </svg>

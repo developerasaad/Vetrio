@@ -1,18 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="fm-tab-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E7EEF7"/>
+      <stop offset="1" stop-color="#C8D6EA"/>
+    </linearGradient>
+    <linearGradient id="fm-tab-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#90C7F2"/>
+      <stop offset="1" stop-color="#5A9AD1"/>
+    </linearGradient>
+    <linearGradient id="fm-drawer-front" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.58" stop-color="#EEF2F8"/>
+      <stop offset="1" stop-color="#D4DCE8"/>
+    </linearGradient>
+    <linearGradient id="fm-handle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#768499"/>
+      <stop offset="1" stop-color="#3E495A"/>
+    </linearGradient>
+    <linearGradient id="fm-rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCE4F0"/>
+      <stop offset="1" stop-color="#BAC6D8"/>
+    </linearGradient>
+    <linearGradient id="fm-inner-shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1D36" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#0B1D36" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="fm-drop" x="-20%" y="-20%" width="140%" height="155%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4.5" result="b"/>
+      <feOffset in="b" dx="0" dy="5" result="ob"/>
+      <feFlood flood-color="#08162B" flood-opacity="0.28" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Rich cobalt-anodized architectural base enclosure -->
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="drawer-back">
-    <path d="M 68 84 C 68 74 76 66 86 66 L 118 66 C 124 66 129 69 133 74 L 140 82 L 170 82 C 180 82 188 90 188 100 L 188 148 L 68 148 Z"/>
+  <!-- Subtle recessed bay interior framing the layered folio drawer -->
+  <rect x="44" y="56" width="168" height="148" rx="22" fill="#102747" fill-opacity="0.34"/>
+  <rect x="44" y="56" width="168" height="148" rx="22" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <!-- Cascading paper & cerulean index folders nested behind front cabinet plate -->
+  <g id="rear-folder">
+    <path d="M 68 74 L 106 74 C 111 74 114 76 118 81 L 122 86 C 125 89 128 90 133 90 L 188 90 C 195 90 200 95 200 102 L 200 144 L 56 144 L 56 86 C 56 79 61 74 68 74 Z" fill="url(#fm-tab-back)"/>
+    <path d="M 68 74 L 106 74 C 111 74 114 76 118 81 L 122 86 C 125 89 128 90 133 90 L 188 90 C 195 90 200 95 200 102" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.4"/>
   </g>
-  <g id="index-tab">
-    <rect x="82" y="92" width="92" height="44" rx="10"/>
+  <g filter="url(#fm-drop)">
+    <path d="M 58 98 C 58 93.6 61.6 90 66 90 L 124 90 C 129 90 132 92 135 96 L 139 101 C 142 104 145 105 150 105 L 190 105 C 194.4 105 198 108.6 198 113 L 198 148 L 58 148 Z" fill="url(#fm-tab-mid)"/>
   </g>
-  <g id="drawer-front">
-    <rect x="64" y="108" width="128" height="82" rx="16"/>
+  <!-- Crisp shadow band cast right above front drawer lip -->
+  <rect x="44" y="109" width="168" height="16" fill="url(#fm-inner-shadow)"/>
+  <!-- Precision sculpted front drawer leaf -->
+  <g id="front-drawer" filter="url(#fm-drop)">
+    <path d="M 58 115 L 198 115 C 204.6 115 210 120.4 210 127 L 208 176 C 207.6 187.2 198.4 196 187.2 196 L 68.8 196 C 57.6 196 48.4 187.2 48 176 L 46 127 C 46 120.4 51.4 115 58 115 Z" fill="url(#fm-drawer-front)"/>
+    <!-- Subtle brushed aluminum top trim rail -->
+    <path d="M 58 115 L 198 115 C 204.6 115 210 120.4 210 127 L 210 131 L 46 131 L 46 127 C 46 120.4 51.4 115 58 115 Z" fill="url(#fm-rail)"/>
+    <line x1="47" y1="131.5" x2="209" y2="131.5" stroke="#8C9BB2" stroke-opacity="0.38" stroke-width="1"/>
+    <line x1="58" y1="116" x2="198" y2="116" stroke="#FFFFFF" stroke-opacity="0.90" stroke-width="1.3"/>
+    <!-- Subtle curved recessed handle plate & anodized pill grip -->
+    <rect x="96" y="148" width="64" height="22" rx="11" fill="#CFD8E6" fill-opacity="0.65"/>
+    <rect x="97" y="149" width="62" height="20" rx="10" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1"/>
+    <rect id="handle" x="104" y="155" width="48" height="8" rx="4" fill="url(#fm-handle)"/>
   </g>
-  <g id="handle">
-    <rect x="104" y="138" width="48" height="12" rx="6"/>
-  </g>
-  <rect x="84" y="168" width="88" height="6" rx="3" fill="#2E5E99" fill-opacity="0.22"/>
 </svg>

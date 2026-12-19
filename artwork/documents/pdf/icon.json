@@ -3,13 +3,12 @@
   "id": "document/pdf",
   "family": "document",
   "title": "PDF Document",
-  "description": "Portable document sheet identified by a crimson ribbon band and original vector page mark.",
+  "description": "Publication document sheet with vertical crimson spine, structured grid, and crisp vector PDF badge.",
   "source": "artwork.svg",
   "layers": {
     "sheet": { "material": "paper", "palette": "paper", "shadow": "ground" },
-    "fold-shadow": { "color": "foreground-strong", "opacity": 0.08 },
-    "fold": { "material": "paper", "palette": "alabaster" },
-    "band": { "material": "matte", "palette": "crimson" }
+    "fold-shadow": { "color": "#263245", "opacity": 0.14 },
+    "fold": { "material": "paper", "palette": "alabaster" }
   },
   "provenance": "original",
   "keywords": ["pdf", "document", "portable", "print"]

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <!-- Original Vetrio document sheet and folded top-right corner geometry. -->
-  <path id="doc-sheet-shape" d="M 60 20 L 164 20 L 212 68 L 212 220 C 212 228.8 204.8 236 196 236 L 60 236 C 51.2 236 44 228.8 44 220 L 44 36 C 44 27.2 51.2 20 60 20 Z"/>
-  <path id="doc-fold-shadow" d="M 164 20 L 164 72 C 164 75.3 166.7 78 170 78 L 212 78 L 212 68 Z"/>
-  <path id="doc-fold-shape" d="M 164 20 L 164 56 C 164 62.6 169.4 68 176 68 L 212 68 Z"/>
+  <!-- Original Vetrio v1.1 editorial document sheet with crisp curved dog-ear corner fold and cast shadow. -->
+  <path id="doc-sheet-shape" d="M 60 20 L 166 20 L 210 64 L 210 220 C 210 228.84 202.84 236 194 236 L 60 236 C 51.16 236 44 228.84 44 220 L 44 36 C 44 27.16 51.16 20 60 20 Z"/>
+  <path id="doc-fold-shadow" d="M 166 20 L 166 64 C 166 69.5 170.5 74 176 74 L 210 74 L 210 64 Z"/>
+  <path id="doc-fold-shape" d="M 166 20 L 166 53 C 166 59.08 170.92 64 177 64 L 210 64 Z"/>
 </svg>
