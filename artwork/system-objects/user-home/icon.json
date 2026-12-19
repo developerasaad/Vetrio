@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "system-object/user-home",
+  "family": "system-object",
+  "title": "User Home",
+  "description": "Sculpted architectural house object representing the personal home root.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "paper",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "home",
+    "user",
+    "residence",
+    "root"
+  ]
+}

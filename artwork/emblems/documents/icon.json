@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/documents",
+  "family": "emblem",
+  "title": "Documents Emblem",
+  "description": "Slate mini document badge.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "documents",
+    "emblem"
+  ]
+}

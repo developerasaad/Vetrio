@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/battery",
+  "family": "settings",
+  "title": "Battery",
+  "description": "Sage-emerald glass tile showing a precision cell enclosure and glowing charge level.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "sage",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "battery",
+    "charge",
+    "power",
+    "energy"
+  ]
+}

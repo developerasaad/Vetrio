@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/zoom-out",
+  "family": "action",
+  "title": "Zoom Out",
+  "description": "Decrease zoom level.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "zoom-out",
+    "shrink"
+  ]
+}

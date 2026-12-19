@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/disk-utility",
+  "family": "application",
+  "title": "Disk Utility",
+  "description": "Anodized storage drive bay with precision platter, optical actuator arm, and diagnostic gauge bars.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "disk",
+    "drive",
+    "partition",
+    "storage",
+    "utility"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/sound",
+  "family": "settings",
+  "title": "Sound",
+  "description": "Crimson-terracotta acoustic tile with sculpted speaker cone and curved wave arcs.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "terracotta",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "sound",
+    "audio",
+    "volume",
+    "speakers"
+  ]
+}

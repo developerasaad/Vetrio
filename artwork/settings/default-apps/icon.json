@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/default-apps",
+  "family": "settings",
+  "title": "Default Apps",
+  "description": "Indigo tile featuring a balanced four-tile matrix with highlighted primary app.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "indigo",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "default",
+    "apps",
+    "associations",
+    "handlers"
+  ]
+}

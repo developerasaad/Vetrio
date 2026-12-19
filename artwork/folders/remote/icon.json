@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "folder/remote",
+  "family": "folder",
+  "title": "Remote Folder",
+  "description": "Remote mounted filesystem folder with debossed server globe mark.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "slate",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "teal"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "remote",
+    "ssh",
+    "sftp",
+    "mount"
+  ]
+}

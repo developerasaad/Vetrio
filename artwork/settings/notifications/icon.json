@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/notifications",
+  "family": "settings",
+  "title": "Notifications",
+  "description": "Crimson-coral alert tile showing a sculpted bell with luminous badge dot.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "crimson",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "notifications",
+    "alerts",
+    "bell",
+    "badge"
+  ]
+}

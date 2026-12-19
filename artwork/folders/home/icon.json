@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "folder/home",
+  "family": "folder",
+  "title": "Home Folder",
+  "description": "User home directory folder with debossed architectural house mark.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "cobalt",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "cerulean"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "home",
+    "user",
+    "directory"
+  ]
+}

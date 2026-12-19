@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="dateti-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
+      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
+      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="dateti-clip">
+      <rect x="32" y="32" width="192" height="192" rx="44"/>
+    </clipPath>
+    
+  </defs>
+  <g id="body">
+    <rect x="32" y="32" width="192" height="192" rx="44"/>
+  </g>
+  <g id="subject">
+    <circle cx="128" cy="128" r="62" fill="#FFFFFF" filter="url(#dateti-sh)"/>
+    <g stroke="#2B3442" stroke-width="3" stroke-linecap="round">
+      <line x1="128" y1="74" x2="128" y2="83"/>
+      <line x1="128" y1="173" x2="128" y2="182"/>
+      <line x1="74" y1="128" x2="83" y2="128"/>
+      <line x1="173" y1="128" x2="182" y2="128"/>
+    </g>
+    <line x1="128" y1="128" x2="104" y2="111" stroke="#1A222E" stroke-width="7.5" stroke-linecap="round"/>
+    <line x1="128" y1="128" x2="158" y2="98" stroke="#1A222E" stroke-width="5.5" stroke-linecap="round"/>
+    <line x1="128" y1="128" x2="146" y2="162" stroke="#D9821E" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="128" cy="128" r="6" fill="#D9821E"/>
+  </g>
+</svg>

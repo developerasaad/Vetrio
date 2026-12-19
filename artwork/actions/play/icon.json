@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/play",
+  "family": "action",
+  "title": "Play",
+  "description": "Start media playback.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "play",
+    "start",
+    "media"
+  ],
+  "directional": true
+}

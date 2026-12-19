@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/mouse",
+  "family": "device",
+  "title": "Mouse",
+  "description": "Symmetrical ergonomic anodized wireless mouse with satin scroll wheel.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "paper",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "mouse",
+    "pointer",
+    "wireless",
+    "input"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "folder/network",
+  "family": "folder",
+  "title": "Network Folder",
+  "description": "Network shares folder with debossed interconnected node emblem.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "cobalt",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "indigo"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "network",
+    "lan",
+    "server",
+    "shares"
+  ]
+}

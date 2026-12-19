@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/printer",
+  "family": "device",
+  "title": "Printer",
+  "description": "Sculpted alabaster-titanium desktop printer with loaded paper tray and control bar.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "paper",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "printer",
+    "print",
+    "paper",
+    "office"
+  ]
+}

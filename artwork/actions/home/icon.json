@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/home",
+  "family": "action",
+  "title": "Home",
+  "description": "Navigate to home location.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "home",
+    "start"
+  ]
+}

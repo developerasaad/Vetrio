@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/shortcuts",
+  "family": "settings",
+  "title": "Keyboard Shortcuts",
+  "description": "Indigo tile featuring a geometric command loop symbol.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "indigo",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "shortcuts",
+    "hotkeys",
+    "keybindings",
+    "command"
+  ]
+}

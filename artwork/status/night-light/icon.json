@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/night-light",
+  "family": "status",
+  "title": "Night Light",
+  "description": "Reduced blue-light crescent status indicator.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "night-light",
+    "moon",
+    "dark"
+  ]
+}

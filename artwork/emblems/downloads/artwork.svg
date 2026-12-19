@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="embdownl-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3CA89C"/>
+      <stop offset="1" stop-color="#1C6961"/>
+    </linearGradient>
+  </defs>
+  <circle cx="12" cy="12" r="10.2" fill="url(#embdownl-bg)" stroke="#FFFFFF" stroke-width="1.15"/>
+  <line x1="12" y1="7" x2="12" y2="14.5" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round"/><path d="M 8.8 11.8 L 12 15 L 15.2 11.8" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "folder/desktop",
+  "family": "folder",
+  "title": "Desktop Folder",
+  "description": "Desktop directory folder with debossed widescreen monitor imprint.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "slate",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "cerulean"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "desktop",
+    "workspace",
+    "screen"
+  ]
+}

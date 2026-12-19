@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/minimize",
+  "family": "action",
+  "title": "Minimize",
+  "description": "Minimize window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "minimize",
+    "window"
+  ]
+}

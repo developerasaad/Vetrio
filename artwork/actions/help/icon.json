@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/help",
+  "family": "action",
+  "title": "Help",
+  "description": "Open help documentation.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "help",
+    "question"
+  ]
+}

@@ -5,15 +5,15 @@ Original curated vector icon library and offline asset production pipeline desig
 - **Owner & Author:** Asaad Khan
 - **Repository:** https://github.com/developerasaad/Vetrio.git
 - **License:** Vetrio Community License 1.0 (LicenseRef-Vetrio-Community-1.0) for first-party code, design definitions, and original artwork (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
-- **Status:** Phase 1 complete — awaiting owner approval of the foundation and reference collection before Phase 2.
+- **Status:** Phase 2 final candidate complete — awaiting owner review and approval.
 
 Vetrio delivers finished, self-contained SVG assets alongside deterministic PNG, ICO, ICNS, and WebP exports. It is not a desktop icon theme installer, runtime rendering engine, web application, or operating system integration layer.
 
-## Phase 1 Reference Scope
+## Phase 2 Collection Scope
 
-- **37 canonical icon descriptors** covering the prescribed **35 baseline entries** (6 applications, 4 folders, 6 documents, 5 devices, 2 trash states, 5 actions, 4 status concepts, 3 emblems) plus **3 justified family additions** (`settings/wifi`, `settings/appearance`, `category/utilities`).
-- **182 resolved selections** across states, appearances (`default`, `dark`, `monochrome`, `clear-light`, `clear-dark`, `tinted-light`, `tinted-dark`), optical variants (`application/terminal` compact), and RTL directions (`action/back`, `action/forward`).
-- **Representative compatibility samples** in `compatibility/linux-names.json` (43 keys) and `compatibility/mime-types.json` (14 keys). Full stock Linux and Tilanux coverage auditing is deferred to Phase 2.
+- **231 canonical original icon descriptors** across 10 families: 25 applications (covering all 14 Tilanux native apps/tools + core stock apps), 32 settings (30/30 Tilanux pages + Wi-Fi + Accessibility), 15 folders, 3 system objects (`computer`, `user-home`, `trash` with `empty`/`full`), 22 documents (covering all 23 Shared MIME Info `<generic-icon>` classes), 22 sculpted hardware devices, 13 categories (12/12 Freedesktop `applications-*` + `education`), 65 functional actions (`24×24`, recolorable, explicit RTL flags), 18 status indicators (with multi-state definitions), and 16 contrast-backed emblems.
+- **998 resolved selections** across states, appearances (`default`, `dark`, `monochrome`, `clear-light`, `clear-dark`, `tinted-light`, `tinted-dark`), optical variants, and RTL directions.
+- **3 validated compatibility maps:** `compatibility/linux-names.json` (304 keys), `compatibility/mime-types.json` (612 keys; 23/23 Shared MIME Info `<generic-icon>` classes), and `compatibility/tilanux-names.json` (45 keys). See `research/coverage-audit.md` and `compatibility/inventory.json`.
 - **No dynamic glass runtime:** static SVG surfaces depict restrained directional edge separation and internal translucency without sampling live wallpaper or desktop content.
 
 ## Environment & Setup

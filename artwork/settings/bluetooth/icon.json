@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/bluetooth",
+  "family": "settings",
+  "title": "Bluetooth",
+  "description": "Deep indigo glass tile displaying a geometric rune emitter mark.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "indigo",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "bluetooth",
+    "wireless",
+    "pairing",
+    "radio"
+  ]
+}

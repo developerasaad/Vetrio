@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/import",
+  "family": "action",
+  "title": "Import",
+  "description": "Import external item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "import",
+    "bring-in"
+  ],
+  "directional": true
+}

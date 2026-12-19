@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "status/notification",
+  "family": "status",
+  "title": "Notification Status",
+  "description": "Desktop alert bell status.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "notification",
+    "bell",
+    "alerts"
+  ],
+  "defaultState": "none",
+  "states": {
+    "none": {
+      "description": "No unread notifications.",
+      "hideLayers": [
+        "dot",
+        "slash"
+      ]
+    },
+    "active": {
+      "description": "Unread notifications.",
+      "showLayers": [
+        "dot"
+      ],
+      "hideLayers": [
+        "slash"
+      ]
+    },
+    "muted": {
+      "description": "Notifications silenced.",
+      "showLayers": [
+        "slash"
+      ],
+      "hideLayers": [
+        "dot"
+      ]
+    }
+  }
+}

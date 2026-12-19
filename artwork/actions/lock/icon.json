@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/lock",
+  "family": "action",
+  "title": "Lock",
+  "description": "Lock item or screen.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "lock",
+    "secure"
+  ]
+}

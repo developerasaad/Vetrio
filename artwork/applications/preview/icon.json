@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/preview",
+  "family": "application",
+  "title": "Preview",
+  "description": "Layered photographic proof frame inspected by a precision optical loupe.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "paper",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "preview",
+    "viewer",
+    "image",
+    "pdf",
+    "inspect"
+  ]
+}

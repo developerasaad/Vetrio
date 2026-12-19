@@ -316,7 +316,7 @@ def load_compatibility_maps(root: Path, icons: dict[str, IconDescriptor]) -> dic
     """Load and validate representative Linux name and MIME compatibility mappings."""
     compat_dir = root / "compatibility"
     results: dict[str, dict[str, Any]] = {}
-    for fname in ("linux-names.json", "mime-types.json"):
+    for fname in ("linux-names.json", "mime-types.json", "tilanux-names.json"):
         path = compat_dir / fname
         if not path.is_file():
             continue

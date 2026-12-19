@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="power-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
+      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
+      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="power-clip">
+      <rect x="32" y="32" width="192" height="192" rx="44"/>
+    </clipPath>
+    
+  </defs>
+  <g id="body">
+    <rect x="32" y="32" width="192" height="192" rx="44"/>
+  </g>
+  <g id="subject">
+    <path d="M 138 62 L 84 136 L 122 136 L 114 194 L 172 118 L 132 118 Z" fill="#FFFFFF" filter="url(#power-sh)"/>
+  </g>
+</svg>

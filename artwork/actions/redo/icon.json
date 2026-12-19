@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/redo",
+  "family": "action",
+  "title": "Redo",
+  "description": "Redo undone action.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "redo",
+    "repeat"
+  ],
+  "directional": true
+}

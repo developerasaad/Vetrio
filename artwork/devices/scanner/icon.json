@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/scanner",
+  "family": "device",
+  "title": "Scanner",
+  "description": "Flatbed document scanner with smoked glass bed and illuminated optical scan bar.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "scanner",
+    "scan",
+    "flatbed",
+    "digitize"
+  ]
+}

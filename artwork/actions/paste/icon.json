@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/paste",
+  "family": "action",
+  "title": "Paste",
+  "description": "Paste clipboard contents.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "paste",
+    "clipboard"
+  ]
+}

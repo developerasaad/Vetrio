@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/save",
+  "family": "action",
+  "title": "Save",
+  "description": "Save current document.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "save",
+    "disk",
+    "write"
+  ]
+}

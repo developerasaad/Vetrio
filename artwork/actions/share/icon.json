@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/share",
+  "family": "action",
+  "title": "Share",
+  "description": "Share selected item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "share",
+    "send",
+    "export"
+  ]
+}

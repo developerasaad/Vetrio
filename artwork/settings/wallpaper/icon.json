@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/wallpaper",
+  "family": "settings",
+  "title": "Wallpaper",
+  "description": "Landscape dusk tile framing layered mountain ridges and glowing horizon.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "indigo",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "wallpaper",
+    "background",
+    "desktop",
+    "image"
+  ]
+}

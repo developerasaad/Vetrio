@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/restore",
+  "family": "action",
+  "title": "Restore Window",
+  "description": "Restore window size.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "restore",
+    "unmaximize"
+  ]
+}

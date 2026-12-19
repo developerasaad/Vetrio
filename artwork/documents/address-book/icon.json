@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "document/address-book",
+  "family": "document",
+  "title": "Contact Card",
+  "description": "Warm amber-sand vCard document sheet with sculpted portrait silhouette.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.14
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "vcard",
+    "vcf",
+    "contact",
+    "address-book"
+  ]
+}

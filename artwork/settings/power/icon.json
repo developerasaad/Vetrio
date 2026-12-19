@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/power",
+  "family": "settings",
+  "title": "Power",
+  "description": "Amber-gold tile presenting a crisp precision energy lightning emblem.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "amber",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "power",
+    "energy",
+    "sleep",
+    "battery"
+  ]
+}

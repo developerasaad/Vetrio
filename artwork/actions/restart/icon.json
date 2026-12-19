@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/restart",
+  "family": "action",
+  "title": "Restart",
+  "description": "Reboot or restart system.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "restart",
+    "reboot"
+  ]
+}

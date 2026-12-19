@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/accounts",
+  "family": "settings",
+  "title": "Accounts",
+  "description": "Slate tile featuring a layered user portrait silhouette with ring highlight.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "slate",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "accounts",
+    "users",
+    "profile",
+    "login"
+  ]
+}

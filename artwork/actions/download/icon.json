@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/download",
+  "family": "action",
+  "title": "Download",
+  "description": "Download file or item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "download",
+    "save",
+    "get"
+  ]
+}

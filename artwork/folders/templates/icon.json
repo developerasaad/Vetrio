@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "folder/templates",
+  "family": "folder",
+  "title": "Templates Folder",
+  "description": "Document templates folder with debossed drafting square and sheet mark.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "slate",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "sand"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "templates",
+    "blueprint",
+    "forms"
+  ]
+}

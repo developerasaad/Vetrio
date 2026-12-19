@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/camera",
+  "family": "device",
+  "title": "Digital Camera",
+  "description": "Anodized rangefinder camera hardware object with optical multi-element barrel.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "camera",
+    "dslr",
+    "mirrorless",
+    "photo"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "category/development",
+  "family": "category",
+  "title": "Development",
+  "description": "Graphite software engineering badge showing crisp angle brackets and slash.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "smoked-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "development",
+    "code",
+    "programming",
+    "ide"
+  ]
+}

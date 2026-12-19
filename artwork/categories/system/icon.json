@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "category/system",
+  "family": "category",
+  "title": "System",
+  "description": "Titanium-slate system badge framing precision interlocking gears.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "slate",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "system",
+    "admin",
+    "hardware",
+    "os"
+  ]
+}

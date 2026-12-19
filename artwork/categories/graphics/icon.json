@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "category/graphics",
+  "family": "category",
+  "title": "Graphics",
+  "description": "Amber-terracotta design badge showcasing overlapping chromatic palette swatch discs.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "amber",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "graphics",
+    "design",
+    "art",
+    "vector"
+  ]
+}

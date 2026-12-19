@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/archive-manager",
+  "family": "application",
+  "title": "Archive Manager",
+  "description": "Kraft-sand architectural parcel enclosure sealed with a vertical brushed-steel zipper track.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "sand",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "archive",
+    "zip",
+    "compress",
+    "extract",
+    "tar"
+  ]
+}

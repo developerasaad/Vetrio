@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/text-editor",
+  "family": "application",
+  "title": "Text Editor",
+  "description": "Lined cotton writing pad with warm margin rule and an angled precision anodized fountain stylus.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "editor",
+    "text",
+    "notes",
+    "write",
+    "document"
+  ]
+}

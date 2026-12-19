@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="doctext-band" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#63738A"/>
+      <stop offset="1" stop-color="#414D5E"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  
+  <g fill="#B6C0D0"><rect x="68" y="66" width="94" height="6" rx="3" fill="#6F7D92"/><rect x="68" y="88" width="118" height="5.5" rx="2.75"/><rect x="68" y="104" width="108" height="5.5" rx="2.75"/><rect x="68" y="120" width="118" height="5.5" rx="2.75"/><rect x="68" y="136" width="88" height="5.5" rx="2.75"/><rect x="68" y="152" width="102" height="5.5" rx="2.75"/></g>
+  <rect x="68" y="170" width="120" height="40" rx="9" fill="url(#doctext-band)"/>
+  <rect x="69" y="171" width="118" height="38" rx="8" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"><path d="M 91 180 L 107 180 M 99 180 L 99 200"/><path d="M 118 180 L 132 200 M 132 180 L 118 200"/><path d="M 143 180 L 159 180 M 151 180 L 151 200"/></g>
+</svg>

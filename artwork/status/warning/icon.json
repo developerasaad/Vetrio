@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/warning",
+  "family": "status",
+  "title": "Warning",
+  "description": "Warning status indicator.",
+  "source": "artwork.svg",
+  "recolorable": false,
+  "provenance": "original",
+  "keywords": [
+    "warning",
+    "caution"
+  ]
+}

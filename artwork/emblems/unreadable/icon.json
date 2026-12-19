@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "emblem/unreadable",
+  "family": "emblem",
+  "title": "Unreadable Emblem",
+  "description": "Crimson cross emblem indicating denied access.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "unreadable",
+    "denied",
+    "emblem"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/accessibility",
+  "family": "settings",
+  "title": "Accessibility",
+  "description": "Cobalt accessibility tile with balanced precision figure inside optical ring.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cerulean",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "universal",
+    "assistive"
+  ]
+}

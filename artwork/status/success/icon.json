@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/success",
+  "family": "status",
+  "title": "Success",
+  "description": "Completed or verified status indicator.",
+  "source": "artwork.svg",
+  "recolorable": false,
+  "provenance": "original",
+  "keywords": [
+    "success",
+    "ok",
+    "done"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "folder/favorites",
+  "family": "folder",
+  "title": "Favorites Folder",
+  "description": "Bookmarks and favorites folder with debossed five-point star.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "terracotta",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "amber"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "favorites",
+    "bookmarks",
+    "starred"
+  ]
+}

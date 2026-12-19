@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/icon-theme",
+  "family": "settings",
+  "title": "Icon Theme",
+  "description": "Amber-terracotta glass tile displaying four coordinated miniature icon tiles.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "terracotta",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "icons",
+    "theme",
+    "appearance",
+    "pack"
+  ]
+}

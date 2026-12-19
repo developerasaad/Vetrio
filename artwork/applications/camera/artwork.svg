@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <clipPath id="cam-clip">
+      <path d="M 128 24 C 180 24 202 24 217 39 C 232 54 232 76 232 128 C 232 180 232 202 217 217 C 202 232 180 232 128 232 C 76 232 54 232 39 217 C 24 202 24 180 24 128 C 24 76 24 54 39 39 C 54 24 76 24 128 24 Z"/>
+    </clipPath>
+    <linearGradient id="cam-band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#353D4B"/>
+      <stop offset="1" stop-color="#1E242E"/>
+    </linearGradient>
+    <radialGradient id="cam-glass" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#5AA5DF"/>
+      <stop offset="0.38" stop-color="#1F3E68"/>
+      <stop offset="0.76" stop-color="#0E1522"/>
+      <stop offset="1" stop-color="#06090F"/>
+    </radialGradient>
+    <filter id="cam-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+      <feOffset in="b" dx="0" dy="3" result="ob"/>
+      <feFlood flood-color="#09111E" flood-opacity="0.32" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g clip-path="url(#cam-clip)">
+    <rect x="24" y="68" width="208" height="120" fill="url(#cam-band)"/>
+    <line x1="24" y1="68" x2="232" y2="68" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="24" y1="188" x2="232" y2="188" stroke="#0B0F17" stroke-opacity="0.55" stroke-width="2"/>
+  </g>
+  <!-- Flash pill and indicator -->
+  <rect x="174" y="42" width="28" height="12" rx="6" fill="#5D697C"/>
+  <circle cx="58" cy="48" r="5.5" fill="#E39B30"/>
+  <!-- Multi-element optical lens -->
+  <g filter="url(#cam-sh)">
+    <circle cx="128" cy="128" r="54" fill="#A6B1C2"/>
+    <circle cx="128" cy="128" r="46" fill="#2A3240"/>
+    <circle cx="128" cy="128" r="38" fill="url(#cam-glass)"/>
+    <circle cx="128" cy="128" r="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+    <ellipse cx="114" cy="112" rx="10" ry="6" transform="rotate(-35 114 112)" fill="#FFFFFF" fill-opacity="0.46"/>
+    <circle cx="144" cy="144" r="4" fill="#82D4FF" fill-opacity="0.48"/>
+  </g>
+</svg>

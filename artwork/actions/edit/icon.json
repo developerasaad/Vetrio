@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/edit",
+  "family": "action",
+  "title": "Edit",
+  "description": "Edit selected item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "edit",
+    "pencil",
+    "modify"
+  ]
+}

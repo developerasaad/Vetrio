@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/music-player",
+  "family": "application",
+  "title": "Music",
+  "description": "Terracotta-crimson acoustic glass tile displaying a precision sculpted beamed eighth-note mark.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "crimson",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "music",
+    "audio",
+    "player",
+    "songs",
+    "sound"
+  ]
+}

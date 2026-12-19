@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/gamepad",
+  "family": "device",
+  "title": "Game Controller",
+  "description": "Sculpted matte-graphite ergonomic controller with recessed D-pad and tactile face buttons.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "gamepad",
+    "controller",
+    "gaming",
+    "joystick"
+  ]
+}

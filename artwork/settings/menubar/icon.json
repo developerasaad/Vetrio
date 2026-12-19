@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/menubar",
+  "family": "settings",
+  "title": "Menu Bar",
+  "description": "Cerulean-cobalt desktop tile highlighting the crisp top system bar strip.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "cerulean",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "menubar",
+    "topbar",
+    "panel",
+    "status"
+  ]
+}

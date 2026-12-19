@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/send",
+  "family": "action",
+  "title": "Send",
+  "description": "Send message or item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "send",
+    "mail",
+    "submit"
+  ],
+  "directional": true
+}

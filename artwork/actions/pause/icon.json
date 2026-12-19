@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/pause",
+  "family": "action",
+  "title": "Pause",
+  "description": "Pause media playback.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "pause",
+    "media"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/software-update",
+  "family": "settings",
+  "title": "Software Update",
+  "description": "Sage-teal tile displaying balanced circular refresh arrows.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "sage",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "update",
+    "upgrade",
+    "software",
+    "sync"
+  ]
+}

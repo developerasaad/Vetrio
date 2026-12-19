@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/error",
+  "family": "status",
+  "title": "Error",
+  "description": "Critical error status indicator.",
+  "source": "artwork.svg",
+  "recolorable": false,
+  "provenance": "original",
+  "keywords": [
+    "error",
+    "alert",
+    "fail"
+  ]
+}

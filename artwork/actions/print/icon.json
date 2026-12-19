@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/print",
+  "family": "action",
+  "title": "Print",
+  "description": "Print document.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "print",
+    "printer"
+  ]
+}

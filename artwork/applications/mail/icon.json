@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/mail",
+  "family": "application",
+  "title": "Mail",
+  "description": "Sky-cobalt glass tile framing a layered folded cotton correspondence envelope with subtle flap crease.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cerulean",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "mail",
+    "email",
+    "message",
+    "inbox",
+    "correspondence"
+  ]
+}

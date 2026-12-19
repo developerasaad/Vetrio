@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="dt-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#353E4D"/>
+      <stop offset="1" stop-color="#1C222C"/>
+    </linearGradient>
+  </defs>
+  <rect x="74" y="218" width="22" height="10" rx="4" fill="#5D697C"/>
+  <rect x="160" y="218" width="22" height="10" rx="4" fill="#5D697C"/>
+  <g id="body">
+    <rect x="64" y="28" width="128" height="194" rx="22"/>
+  </g>
+  <rect x="80" y="46" width="96" height="158" rx="12" fill="url(#dt-front)"/>
+  <circle cx="128" cy="70" r="8" fill="#E6ECF5"/>
+  <circle cx="128" cy="70" r="3.5" fill="#4FD69A"/>
+  <g fill="#121720" fill-opacity="0.72">
+    <rect x="94" y="96" width="68" height="5" rx="2.5"/>
+    <rect x="94" y="108" width="68" height="5" rx="2.5"/>
+    <rect x="94" y="120" width="68" height="5" rx="2.5"/>
+    <rect x="94" y="132" width="68" height="5" rx="2.5"/>
+    <rect x="94" y="144" width="68" height="5" rx="2.5"/>
+    <rect x="94" y="156" width="68" height="5" rx="2.5"/>
+  </g>
+  <rect x="104" y="182" width="48" height="7" rx="3.5" fill="#0B0F16"/>
+</svg>

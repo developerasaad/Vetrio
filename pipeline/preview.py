@@ -101,104 +101,132 @@ def _compose_opt(icon: IconDescriptor, design: DesignSystem, **kwargs) -> bytes:
 
 
 def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
-    """Generate the complete Phase 1 static visual inspection sheets from final pipeline SVGs."""
+    """Generate complete Phase 2 static visual inspection sheets grouped by family."""
     design = load_design_system(root)
     icons = discover_icons(root, design)
     written: list[Path] = []
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. Cross-family illustrative overview (light & dark).
-    illus_order = [
-        "application",
-        "folder",
-        "document",
-        "device",
-        "system-object",
-        "settings",
-        "category",
-    ]
-    illus_cells: list[tuple[str, bytes]] = []
-    illus_dark_cells: list[tuple[str, bytes]] = []
-    for fam in illus_order:
-        for icon in icons.values():
-            if icon.family != fam:
-                continue
-            if icon.states:
-                for st in icon.states:
-                    illus_cells.append((f"{icon.id}:{st}", _compose_opt(icon, design, state=st)))
-                    illus_dark_cells.append((f"{icon.id}:{st}", _compose_opt(icon, design, state=st, appearance="dark")))
-            else:
-                illus_cells.append((icon.id, _compose_opt(icon, design)))
-                illus_dark_cells.append((icon.id, _compose_opt(icon, design, appearance="dark")))
+    def collect(fams: Sequence[str], appearance: str = "default", include_rtl: bool = False) -> list[tuple[str, bytes]]:
+        cells: list[tuple[str, bytes]] = []
+        for fam in fams:
+            for icon in icons.values():
+                if icon.family != fam:
+                    continue
+                short = icon.id.split("/", 1)[1]
+                if icon.states:
+                    for st in icon.states:
+                        cells.append((f"{short}:{st}", _compose_opt(icon, design, state=st, appearance=appearance)))
+                else:
+                    cells.append((short, _compose_opt(icon, design, appearance=appearance)))
+                if include_rtl and icon.directional:
+                    cells.append((f"{short} (RTL)", _compose_opt(icon, design, appearance=appearance, rtl=True)))
+        return cells
 
+    # 1. Applications (Light & Dark)
     written.append(_render_grid_sheet(
-        "Vetrio Phase 1 — Illustrative Reference Collection (Light)",
-        f"Design v{design.version} · resvg reference · 96px rendered from final standalone SVGs",
-        illus_cells,
-        icon_size=96,
-        cols=6,
-        bg=LIGHT_BG,
-        ink=INK_DARK,
-        rule=RULE_LIGHT,
-        out_path=out_dir / "illustrative-light.png",
+        "Vetrio Phase 2 — Applications (Light)",
+        f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'application')} original icons · 96px from standalone SVGs",
+        collect(["application"]),
+        icon_size=96, cols=6, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "apps.png",
     ))
     written.append(_render_grid_sheet(
-        "Vetrio Phase 1 — Illustrative Reference Collection (Dark)",
-        f"Design v{design.version} · dark appearance · 96px rendered from final standalone SVGs",
-        illus_dark_cells,
-        icon_size=96,
-        cols=6,
-        bg=DARK_BG,
-        ink=INK_LIGHT,
-        rule=RULE_DARK,
-        out_path=out_dir / "illustrative-dark.png",
+        "Vetrio Phase 2 — Applications (Dark)",
+        f"Design v{design.version} · dark appearance · 96px from standalone SVGs",
+        collect(["application"], appearance="dark"),
+        icon_size=96, cols=6, bg=DARK_BG, ink=INK_LIGHT, rule=RULE_DARK,
+        out_path=out_dir / "apps-dark.png",
     ))
 
-    # 2. Functional symbols, states, emblems & RTL at actual sizes (24px) and magnified (48px).
-    sym_cells: list[tuple[str, bytes]] = []
-    for fam in ("action", "status", "emblem"):
-        for icon in icons.values():
-            if icon.family != fam:
-                continue
-            if icon.states:
-                for st in icon.states:
-                    sym_cells.append((f"{icon.id.split('/')[1]}:{st}", _compose_opt(icon, design, state=st)))
-            else:
-                sym_cells.append((icon.id, _compose_opt(icon, design)))
-            if icon.directional:
-                sym_cells.append((f"{icon.id} (RTL)", _compose_opt(icon, design, rtl=True)))
-
+    # 2. Settings (Light)
     written.append(_render_grid_sheet(
-        "Vetrio Phase 1 — Symbols, States, Emblems & RTL (48px Inspection)",
-        "24x24 logical grid · rendered at 48px for stroke, negative space, and state inspection",
-        sym_cells,
-        icon_size=48,
-        cols=7,
-        bg=LIGHT_BG,
-        ink=INK_DARK,
-        rule=RULE_LIGHT,
-        out_path=out_dir / "symbols-states-48px.png",
-    ))
-    written.append(_render_grid_sheet(
-        "Vetrio Phase 1 — Symbols, States & Emblems (24px Actual Size)",
-        "24x24 actual desktop toolbar/tray size · light background",
-        sym_cells,
-        icon_size=24,
-        cols=7,
-        bg=LIGHT_BG,
-        ink=INK_DARK,
-        rule=RULE_LIGHT,
-        out_path=out_dir / "symbols-states-24px.png",
+        "Vetrio Phase 2 — Settings Categories",
+        f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'settings')} icons (30/30 Tilanux pages + Wi-Fi + Accessibility)",
+        collect(["settings"]),
+        icon_size=88, cols=8, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "settings.png",
     ))
 
-    # 3. Appearance matrix for representative icons.
+    # 3. Folders & System Objects
+    written.append(_render_grid_sheet(
+        "Vetrio Phase 2 — Folders, Places & System Objects",
+        f"Design v{design.version} · {sum(1 for i in icons.values() if i.family in ('folder', 'system-object'))} concepts (incl. trash empty/full)",
+        collect(["folder", "system-object"]),
+        icon_size=92, cols=6, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "folders-places.png",
+    ))
+
+    # 4. Documents & MIME Types
+    written.append(_render_grid_sheet(
+        "Vetrio Phase 2 — Documents & MIME Categories",
+        f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'document')} icons covering all 23 Shared MIME generic-icon classes",
+        collect(["document"]),
+        icon_size=92, cols=6, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "documents-mime.png",
+    ))
+
+    # 5. Devices
+    written.append(_render_grid_sheet(
+        "Vetrio Phase 2 — Devices & Hardware",
+        f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'device')} sculpted hardware icons",
+        collect(["device"]),
+        icon_size=92, cols=6, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "devices.png",
+    ))
+
+    # 6. Categories
+    written.append(_render_grid_sheet(
+        "Vetrio Phase 2 — Application Categories",
+        f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'category')} icons covering all Freedesktop applications-* categories",
+        collect(["category"]),
+        icon_size=92, cols=5, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "categories.png",
+    ))
+
+    # 7. Actions (48px inspection & 24px actual size)
+    act_cells = collect(["action"], include_rtl=True)
+    written.append(_render_grid_sheet(
+        "Vetrio Phase 2 — Functional Actions & RTL (48px Inspection)",
+        f"24×24 logical grid · {sum(1 for i in icons.values() if i.family == 'action')} canonical actions + RTL mirrored forms",
+        act_cells,
+        icon_size=48, cols=9, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "actions-48px.png",
+    ))
+    written.append(_render_grid_sheet(
+        "Vetrio Phase 2 — Functional Actions (24px Actual Size)",
+        "24×24 actual toolbar size · light background",
+        collect(["action"]),
+        icon_size=24, cols=10, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "actions-24px.png",
+    ))
+
+    # 8. Status & Emblems (48px & 24px)
+    se_cells = collect(["status", "emblem"])
+    written.append(_render_grid_sheet(
+        "Vetrio Phase 2 — Status Indicators, States & Emblems (48px)",
+        f"24×24 logical grid · {sum(1 for i in icons.values() if i.family == 'status')} status + {sum(1 for i in icons.values() if i.family == 'emblem')} emblems",
+        se_cells,
+        icon_size=48, cols=9, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "status-emblems-48px.png",
+    ))
+    written.append(_render_grid_sheet(
+        "Vetrio Phase 2 — Status Indicators & Emblems (24px Actual Size)",
+        "24×24 actual desktop tray & badge size · light background",
+        se_cells,
+        icon_size=24, cols=9, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
+        out_path=out_dir / "status-emblems-24px.png",
+    ))
+
+    # 9. Appearance matrix for representative icons.
     matrix_ids = [
         "application/terminal",
-        "application/file-manager",
-        "application/app-store",
+        "application/calendar",
+        "application/preview",
         "folder/folder",
-        "folder/downloads",
+        "folder/music",
         "document/pdf",
+        "document/spreadsheet",
     ]
     all_apps = ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
     pad = 30
@@ -212,7 +240,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     f_title = _font(21)
     f_sub = _font(13)
     f_lbl = _font(11)
-    draw.text((pad, 20), "Vetrio Phase 1 — Appearance Matrix", fill=INK_DARK, font=f_title)
+    draw.text((pad, 20), "Vetrio Phase 2 — Appearance Matrix", fill=INK_DARK, font=f_title)
     draw.text((pad, 48), "Default, dark, monochrome, clear light/dark, and tinted light/dark (static SVG)", fill=(90, 100, 115, 255), font=f_sub)
     for ci, app in enumerate(all_apps):
         ax = pad + 190 + ci * col_w
@@ -254,7 +282,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     lh = 74 + len(leg_ids) * 80 + 140
     leg = Image.new("RGBA", (lw, lh), LIGHT_BG)
     ld = ImageDraw.Draw(leg)
-    ld.text((28, 20), "Vetrio Phase 1 — Actual-Size Legibility & Emblem Composition", fill=INK_DARK, font=f_title)
+    ld.text((28, 20), "Vetrio Phase 2 — Actual-Size Legibility & Emblem Composition", fill=INK_DARK, font=f_title)
     ld.text((28, 48), "Rendered directly from vector source at 16, 24, 32, 48, and 64px (no raster downscaling)", fill=(90, 100, 115, 255), font=f_sub)
     for ri, iid in enumerate(leg_ids):
         if iid not in icons:
@@ -306,7 +334,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     bh = 76 + len(bgs) * 116
     bimg = Image.new("RGBA", (bw, bh), LIGHT_BG)
     bd = ImageDraw.Draw(bimg)
-    bd.text((24, 20), "Vetrio Phase 1 — Background & Alpha Verification", fill=INK_DARK, font=f_title)
+    bd.text((24, 20), "Vetrio Phase 2 — Background & Alpha Verification", fill=INK_DARK, font=f_title)
     bd.text((24, 48), "Identical standalone SVG (default appearance) composited on light, midtone, and dark surfaces", fill=(90, 100, 115, 255), font=f_sub)
     for ri, (blbl, bcol, inkc) in enumerate(bgs):
         by = 76 + ri * 116

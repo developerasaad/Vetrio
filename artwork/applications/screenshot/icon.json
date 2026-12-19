@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/screenshot",
+  "family": "application",
+  "title": "Screenshot",
+  "description": "Precision viewfinder frame with optical corner brackets, crosshairs, and recessed capture aperture.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "slate",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "screenshot",
+    "capture",
+    "snap",
+    "screen",
+    "crop"
+  ]
+}

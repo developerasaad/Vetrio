@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "category/engineering",
+  "family": "category",
+  "title": "Engineering",
+  "description": "Slate-cobalt technical drafting badge with compass divider.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "slate",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "engineering",
+    "cad",
+    "technical",
+    "design"
+  ]
+}

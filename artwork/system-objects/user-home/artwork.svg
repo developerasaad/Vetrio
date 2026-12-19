@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="uh-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A8BC7"/>
+      <stop offset="1" stop-color="#205285"/>
+    </linearGradient>
+    <linearGradient id="uh-door" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D48442"/>
+      <stop offset="1" stop-color="#9A531E"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path d="M 48 116 L 128 50 L 208 116 L 208 206 C 208 214 202 220 194 220 L 62 220 C 54 220 48 214 48 206 Z"/>
+  </g>
+  <!-- Overhanging pitched architectural roof -->
+  <path d="M 28 118 L 128 34 L 228 118 L 214 134 L 128 60 L 42 134 Z" fill="url(#uh-roof)"/>
+  <!-- Recessed timber doorway & warm windows -->
+  <rect x="106" y="148" width="44" height="72" rx="10" fill="url(#uh-door)"/>
+  <circle cx="141" cy="186" r="4" fill="#FDE6B3"/>
+  <rect x="64" y="148" width="28" height="28" rx="6" fill="#C9DFF2"/>
+  <rect x="164" y="148" width="28" height="28" rx="6" fill="#C9DFF2"/>
+  <rect x="64" y="148" width="28" height="28" rx="6" fill="none" stroke="#8C9DB2" stroke-width="2"/>
+  <rect x="164" y="148" width="28" height="28" rx="6" fill="none" stroke="#8C9DB2" stroke-width="2"/>
+</svg>

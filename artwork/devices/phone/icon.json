@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/phone",
+  "family": "device",
+  "title": "Smartphone",
+  "description": "Machined chamfered pocket handset with high-contrast dusk display.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "phone",
+    "mobile",
+    "smartphone",
+    "handset"
+  ]
+}

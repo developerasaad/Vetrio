@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sys-scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#366BA6"/>
+      <stop offset="0.55" stop-color="#1E3F6E"/>
+      <stop offset="1" stop-color="#12243F"/>
+    </linearGradient>
+    <linearGradient id="sys-stand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9CA8BA"/>
+      <stop offset="0.5" stop-color="#E6ECF5"/>
+      <stop offset="1" stop-color="#8A96A8"/>
+    </linearGradient>
+    <clipPath id="sys-clip"><rect x="34" y="42" width="188" height="122" rx="10"/></clipPath>
+  </defs>
+  <rect x="106" y="172" width="44" height="36" fill="url(#sys-stand)"/>
+  <path d="M 80 208 C 80 202 88 200 96 200 L 160 200 C 168 200 176 202 176 208 L 176 212 C 176 214 174 216 171 216 L 85 216 C 82 216 80 214 80 212 Z" fill="url(#sys-stand)"/>
+  <g id="body">
+    <rect x="24" y="32" width="208" height="146" rx="18"/>
+  </g>
+  <g clip-path="url(#sys-clip)">
+    <rect x="34" y="42" width="188" height="122" fill="url(#sys-scr)"/>
+    <circle cx="172" cy="76" r="36" fill="#77B8F0" fill-opacity="0.24"/>
+    <path d="M 34 134 C 82 104 128 148 222 110 L 222 164 L 34 164 Z" fill="#132D52" fill-opacity="0.72"/>
+    <rect x="86" y="146" width="84" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.26"/>
+  </g>
+  <rect x="34" y="42" width="188" height="122" rx="10" fill="none" stroke="#0C131E" stroke-opacity="0.5" stroke-width="1.5"/>
+</svg>

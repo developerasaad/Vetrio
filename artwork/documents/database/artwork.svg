@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="docdatab-band" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#2C7899"/>
+      <stop offset="1" stop-color="#1B4E66"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  
+  <g fill="#2C7899"><ellipse cx="128" cy="138" rx="38" ry="12"/><rect x="90" y="114" width="76" height="24"/><ellipse cx="128" cy="114" rx="38" ry="12" fill="#4BA0C4"/><rect x="90" y="92" width="76" height="22" fill="#3286AA"/><ellipse cx="128" cy="92" rx="38" ry="12" fill="#6BBBE0"/></g><g fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5"><path d="M 90 114 A 38 12 0 0 0 166 114"/><path d="M 90 136 A 38 12 0 0 0 166 136"/></g>
+  <rect x="68" y="170" width="120" height="40" rx="9" fill="url(#docdatab-band)"/>
+  <rect x="69" y="171" width="118" height="38" rx="8" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"><path d="M 102 183 C 98 179 91 180 91 185 C 91 190 104 190 104 195 C 104 201 94 201 90 197"/><ellipse cx="124" cy="190" rx="8.5" ry="10"/><path d="M 127 195 L 134 202"/><path d="M 145 180 L 145 200 L 157 200"/></g>
+</svg>

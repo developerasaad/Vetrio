@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/filter",
+  "family": "action",
+  "title": "Filter",
+  "description": "Filter displayed items.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "filter",
+    "funnel",
+    "refine"
+  ]
+}

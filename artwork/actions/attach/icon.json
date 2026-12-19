@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/attach",
+  "family": "action",
+  "title": "Attach",
+  "description": "Attach file.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "attach",
+    "paperclip"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/info",
+  "family": "status",
+  "title": "Information",
+  "description": "Informational status indicator.",
+  "source": "artwork.svg",
+  "recolorable": false,
+  "provenance": "original",
+  "keywords": [
+    "info",
+    "notice"
+  ]
+}

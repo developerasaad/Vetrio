@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/speaker",
+  "family": "device",
+  "title": "Speaker",
+  "description": "Studio monitor cabinet housing dual precision acoustic drivers.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "speaker",
+    "audio",
+    "monitor",
+    "sound"
+  ]
+}

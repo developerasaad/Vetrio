@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/camera",
+  "family": "application",
+  "title": "Camera",
+  "description": "Machined titanium camera body with dark leatherette grip band, multi-element glass lens, and amber indicator.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "camera",
+    "photo",
+    "capture",
+    "lens",
+    "webcam"
+  ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="fldpubli-lip-sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A2918" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#0A2918" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="fldpubli-band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <g id="back">
+    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
+  </g>
+  <g id="sheet">
+    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
+  </g>
+  <rect x="29" y="84" width="198" height="10" fill="url(#fldpubli-lip-sh)"/>
+  <g id="front">
+    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
+  </g>
+  <path d="M 36 91 L 220 91 C 228 91 235 97.5 236 107 L 236 122 L 20 122 L 20 107 C 21 97.5 28 91 36 91 Z" fill="url(#fldpubli-band)"/>
+  <line x1="36" y1="91.4" x2="220" y2="91.4" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1"/>
+  <line x1="28" y1="204" x2="228" y2="204" stroke="#0A2918" stroke-opacity="0.14" stroke-width="1.1"/>
+  <g transform="translate(0,1.6)" opacity="0.24" fill="#FFFFFF" stroke="#FFFFFF">
+    <g fill="#FFFFFF" stroke="none"><circle cx="118" cy="138" r="10"/><path d="M 98 174 C 98 160 107 152 118 152 C 129 152 138 160 138 174 Z"/><circle cx="143" cy="142" r="8"/><path d="M 136 174 C 138 163 144 156 151 156 C 158 156 163 163 163 174 Z"/></g>
+  </g>
+  <g id="mark" opacity="0.68">
+    <g fill="#103B23" stroke="none"><circle cx="118" cy="138" r="10"/><path d="M 98 174 C 98 160 107 152 118 152 C 129 152 138 160 138 174 Z"/><circle cx="143" cy="142" r="8"/><path d="M 136 174 C 138 163 144 156 151 156 C 158 156 163 163 163 174 Z"/></g>
+  </g>
+</svg>

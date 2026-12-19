@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "category/accessories",
+  "family": "category",
+  "title": "Accessories",
+  "description": "Teal rounded badge with precision Swiss drafting scissors mark.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "teal",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "accessories",
+    "tools",
+    "utility"
+  ]
+}

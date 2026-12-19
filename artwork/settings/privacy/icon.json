@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/privacy",
+  "family": "settings",
+  "title": "Privacy & Security",
+  "description": "Deep cobalt-indigo shield tile representing system protection and permissions.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cobalt",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "privacy",
+    "security",
+    "shield",
+    "permissions"
+  ]
+}

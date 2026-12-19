@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/cut",
+  "family": "action",
+  "title": "Cut",
+  "description": "Cut selection to clipboard.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "cut",
+    "scissors",
+    "clipboard"
+  ]
+}

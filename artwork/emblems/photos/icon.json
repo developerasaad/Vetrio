@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "emblem/photos",
+  "family": "emblem",
+  "title": "Photos Emblem",
+  "description": "Plum mountain frame badge.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "photos",
+    "image",
+    "emblem"
+  ]
+}

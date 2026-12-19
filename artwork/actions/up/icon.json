@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/up",
+  "family": "action",
+  "title": "Up",
+  "description": "Navigate upward.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "up",
+    "arrow",
+    "top"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/zoom-fit",
+  "family": "action",
+  "title": "Zoom to Fit",
+  "description": "Fit content to viewport.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "zoom-fit",
+    "fit",
+    "original"
+  ]
+}

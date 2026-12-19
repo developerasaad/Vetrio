@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/display",
+  "family": "settings",
+  "title": "Displays",
+  "description": "Cerulean glass tile showing a wide-aspect monitor silhouette with sky horizon.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cerulean",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "display",
+    "monitor",
+    "screen",
+    "resolution"
+  ]
+}

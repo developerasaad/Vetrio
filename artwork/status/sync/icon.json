@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "status/sync",
+  "family": "status",
+  "title": "Synchronization",
+  "description": "Cloud or file synchronization status.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "sync",
+    "synchronizing",
+    "cloud"
+  ],
+  "defaultState": "active",
+  "states": {
+    "idle": {
+      "description": "Synchronized.",
+      "hideLayers": [
+        "err"
+      ],
+      "elementAttrs": {
+        "arrows": {
+          "opacity": "0.45"
+        }
+      }
+    },
+    "active": {
+      "description": "Synchronizing.",
+      "hideLayers": [
+        "err"
+      ]
+    },
+    "error": {
+      "description": "Sync error.",
+      "showLayers": [
+        "err"
+      ]
+    }
+  }
+}

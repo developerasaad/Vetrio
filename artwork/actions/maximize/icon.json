@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/maximize",
+  "family": "action",
+  "title": "Maximize",
+  "description": "Maximize window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "maximize",
+    "window"
+  ]
+}

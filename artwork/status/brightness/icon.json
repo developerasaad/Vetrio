@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "status/brightness",
+  "family": "status",
+  "title": "Brightness",
+  "description": "Display luminance level indicator.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "brightness",
+    "sun",
+    "display"
+  ],
+  "defaultState": "high",
+  "states": {
+    "high": {
+      "description": "High brightness."
+    },
+    "medium": {
+      "description": "Medium brightness.",
+      "hideLayers": [
+        "diag"
+      ]
+    },
+    "low": {
+      "description": "Low brightness.",
+      "hideLayers": [
+        "diag"
+      ],
+      "elementAttrs": {
+        "rays": {
+          "opacity": "0.28"
+        }
+      }
+    }
+  }
+}

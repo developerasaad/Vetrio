@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "document/package",
+  "family": "document",
+  "title": "Package File",
+  "description": "Plum-indigo software package sheet with isometric parcel cube emblem.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.14
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "package",
+    "deb",
+    "rpm",
+    "flatpak",
+    "pkg"
+  ]
+}

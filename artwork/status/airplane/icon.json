@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/airplane",
+  "family": "status",
+  "title": "Airplane Mode",
+  "description": "Wireless radios disabled indicator.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "airplane",
+    "flight",
+    "offline"
+  ]
+}

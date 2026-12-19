@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/keyboard",
+  "family": "device",
+  "title": "Keyboard",
+  "description": "Low-profile machined aluminum wireless keyboard with graphite scissor-switch keys.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "keyboard",
+    "input",
+    "typing",
+    "peripheral"
+  ]
+}

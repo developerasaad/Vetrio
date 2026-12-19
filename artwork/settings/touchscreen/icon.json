@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/touchscreen",
+  "family": "settings",
+  "title": "Touchscreen",
+  "description": "Plum-indigo tile depicting concentric capacitive touch ripples.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "plum",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "touchscreen",
+    "touch",
+    "tap",
+    "gesture"
+  ]
+}

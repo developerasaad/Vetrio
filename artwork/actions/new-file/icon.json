@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/new-file",
+  "family": "action",
+  "title": "New File",
+  "description": "Create a new document.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "new",
+    "file",
+    "create"
+  ]
+}

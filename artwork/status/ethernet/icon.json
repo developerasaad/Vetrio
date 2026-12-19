@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "status/ethernet",
+  "family": "status",
+  "title": "Ethernet",
+  "description": "Wired network connection indicator.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "ethernet",
+    "wired",
+    "lan",
+    "network"
+  ],
+  "defaultState": "connected",
+  "states": {
+    "connected": {
+      "description": "Wired connection active.",
+      "hideLayers": [
+        "badge",
+        "slash"
+      ]
+    },
+    "limited": {
+      "description": "Limited connectivity.",
+      "showLayers": [
+        "badge"
+      ],
+      "hideLayers": [
+        "slash"
+      ]
+    },
+    "off": {
+      "description": "Disconnected.",
+      "showLayers": [
+        "slash"
+      ],
+      "hideLayers": [
+        "badge"
+      ]
+    }
+  }
+}

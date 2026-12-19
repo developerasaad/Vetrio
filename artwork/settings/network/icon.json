@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/network",
+  "family": "settings",
+  "title": "Network",
+  "description": "Teal-cobalt tile depicting structured interconnected routing nodes.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "cobalt",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "network",
+    "ethernet",
+    "internet",
+    "lan"
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="ins-tray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#0E2E1C" stop-opacity="0.22"/>
+    </linearGradient>
+    <filter id="ins-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+      <feOffset in="b" dx="0" dy="3" result="ob"/>
+      <feFlood flood-color="#09111E" flood-opacity="0.32" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <!-- Subtle recessed drive bay shelf -->
+  <rect x="58" y="160" width="140" height="32" rx="12" fill="url(#ins-tray)"/>
+  <rect x="58" y="160" width="140" height="32" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="1.5"/>
+  <circle cx="174" cy="176" r="5" fill="#D4FBE0"/>
+  <rect x="76" y="173" width="66" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.45"/>
+  <!-- Bold sculpted downward install arrow -->
+  <g filter="url(#ins-sh)">
+    <path d="M 112 60 C 112 54 116 50 122 50 L 134 50 C 140 50 144 54 144 60 L 144 108 L 164 108 C 171 108 175 116 170 122 L 134 157 C 131 160 125 160 122 157 L 86 122 C 81 116 85 108 92 108 L 112 108 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

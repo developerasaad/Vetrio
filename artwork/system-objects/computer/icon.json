@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "system-object/computer",
+  "family": "system-object",
+  "title": "This Computer",
+  "description": "Precision desktop workstation monitor perched atop brushed aluminum pedestal.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "computer",
+    "workstation",
+    "pc",
+    "system"
+  ]
+}

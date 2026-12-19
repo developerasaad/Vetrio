@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="accoun-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
+      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
+      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="accoun-clip">
+      <rect x="32" y="32" width="192" height="192" rx="44"/>
+    </clipPath>
+    
+  </defs>
+  <g id="body">
+    <rect x="32" y="32" width="192" height="192" rx="44"/>
+  </g>
+  <g id="subject">
+    <circle cx="128" cy="128" r="62" fill="#FFFFFF" fill-opacity="0.16"/>
+    <g filter="url(#accoun-sh)" fill="#FFFFFF">
+      <circle cx="128" cy="104" r="24"/>
+      <path d="M 80 176 C 80 148 102 135 128 135 C 154 135 176 148 176 176 C 176 181 172 184 167 184 L 89 184 C 84 184 80 181 80 176 Z"/>
+    </g>
+  </g>
+</svg>

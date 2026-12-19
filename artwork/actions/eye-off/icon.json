@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/eye-off",
+  "family": "action",
+  "title": "Hide",
+  "description": "Hide item or secret.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "eye-off",
+    "hide",
+    "invisible"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/help",
+  "family": "application",
+  "title": "Help",
+  "description": "Luminous teal-cobalt glass tile presenting a crisp geometric question disc for documentation and guidance.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "teal",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "help",
+    "docs",
+    "support",
+    "guide",
+    "manual"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/logout",
+  "family": "action",
+  "title": "Log Out",
+  "description": "Sign out of session.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "logout",
+    "sign-out",
+    "exit"
+  ],
+  "directional": true
+}

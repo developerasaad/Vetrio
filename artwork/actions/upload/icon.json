@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/upload",
+  "family": "action",
+  "title": "Upload",
+  "description": "Upload file or item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "upload",
+    "send"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/sort-desc",
+  "family": "action",
+  "title": "Sort Descending",
+  "description": "Sort items in descending order.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "sort",
+    "descending",
+    "order"
+  ]
+}

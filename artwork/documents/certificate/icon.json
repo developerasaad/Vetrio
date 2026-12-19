@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "document/certificate",
+  "family": "document",
+  "title": "Certificate",
+  "description": "Sage-gold verified security certificate sheet with ribbon seal.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.14
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "certificate",
+    "crt",
+    "pem",
+    "key",
+    "security"
+  ]
+}

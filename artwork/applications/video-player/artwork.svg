@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="vp-scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#222C4A"/>
+      <stop offset="0.5" stop-color="#14192E"/>
+      <stop offset="1" stop-color="#0B0E1A"/>
+    </linearGradient>
+    <linearGradient id="vp-play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C9D8F8"/>
+    </linearGradient>
+    <radialGradient id="vp-glow" cx="0.5" cy="0.46" r="0.48">
+      <stop offset="0" stop-color="#6B98FF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#1B2552" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="vp-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+      <feOffset in="b" dx="0" dy="3" result="ob"/>
+      <feFlood flood-color="#09111E" flood-opacity="0.32" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <rect x="40" y="54" width="176" height="124" rx="20" fill="url(#vp-scr)"/>
+  <rect x="40" y="54" width="176" height="124" rx="20" fill="url(#vp-glow)"/>
+  <rect x="40" y="54" width="176" height="124" rx="20" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+  <!-- Sculpted play triangle -->
+  <path d="M 106 86 C 106 80 113 77 118 80 L 166 110 C 171 113 171 120 166 123 L 118 152 C 113 155 106 152 106 146 Z" fill="url(#vp-play)" filter="url(#vp-sh)"/>
+  <!-- Precision playback timeline -->
+  <rect x="46" y="196" width="164" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="46" y="196" width="84" height="7" rx="3.5" fill="#7DA8FF"/>
+  <circle cx="130" cy="199.5" r="7.5" fill="#FFFFFF" filter="url(#vp-sh)"/>
+</svg>

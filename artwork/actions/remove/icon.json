@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/remove",
+  "family": "action",
+  "title": "Remove",
+  "description": "Remove item from list.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "remove",
+    "minus",
+    "subtract"
+  ]
+}

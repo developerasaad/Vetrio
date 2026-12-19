@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/mail-unread",
+  "family": "status",
+  "title": "Unread Mail",
+  "description": "Envelope indicator with unread badge dot.",
+  "source": "artwork.svg",
+  "recolorable": false,
+  "provenance": "original",
+  "keywords": [
+    "mail",
+    "unread",
+    "inbox"
+  ]
+}

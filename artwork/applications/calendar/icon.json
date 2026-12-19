@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "application/calendar",
+  "family": "application",
+  "title": "Calendar",
+  "description": "Architectural desk calendar tile with crimson header band, machined binding rings, and crisp modular day grid.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "paper",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "calendar",
+    "date",
+    "schedule",
+    "events",
+    "planner"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

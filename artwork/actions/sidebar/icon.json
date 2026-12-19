@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/sidebar",
+  "family": "action",
+  "title": "Toggle Sidebar",
+  "description": "Show or hide navigation sidebar.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "sidebar",
+    "pane",
+    "drawer"
+  ],
+  "directional": true
+}

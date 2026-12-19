@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/desktop",
+  "family": "device",
+  "title": "Desktop Computer",
+  "description": "Sculpted aluminum desktop tower with minimalist airflow grille and glowing indicator.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "desktop",
+    "tower",
+    "pc",
+    "workstation"
+  ]
+}

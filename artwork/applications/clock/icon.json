@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/clock",
+  "family": "application",
+  "title": "Clock",
+  "description": "Precision dark-instrument horology dial with brushed titanium bezel, cardinal baton indices, and amber sweep hand.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "smoked-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "clock",
+    "time",
+    "alarm",
+    "timer",
+    "stopwatch"
+  ]
+}

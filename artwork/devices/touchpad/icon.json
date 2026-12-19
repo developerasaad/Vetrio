@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/touchpad",
+  "family": "device",
+  "title": "Touchpad",
+  "description": "Minimalist anodized aluminum trackpad with recessed glass surface.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "touchpad",
+    "trackpad",
+    "input",
+    "gesture"
+  ]
+}

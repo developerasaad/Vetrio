@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/general",
+  "family": "settings",
+  "title": "General",
+  "description": "Machined slate-titanium settings gear tile with precision recessed hub.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "slate",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "general",
+    "preferences",
+    "system",
+    "gear"
+  ]
+}

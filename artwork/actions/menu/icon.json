@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/menu",
+  "family": "action",
+  "title": "Menu",
+  "description": "Open main menu.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "menu",
+    "hamburger",
+    "list"
+  ]
+}

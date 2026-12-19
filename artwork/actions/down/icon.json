@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/down",
+  "family": "action",
+  "title": "Down",
+  "description": "Navigate downward.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "down",
+    "arrow",
+    "bottom"
+  ]
+}

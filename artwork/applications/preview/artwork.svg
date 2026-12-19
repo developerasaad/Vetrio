@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="prv-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#69B3E8"/>
+      <stop offset="1" stop-color="#BFE0F8"/>
+    </linearGradient>
+    <linearGradient id="prv-mt1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#356D9C"/>
+      <stop offset="1" stop-color="#1E4466"/>
+    </linearGradient>
+    <linearGradient id="prv-mt2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A9685"/>
+      <stop offset="1" stop-color="#255A50"/>
+    </linearGradient>
+    <linearGradient id="prv-lens" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#D2EAFA" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#5B95C4" stop-opacity="0.26"/>
+    </linearGradient>
+    <clipPath id="prv-img-clip">
+      <rect x="46" y="48" width="164" height="148" rx="18"/>
+    </clipPath>
+    <filter id="prv-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+      <feOffset in="b" dx="0" dy="3" result="ob"/>
+      <feFlood flood-color="#09111E" flood-opacity="0.32" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <!-- Framed proof photo -->
+  <g clip-path="url(#prv-img-clip)">
+    <rect x="46" y="48" width="164" height="148" fill="url(#prv-sky)"/>
+    <circle cx="158" cy="84" r="18" fill="#FFF3CF"/>
+    <path d="M 46 168 L 106 102 L 154 156 L 178 130 L 210 166 L 210 198 L 46 198 Z" fill="url(#prv-mt1)"/>
+    <path d="M 46 196 L 88 140 L 138 196 Z" fill="url(#prv-mt2)"/>
+    <path d="M 118 196 L 174 134 L 210 176 L 210 198 Z" fill="#2E756A" fill-opacity="0.9"/>
+  </g>
+  <rect x="46" y="48" width="164" height="148" rx="18" fill="none" stroke="#182434" stroke-opacity="0.18" stroke-width="1.5"/>
+  <!-- Bottom caption stub -->
+  <rect x="52" y="206" width="66" height="6" rx="3" fill="#B5BFCE"/>
+  <!-- Optical inspection loupe -->
+  <g filter="url(#prv-sh)">
+    <line x1="170" y1="166" x2="206" y2="202" stroke="#2D3746" stroke-width="14" stroke-linecap="round"/>
+    <line x1="170" y1="166" x2="206" y2="202" stroke="#627187" stroke-width="4" stroke-linecap="round" stroke-opacity="0.5"/>
+    <circle cx="144" cy="140" r="36" fill="url(#prv-lens)"/>
+    <circle cx="144" cy="140" r="36" fill="none" stroke="#2C3646" stroke-width="8.5"/>
+    <circle cx="144" cy="140" r="33" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.6"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="notifi-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
+      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
+      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="notifi-clip">
+      <rect x="32" y="32" width="192" height="192" rx="44"/>
+    </clipPath>
+    
+  </defs>
+  <g id="body">
+    <rect x="32" y="32" width="192" height="192" rx="44"/>
+  </g>
+  <g id="subject">
+    <g filter="url(#notifi-sh)" fill="#FFFFFF">
+      <path d="M 128 68 C 102 68 88 88 88 112 L 88 142 L 74 160 L 182 160 L 168 142 L 168 112 C 168 88 154 68 128 68 Z"/>
+      <path d="M 114 168 C 114 176 120 182 128 182 C 136 182 142 176 142 168 Z"/>
+    </g>
+    <circle cx="164" cy="84" r="14" fill="#FDE078" stroke="#A62A32" stroke-width="4"/>
+  </g>
+</svg>

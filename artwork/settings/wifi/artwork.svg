@@ -11,12 +11,17 @@
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <clipPath id="wf-body-clip">
+      <rect x="32" y="32" width="192" height="192" rx="44"/>
+    </clipPath>
   </defs>
   <g id="body">
     <rect x="32" y="32" width="192" height="192" rx="44"/>
   </g>
-  <!-- Ambient radial glow behind emitter -->
-  <circle cx="128" cy="176" r="84" fill="url(#wf-glow)"/>
+  <!-- Ambient radial glow clipped strictly inside the tile -->
+  <g clip-path="url(#wf-body-clip)">
+    <circle cx="128" cy="176" r="84" fill="url(#wf-glow)"/>
+  </g>
   <!-- Stepped translucent-to-solid sculpted signal arcs -->
   <g id="waves" filter="url(#wf-sh)" fill="none" stroke-linecap="round">
     <path d="M 68 118 C 86 94 106 84 128 84 C 150 84 170 94 188 118" stroke="#FFFFFF" stroke-opacity="0.66" stroke-width="14"/>

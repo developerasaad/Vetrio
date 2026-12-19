@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/datetime",
+  "family": "settings",
+  "title": "Date & Time",
+  "description": "Graphite instrument tile showing an analog clock face with amber sweep indicator.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "smoked-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "date",
+    "time",
+    "clock",
+    "timezone"
+  ]
+}

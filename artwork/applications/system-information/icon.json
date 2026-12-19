@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/system-information",
+  "family": "application",
+  "title": "System Information",
+  "description": "Deep cobalt glass specification plate featuring a recessed illuminated information emblem and micro spec lines.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cobalt",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "info",
+    "about",
+    "system",
+    "hardware",
+    "specs"
+  ]
+}

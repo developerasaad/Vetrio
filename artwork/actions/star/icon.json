@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/star",
+  "family": "action",
+  "title": "Favorite",
+  "description": "Star or favorite item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "star",
+    "favorite"
+  ]
+}

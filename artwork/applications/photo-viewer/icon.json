@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/photo-viewer",
+  "family": "application",
+  "title": "Photos",
+  "description": "Alabaster gallery tile holding an overlapping translucent prism rosette inspired by optical colour wheels.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "paper",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "photos",
+    "gallery",
+    "images",
+    "pictures",
+    "viewer"
+  ]
+}

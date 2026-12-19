@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/check",
+  "family": "action",
+  "title": "Confirm",
+  "description": "Confirm or mark done.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "check",
+    "done",
+    "ok"
+  ]
+}

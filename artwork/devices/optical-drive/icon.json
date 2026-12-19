@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/optical-drive",
+  "family": "device",
+  "title": "Optical Disc",
+  "description": "Precision prismatic polycarbonate optical disc with iridescent sheen wedges.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "optical",
+    "cd",
+    "dvd",
+    "bluray",
+    "disc"
+  ]
+}

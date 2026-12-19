@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/input",
+  "family": "settings",
+  "title": "Input Devices",
+  "description": "Slate tile combining precision horizontal adjustment sliders and tactile detent knobs.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "slate",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "input",
+    "peripherals",
+    "controls",
+    "sliders"
+  ]
+}

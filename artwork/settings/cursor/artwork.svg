@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="cursor-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
+      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
+      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cursor-clip">
+      <rect x="32" y="32" width="192" height="192" rx="44"/>
+    </clipPath>
+    
+  </defs>
+  <g id="body">
+    <rect x="32" y="32" width="192" height="192" rx="44"/>
+  </g>
+  <g id="subject">
+    <g filter="url(#cursor-sh)">
+      <path d="M 94 70 L 94 176 L 120 152 L 138 188 L 154 180 L 136 144 L 172 142 Z" fill="#FFFFFF" stroke="#1E2634" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

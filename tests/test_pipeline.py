@@ -32,12 +32,15 @@ def test_design_system_and_catalogue_load_cleanly() -> None:
     design = load_design_system(REPO_ROOT)
     icons = discover_icons(REPO_ROOT, design)
     compat = load_compatibility_maps(REPO_ROOT, icons)
-    assert len(icons) == 37
+    assert len(icons) == 231
     assert "application/terminal" in icons
+    assert "application/calendar" in icons
+    assert "settings/fingerprint" in icons
     assert "system-object/trash" in icons
     assert set(icons["system-object/trash"].states) == {"empty", "full"}
     assert "linux-names.json" in compat
     assert "mime-types.json" in compat
+    assert "tilanux-names.json" in compat
 
 
 def test_compose_deterministic_and_self_contained() -> None:
@@ -130,19 +133,19 @@ def test_subset_exports_all_formats_and_cli_extension() -> None:
         ws = tmp_path / "ext"
         shutil.copytree(REPO_ROOT / "design", ws / "design")
         shutil.copytree(REPO_ROOT / "artwork", ws / "artwork")
-        rc = cli_main(["--root", str(ws), "new", "action/bookmark", "--family", "action"])
+        rc = cli_main(["--root", str(ws), "new", "action/test-sample", "--family", "action"])
         assert rc == 0
         # Refuses overwrite on collision.
-        rc_dup = cli_main(["--root", str(ws), "new", "action/bookmark", "--family", "action"])
+        rc_dup = cli_main(["--root", str(ws), "new", "action/test-sample", "--family", "action"])
         assert rc_dup == 1
         # Add real geometry and confirm build succeeds.
-        (ws / "artwork" / "actions" / "bookmark" / "artwork.svg").write_text(
+        (ws / "artwork" / "actions" / "test-sample" / "artwork.svg").write_text(
             '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">'
             '<path d="M 6 4 L 18 4 L 18 20 L 12 15 L 6 20 Z" fill="none" stroke="#1F2630" stroke-width="1.9" stroke-linejoin="round"/>'
             '</svg>\n',
             encoding="utf-8",
         )
-        rc_val = cli_main(["--root", str(ws), "validate", "action/bookmark"])
+        rc_val = cli_main(["--root", str(ws), "validate", "action/test-sample"])
         assert rc_val == 0
 
 

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/copy",
+  "family": "action",
+  "title": "Copy",
+  "description": "Copy selection to clipboard.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "copy",
+    "duplicate",
+    "clipboard"
+  ]
+}

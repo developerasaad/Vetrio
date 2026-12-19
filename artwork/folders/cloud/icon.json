@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "folder/cloud",
+  "family": "folder",
+  "title": "Cloud Folder",
+  "description": "Cloud-synchronized directory folder with debossed sculpted cloud silhouette.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "cobalt",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "cerulean"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "cloud",
+    "sync",
+    "remote",
+    "drive"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/dictionary",
+  "family": "application",
+  "title": "Dictionary",
+  "description": "Bound deep-terracotta cloth reference volume with cream page block, bookmark ribbon, and crisp serif glyph.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "terracotta",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "dictionary",
+    "reference",
+    "lexicon",
+    "words",
+    "book"
+  ]
+}

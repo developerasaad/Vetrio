@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/bookmark",
+  "family": "action",
+  "title": "Bookmark",
+  "description": "Save bookmark.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "bookmark",
+    "save"
+  ]
+}

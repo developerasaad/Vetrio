@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/settings",
+  "family": "action",
+  "title": "Settings",
+  "description": "Open preferences or settings.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "settings",
+    "gear",
+    "preferences"
+  ]
+}

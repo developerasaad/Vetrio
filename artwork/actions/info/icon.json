@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/info",
+  "family": "action",
+  "title": "Information",
+  "description": "Show information details.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "info",
+    "details"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/tablet",
+  "family": "device",
+  "title": "Tablet",
+  "description": "Ultra-thin anodized slate tablet with edge-to-edge optical glass display.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "tablet",
+    "slate",
+    "ipad",
+    "touch"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/more",
+  "family": "action",
+  "title": "More Options",
+  "description": "Reveal additional actions.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "more",
+    "ellipsis",
+    "overflow"
+  ]
+}

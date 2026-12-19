@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "status/microphone",
+  "family": "status",
+  "title": "Microphone Status",
+  "description": "Audio input capture status.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "microphone",
+    "mic",
+    "muted"
+  ],
+  "defaultState": "on",
+  "states": {
+    "on": {
+      "description": "Microphone active.",
+      "hideLayers": [
+        "slash"
+      ]
+    },
+    "muted": {
+      "description": "Microphone muted.",
+      "showLayers": [
+        "slash"
+      ]
+    }
+  }
+}

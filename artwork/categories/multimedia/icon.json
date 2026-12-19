@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "category/multimedia",
+  "family": "category",
+  "title": "Multimedia",
+  "description": "Crimson media badge featuring balanced sculpted play triangle inside aperture ring.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "crimson",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "multimedia",
+    "audio",
+    "video",
+    "media"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/reply",
+  "family": "action",
+  "title": "Reply",
+  "description": "Reply to message.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "reply",
+    "respond"
+  ],
+  "directional": true
+}

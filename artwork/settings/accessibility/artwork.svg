@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="access-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
+      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
+      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="access-clip">
+      <rect x="32" y="32" width="192" height="192" rx="44"/>
+    </clipPath>
+    
+  </defs>
+  <g id="body">
+    <rect x="32" y="32" width="192" height="192" rx="44"/>
+  </g>
+  <g id="subject">
+    <circle cx="128" cy="128" r="60" fill="none" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="9" filter="url(#access-sh)"/>
+    <g filter="url(#access-sh)" fill="#FFFFFF" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="128" cy="96" r="10"/>
+      <path d="M 96 116 L 160 116" stroke-width="9.5"/>
+      <path d="M 128 116 L 128 138" stroke-width="10"/>
+      <path d="M 128 136 L 111 164 M 128 136 L 145 164" stroke-width="9.5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="5" width="16" height="12" rx="2.5"/>
+    <path d="M 8 17 L 8 19.5 L 16 19.5 L 16 17"/>
+    <line x1="8.5" y1="8.5" x2="8.5" y2="11.5"/>
+    <line x1="12" y1="8.5" x2="12" y2="11.5"/>
+    <line x1="15.5" y1="8.5" x2="15.5" y2="11.5"/>
+  </g>
+  <circle id="badge" cx="18.5" cy="6" r="3" fill="#CC8218" stroke="#FFFFFF" stroke-width="1"/>
+  <line id="slash" x1="4" y1="4" x2="20" y2="20" stroke="#1F2630" stroke-width="2" stroke-linecap="round"/>
+</svg>

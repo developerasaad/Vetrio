@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/delete",
+  "family": "action",
+  "title": "Delete",
+  "description": "Delete or move to trash.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "delete",
+    "trash",
+    "remove"
+  ]
+}

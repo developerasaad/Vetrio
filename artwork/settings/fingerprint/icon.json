@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/fingerprint",
+  "family": "settings",
+  "title": "Fingerprint",
+  "description": "Plum glass tile featuring concentric precision biometric ridge arcs.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "plum",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "fingerprint",
+    "biometric",
+    "touchid",
+    "security"
+  ]
+}

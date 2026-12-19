@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/character-map",
+  "family": "application",
+  "title": "Character Map",
+  "description": "Tactile aluminum keycap matrix highlighting typographic symbols and Unicode glyphs.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "characters",
+    "unicode",
+    "symbols",
+    "glyphs",
+    "fonts"
+  ]
+}

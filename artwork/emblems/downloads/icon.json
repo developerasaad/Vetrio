@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/downloads",
+  "family": "emblem",
+  "title": "Downloads Emblem",
+  "description": "Teal downward arrow badge.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "downloads",
+    "emblem"
+  ]
+}

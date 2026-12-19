@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="wallpa-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
+      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
+      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="wallpa-clip">
+      <rect x="32" y="32" width="192" height="192" rx="44"/>
+    </clipPath>
+    <linearGradient id="wallpa-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#355891"/>
+      <stop offset="0.58" stop-color="#8778B2"/>
+      <stop offset="1" stop-color="#E6A18C"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <rect x="32" y="32" width="192" height="192" rx="44"/>
+  </g>
+  <g id="subject">
+    <g clip-path="url(#wallpa-clip)">
+      <rect x="32" y="32" width="192" height="192" fill="url(#wallpa-sky)"/>
+      <circle cx="164" cy="86" r="24" fill="#FDE6B3"/>
+      <path d="M 32 162 L 96 106 L 148 152 L 180 124 L 224 164 L 224 224 L 32 224 Z" fill="#293E69"/>
+      <path d="M 32 184 L 84 138 L 154 202 L 224 150 L 224 224 L 32 224 Z" fill="#172442"/>
+    </g>
+  </g>
+</svg>

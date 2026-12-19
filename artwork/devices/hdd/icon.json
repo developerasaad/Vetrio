@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/hdd",
+  "family": "device",
+  "title": "Hard Drive",
+  "description": "Precision brushed-aluminum internal hard drive revealing spinning platter and actuator arm.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "hdd",
+    "harddisk",
+    "drive",
+    "storage"
+  ]
+}

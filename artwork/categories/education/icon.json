@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "category/education",
+  "family": "category",
+  "title": "Education",
+  "description": "Indigo academic badge with sculpted mortarboard silhouette.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "indigo",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "education",
+    "learning",
+    "school",
+    "study"
+  ]
+}

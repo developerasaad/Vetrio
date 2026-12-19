@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/exit-fullscreen",
+  "family": "action",
+  "title": "Exit Fullscreen",
+  "description": "Return from fullscreen.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "exit-fullscreen",
+    "restore",
+    "shrink"
+  ]
+}

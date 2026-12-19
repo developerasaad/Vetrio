@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="embshare-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4E9AE0"/>
+      <stop offset="1" stop-color="#225E9E"/>
+    </linearGradient>
+  </defs>
+  <circle cx="12" cy="12" r="10.2" fill="url(#embshare-bg)" stroke="#FFFFFF" stroke-width="1.15"/>
+  <g fill="#FFFFFF"><circle cx="15" cy="8.2" r="1.7"/><circle cx="8.8" cy="12" r="1.7"/><circle cx="15" cy="15.8" r="1.7"/></g><path d="M 10.2 11.1 L 13.7 9 M 10.2 12.9 L 13.7 15" stroke="#FFFFFF" stroke-width="1.4"/>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/undo",
+  "family": "action",
+  "title": "Undo",
+  "description": "Undo last action.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "undo",
+    "revert"
+  ],
+  "directional": true
+}

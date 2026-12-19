@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/unlock",
+  "family": "action",
+  "title": "Unlock",
+  "description": "Unlock protected item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "unlock",
+    "open"
+  ]
+}

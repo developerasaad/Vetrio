@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/microphone",
+  "family": "device",
+  "title": "Microphone",
+  "description": "Studio condenser microphone capsule with machined grille and desk yoke stand.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "microphone",
+    "mic",
+    "audio",
+    "record"
+  ]
+}

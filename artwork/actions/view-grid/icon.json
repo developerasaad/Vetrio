@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/view-grid",
+  "family": "action",
+  "title": "Grid View",
+  "description": "Switch to grid layout.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "grid",
+    "icons",
+    "view"
+  ]
+}

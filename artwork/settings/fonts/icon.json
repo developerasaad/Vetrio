@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/fonts",
+  "family": "settings",
+  "title": "Fonts",
+  "description": "Alabaster-titanium tile presenting a crisp balanced typographic 'Aa' specimen.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "fonts",
+    "typography",
+    "typeface",
+    "text"
+  ]
+}

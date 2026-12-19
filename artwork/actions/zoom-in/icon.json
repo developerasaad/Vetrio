@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/zoom-in",
+  "family": "action",
+  "title": "Zoom In",
+  "description": "Increase zoom level.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "zoom-in",
+    "magnify"
+  ]
+}

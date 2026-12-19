@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/readonly",
+  "family": "emblem",
+  "title": "Read-Only Emblem",
+  "description": "Slash-ring emblem indicating read-only permissions.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "readonly",
+    "emblem"
+  ]
+}

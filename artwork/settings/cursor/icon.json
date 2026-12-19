@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "settings/cursor",
+  "family": "settings",
+  "title": "Cursor Theme",
+  "description": "Graphite tile framing a sharp dual-bevel pointer arrow.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "smoked-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "cursor",
+    "pointer",
+    "mouse",
+    "theme"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "category/internet",
+  "family": "category",
+  "title": "Internet",
+  "description": "Cerulean global connectivity badge with precision latitude/longitude globe.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cerulean",
+      "shadow": "ground"
+    },
+    "subject": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "internet",
+    "web",
+    "network",
+    "browser"
+  ]
+}

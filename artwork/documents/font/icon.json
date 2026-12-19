@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "document/font",
+  "family": "document",
+  "title": "Font File",
+  "description": "Editorial typeface specimen sheet featuring balanced 'Aa' glyphs.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.14
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "font",
+    "typeface",
+    "ttf",
+    "otf",
+    "woff"
+  ]
+}

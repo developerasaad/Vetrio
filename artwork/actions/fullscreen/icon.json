@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/fullscreen",
+  "family": "action",
+  "title": "Fullscreen",
+  "description": "Expand to fullscreen.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "fullscreen",
+    "expand"
+  ]
+}

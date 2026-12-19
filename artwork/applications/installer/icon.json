@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/installer",
+  "family": "application",
+  "title": "Installer",
+  "description": "Architectural anodized package enclosure with downward install indicator arrow.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "sage",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "installer",
+    "setup",
+    "install",
+    "package",
+    "system"
+  ]
+}

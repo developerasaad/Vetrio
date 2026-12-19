@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/stop",
+  "family": "action",
+  "title": "Stop",
+  "description": "Stop current process or playback.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "stop",
+    "halt",
+    "cancel"
+  ]
+}

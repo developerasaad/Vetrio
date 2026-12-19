@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/open",
+  "family": "action",
+  "title": "Open",
+  "description": "Open file or folder.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "open",
+    "browse"
+  ]
+}

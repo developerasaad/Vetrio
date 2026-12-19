@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "application/browser",
+  "family": "application",
+  "title": "Web Browser",
+  "description": "Luminous cerulean compass dial on crisp alabaster frame representing global web navigation.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "paper",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "browser",
+    "web",
+    "internet",
+    "compass",
+    "globe"
+  ]
+}

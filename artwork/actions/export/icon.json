@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/export",
+  "family": "action",
+  "title": "Export",
+  "description": "Export item externally.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "export",
+    "external"
+  ],
+  "directional": true
+}

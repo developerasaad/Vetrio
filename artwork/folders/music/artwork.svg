@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="fldmusic-lip-sh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#331109" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#331109" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="fldmusic-band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <g id="back">
+    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
+  </g>
+  <g id="sheet">
+    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
+  </g>
+  <rect x="29" y="84" width="198" height="10" fill="url(#fldmusic-lip-sh)"/>
+  <g id="front">
+    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
+  </g>
+  <path d="M 36 91 L 220 91 C 228 91 235 97.5 236 107 L 236 122 L 20 122 L 20 107 C 21 97.5 28 91 36 91 Z" fill="url(#fldmusic-band)"/>
+  <line x1="36" y1="91.4" x2="220" y2="91.4" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1"/>
+  <line x1="28" y1="204" x2="228" y2="204" stroke="#331109" stroke-opacity="0.14" stroke-width="1.1"/>
+  <g transform="translate(0,1.6)" opacity="0.24" fill="#FFFFFF" stroke="#FFFFFF">
+    <g fill="#FFFFFF" stroke="none"><path d="M 114 164 L 114 130 L 150 123 L 150 158 L 143 158 L 143 132 L 121 136 L 121 164 Z"/><ellipse cx="108" cy="168" rx="10" ry="7.5" transform="rotate(-14 108 168)"/><ellipse cx="138" cy="162" rx="10" ry="7.5" transform="rotate(-14 138 162)"/></g>
+  </g>
+  <g id="mark" opacity="0.68">
+    <g fill="#521C10" stroke="none"><path d="M 114 164 L 114 130 L 150 123 L 150 158 L 143 158 L 143 132 L 121 136 L 121 164 Z"/><ellipse cx="108" cy="168" rx="10" ry="7.5" transform="rotate(-14 108 168)"/><ellipse cx="138" cy="162" rx="10" ry="7.5" transform="rotate(-14 138 162)"/></g>
+  </g>
+</svg>

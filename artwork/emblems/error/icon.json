@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "emblem/error",
+  "family": "emblem",
+  "title": "Error Emblem",
+  "description": "Deep crimson error badge.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "error",
+    "fail",
+    "emblem"
+  ]
+}

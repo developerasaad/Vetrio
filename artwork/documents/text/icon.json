@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "document/text",
+  "family": "document",
+  "title": "Plain Text",
+  "description": "Clean slate-neutral text file sheet with calm typographic lines.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.14
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "text",
+    "txt",
+    "plain",
+    "readme",
+    "notes"
+  ]
+}

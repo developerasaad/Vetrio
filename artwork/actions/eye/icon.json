@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/eye",
+  "family": "action",
+  "title": "Show",
+  "description": "Make item visible.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "eye",
+    "show",
+    "visible"
+  ]
+}

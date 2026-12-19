@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "emblem/default",
+  "family": "emblem",
+  "title": "Default Emblem",
+  "description": "Sage check badge marking default selection.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "default",
+    "active",
+    "emblem"
+  ]
+}

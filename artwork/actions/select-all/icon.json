@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/select-all",
+  "family": "action",
+  "title": "Select All",
+  "description": "Select all items.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "select",
+    "all"
+  ]
+}

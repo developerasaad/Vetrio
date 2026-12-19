@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/router",
+  "family": "device",
+  "title": "Network Router",
+  "description": "Sleek dual-antenna anodized desktop wireless router with subtle status array.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "paper",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "router",
+    "modem",
+    "wifi",
+    "network"
+  ]
+}

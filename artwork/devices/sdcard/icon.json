@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/sdcard",
+  "family": "device",
+  "title": "SD Card",
+  "description": "Chamfered dark-graphite memory card with recessed brushed brass contact pins.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "matte",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "sdcard",
+    "flash",
+    "memory",
+    "storage"
+  ]
+}

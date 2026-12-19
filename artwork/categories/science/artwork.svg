@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="catscien-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+      <feOffset in="b" dx="0" dy="3" result="ob"/>
+      <feFlood flood-color="#0A121E" flood-opacity="0.30" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g id="body">
+    <rect x="34" y="34" width="188" height="188" rx="42"/>
+  </g>
+  <g id="subject" filter="url(#catscien-sh)">
+    <path d="M 110 74 L 146 74 L 146 108 L 178 164 C 182 172 176 182 166 182 L 90 182 C 80 182 74 172 78 164 L 110 108 Z" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/><line x1="100" y1="74" x2="156" y2="74" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/><path d="M 96 146 L 160 146 L 170 166 C 172 170 169 174 164 174 L 92 174 C 87 174 84 170 86 166 Z" fill="#FFFFFF" fill-opacity="0.72"/>
+  </g>
+</svg>

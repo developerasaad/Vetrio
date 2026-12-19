@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "document/spreadsheet",
+  "family": "document",
+  "title": "Spreadsheet",
+  "description": "Structured sage-emerald tabular workbook sheet with precision grid cells.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.14
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "spreadsheet",
+    "table",
+    "csv",
+    "xlsx",
+    "ods"
+  ]
+}

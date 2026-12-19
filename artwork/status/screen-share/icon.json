@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/screen-share",
+  "family": "status",
+  "title": "Screen Share",
+  "description": "Active screen broadcast indicator.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "screen-share",
+    "cast",
+    "present"
+  ]
+}

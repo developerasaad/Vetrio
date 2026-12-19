@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "status/security",
+  "family": "status",
+  "title": "Security Status",
+  "description": "System shield integrity status.",
+  "source": "artwork.svg",
+  "recolorable": false,
+  "provenance": "original",
+  "keywords": [
+    "security",
+    "shield",
+    "trust"
+  ],
+  "defaultState": "high",
+  "states": {
+    "high": {
+      "description": "Secure.",
+      "showLayers": [
+        "mark-ok"
+      ],
+      "hideLayers": [
+        "mark-warn"
+      ]
+    },
+    "medium": {
+      "description": "Caution.",
+      "showLayers": [
+        "mark-warn"
+      ],
+      "hideLayers": [
+        "mark-ok"
+      ],
+      "elementAttrs": {
+        "shield": {
+          "fill": "#CC8218"
+        }
+      }
+    },
+    "low": {
+      "description": "At risk.",
+      "showLayers": [
+        "mark-warn"
+      ],
+      "hideLayers": [
+        "mark-ok"
+      ],
+      "elementAttrs": {
+        "shield": {
+          "fill": "#C0343B"
+        }
+      }
+    }
+  }
+}
