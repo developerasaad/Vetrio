@@ -1,0 +1,30 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+build/
+
+# Temporary research and build staging
+research/_tmp_*/
+.staging/
+tmp/
+dist/.staging/
+dist/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local secrets (never commit credentials)
+.env
+.env.*
+*.token
+*.pem
+*.key

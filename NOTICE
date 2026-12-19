@@ -1,0 +1,27 @@
+Vetrio
+Copyright (c) 2026 Asaad Khan
+
+First-party Vetrio pipeline source code, design definitions, documentation,
+and original vector artwork are licensed under the Vetrio Community License
+1.0 (see LICENSE, SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0).
+
+Third-party build-time tools and Python packages used by the offline pipeline
+retain their own licenses and copyright notices and are not relicensed under
+the Vetrio Community License:
+
+- lxml (BSD-3-Clause) — https://lxml.de/
+- Pillow (MIT-CMU / HPND) — https://pillow.readthedocs.io/
+- icnsutil (MIT) — https://github.com/relikd/icnsutil
+- resvg / resvg-py (MPL-2.0 / MIT) — https://github.com/linebender/resvg
+- librsvg / rsvg-convert (LGPL-2.1-or-later, optional comparison renderer)
+- libwebp / webpinfo (BSD-3-Clause, optional verification tool)
+- pytest (MIT, development test runner)
+
+Delivered SVG, PNG, ICO, ICNS, and WebP icon files produced from Vetrio's
+original sources contain no third-party icon artwork, Apple design-kit
+assets, SF Symbols paths, or Linux theme artwork.
+
+Public design documentation from Apple Inc. and public specifications from
+freedesktop.org are consulted solely as educational or functional-inventory
+references under their respective terms; no copyrighted documentation or
+proprietary assets are redistributed in this repository.

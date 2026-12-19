@@ -1,0 +1,59 @@
+VETRIO - TASKS
+
+Owner: Asaad Khan
+Implementation model: Gemini 4 Neon
+Project name: Vetrio (package/CLI: vetrio)
+Repository: https://github.com/developerasaad/Vetrio.git (branch: main)
+First-party license: Vetrio Community License 1.0 (Copyright (c) 2026 Asaad Khan; SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0)
+Current authorization: Phase 1 authorized (stop at Phase 1 owner approval gate).
+Status: IN PROGRESS. Repository initialization and Apple design study underway.
+
+AUTHORITATIVE DOCUMENTS
+
+Architecture.txt
+DESIGN.txt
+IMPLEMENTATION.txt
+RULES.md
+
+Read all four in full before implementation or resumption. This tracker records actual progress and authorization. It does not replace or amend the specifications. Detailed requirements and acceptance criteria remain in IMPLEMENTATION.txt.
+
+PHASE 1 - COMPLETE PIPELINE AND ORIGINAL DESIGN FOUNDATION
+
+Status: IN PROGRESS.
+
+1. [ ] Inspect workspace, study required Apple design and technical materials, establish original visual direction and commission representative artwork.
+2. [ ] Implement the complete shared design model and offline production pipeline: authoring, catalogue, resolution, composition, optimization, SVG/PNG/ICO/ICNS/WebP exports, validation and previews.
+3. [ ] Complete and curate the prescribed 35-entry reference baseline, including required states, appearances, optical selections and justified bounded additions. Establish actual shared visual definitions.
+4. [ ] Verify independent SVG consumption, required exports, reproducible builds, extension workflow and all technical/visual acceptance criteria. Correct defects and deliver the actual reference collection, source, pipeline, documentation and evidence.
+
+PHASE 1 APPROVAL GATE: PENDING.
+Stop at the completed candidate. Record explicit owner approval and the exact accepted design/source revision before beginning Phase 2. Passing tests or model review alone is not approval.
+
+PHASE 2 - COMPLETE STOCK LINUX ICON INVENTORY AND ORIGINAL COLLECTION
+
+Status: LOCKED until explicit Phase 1 approval.
+
+1. [ ] Audit actual stock Linux and Tilanux requirements against the required sources, including Yaru and WhiteSur. Normalize canonical concepts, contexts, states, optical/appearance selections, aliases and MIME associations with evidence.
+2. [ ] Design every required unique concept and necessary selection from scratch in coherent family batches, using and maintaining the approved visual system. Complete source artwork, shared definitions where justified, catalogue and compatibility mappings.
+3. [ ] Generate and curate the complete collection; reconcile all required coverage, inspect actual assets and verify reproducible standalone SVG and required multiplatform exports against the specified acceptance criteria.
+4. [ ] Deliver the full validated original collection, editable sources, reusable pipeline, mappings, catalogue, documentation, actual counts and final verification evidence.
+
+PHASE 2 HANDOFF: PENDING.
+Stop after the verified final candidate is delivered. Publication, licensing, repository operations beyond existing authorization, and Tilanux integration require separate owner instructions.
+
+CURRENT CHECKPOINT
+
+Authorized work: Planning only; Phase 1 not yet authorized for execution.
+Source/specification revision: Pending repository intake.
+Research evidence: Starting references documented in the specifications; execution-stage study and full inventory audit pending.
+Implementation/artwork: None recorded.
+Verification results and artifacts: None recorded.
+Approved visual baseline: None.
+Outstanding decisions or blockers: No technical blocker established. Project name, license and repository arrangements remain unassigned; they do not prevent authorized local work.
+Next action: On explicit instruction, begin Phase 1 with workspace intake and required research, continuing through its acceptance gate.
+
+TRACKER MAINTENANCE
+
+Keep the eight work items at this level of detail. Use NOT STARTED, IN PROGRESS, VERIFIED, BLOCKED, AWAITING OWNER APPROVAL or APPROVED where applicable. Mark an item complete only when its required work and relevant checks are actually satisfied. Preserve a short current checkpoint with source/evidence references, actual results, unresolved issues and next action. Record detailed source research, inventory coverage, per-icon progress and validation in their existing authoritative files, not here. Do not add a task for every icon, file, command or test, or append raw logs.
+
+On interruption, inspect the actual workspace/repository and evidence, resume the incomplete authorized work and preserve verified results. Do not restart accepted work or cross the approval boundary.

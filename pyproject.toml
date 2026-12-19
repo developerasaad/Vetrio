@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=66.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vetrio"
+version = "0.1.0"
+description = "Original curated vector icon library and offline asset production pipeline."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Asaad Khan" }]
+requires-python = ">=3.11"
+dependencies = [
+    "lxml==6.2.1",
+    "pillow==13.0.0",
+    "icnsutil==1.1.0",
+    "resvg-py==0.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+]
+
+[project.scripts]
+vetrio = "pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pipeline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

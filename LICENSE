@@ -1,0 +1,181 @@
+Vetrio Community License 1.0
+
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+
+Copyright (c) 2026 Asaad Khan. All rights reserved.
+
+This license governs the use, modification and distribution of Vetrio, the
+source-available icon design system and asset library maintained at
+https://github.com/developerasaad/Vetrio. It is a community license: it is
+not an open-source license, it has not been certified or approved by the
+Open Source Initiative, and it has not been reviewed by legal counsel.
+
+1. Definitions
+
+1.1 "Licensor" means Asaad Khan, the author and copyright holder of Vetrio.
+
+1.2 "You" means any person or organization that receives, uses, modifies or
+    distributes Vetrio or any Covered Material.
+
+1.3 "Covered Material" means the software source code, build and validation
+    tooling, design definitions, documentation, artwork and other creative
+    material authored by the Licensor and distributed as part of Vetrio, in
+    source form or in generated, exported or compiled form, together with any
+    Modifications of that material.
+
+1.4 "Modification" means any addition to, deletion from, or alteration of
+    Covered Material, including derived works, adaptations and combined works
+    that incorporate or are derived from Covered Material.
+
+1.5 "Third-Party Material" means code, data or artwork authored by parties
+    other than the Licensor that is used by or distributed alongside Vetrio
+    under its own license and notice. Third-Party Material is governed
+    exclusively by its own terms and is not Covered Material.
+
+1.6 "Independent Artwork" means creative material produced by a third party
+    using Vetrio as a production tool, where that material's expression is
+    independently created and does not incorporate or derive from Covered
+    Material beyond use of the pipeline itself.
+
+1.7 "Distribute" means to make Covered Material or Modifications available to
+    any third party by any means or channel, including publication,
+    redistribution, transmission, offering for download and conveyance.
+
+1.8 "Commercial Use" means any use of Covered Material or Modifications in
+    connection with commercial activity or for commercial advantage or
+    monetary compensation, including use in or in support of a commercial
+    product, service or offering, commercial redistribution, commercial
+    integration, sale, licensing for a fee, and use within an organization's
+    revenue-generating operations.
+
+1.9 "Non-Commercial Use" means use that is personal, educational, scholarly,
+    scientific or research in nature, or otherwise not primarily intended for
+    or directed toward commercial advantage or monetary compensation.
+
+2. Grant of rights
+
+2.1 Personal and non-commercial use. Subject to the conditions in section 3,
+    the Licensor grants You a worldwide, royalty-free, non-exclusive and
+    perpetual permission to use, reproduce, study, build, run, modify and
+    experiment with Covered Material for personal and Non-Commercial Use, in
+    source and built form.
+
+2.2 Non-commercial distribution. Subject to the conditions in section 3, You
+    may Distribute unmodified Covered Material, and You may prepare, use and
+    Distribute Modifications, solely for Non-Commercial Use.
+
+2.3 This license is the only source of permission granted for Covered
+    Material. No permission for Commercial Use is granted by this license;
+    Commercial Use requires the written authorization described in section 4.
+
+3. Conditions
+
+3.1 Notice preservation. You must retain and reproduce the copyright, license
+    and attribution notices of the Licensor that appear in the Covered
+    Material in every copy or substantial portion of the Covered Material that
+    You use or Distribute, including in generated and exported assets that
+    contain protected Vetrio material.
+
+3.2 Same license for redistribution. When You Distribute Covered Material or
+    Modifications, You must do so under the terms of this license, You must
+    make this license text available to recipients, and You may not impose
+    restrictions on recipients beyond those of this license.
+
+3.3 Marking of Modifications. You must state in each distributed Modification
+    that it is a modified version and is not the original Covered Material.
+
+3.4 Third-Party Material. You must preserve and comply with the license and
+    notice terms of any Third-Party Material that You distribute together
+    with Covered Material, and You must not represent Third-Party Material as
+    Covered Material or as licensed under this license.
+
+3.5 Prohibition on notice removal. You must not remove, obscure or alter any
+    copyright, license or attribution notice contained in Covered Material,
+    including notices embedded in source files, artwork, documentation and
+    generated assets.
+
+4. Commercial use requires authorization
+
+4.1 Commercial Use of Covered Material or Modifications, including commercial
+    use, commercial redistribution, commercial integration into a product or
+    service, and the sale of original or derivative Vetrio assets, requires
+    the prior written authorization of the Licensor.
+
+4.2 The Licensor may grant commercial licenses separately under individually
+    agreed terms. A commercial authorization may license specific material,
+    fields of use, territories and durations as agreed between the parties.
+
+4.3 Absent written authorization from the Licensor, no Commercial Use of
+    Covered Material or Modifications is permitted, and nothing in this
+    license may be interpreted as granting any commercial right.
+
+5. Relicensing prohibited
+
+5.1 You may not sublicense, relicense, or purport to grant any third party
+    rights in Covered Material on terms other than this license, except as
+    expressly permitted by a written commercial authorization from the
+    Licensor.
+
+6. Independent artwork and use of the pipeline
+
+6.1 The Licensor claims no ownership of Independent Artwork and grants no
+    rights over it. Independent Artwork remains the property of its author
+    and does not become Covered Material merely because it was produced with
+    the Vetrio pipeline.
+
+6.2 Commercial Use of the pipeline itself, as Covered Material, remains
+    subject to this license and to the authorization requirement of section 4.
+
+7. Termination
+
+7.1 Your rights under this license terminate automatically, without notice
+    from the Licensor, if You fail to comply with any of its conditions.
+
+7.2 Upon termination You must cease all use and Distribution of Covered
+    Material and Modifications and must destroy all copies in Your possession
+    or control, except that distribution completed lawfully before
+    termination remains effective.
+
+7.3 Termination of rights under this license does not affect rights granted
+    under a separate written commercial authorization, which is governed by
+    its own terms.
+
+8. No warranty
+
+Covered Material is provided "as is", without warranty of any kind, express
+or implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose and non-infringement. The entire risk as to
+the quality and performance of Covered Material is with You.
+
+9. Limitation of liability
+
+To the maximum extent permitted by applicable law, in no event will the
+Licensor be liable to You for any direct, indirect, incidental, special,
+exemplary or consequential damages, or for any loss of profits, revenue, data
+or use, arising out of or in connection with this license or the use or
+inability to use Covered Material, however caused and on any theory of
+liability, even if the Licensor has been advised of the possibility of such
+damages.
+
+10. General
+
+10.1 This license applies for the term of copyright and similar rights in
+     Covered Material. It does not grant, transfer or limit any rights under
+     third-party trademarks or trade names.
+
+10.2 If any provision of this license is held invalid or unenforceable, it
+     will be enforced to the maximum extent permissible, and the remaining
+     provisions will remain in full force.
+
+10.3 The failure of the Licensor to enforce any provision of this license is
+     not a waiver of that provision or of any other.
+
+10.4 This license states the entire agreement between the Licensor and You
+     regarding Covered Material. No amendment or additional term is binding
+     unless agreed in writing by the Licensor.
+
+10.5 You are responsible for compliance with applicable law when using or
+     distributing Covered Material.
+
+10.6 Commercial licensing inquiries may be directed to the Licensor through
+     the public channels of the Vetrio repository.
