@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <g id="band">
+    <rect x="58" y="156" width="140" height="44" rx="10"/>
+  </g>
+  <!-- Original geometric page-layout block conveying fixed formatted content (no vendor logo). -->
+  <rect x="74" y="88" width="52" height="50" rx="8" fill="#B5393D" fill-opacity="0.14"/>
+  <rect x="85" y="99" width="30" height="7" rx="3.5" fill="#B5393D"/>
+  <rect x="85" y="112" width="22" height="6" rx="3" fill="#B5393D" fill-opacity="0.68"/>
+  <rect x="85" y="123" width="28" height="6" rx="3" fill="#B5393D" fill-opacity="0.48"/>
+  <rect x="138" y="92" width="44" height="8" rx="4" fill="#7E8899" fill-opacity="0.55"/>
+  <rect x="138" y="110" width="38" height="8" rx="4" fill="#7E8899" fill-opacity="0.45"/>
+  <rect x="138" y="128" width="28" height="8" rx="4" fill="#7E8899" fill-opacity="0.45"/>
+  <!-- Crisp geometric outlined letters PDF drawn as paths (zero font dependency). -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 92 188 L 92 168 L 101 168 C 107 168 107 179 101 179 L 92 179"/>
+    <path d="M 120 188 L 120 168 L 127 168 C 136 168 136 188 127 188 Z"/>
+    <path d="M 149 188 L 149 168 L 162 168 M 149 178 L 159 178"/>
+  </g>
+</svg>

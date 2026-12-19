@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path id="arc-outer" d="M 3.2 9.4 C 8.1 4.6 15.9 4.6 20.8 9.4" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round"/>
+  <path id="arc-mid" d="M 6.4 12.8 C 9.5 9.7 14.5 9.7 17.6 12.8" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round"/>
+  <path id="arc-inner" d="M 9.6 16.0 C 10.9 14.7 13.1 14.7 14.4 16.0" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round"/>
+  <circle id="dot" cx="12" cy="18.6" r="1.45" fill="#1F2630"/>
+  <line id="slash" x1="4" y1="4.5" x2="20" y2="20.5" stroke="#1F2630" stroke-width="1.95" stroke-linecap="round"/>
+</svg>

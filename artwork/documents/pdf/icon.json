@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "document/pdf",
+  "family": "document",
+  "title": "PDF Document",
+  "description": "Portable document sheet identified by a crimson ribbon band and original vector page mark.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": { "material": "paper", "palette": "paper", "shadow": "ground" },
+    "fold-shadow": { "color": "foreground-strong", "opacity": 0.08 },
+    "fold": { "material": "paper", "palette": "alabaster" },
+    "band": { "material": "matte", "palette": "crimson" }
+  },
+  "provenance": "original",
+  "keywords": ["pdf", "document", "portable", "print"]
+}

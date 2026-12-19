@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <g id="brackets" fill="none" stroke="#2E6BB0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 102 114 L 78 136 L 102 158"/>
+    <path d="M 154 114 L 178 136 L 154 158"/>
+    <line x1="136" y1="108" x2="120" y2="164"/>
+  </g>
+  <rect x="74" y="186" width="54" height="8" rx="4" fill="#7E8899" fill-opacity="0.5"/>
+  <rect x="136" y="186" width="44" height="8" rx="4" fill="#3C8458" fill-opacity="0.45"/>
+</svg>

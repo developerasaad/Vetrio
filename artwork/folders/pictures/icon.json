@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "folder/pictures",
+  "family": "folder",
+  "title": "Pictures Folder",
+  "description": "Pictures category folder with minimal framed landscape mark on the front flap.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": { "material": "matte", "palette": "indigo", "shadow": "ground" },
+    "sheet": { "material": "paper", "palette": "paper" },
+    "front": { "material": "frosted-glass", "palette": "indigo" },
+    "mark": { "color": "foreground-inverse", "opacity": 0.92 }
+  },
+  "provenance": "original",
+  "keywords": ["pictures", "photos", "images", "folder"]
+}

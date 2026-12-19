@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g id="plate">
+    <rect x="52" y="52" width="152" height="152" rx="32"/>
+  </g>
+  <rect x="74" y="92" width="108" height="16" rx="8" fill="#11161E" fill-opacity="0.65"/>
+  <g id="track-active-top">
+    <rect x="74" y="92" width="70" height="16" rx="8"/>
+  </g>
+  <g id="knob-top">
+    <circle cx="144" cy="100" r="20"/>
+  </g>
+  <circle cx="144" cy="100" r="6" fill="#2E5E99" fill-opacity="0.38"/>
+  <rect x="74" y="148" width="108" height="16" rx="8" fill="#11161E" fill-opacity="0.65"/>
+  <g id="track-active-bot">
+    <rect x="74" y="148" width="44" height="16" rx="8"/>
+  </g>
+  <g id="knob-bot">
+    <circle cx="112" cy="156" r="20"/>
+  </g>
+  <circle cx="112" cy="156" r="6" fill="#2A7C77" fill-opacity="0.42"/>
+</svg>

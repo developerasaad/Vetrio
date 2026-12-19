@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "settings/wifi",
+  "family": "settings",
+  "title": "Wi-Fi Settings",
+  "description": "Illustrative settings feature icon for wireless networking preferences.",
+  "source": "artwork.svg",
+  "layers": {
+    "tile": { "material": "clear-glass", "palette": "cerulean", "shadow": "ground" },
+    "arcs": { "color": "foreground-inverse" }
+  },
+  "provenance": "original",
+  "keywords": ["wifi", "wireless", "network", "settings"]
+}

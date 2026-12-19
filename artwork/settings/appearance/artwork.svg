@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="tile">
+    <rect x="32" y="32" width="192" height="192" rx="44"/>
+  </g>
+  <g id="disc-light">
+    <path d="M 128 66 A 62 62 0 1 0 128 190 Z"/>
+  </g>
+  <g id="disc-dark">
+    <path d="M 128 66 A 62 62 0 1 1 128 190 Z"/>
+  </g>
+</svg>

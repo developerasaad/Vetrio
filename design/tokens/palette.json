@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "colorSpace": "sRGB",
+  "description": "Original Vetrio palette roles and semantic colour definitions. All values are first-party library decisions.",
+  "palettes": {
+    "cobalt": {
+      "light": "#5B8EC9",
+      "mid": "#2E5E99",
+      "dark": "#1B3B66",
+      "rimLight": "#A8CCF2",
+      "rimDark": "#0F2442",
+      "ink": "#FFFFFF"
+    },
+    "cerulean": {
+      "light": "#79B6E0",
+      "mid": "#3D82B8",
+      "dark": "#23547E",
+      "rimLight": "#C5E4F7",
+      "rimDark": "#14344F",
+      "ink": "#FFFFFF"
+    },
+    "teal": {
+      "light": "#5BB3A9",
+      "mid": "#2A7C77",
+      "dark": "#184E4B",
+      "rimLight": "#A9E0DA",
+      "rimDark": "#0D2F2D",
+      "ink": "#FFFFFF"
+    },
+    "sage": {
+      "light": "#74B88A",
+      "mid": "#3C8458",
+      "dark": "#235236",
+      "rimLight": "#B9E3C7",
+      "rimDark": "#143320",
+      "ink": "#FFFFFF"
+    },
+    "amber": {
+      "light": "#E8BA61",
+      "mid": "#C48426",
+      "dark": "#8A5612",
+      "rimLight": "#F7DFAA",
+      "rimDark": "#563307",
+      "ink": "#2A1B08"
+    },
+    "terracotta": {
+      "light": "#E08D72",
+      "mid": "#B8533A",
+      "dark": "#7B3120",
+      "rimLight": "#F5C2B1",
+      "rimDark": "#4A1C11",
+      "ink": "#FFFFFF"
+    },
+    "crimson": {
+      "light": "#DF6B6B",
+      "mid": "#B5393D",
+      "dark": "#7A1F24",
+      "rimLight": "#F4B4B6",
+      "rimDark": "#4A1014",
+      "ink": "#FFFFFF"
+    },
+    "indigo": {
+      "light": "#7C86C9",
+      "mid": "#4A5298",
+      "dark": "#2C3163",
+      "rimLight": "#C1C7EB",
+      "rimDark": "#181B3B",
+      "ink": "#FFFFFF"
+    },
+    "plum": {
+      "light": "#AD7FB8",
+      "mid": "#764A84",
+      "dark": "#4A2B54",
+      "rimLight": "#D9BEE0",
+      "rimDark": "#2C1733",
+      "ink": "#FFFFFF"
+    },
+    "graphite": {
+      "light": "#5A6270",
+      "mid": "#2E3440",
+      "dark": "#171B22",
+      "rimLight": "#9CA4B3",
+      "rimDark": "#0B0D11",
+      "ink": "#EEF2F7"
+    },
+    "slate": {
+      "light": "#9DA7B8",
+      "mid": "#687385",
+      "dark": "#3E4654",
+      "rimLight": "#D2D8E2",
+      "rimDark": "#232830",
+      "ink": "#FFFFFF"
+    },
+    "titanium": {
+      "light": "#E3E7ED",
+      "mid": "#B9C1CE",
+      "dark": "#7C8594",
+      "rimLight": "#FFFFFF",
+      "rimDark": "#4D5563",
+      "ink": "#1E242E"
+    },
+    "alabaster": {
+      "light": "#FFFFFF",
+      "mid": "#F1F3F7",
+      "dark": "#D5DAE3",
+      "rimLight": "#FFFFFF",
+      "rimDark": "#9AA3B2",
+      "ink": "#1F2630"
+    },
+    "paper": {
+      "light": "#FFFFFF",
+      "mid": "#F6F7FA",
+      "dark": "#DFE4EC",
+      "rimLight": "#FFFFFF",
+      "rimDark": "#AEB6C4",
+      "ink": "#252D3A"
+    },
+    "sand": {
+      "light": "#E8DCC8",
+      "mid": "#C7B293",
+      "dark": "#8F7858",
+      "rimLight": "#F6EFE2",
+      "rimDark": "#594830",
+      "ink": "#2B2217"
+    }
+  },
+  "colors": {
+    "foreground-strong": "#1F2630",
+    "foreground-muted": "#5E6878",
+    "foreground-inverse": "#F5F7FA",
+    "foreground-inverse-muted": "#C2CAD6",
+    "accent-info": "#2E6BB0",
+    "accent-success": "#2D7F53",
+    "accent-warning": "#C47D1A",
+    "accent-error": "#B8373C",
+    "terminal-prompt": "#78D1A3",
+    "paper-line": "#C2C9D6",
+    "paper-line-strong": "#7E8899",
+    "screen-dark": "#19202B",
+    "screen-glow": "#304766"
+  },
+  "appearances": {
+    "default": {
+      "description": "Primary authored full-colour appearance for light and general desktop surfaces."
+    },
+    "dark": {
+      "description": "Intentionally lowered luminance and controlled edge contrast for dark desktop surfaces.",
+      "surfaceDarken": 0.34,
+      "highlightScale": 0.72,
+      "edgeLightOpacity": 0.42,
+      "edgeDarkOpacity": 0.65,
+      "shadowOpacity": 0.42,
+      "paperOverride": {
+        "light": "#616C7E",
+        "mid": "#47505E",
+        "dark": "#2F3642",
+        "rimLight": "#93A0B4",
+        "rimDark": "#14181E",
+        "ink": "#EEF3F8"
+      },
+      "titaniumOverride": {
+        "light": "#7A8494",
+        "mid": "#525B69",
+        "dark": "#303743",
+        "rimLight": "#ABB5C4",
+        "rimDark": "#161A20",
+        "ink": "#F0F4F8"
+      },
+      "alabasterOverride": {
+        "light": "#7B8698",
+        "mid": "#5B6474",
+        "dark": "#3C4452",
+        "rimLight": "#B3BDCB",
+        "rimDark": "#191E26",
+        "ink": "#F2F6FA"
+      }
+    },
+    "monochrome": {
+      "description": "Single-ink neutral luminance hierarchy preserving silhouette and state geometry.",
+      "inkLight": "#2A313D",
+      "inkDark": "#E6ECF5",
+      "basePalette": {
+        "light": "#8E96A4",
+        "mid": "#5D6573",
+        "dark": "#3A404B",
+        "rimLight": "#C7CDD6",
+        "rimDark": "#1E2229",
+        "ink": "#FFFFFF"
+      }
+    },
+    "clear-light": {
+      "description": "Restrained static translucent light glass treatment with crisp darkened keylines.",
+      "opacityMultiplier": 0.78,
+      "tintBase": "#DFE6F0",
+      "edgeDark": "#4A596E",
+      "edgeLight": "#FFFFFF",
+      "subjectColor": "#1E2633"
+    },
+    "clear-dark": {
+      "description": "Restrained static translucent dark glass treatment with crisp specular edges.",
+      "opacityMultiplier": 0.68,
+      "tintBase": "#2B323E",
+      "edgeDark": "#0B0E14",
+      "edgeLight": "#C7D2E3",
+      "subjectColor": "#F0F4FA"
+    },
+    "tinted-light": {
+      "description": "Curated slate-cobalt tint profile for light backgrounds.",
+      "tintColor": "#3C6E9F",
+      "surfaceMix": 0.58,
+      "subjectColor": "#FFFFFF"
+    },
+    "tinted-dark": {
+      "description": "Curated slate-cobalt tint profile for dark backgrounds.",
+      "tintColor": "#5F96C9",
+      "surfaceMix": 0.52,
+      "subjectColor": "#0E1A28"
+    }
+  }
+}

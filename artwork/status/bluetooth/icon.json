@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/bluetooth",
+  "family": "status",
+  "title": "Bluetooth",
+  "description": "Short-range wireless connectivity mark with active, connected, and disabled states.",
+  "source": "artwork.svg",
+  "defaultState": "on",
+  "recolorable": true,
+  "states": {
+    "on": {
+      "description": "Adapter enabled.",
+      "hideLayers": ["connected-dots", "slash"]
+    },
+    "connected": {
+      "description": "Adapter connected to a peer device.",
+      "showLayers": ["connected-dots"],
+      "hideLayers": ["slash"]
+    },
+    "off": {
+      "description": "Adapter disabled.",
+      "hideLayers": ["connected-dots"],
+      "showLayers": ["slash"],
+      "elementAttrs": { "rune": { "stroke-opacity": "0.38" } }
+    }
+  },
+  "provenance": "original",
+  "keywords": ["bluetooth", "wireless", "device", "pairing"]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "folder/downloads",
+  "family": "folder",
+  "title": "Downloads Folder",
+  "description": "Downloads category folder with crisp directional download mark on the front flap.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": { "material": "matte", "palette": "teal", "shadow": "ground" },
+    "sheet": { "material": "paper", "palette": "paper" },
+    "front": { "material": "frosted-glass", "palette": "teal" },
+    "mark": { "color": "foreground-inverse", "opacity": 0.94 }
+  },
+  "provenance": "original",
+  "keywords": ["downloads", "folder", "receive", "arrow"]
+}

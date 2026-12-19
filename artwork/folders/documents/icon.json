@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "folder/documents",
+  "family": "folder",
+  "title": "Documents Folder",
+  "description": "Documents category folder with recessed miniature page emblem on the front flap.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": { "material": "matte", "palette": "cobalt", "shadow": "ground" },
+    "sheet": { "material": "paper", "palette": "paper" },
+    "front": { "material": "frosted-glass", "palette": "cerulean" },
+    "mark": { "color": "foreground-inverse", "opacity": 0.92 }
+  },
+  "provenance": "original",
+  "keywords": ["documents", "folder", "text", "files"]
+}

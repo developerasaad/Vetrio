@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "emblem/lock",
+  "family": "emblem",
+  "title": "Lock Emblem",
+  "description": "Independent contrast-backed padlock emblem indicating locked or read-only status.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": ["lock", "protected", "readonly", "emblem"]
+}

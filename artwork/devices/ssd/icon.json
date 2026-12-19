@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "device/ssd",
+  "family": "device",
+  "title": "SSD",
+  "description": "Precision anodized solid-state storage enclosure with recessed channel and port.",
+  "source": "artwork.svg",
+  "layers": {
+    "chassis": { "material": "satin-metal", "palette": "slate", "shadow": "ground" },
+    "top-plate": { "material": "matte", "palette": "graphite" },
+    "trim": { "material": "satin-metal", "palette": "titanium" },
+    "led": { "color": "terminal-prompt" }
+  },
+  "provenance": "original",
+  "keywords": ["ssd", "drive", "storage", "disk"]
+}

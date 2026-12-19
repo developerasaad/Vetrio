@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="tile">
+    <rect x="34" y="34" width="188" height="188" rx="42"/>
+  </g>
+  <g id="rule">
+    <rect x="86" y="72" width="84" height="112" rx="14" transform="rotate(-12 128 128)"/>
+  </g>
+  <g id="wrench">
+    <path d="M 98 164 L 146 116 C 143 102 152 88 166 86 C 172 85 177 87 181 90 L 166 105 L 175 114 L 190 99 C 194 111 189 125 177 131 C 169 135 160 135 153 131 L 109 175 C 105 179 99 179 95 175 C 91 171 91 165 95 161 Z"/>
+  </g>
+</svg>

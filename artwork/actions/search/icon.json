@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "action/search",
+  "family": "action",
+  "title": "Search",
+  "description": "Optically centered magnifying glass representing search and find.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": ["search", "find", "magnify", "lookup"]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "device/display",
+  "family": "device",
+  "title": "Display",
+  "description": "Brand-neutral widescreen display with satin metal bezel and minimalist plinth stand.",
+  "source": "artwork.svg",
+  "layers": {
+    "stand-foot": { "material": "satin-metal", "palette": "titanium", "shadow": "ground" },
+    "stand-neck": { "material": "satin-metal", "palette": "slate" },
+    "bezel": { "material": "satin-metal", "palette": "titanium", "shadow": "contact" },
+    "screen": { "material": "smoked-glass", "palette": "cobalt" }
+  },
+  "provenance": "original",
+  "keywords": ["display", "monitor", "screen"]
+}

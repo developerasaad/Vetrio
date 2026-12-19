@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="rim-back">
+    <ellipse cx="128" cy="64" rx="70" ry="18"/>
+  </g>
+  <g id="contents">
+    <polygon points="78,72 98,18 140,36 126,74"/>
+    <polygon points="116,74 152,20 188,48 164,76"/>
+  </g>
+  <g id="body">
+    <path d="M 58 64 L 74 206 C 76 220 98 228 128 228 C 158 228 180 220 182 206 L 198 64 Z"/>
+  </g>
+  <g stroke="#4D5563" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round">
+    <line x1="94" y1="98" x2="100" y2="200"/>
+    <line x1="128" y1="100" x2="128" y2="204"/>
+    <line x1="162" y1="98" x2="156" y2="200"/>
+  </g>
+  <g id="rim-front">
+    <path d="M 58 64 C 58 76 89 84 128 84 C 167 84 198 76 198 64 C 198 58 190 54 184 52 C 192 56 188 74 128 74 C 68 74 64 56 72 52 C 66 54 58 58 58 64 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "description": "Vetrio static SVG material recipes resolved at build time into native gradients, strokes, and filters.",
+  "materials": {
+    "clear-glass": {
+      "description": "Crisp translucent glass plane with darkened edge separation and directional upper-left specular highlight.",
+      "type": "gradient-rim",
+      "gradientStops": [
+        { "offset": 0.0, "role": "light", "opacity": 0.88 },
+        { "offset": 0.48, "role": "mid", "opacity": 0.80 },
+        { "offset": 1.0, "role": "dark", "opacity": 0.90 }
+      ],
+      "rimStroke": {
+        "role": "rimLight",
+        "endRole": "rimDark",
+        "width": 2.2,
+        "opacityStart": 0.68,
+        "opacityMid": 0.16,
+        "opacityEnd": 0.36
+      },
+      "outerKeyline": {
+        "role": "rimDark",
+        "width": 1.25,
+        "opacity": 0.34
+      },
+      "fillOpacity": 0.92,
+      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+    },
+    "frosted-glass": {
+      "description": "Quieter diffused translucent layer suited to overlapping folder flaps and secondary planes.",
+      "type": "gradient-rim",
+      "gradientStops": [
+        { "offset": 0.0, "role": "light", "opacity": 0.92 },
+        { "offset": 0.55, "role": "mid", "opacity": 0.88 },
+        { "offset": 1.0, "role": "dark", "opacity": 0.94 }
+      ],
+      "rimStroke": {
+        "role": "rimLight",
+        "endRole": "rimDark",
+        "width": 1.8,
+        "opacityStart": 0.55,
+        "opacityMid": 0.12,
+        "opacityEnd": 0.25
+      },
+      "outerKeyline": {
+        "role": "rimDark",
+        "width": 1.15,
+        "opacity": 0.26
+      },
+      "fillOpacity": 0.90,
+      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+    },
+    "smoked-glass": {
+      "description": "Controlled dark translucent display surface with subtle sheen and crisp perimeter edge.",
+      "type": "gradient-rim",
+      "gradientStops": [
+        { "offset": 0.0, "role": "light", "opacity": 0.96 },
+        { "offset": 0.42, "role": "mid", "opacity": 0.96 },
+        { "offset": 1.0, "role": "dark", "opacity": 1.0 }
+      ],
+      "rimStroke": {
+        "role": "rimLight",
+        "endRole": "rimDark",
+        "width": 2.0,
+        "opacityStart": 0.48,
+        "opacityMid": 0.12,
+        "opacityEnd": 0.42
+      },
+      "outerKeyline": {
+        "role": "rimDark",
+        "width": 1.4,
+        "opacity": 0.52
+      },
+      "fillOpacity": 0.97,
+      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+    },
+    "satin-metal": {
+      "description": "Precision anodized metallic finish with broad restrained value shift and crisp edge definition.",
+      "type": "gradient-rim",
+      "gradientStops": [
+        { "offset": 0.0, "role": "light", "opacity": 1.0 },
+        { "offset": 0.32, "role": "mid", "opacity": 1.0 },
+        { "offset": 0.72, "role": "light", "opacity": 0.96 },
+        { "offset": 1.0, "role": "dark", "opacity": 1.0 }
+      ],
+      "rimStroke": {
+        "role": "rimLight",
+        "endRole": "rimDark",
+        "width": 1.8,
+        "opacityStart": 0.72,
+        "opacityMid": 0.22,
+        "opacityEnd": 0.44
+      },
+      "outerKeyline": {
+        "role": "rimDark",
+        "width": 1.15,
+        "opacity": 0.38
+      },
+      "fillOpacity": 1.0,
+      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+    },
+    "paper": {
+      "description": "Opaque matte-crisp sheet surface with subtle directional tonal ramp and defined hairline edge.",
+      "type": "gradient-rim",
+      "gradientStops": [
+        { "offset": 0.0, "role": "light", "opacity": 1.0 },
+        { "offset": 0.72, "role": "mid", "opacity": 1.0 },
+        { "offset": 1.0, "role": "dark", "opacity": 1.0 }
+      ],
+      "rimStroke": {
+        "role": "rimLight",
+        "endRole": "rimDark",
+        "width": 1.4,
+        "opacityStart": 0.8,
+        "opacityMid": 0.15,
+        "opacityEnd": 0.28
+      },
+      "outerKeyline": {
+        "role": "rimDark",
+        "width": 1.25,
+        "opacity": 0.36
+      },
+      "fillOpacity": 1.0,
+      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+    },
+    "matte": {
+      "description": "Refined velvety opaque surface with understated gradient and crisp boundary.",
+      "type": "gradient-rim",
+      "gradientStops": [
+        { "offset": 0.0, "role": "light", "opacity": 1.0 },
+        { "offset": 0.6, "role": "mid", "opacity": 1.0 },
+        { "offset": 1.0, "role": "dark", "opacity": 1.0 }
+      ],
+      "rimStroke": {
+        "role": "rimLight",
+        "endRole": "rimDark",
+        "width": 1.6,
+        "opacityStart": 0.36,
+        "opacityMid": 0.08,
+        "opacityEnd": 0.24
+      },
+      "outerKeyline": {
+        "role": "rimDark",
+        "width": 1.1,
+        "opacity": 0.26
+      },
+      "fillOpacity": 1.0,
+      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+    },
+    "flat": {
+      "description": "Pure solid fill or stroke with no gradient, bevel, or gloss — used for glyphs and functional symbols.",
+      "type": "flat",
+      "fillOpacity": 1.0,
+      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+    }
+  }
+}

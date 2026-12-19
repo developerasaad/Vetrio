@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "application/app-store",
+  "family": "application",
+  "title": "App Store",
+  "description": "Layered modular cube prism representing software discovery and package installation.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": { "material": "clear-glass", "palette": "indigo", "shadow": "ground" },
+    "cube-top": { "material": "paper", "palette": "alabaster" },
+    "cube-left": { "material": "frosted-glass", "palette": "cerulean" },
+    "cube-right": { "material": "matte", "palette": "cobalt" },
+    "cap-dot": { "material": "clear-glass", "palette": "amber" }
+  },
+  "provenance": "original",
+  "keywords": ["store", "software", "packages", "apps", "discover"]
+}

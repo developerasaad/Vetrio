@@ -1,0 +1,18 @@
+"""Lossless RGBA WebP exporter preserving alpha fidelity."""
+
+from __future__ import annotations
+
+import io
+from pathlib import Path
+
+from PIL import Image
+
+from .png import render_png_bytes
+
+
+def write_webp(svg_bytes: bytes, out_path: Path, size: int) -> None:
+    raw = render_png_bytes(svg_bytes, size, size)
+    with Image.open(io.BytesIO(raw)) as img:
+        rgba = img.convert("RGBA")
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        rgba.save(out_path, format="WEBP", lossless=True, quality=100, method=6)

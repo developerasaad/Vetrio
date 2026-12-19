@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "action/close",
+  "family": "action",
+  "title": "Close",
+  "description": "Balanced diagonal cross representing dismissing or closing a view.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": ["close", "dismiss", "cancel", "remove"]
+}

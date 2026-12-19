@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "document/archive",
+  "family": "document",
+  "title": "Archive",
+  "description": "Compressed archive represented by an original structured parcel box with strap and clasp.",
+  "source": "artwork.svg",
+  "layers": {
+    "box": { "material": "matte", "palette": "sand", "shadow": "ground" },
+    "lid": { "material": "paper", "palette": "sand" },
+    "strap": { "material": "matte", "palette": "amber" },
+    "clasp": { "material": "satin-metal", "palette": "titanium" }
+  },
+  "provenance": "original",
+  "keywords": ["archive", "zip", "tar", "compressed", "package"]
+}

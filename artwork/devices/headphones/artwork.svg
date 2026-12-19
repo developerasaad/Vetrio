@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="band">
+    <path d="M 48 144 C 48 78 82 36 128 36 C 174 36 208 78 208 144 L 190 144 C 190 92 164 56 128 56 C 92 56 66 92 66 144 Z"/>
+  </g>
+  <g id="pad-left">
+    <rect x="66" y="132" width="24" height="72" rx="12"/>
+  </g>
+  <g id="pad-right">
+    <rect x="166" y="132" width="24" height="72" rx="12"/>
+  </g>
+  <g id="cup-left">
+    <rect x="34" y="124" width="42" height="88" rx="20"/>
+  </g>
+  <g id="cup-right">
+    <rect x="180" y="124" width="42" height="88" rx="20"/>
+  </g>
+</svg>

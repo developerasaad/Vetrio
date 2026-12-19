@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "emblem/synced",
+  "family": "emblem",
+  "title": "Synced Emblem",
+  "description": "Independent contrast-backed check emblem indicating synchronized state.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": ["synced", "ok", "verified", "emblem"]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "description": "Vetrio static lighting and depth conventions informed by crisp 2026 edge separation.",
+  "keyLight": {
+    "description": "Predominantly upper-left key illumination used consistently across all illustrative families.",
+    "vectorX": -0.42,
+    "vectorY": -0.91,
+    "gradientStart": [0.16, 0.0],
+    "gradientEnd": [0.84, 1.0]
+  },
+  "edges": {
+    "description": "Dual-edge separation: darkened exterior keyline paired with selective upper specular rim.",
+    "outerStrokeWidth": 2.0,
+    "innerRimWidth": 1.8,
+    "specularOpacity": 0.52,
+    "darkEdgeOpacity": 0.28
+  },
+  "shadows": {
+    "contact": {
+      "dy": 4.0,
+      "blur": 4.0,
+      "opacity": 0.20,
+      "color": "#0C121C"
+    },
+    "ground": {
+      "dy": 7.0,
+      "blur": 7.5,
+      "opacity": 0.22,
+      "color": "#0C121C"
+    },
+    "elevated": {
+      "dy": 6.0,
+      "blur": 6.0,
+      "opacity": 0.24,
+      "color": "#0C121C"
+    }
+  }
+}

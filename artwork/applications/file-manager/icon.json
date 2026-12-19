@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "application/file-manager",
+  "family": "application",
+  "title": "File Manager",
+  "description": "Layered tabbed filing cabinet composition representing browsing and organizing files.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": { "material": "clear-glass", "palette": "cobalt", "shadow": "ground" },
+    "drawer-back": { "material": "frosted-glass", "palette": "cerulean" },
+    "index-tab": { "material": "paper", "palette": "alabaster" },
+    "drawer-front": { "material": "paper", "palette": "paper", "shadow": "contact" },
+    "handle": { "material": "satin-metal", "palette": "slate" }
+  },
+  "provenance": "original",
+  "keywords": ["files", "explorer", "manager", "directories"]
+}

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Original Vetrio continuous-corner application enclosure (204x204 centered at 128,128). -->
+  <path id="app-enclosure-shape" d="M 128 26 C 185 26 205 26 218.5 37.5 C 230 51 230 71 230 128 C 230 185 230 205 218.5 218.5 C 205 230 185 230 128 230 C 71 230 51 230 37.5 218.5 C 26 205 26 185 26 128 C 26 71 26 51 37.5 37.5 C 51 26 71 26 128 26 Z"/>
+</svg>

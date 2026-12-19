@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "folder/folder",
+  "family": "folder",
+  "title": "Folder",
+  "description": "Generic two-plane folder reusing Vetrio shared folder geometry.",
+  "source": "artwork.svg",
+  "layers": {
+    "back": { "material": "matte", "palette": "cobalt", "shadow": "ground" },
+    "sheet": { "material": "paper", "palette": "paper" },
+    "front": { "material": "frosted-glass", "palette": "cerulean" }
+  },
+  "provenance": "original",
+  "keywords": ["folder", "directory", "place"]
+}

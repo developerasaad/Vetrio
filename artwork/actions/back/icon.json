@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "action/back",
+  "family": "action",
+  "title": "Back",
+  "description": "Directional navigation action moving to the previous item.",
+  "source": "artwork.svg",
+  "directional": true,
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": ["back", "previous", "arrow", "navigate"]
+}

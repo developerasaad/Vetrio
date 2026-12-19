@@ -1,0 +1,394 @@
+"""Deterministic staging, export orchestration, validation, manifest generation, and publication."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import shutil
+from pathlib import Path
+from typing import Any
+
+from . import __version__
+from .catalogue import discover_icons, load_compatibility_maps, load_design_system
+from .compose import compose_svg, compose_with_emblem
+from .exports.icns import DEFAULT_ICNS_SLOTS, write_icns
+from .exports.ico import DEFAULT_ICO_SIZES, write_ico
+from .exports.png import render_png_bytes, write_png
+from .exports.svg import write_svg
+from .exports.webp import write_webp
+from .model import ExportArtifact, IconDescriptor, VetrioError
+from .optimize import optimize_svg
+from .preview import generate_reference_previews
+from .resolve import default_selections, resolve_selection
+from .validation import (
+    compare_rgba_images,
+    compare_with_librsvg,
+    validate_icns_file,
+    validate_ico_file,
+    validate_rendered_png,
+    validate_svg_bytes,
+    validate_webp_file,
+)
+
+
+def _sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def _sha256_file(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def build_all(
+    root: Path,
+    out_dir: Path,
+    *,
+    icon_ids: list[str] | None = None,
+    formats: tuple[str, ...] = ("svg", "png", "ico", "icns", "webp"),
+    with_previews: bool = True,
+    check_opt_fidelity: bool = True,
+    check_librsvg: bool = True,
+) -> dict[str, Any]:
+    """Run deterministic staged build, validate every output, and publish atomically."""
+    design = load_design_system(root)
+    all_icons = discover_icons(root, design)
+    compat_maps = load_compatibility_maps(root, all_icons)
+
+    if icon_ids:
+        unknown = [i for i in icon_ids if i not in all_icons]
+        if unknown:
+            raise VetrioError(f"Unknown icon ID(s): {unknown}")
+        selected_icons: dict[str, IconDescriptor] = {i: all_icons[i] for i in sorted(set(icon_ids))}
+        is_subset = True
+    else:
+        selected_icons = all_icons
+        is_subset = False
+
+    # Stage inside a sibling directory so failed builds never corrupt the last good output.
+    out_dir.parent.mkdir(parents=True, exist_ok=True)
+    staging = out_dir.parent / f".{out_dir.name}.staging"
+    if staging.exists():
+        shutil.rmtree(staging)
+    staging.mkdir(parents=True)
+
+    artifacts: list[ExportArtifact] = []
+    fidelity_report: list[dict[str, Any]] = []
+    renderer_report: list[dict[str, Any]] = []
+    catalogue_entries: list[dict[str, Any]] = []
+    seen_rel_paths: set[str] = set()
+
+    def record(art: ExportArtifact) -> None:
+        if art.rel_path in seen_rel_paths:
+            raise VetrioError(f"Output path collision detected: {art.rel_path}")
+        seen_rel_paths.add(art.rel_path)
+        artifacts.append(art)
+
+    try:
+        for icon_id, icon in selected_icons.items():
+            family = design.families[icon.family]
+            sels = default_selections(icon)
+            entry_selections: list[str] = []
+
+            for sc in sels:
+                resolved = resolve_selection(
+                    icon,
+                    design,
+                    appearance=sc["appearance"],
+                    state=sc["state"],
+                    optical_size=sc["optical_size"],
+                    rtl=sc["rtl"],
+                )
+                entry_selections.append(resolved.selection_key)
+                raw_svg = compose_svg(resolved, design)
+                validate_svg_bytes(raw_svg, f"{resolved.selection_key} (composed)")
+                final_svg = optimize_svg(raw_svg)
+                svg_meta = validate_svg_bytes(final_svg, f"{resolved.selection_key} (optimized)")
+
+                # Optimization fidelity check on default appearance primary selections.
+                if check_opt_fidelity and resolved.appearance == "default" and not resolved.rtl:
+                    sz_check = 64 if family.kind == "illustrative" else 24
+                    pre_png = render_png_bytes(raw_svg, sz_check, sz_check)
+                    post_png = render_png_bytes(final_svg, sz_check, sz_check)
+                    diff = compare_rgba_images(pre_png, post_png)
+                    if diff["maxDiff"] > 2.0:
+                        raise VetrioError(
+                            f"{resolved.selection_key}: optimization visual regression maxDiff={diff['maxDiff']}"
+                        )
+                    fidelity_report.append({
+                        "selection": resolved.selection_key,
+                        "size": sz_check,
+                        **diff,
+                    })
+
+                if "svg" in formats:
+                    rel = f"svg/{resolved.output_stem}.svg"
+                    path = staging / rel
+                    write_svg(final_svg, path)
+                    record(ExportArtifact(
+                        icon_id=icon_id,
+                        selection_key=resolved.selection_key,
+                        output_stem=resolved.output_stem,
+                        format="svg",
+                        rel_path=rel,
+                        appearance=resolved.appearance,
+                        state=resolved.state,
+                        optical_size=resolved.optical_size,
+                        rtl=resolved.rtl,
+                        width=int(svg_meta["viewBox"][2]),
+                        height=int(svg_meta["viewBox"][3]),
+                        sha256=_sha256_bytes(final_svg),
+                        size_bytes=len(final_svg),
+                    ))
+
+                # Cross-renderer check against librsvg on primary default assets.
+                if check_librsvg and resolved.appearance == "default" and resolved.optical_size is None and not resolved.rtl:
+                    chk_sz = 128 if family.kind == "illustrative" else 24
+                    ref_png = render_png_bytes(final_svg, chk_sz, chk_sz)
+                    rsvg_metrics = compare_with_librsvg(final_svg, ref_png, chk_sz)
+                    if rsvg_metrics is not None:
+                        renderer_report.append({
+                            "selection": resolved.selection_key,
+                            "size": chk_sz,
+                            **rsvg_metrics,
+                        })
+
+                if "png" in formats:
+                    png_sizes = icon.png_sizes or family.default_png_sizes
+                    # Emit all configured sizes for default base; 128/24 for alternate appearances to stay purposeful.
+                    if resolved.appearance != "default" or resolved.rtl:
+                        target_sizes = (128,) if family.kind == "illustrative" else (24,)
+                    elif resolved.optical_size == "compact":
+                        target_sizes = (16, 22, 24, 32)
+                    else:
+                        target_sizes = png_sizes
+                    for sz in target_sizes:
+                        rel = f"png/{sz}/{resolved.output_stem}.png"
+                        png_bytes = write_png(final_svg, staging / rel, sz)
+                        validate_rendered_png(png_bytes, (sz, sz), rel)
+                        record(ExportArtifact(
+                            icon_id=icon_id,
+                            selection_key=resolved.selection_key,
+                            output_stem=resolved.output_stem,
+                            format="png",
+                            rel_path=rel,
+                            appearance=resolved.appearance,
+                            state=resolved.state,
+                            optical_size=resolved.optical_size,
+                            rtl=resolved.rtl,
+                            width=sz,
+                            height=sz,
+                            sha256=_sha256_bytes(png_bytes),
+                            size_bytes=len(png_bytes),
+                        ))
+
+                # Native containers and WebP on primary default non-RTL non-compact forms where applicable.
+                is_primary = (
+                    resolved.appearance == "default"
+                    and resolved.optical_size is None
+                    and not resolved.rtl
+                    and (resolved.state is None or resolved.state == icon.default_state)
+                )
+                allow_native = (
+                    icon.export_native_containers
+                    if icon.export_native_containers is not None
+                    else family.supports_native_containers
+                )
+                if is_primary and allow_native:
+                    if "ico" in formats:
+                        rel = f"ico/{resolved.output_stem}.ico"
+                        ico_sizes = write_ico(final_svg, staging / rel, DEFAULT_ICO_SIZES)
+                        validate_ico_file(staging / rel, ico_sizes)
+                        record(ExportArtifact(
+                            icon_id=icon_id,
+                            selection_key=resolved.selection_key,
+                            output_stem=resolved.output_stem,
+                            format="ico",
+                            rel_path=rel,
+                            appearance=resolved.appearance,
+                            state=resolved.state,
+                            optical_size=resolved.optical_size,
+                            rtl=resolved.rtl,
+                            width=256,
+                            height=256,
+                            sha256=_sha256_file(staging / rel),
+                            size_bytes=(staging / rel).stat().st_size,
+                            entries=tuple(str(s) for s in ico_sizes),
+                        ))
+                    if "icns" in formats:
+                        rel = f"icns/{resolved.output_stem}.icns"
+                        icns_keys = write_icns(final_svg, staging / rel, DEFAULT_ICNS_SLOTS)
+                        validate_icns_file(staging / rel, icns_keys)
+                        record(ExportArtifact(
+                            icon_id=icon_id,
+                            selection_key=resolved.selection_key,
+                            output_stem=resolved.output_stem,
+                            format="icns",
+                            rel_path=rel,
+                            appearance=resolved.appearance,
+                            state=resolved.state,
+                            optical_size=resolved.optical_size,
+                            rtl=resolved.rtl,
+                            width=1024,
+                            height=1024,
+                            sha256=_sha256_file(staging / rel),
+                            size_bytes=(staging / rel).stat().st_size,
+                            entries=icns_keys,
+                        ))
+                    if "webp" in formats:
+                        for wsz in (128, 256):
+                            rel = f"webp/{wsz}/{resolved.output_stem}.webp"
+                            write_webp(final_svg, staging / rel, wsz)
+                            validate_webp_file(staging / rel, (wsz, wsz))
+                            record(ExportArtifact(
+                                icon_id=icon_id,
+                                selection_key=resolved.selection_key,
+                                output_stem=resolved.output_stem,
+                                format="webp",
+                                rel_path=rel,
+                                appearance=resolved.appearance,
+                                state=resolved.state,
+                                optical_size=resolved.optical_size,
+                                rtl=resolved.rtl,
+                                width=wsz,
+                                height=wsz,
+                                sha256=_sha256_file(staging / rel),
+                                size_bytes=(staging / rel).stat().st_size,
+                            ))
+
+            catalogue_entries.append({
+                "id": icon.id,
+                "family": icon.family,
+                "title": icon.title,
+                "description": icon.description,
+                "appearances": list(icon.appearances),
+                "states": list(icon.states.keys()),
+                "defaultState": icon.default_state,
+                "opticalSizes": sorted(icon.optical_sizes.keys()),
+                "directional": icon.directional,
+                "recolorable": icon.recolorable,
+                "provenance": icon.provenance,
+                "selections": entry_selections,
+            })
+
+        # Copy validated compatibility mapping samples into dist/compatibility/.
+        if not is_subset and compat_maps:
+            compat_out = staging / "compatibility"
+            compat_out.mkdir(parents=True, exist_ok=True)
+            for fname, data in compat_maps.items():
+                (compat_out / fname).write_text(
+                    json.dumps(data, indent=2, sort_keys=True) + "\n",
+                    encoding="utf-8",
+                )
+
+        # Demonstrate real combined parent + emblem SVG export if requested in full build.
+        if not is_subset and "svg" in formats:
+            combos = [
+                ("folder/folder", "emblem/lock", "folder--emblem-lock"),
+                ("folder/documents", "emblem/synced", "documents--emblem-synced"),
+                ("device/ssd", "emblem/warning", "ssd--emblem-warning"),
+            ]
+            for pid, eid, stem_name in combos:
+                if pid in all_icons and eid in all_icons:
+                    p_svg = optimize_svg(compose_svg(resolve_selection(all_icons[pid], design), design))
+                    e_svg = optimize_svg(compose_svg(resolve_selection(all_icons[eid], design), design))
+                    anchor = design.families[all_icons[pid].family].emblem_anchor
+                    if anchor:
+                        comb = optimize_svg(compose_with_emblem(p_svg, e_svg, anchor))
+                        validate_svg_bytes(comb, f"combined:{stem_name}")
+                        rel = f"svg/combined/{stem_name}.svg"
+                        write_svg(comb, staging / rel)
+                        record(ExportArtifact(
+                            icon_id=f"{pid}+{eid}",
+                            selection_key=f"{pid}+emblem={eid}",
+                            output_stem=f"combined/{stem_name}",
+                            format="svg",
+                            rel_path=rel,
+                            appearance="default",
+                            state=None,
+                            optical_size=None,
+                            rtl=False,
+                            width=256,
+                            height=256,
+                            sha256=_sha256_bytes(comb),
+                            size_bytes=len(comb),
+                        ))
+
+        if with_previews and not is_subset:
+            generate_reference_previews(root, staging / "previews")
+
+        # Count artifacts by format.
+        by_format: dict[str, int] = {}
+        for a in artifacts:
+            by_format[a.format] = by_format.get(a.format, 0) + 1
+
+        manifest = {
+            "schema": 1,
+            "product": "Vetrio",
+            "version": __version__,
+            "designVersion": design.version,
+            "buildScope": "subset" if is_subset else "full",
+            "counts": {
+                "canonicalConcepts": len(catalogue_entries),
+                "totalArtifacts": len(artifacts),
+                "byFormat": dict(sorted(by_format.items())),
+            },
+            "optimizationFidelity": {
+                "checked": len(fidelity_report),
+                "maxDiff": max((m["maxDiff"] for m in fidelity_report), default=0.0),
+                "maxMeanAbsDiff": max((m["meanAbsDiff"] for m in fidelity_report), default=0.0),
+            },
+            "crossRenderer": {
+                "librsvgChecked": len(renderer_report),
+                "maxMeanAbsDiff": max((m["meanAbsDiff"] for m in renderer_report), default=0.0),
+                "details": renderer_report,
+            },
+            "icons": catalogue_entries,
+            "artifacts": [
+                {
+                    "iconId": a.icon_id,
+                    "selection": a.selection_key,
+                    "format": a.format,
+                    "path": a.rel_path,
+                    "appearance": a.appearance,
+                    "state": a.state,
+                    "opticalSize": a.optical_size,
+                    "rtl": a.rtl,
+                    "width": a.width,
+                    "height": a.height,
+                    "sha256": a.sha256,
+                    "bytes": a.size_bytes,
+                    **({"entries": list(a.entries)} if a.entries else {}),
+                }
+                for a in sorted(artifacts, key=lambda x: x.rel_path)
+            ],
+        }
+        manifest_name = "subset-manifest.json" if is_subset else "catalogue.json"
+        (staging / manifest_name).write_text(
+            json.dumps(manifest, indent=2) + "\n",
+            encoding="utf-8",
+        )
+
+        # Publish atomically for full builds; merge into out_dir only for explicit subset builds.
+        if is_subset:
+            out_dir.mkdir(parents=True, exist_ok=True)
+            for item in staging.rglob("*"):
+                if item.is_file():
+                    dest = out_dir / item.relative_to(staging)
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(item, dest)
+            shutil.rmtree(staging)
+        else:
+            backup = out_dir.parent / f".{out_dir.name}.backup"
+            if backup.exists():
+                shutil.rmtree(backup)
+            if out_dir.exists():
+                out_dir.rename(backup)
+            staging.rename(out_dir)
+            if backup.exists():
+                shutil.rmtree(backup)
+
+        return manifest
+    except Exception:
+        if staging.exists():
+            shutil.rmtree(staging)
+        raise

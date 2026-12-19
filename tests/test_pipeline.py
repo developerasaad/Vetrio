@@ -1,0 +1,164 @@
+"""Focused integration and invariant tests for the Vetrio offline pipeline."""
+
+from __future__ import annotations
+
+import json
+import shutil
+import tempfile
+from pathlib import Path
+
+import pytest
+
+from pipeline.build import build_all
+from pipeline.catalogue import discover_icons, load_compatibility_maps, load_design_system
+from pipeline.cli import main as cli_main
+from pipeline.compose import compose_svg
+from pipeline.model import VetrioError
+from pipeline.optimize import optimize_svg
+from pipeline.resolve import resolve_selection
+from pipeline.validation import (
+    compare_rgba_images,
+    validate_icns_file,
+    validate_ico_file,
+    validate_svg_bytes,
+    validate_webp_file,
+)
+from pipeline.exports.png import render_png_bytes
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+def test_design_system_and_catalogue_load_cleanly() -> None:
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    compat = load_compatibility_maps(REPO_ROOT, icons)
+    assert len(icons) == 37
+    assert "application/terminal" in icons
+    assert "system-object/trash" in icons
+    assert set(icons["system-object/trash"].states) == {"empty", "full"}
+    assert "linux-names.json" in compat
+    assert "mime-types.json" in compat
+
+
+def test_compose_deterministic_and_self_contained() -> None:
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    sel = resolve_selection(icons["application/terminal"], design, appearance="default")
+    svg_a = optimize_svg(compose_svg(sel, design))
+    svg_b = optimize_svg(compose_svg(sel, design))
+    assert svg_a == svg_b
+    meta = validate_svg_bytes(svg_a, "terminal")
+    assert meta["viewBox"] == [0.0, 0.0, 256.0, 256.0]
+    assert b"data-ref=" not in svg_a
+    assert b"http://www.w3.org/2000/svg" in svg_a
+
+
+def test_rejects_unsafe_svg_and_invalid_selections() -> None:
+    with pytest.raises(VetrioError, match="forbidden"):
+        validate_svg_bytes(
+            b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><script>alert(1)</script><rect width="10" height="10"/></svg>'
+        )
+    with pytest.raises(VetrioError, match="DTD"):
+        validate_svg_bytes(
+            b'<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///etc/passwd">]><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="10" height="10"/></svg>'
+        )
+    with pytest.raises(VetrioError, match="dangling"):
+        validate_svg_bytes(
+            b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="10" height="10" fill="url(#missing)"/></svg>'
+        )
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    with pytest.raises(VetrioError, match="unsupported state"):
+        resolve_selection(icons["system-object/trash"], design, state="nonexistent")
+    with pytest.raises(VetrioError, match="non-directional"):
+        resolve_selection(icons["action/add"], design, rtl=True)
+
+
+def test_optimization_preserves_rendered_pixels() -> None:
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    for iid in ("application/file-manager", "folder/downloads", "document/pdf", "device/ssd", "status/battery"):
+        sel = resolve_selection(icons[iid], design)
+        pre = compose_svg(sel, design)
+        post = optimize_svg(pre)
+        diff = compare_rgba_images(render_png_bytes(pre, 64, 64), render_png_bytes(post, 64, 64))
+        assert diff["maxDiff"] <= 1.0, f"{iid} regression: {diff}"
+
+
+def test_shared_palette_update_regenerates_affected_outputs() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        ws = Path(tmp) / "ws"
+        shutil.copytree(REPO_ROOT / "design", ws / "design")
+        shutil.copytree(REPO_ROOT / "artwork", ws / "artwork")
+        design_a = load_design_system(ws)
+        icons_a = discover_icons(ws, design_a)
+        svg_a = optimize_svg(compose_svg(resolve_selection(icons_a["folder/folder"], design_a), design_a))
+
+        # Mutate shared cerulean palette mid color.
+        pal_path = ws / "design" / "tokens" / "palette.json"
+        pal_data = json.loads(pal_path.read_text(encoding="utf-8"))
+        pal_data["palettes"]["cerulean"]["mid"] = "#AA4477"
+        pal_path.write_text(json.dumps(pal_data, indent=2), encoding="utf-8")
+
+        design_b = load_design_system(ws)
+        icons_b = discover_icons(ws, design_b)
+        svg_b = optimize_svg(compose_svg(resolve_selection(icons_b["folder/folder"], design_b), design_b))
+        assert svg_a != svg_b
+        assert b"#AA4477" in svg_b.upper()
+
+
+def test_subset_exports_all_formats_and_cli_extension() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_path = Path(tmp)
+        out = tmp_path / "dist"
+        manifest = build_all(
+            REPO_ROOT,
+            out,
+            icon_ids=["application/terminal"],
+            formats=("svg", "png", "ico", "icns", "webp"),
+            with_previews=False,
+        )
+        assert manifest["buildScope"] == "subset"
+        assert (out / "subset-manifest.json").is_file()
+        assert (out / "svg" / "application" / "terminal.svg").is_file()
+        assert (out / "svg" / "application" / "terminal--compact.svg").is_file()
+        validate_ico_file(out / "ico" / "application" / "terminal.ico", (16, 24, 32, 48, 64, 128, 256))
+        validate_icns_file(out / "icns" / "application" / "terminal.icns", ("icp4", "icp5", "icp6", "ic07", "ic08", "ic09", "ic10"))
+        validate_webp_file(out / "webp" / "128" / "application" / "terminal.webp", (128, 128))
+
+        # Verify CLI `new` extension workflow works cleanly without touching core code.
+        ws = tmp_path / "ext"
+        shutil.copytree(REPO_ROOT / "design", ws / "design")
+        shutil.copytree(REPO_ROOT / "artwork", ws / "artwork")
+        rc = cli_main(["--root", str(ws), "new", "action/bookmark", "--family", "action"])
+        assert rc == 0
+        # Refuses overwrite on collision.
+        rc_dup = cli_main(["--root", str(ws), "new", "action/bookmark", "--family", "action"])
+        assert rc_dup == 1
+        # Add real geometry and confirm build succeeds.
+        (ws / "artwork" / "actions" / "bookmark" / "artwork.svg").write_text(
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">'
+            '<path d="M 6 4 L 18 4 L 18 20 L 12 15 L 6 20 Z" fill="none" stroke="#1F2630" stroke-width="1.9" stroke-linejoin="round"/>'
+            '</svg>\n',
+            encoding="utf-8",
+        )
+        rc_val = cli_main(["--root", str(ws), "validate", "action/bookmark"])
+        assert rc_val == 0
+
+
+def test_failed_full_build_preserves_previous_output() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp_path = Path(tmp)
+        ws = tmp_path / "ws"
+        out = tmp_path / "dist"
+        shutil.copytree(REPO_ROOT / "design", ws / "design")
+        shutil.copytree(REPO_ROOT / "artwork", ws / "artwork")
+        # Seed a valid marker file representing a previous good full output.
+        out.mkdir(parents=True)
+        (out / "catalogue.json").write_text('{"marker":"good"}\n', encoding="utf-8")
+        # Break one icon descriptor.
+        bad = ws / "artwork" / "actions" / "add" / "icon.json"
+        bad.write_text('{"schema": 1, "id": "action/add", "family": "missing-family"}\n', encoding="utf-8")
+        with pytest.raises(VetrioError, match="unknown family"):
+            build_all(ws, out, with_previews=False)
+        assert json.loads((out / "catalogue.json").read_text())["marker"] == "good"

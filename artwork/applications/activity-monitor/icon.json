@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "application/activity-monitor",
+  "family": "application",
+  "title": "Activity Monitor",
+  "description": "Precision dark display showing a crisp system performance pulse trace.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": { "material": "smoked-glass", "palette": "graphite", "shadow": "ground" },
+    "chart-bg": { "material": "matte", "palette": "teal" },
+    "pulse": { "color": "foreground-inverse" }
+  },
+  "provenance": "original",
+  "keywords": ["monitor", "activity", "cpu", "processes", "performance"]
+}

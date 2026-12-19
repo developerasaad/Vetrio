@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g id="cube-top">
+    <polygon points="128,62 184,94 128,126 72,94"/>
+  </g>
+  <g id="cube-left">
+    <polygon points="72,102 124,132 124,194 72,164"/>
+  </g>
+  <g id="cube-right">
+    <polygon points="184,102 132,132 132,194 184,164"/>
+  </g>
+  <g id="cap-dot">
+    <circle cx="128" cy="94" r="13"/>
+  </g>
+</svg>

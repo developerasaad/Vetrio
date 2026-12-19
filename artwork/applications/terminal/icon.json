@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "application/terminal",
+  "family": "application",
+  "title": "Terminal",
+  "description": "Smoked-glass command console with restrained prompt chevron and block cursor.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": { "material": "satin-metal", "palette": "titanium", "shadow": "ground" },
+    "screen": { "material": "smoked-glass", "palette": "graphite" },
+    "prompt": { "color": "terminal-prompt" },
+    "cursor": { "color": "foreground-inverse" }
+  },
+  "opticalSizes": {
+    "compact": { "source": "compact.svg" }
+  },
+  "provenance": "original",
+  "keywords": ["terminal", "shell", "console", "cli"]
+}

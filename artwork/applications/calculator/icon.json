@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "application/calculator",
+  "family": "application",
+  "title": "Calculator",
+  "description": "Balanced instrument grid with recessed display and structured operator key.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": { "material": "matte", "palette": "graphite", "shadow": "ground" },
+    "display": { "material": "smoked-glass", "palette": "slate" },
+    "key-plus": { "material": "frosted-glass", "palette": "alabaster" },
+    "key-minus": { "material": "frosted-glass", "palette": "alabaster" },
+    "key-mult": { "material": "frosted-glass", "palette": "alabaster" },
+    "key-eq": { "material": "clear-glass", "palette": "amber" }
+  },
+  "provenance": "original",
+  "keywords": ["calculator", "math", "arithmetic", "numbers"]
+}

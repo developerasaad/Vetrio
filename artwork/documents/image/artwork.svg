@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <g id="sky">
+    <rect x="66" y="96" width="124" height="92" rx="12"/>
+  </g>
+  <circle cx="96" cy="124" r="10" fill="#F7DFAA"/>
+  <g id="hills">
+    <path d="M 68 176 L 106 138 L 134 166 L 154 146 L 188 176 C 188 182 183 187 177 187 L 79 187 C 73 187 68 182 68 176 Z"/>
+  </g>
+  <rect x="74" y="202" width="64" height="8" rx="4" fill="#7E8899" fill-opacity="0.45"/>
+</svg>

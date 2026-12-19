@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "action/add",
+  "family": "action",
+  "title": "Add",
+  "description": "Balanced plus mark representing creating or adding a new item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": ["add", "plus", "new", "create"]
+}

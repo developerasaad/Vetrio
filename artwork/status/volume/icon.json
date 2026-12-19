@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "status/volume",
+  "family": "status",
+  "title": "Volume",
+  "description": "Audio output level indicator with geometric waves and explicit muted slash.",
+  "source": "artwork.svg",
+  "defaultState": "high",
+  "recolorable": true,
+  "states": {
+    "high": {
+      "description": "High audio output.",
+      "hideLayers": ["mute-cross"]
+    },
+    "low": {
+      "description": "Low audio output.",
+      "hideLayers": ["wave-outer", "mute-cross"]
+    },
+    "muted": {
+      "description": "Audio muted.",
+      "hideLayers": ["wave-inner", "wave-outer"],
+      "showLayers": ["mute-cross"]
+    }
+  },
+  "provenance": "original",
+  "keywords": ["volume", "audio", "sound", "speaker", "mute"]
+}

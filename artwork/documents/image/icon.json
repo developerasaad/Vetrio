@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "document/image",
+  "family": "document",
+  "title": "Image Document",
+  "description": "Raster or vector image document sheet featuring a framed landscape illustration.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": { "material": "paper", "palette": "paper", "shadow": "ground" },
+    "fold-shadow": { "color": "foreground-strong", "opacity": 0.08 },
+    "fold": { "material": "paper", "palette": "alabaster" },
+    "sky": { "material": "frosted-glass", "palette": "cerulean" },
+    "hills": { "material": "matte", "palette": "sage" }
+  },
+  "provenance": "original",
+  "keywords": ["image", "photo", "png", "jpeg", "svg"]
+}

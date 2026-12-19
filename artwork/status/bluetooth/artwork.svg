@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path id="rune" d="M 7.2 8.0 L 16.4 16.2 L 12.0 20.0 L 12.0 4.0 L 16.4 7.8 L 7.2 16.0" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="connected-dots">
+    <circle cx="5.2" cy="12" r="1.45" fill="#1F2630"/>
+    <circle cx="18.8" cy="12" r="1.45" fill="#1F2630"/>
+  </g>
+  <line id="slash" x1="4.4" y1="4.4" x2="19.6" y2="19.6" stroke="#1F2630" stroke-width="1.95" stroke-linecap="round"/>
+</svg>

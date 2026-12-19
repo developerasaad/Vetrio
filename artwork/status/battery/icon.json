@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "status/battery",
+  "family": "status",
+  "title": "Battery",
+  "description": "Power capacity indicator with geometric fill levels and charging bolt overlay.",
+  "source": "artwork.svg",
+  "defaultState": "full",
+  "recolorable": false,
+  "states": {
+    "full": {
+      "description": "Full charge.",
+      "hideLayers": ["bolt"],
+      "elementAttrs": { "level": { "width": "13.2", "fill": "#2D7F53" } }
+    },
+    "medium": {
+      "description": "Partial charge.",
+      "hideLayers": ["bolt"],
+      "elementAttrs": { "level": { "width": "7.8", "fill": "#1F2630" } }
+    },
+    "low": {
+      "description": "Low charge warning level.",
+      "hideLayers": ["bolt"],
+      "elementAttrs": { "level": { "width": "3.0", "fill": "#B8373C" } }
+    },
+    "empty": {
+      "description": "Depleted battery.",
+      "hideLayers": ["level", "bolt"]
+    },
+    "charging": {
+      "description": "Actively charging.",
+      "showLayers": ["bolt"],
+      "elementAttrs": { "level": { "width": "9.0", "fill": "#2D7F53" } }
+    }
+  },
+  "provenance": "original",
+  "keywords": ["battery", "power", "charge"]
+}

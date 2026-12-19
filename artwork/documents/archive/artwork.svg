@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="box">
+    <rect x="36" y="76" width="184" height="142" rx="20"/>
+  </g>
+  <g id="lid">
+    <path d="M 52 46 L 204 46 C 213 46 220 53 220 62 L 220 96 C 220 100 217 104 212 104 L 44 104 C 39 104 36 100 36 96 L 36 62 C 36 53 43 46 52 46 Z"/>
+  </g>
+  <g id="strap">
+    <rect x="110" y="46" width="36" height="172" rx="4"/>
+  </g>
+  <g id="clasp">
+    <rect x="104" y="128" width="48" height="32" rx="8"/>
+  </g>
+  <rect x="122" y="138" width="12" height="12" rx="3" fill="#2B2217" fill-opacity="0.45"/>
+</svg>

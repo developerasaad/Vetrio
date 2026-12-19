@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "status/wifi",
+  "family": "status",
+  "title": "Wi-Fi",
+  "description": "Wireless signal indicator with distinct geometric strength and off states.",
+  "source": "artwork.svg",
+  "defaultState": "full",
+  "recolorable": true,
+  "states": {
+    "full": {
+      "description": "Strong wireless signal.",
+      "hideLayers": ["slash"]
+    },
+    "medium": {
+      "description": "Moderate wireless signal.",
+      "hideLayers": ["arc-outer", "slash"]
+    },
+    "low": {
+      "description": "Weak wireless signal.",
+      "hideLayers": ["arc-outer", "arc-mid", "slash"]
+    },
+    "off": {
+      "description": "Wireless radio disabled or disconnected.",
+      "hideLayers": ["arc-outer"],
+      "showLayers": ["slash"],
+      "elementAttrs": {
+        "arc-mid": { "stroke-opacity": "0.35" },
+        "arc-inner": { "stroke-opacity": "0.35" },
+        "dot": { "fill-opacity": "0.35" }
+      }
+    }
+  },
+  "provenance": "original",
+  "keywords": ["wifi", "wireless", "signal", "network"]
+}

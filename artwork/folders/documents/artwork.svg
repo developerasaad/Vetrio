@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="back">
+    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
+  </g>
+  <g id="sheet">
+    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
+  </g>
+  <g id="front">
+    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
+  </g>
+  <g id="mark">
+    <path d="M 106 122 L 138 122 L 152 136 L 152 180 C 152 184 149 187 145 187 L 106 187 C 102 187 99 184 99 180 L 99 129 C 99 125 102 122 106 122 Z" fill="none" stroke="#F5F7FA" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M 138 122 L 138 136 L 152 136" fill="none" stroke="#F5F7FA" stroke-width="5" stroke-linejoin="round"/>
+    <line x1="112" y1="152" x2="139" y2="152" stroke="#F5F7FA" stroke-width="5" stroke-linecap="round"/>
+    <line x1="112" y1="168" x2="132" y2="168" stroke="#F5F7FA" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

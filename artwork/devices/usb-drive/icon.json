@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "device/usb-drive",
+  "family": "device",
+  "title": "USB Drive",
+  "description": "Portable flash drive with exposed precision metal connector tongue and matte casing.",
+  "source": "artwork.svg",
+  "layers": {
+    "connector": { "material": "satin-metal", "palette": "titanium" },
+    "body": { "material": "matte", "palette": "cobalt", "shadow": "ground" },
+    "collar": { "material": "satin-metal", "palette": "titanium" }
+  },
+  "provenance": "original",
+  "keywords": ["usb", "flash", "removable", "drive"]
+}

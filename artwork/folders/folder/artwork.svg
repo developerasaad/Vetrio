@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="back">
+    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
+  </g>
+  <g id="sheet">
+    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
+  </g>
+  <g id="front">
+    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
+  </g>
+  <path d="M 38 110 L 218 110" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="2" stroke-linecap="round"/>
+</svg>

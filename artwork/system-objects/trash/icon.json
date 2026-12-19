@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "system-object/trash",
+  "family": "system-object",
+  "title": "Trash",
+  "description": "Fluted desk waste receptacle with distinct empty and full states indicated by folded paper contents.",
+  "source": "artwork.svg",
+  "defaultState": "empty",
+  "layers": {
+    "rim-back": { "material": "matte", "palette": "slate" },
+    "contents": { "material": "paper", "palette": "paper" },
+    "body": { "material": "satin-metal", "palette": "titanium", "shadow": "ground" },
+    "rim-front": { "material": "satin-metal", "palette": "alabaster" }
+  },
+  "states": {
+    "empty": {
+      "description": "Empty trash receptacle with open interior.",
+      "hideLayers": ["contents"]
+    },
+    "full": {
+      "description": "Full trash receptacle with visibly protruding folded paper sheets.",
+      "showLayers": ["contents"]
+    }
+  },
+  "provenance": "original",
+  "keywords": ["trash", "bin", "waste", "delete"]
+}

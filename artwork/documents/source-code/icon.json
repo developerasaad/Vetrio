@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "document/source-code",
+  "family": "document",
+  "title": "Source Code",
+  "description": "Source code document sheet featuring crisp geometric angle brackets and slash.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": { "material": "paper", "palette": "paper", "shadow": "ground" },
+    "fold-shadow": { "color": "foreground-strong", "opacity": 0.08 },
+    "fold": { "material": "paper", "palette": "alabaster" },
+    "brackets": { "color": "accent-info" }
+  },
+  "provenance": "original",
+  "keywords": ["code", "source", "script", "programming"]
+}

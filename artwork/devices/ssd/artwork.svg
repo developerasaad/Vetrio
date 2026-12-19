@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="chassis">
+    <rect x="30" y="68" width="196" height="122" rx="22"/>
+  </g>
+  <g id="top-plate">
+    <rect x="44" y="80" width="168" height="72" rx="14"/>
+  </g>
+  <g id="trim">
+    <rect x="46" y="164" width="164" height="14" rx="7"/>
+  </g>
+  <rect x="70" y="100" width="84" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.16"/>
+  <rect x="70" y="120" width="54" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="110" y="167" width="36" height="8" rx="4" fill="#1F2630" fill-opacity="0.65"/>
+  <g id="led">
+    <circle cx="192" cy="116" r="6" fill="#78D1A3"/>
+  </g>
+</svg>

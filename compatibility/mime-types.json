@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "scope": "phase-1-sample",
+  "description": "Representative MIME type compatibility mappings proving semantic document reuse without claiming full Shared MIME Info audit coverage.",
+  "mappings": {
+    "application/octet-stream": "document/generic",
+    "text/plain": "document/generic",
+    "application/pdf": "document/pdf",
+    "image/png": "document/image",
+    "image/jpeg": "document/image",
+    "image/svg+xml": "document/image",
+    "audio/mpeg": "document/audio",
+    "audio/flac": "document/audio",
+    "application/zip": "document/archive",
+    "application/x-tar": "document/archive",
+    "application/gzip": "document/archive",
+    "text/x-python": "document/source-code",
+    "text/javascript": "document/source-code",
+    "application/json": "document/source-code"
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <g fill="#7E8899" fill-opacity="0.55">
+    <rect x="74" y="100" width="84" height="9" rx="4.5"/>
+    <rect x="74" y="124" width="108" height="9" rx="4.5"/>
+    <rect x="74" y="148" width="108" height="9" rx="4.5"/>
+    <rect x="74" y="172" width="76" height="9" rx="4.5"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "category/utilities",
+  "family": "category",
+  "title": "Utilities Category",
+  "description": "Application category emblem representing desktop system utilities and maintenance tools.",
+  "source": "artwork.svg",
+  "layers": {
+    "tile": { "material": "matte", "palette": "terracotta", "shadow": "ground" },
+    "rule": { "material": "paper", "palette": "alabaster" },
+    "wrench": { "material": "satin-metal", "palette": "titanium" }
+  },
+  "provenance": "original",
+  "keywords": ["utilities", "tools", "category"]
+}
