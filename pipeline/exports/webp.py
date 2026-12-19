@@ -10,8 +10,18 @@ from PIL import Image
 from .png import render_png_bytes
 
 
-def write_webp(svg_bytes: bytes, out_path: Path, size: int) -> None:
-    raw = render_png_bytes(svg_bytes, size, size)
+def write_webp(
+    svg_bytes: bytes,
+    out_path: Path,
+    size: int,
+    png_cache: dict[int, bytes] | None = None,
+) -> None:
+    if png_cache is not None and size in png_cache:
+        raw = png_cache[size]
+    else:
+        raw = render_png_bytes(svg_bytes, size, size)
+        if png_cache is not None:
+            png_cache[size] = raw
     with Image.open(io.BytesIO(raw)) as img:
         rgba = img.convert("RGBA")
         out_path.parent.mkdir(parents=True, exist_ok=True)

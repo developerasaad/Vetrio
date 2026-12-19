@@ -16,11 +16,17 @@ def write_ico(
     svg_bytes: bytes,
     out_path: Path,
     sizes: tuple[int, ...] = DEFAULT_ICO_SIZES,
+    png_cache: dict[int, bytes] | None = None,
 ) -> tuple[int, ...]:
     ordered = tuple(sorted(set(sizes)))
     frames: list[Image.Image] = []
     for sz in ordered:
-        raw = render_png_bytes(svg_bytes, sz, sz)
+        if png_cache is not None and sz in png_cache:
+            raw = png_cache[sz]
+        else:
+            raw = render_png_bytes(svg_bytes, sz, sz)
+            if png_cache is not None:
+                png_cache[sz] = raw
         img = Image.open(io.BytesIO(raw)).convert("RGBA")
         frames.append(img)
 

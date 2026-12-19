@@ -1,7 +1,7 @@
 # Vetrio Phase 2 — Coverage Audit & Non-Visual Metadata Record
 
 - **Date:** 2026-12-19
-- **Approved Visual Baseline:** Design v1.1.0 (commit `2f334b2`)
+- **Approved Visual Baseline:** Design v1.1.0 (commit `c25a33d`)
 - **Provenance Rule:** All external Linux icon themes, Freedesktop specifications, Shared MIME Info XML, and Tilanux source repositories were consulted **strictly as non-visual functional metadata references** (names, directories, `.desktop` entries, MIME mappings, settings page identifiers). Zero SVG/PNG artwork from any Linux theme or Apple resource pack was downloaded, viewed, traced, or copied.
 
 ## Pinned Reference Sources

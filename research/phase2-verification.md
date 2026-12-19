@@ -1,7 +1,7 @@
 # Vetrio Phase 2 — Verification & Visual Review Record
 
 - **Date:** 2026-12-19
-- **Approved Foundation:** Design v1.1.0 (commit `2f334b2`)
+- **Approved Foundation:** Design v1.1.0 (commit `c25a33d`)
 - **Collection Scope:** **231 canonical original icons**, **998 resolved selections**, **3 validated compatibility maps** (`linux-names.json`: `304`, `mime-types.json`: `612` covering `23/23` Shared MIME `<generic-icon>` classes, `tilanux-names.json`: `45`).
 
 ## Automated Verification
@@ -45,5 +45,5 @@ All 14 Phase 2 family contact sheets were generated directly from final standalo
 ## Verified Limitations
 
 - `QtSvg` (`libqt6svg6`) is not installed in this container and remains unverified.
-- No GitHub PAT is available in the container environment; local commits remain on `main` ahead of `origin/main` (`76e6d2f`).
+- At the time of Phase 2 local verification, commits awaited push; repository integration and CI workflow push followed after owner authorization.
 - Full `dist/` rasterization of all 231 icons across every size/container exceeds single-stream command timeouts when run uncached single-threaded; `vetrio preview` regenerates all 14 contact sheets in ~9s, `vetrio validate` verifies all 998 composed SVGs in ~1.65s, and `vetrio build <icon>` exports full multiplatform containers per subset.

@@ -1,0 +1,175 @@
+name: Build and Validate Vetrio
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vetrio-build-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    name: Build, export, and validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install native verification tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends librsvg2-bin webp
+          command -v rsvg-convert >/dev/null
+          command -v webpinfo >/dev/null
+          rsvg-convert --version
+          webpinfo -version
+
+      - name: Install pinned Python dependencies and Vetrio CLI
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip install setuptools wheel
+          python -m pip install --no-build-isolation --no-deps -e .
+          python -m pip check
+          command -v vetrio >/dev/null
+
+      - name: Run pipeline tests
+        run: |
+          mkdir -p "$RUNNER_TEMP/vetrio-validation"
+          pytest tests/test_pipeline.py -v --junitxml="$RUNNER_TEMP/vetrio-validation/pytest.xml" | tee "$RUNNER_TEMP/vetrio-validation/pytest.log"
+
+      - name: Validate source artwork, design definitions, and compatibility maps
+        run: |
+          vetrio validate
+
+      - name: Build complete collection and exports
+        run: |
+          vetrio build --out dist
+
+      - name: Verify artifacts, checksums, and native formats
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          import shutil
+          import subprocess
+          from pathlib import Path
+
+          dist = Path("dist")
+          catalogue_path = dist / "catalogue.json"
+          if not catalogue_path.is_file():
+              raise SystemExit("ERROR: missing dist/catalogue.json")
+
+          cat = json.loads(catalogue_path.read_text(encoding="utf-8"))
+          if cat.get("buildScope") != "full":
+              raise SystemExit(f"ERROR: expected full buildScope, got {cat.get('buildScope')!r}")
+
+          expected_dirs = ("svg", "png", "ico", "icns", "webp", "compatibility", "previews")
+          dir_counts = {}
+          for d in expected_dirs:
+              p = dist / d
+              if not p.is_dir():
+                  raise SystemExit(f"ERROR: missing output directory {p}")
+              files = [f for f in p.rglob("*") if f.is_file()]
+              if not files:
+                  raise SystemExit(f"ERROR: output directory is empty: {p}")
+              dir_counts[d] = len(files)
+
+          for required_compat in ("linux-names.json", "mime-types.json", "tilanux-names.json"):
+              if not (dist / "compatibility" / required_compat).is_file():
+                  raise SystemExit(f"ERROR: missing compatibility map {required_compat}")
+
+          previews = sorted(p.name for p in (dist / "previews").glob("*.png"))
+          if len(previews) < 14:
+              raise SystemExit(f"ERROR: expected at least 14 preview contact sheets, found {len(previews)}")
+
+          artifacts = cat.get("artifacts", [])
+          if not artifacts or len(artifacts) != cat["counts"]["totalArtifacts"]:
+              raise SystemExit("ERROR: catalogue artifact count mismatch")
+
+          for art in artifacts:
+              fp = dist / art["path"]
+              if not fp.is_file():
+                  raise SystemExit(f"ERROR: missing artifact {art['path']}")
+              data = fp.read_bytes()
+              if len(data) != art["bytes"]:
+                  raise SystemExit(f"ERROR: byte size mismatch for {art['path']}")
+              if hashlib.sha256(data).hexdigest() != art["sha256"]:
+                  raise SystemExit(f"ERROR: SHA-256 mismatch for {art['path']}")
+
+          opt = cat.get("optimizationFidelity", {})
+          if opt.get("checked", 0) <= 0 or opt.get("maxDiff", 999.0) > 2.0:
+              raise SystemExit(f"ERROR: optimization fidelity check failed: {opt}")
+
+          rsvg = cat.get("crossRenderer", {})
+          if rsvg.get("librsvgChecked", 0) <= 0:
+              raise SystemExit("ERROR: expected librsvg cross-renderer checks > 0")
+
+          webp_files = sorted((dist / "webp").rglob("*.webp"))
+          if not webp_files:
+              raise SystemExit("ERROR: no WebP files produced")
+          for wf in webp_files:
+              proc = subprocess.run(["webpinfo", str(wf)], capture_output=True, text=True, check=False)
+              if proc.returncode != 0 or "No error detected" not in proc.stdout:
+                  raise SystemExit(f"ERROR: webpinfo failed on {wf}:\n{proc.stdout}{proc.stderr}")
+
+          ill = [r for r in rsvg.get("details", []) if r.get("size", 0) >= 128]
+          sym = [r for r in rsvg.get("details", []) if r.get("size", 0) < 128]
+          ill_worst = max(ill, key=lambda r: r["meanAbsDiff"], default=None)
+          sym_worst = max(sym, key=lambda r: r["meanAbsDiff"], default=None)
+
+          val_dir = dist / "validation"
+          val_dir.mkdir(parents=True, exist_ok=True)
+          summary = {
+              "product": cat["product"],
+              "version": cat["version"],
+              "designVersion": cat["designVersion"],
+              "canonicalConcepts": cat["counts"]["canonicalConcepts"],
+              "totalArtifacts": cat["counts"]["totalArtifacts"],
+              "byFormat": cat["counts"]["byFormat"],
+              "directoryCounts": dir_counts,
+              "sha256Verified": len(artifacts),
+              "webpinfoVerified": len(webp_files),
+              "previews": previews,
+              "optimizationFidelity": opt,
+              "crossRenderer": {
+                  "librsvgChecked": rsvg["librsvgChecked"],
+                  "maxMeanAbsDiff": rsvg["maxMeanAbsDiff"],
+                  "illustrativeWorst": ill_worst,
+                  "symbolicWorst": sym_worst,
+              },
+              "limitations": [
+                  "QtSvg (libqt6svg6) cross-renderer verification is not executed in this workflow.",
+                  "A passing build confirms technical integrity only; it does not grant owner visual approval or release authorization.",
+              ],
+          }
+          (val_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+
+          print(json.dumps(summary, indent=2))
+          PY
+          cp "$RUNNER_TEMP/vetrio-validation/pytest.xml" dist/validation/pytest.xml
+          cp "$RUNNER_TEMP/vetrio-validation/pytest.log" dist/validation/pytest.log
+
+      - name: Upload Vetrio build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: vetrio-build-artifacts
+          path: dist/
+          if-no-files-found: error
+          retention-days: 30

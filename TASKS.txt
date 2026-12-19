@@ -5,7 +5,7 @@ Implementation model: Gemini 4 Neon
 Project name: Vetrio (package/CLI: vetrio)
 Repository: https://github.com/developerasaad/Vetrio.git (branch: main)
 First-party license: Vetrio Community License 1.0 (Copyright (c) 2026 Asaad Khan; SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0)
-Current authorization: Phase 1 v1.1.0 approved (commit 2f334b2); Phase 2 final candidate complete.
+Current authorization: Phase 1 v1.1.0 approved (commit c25a33d); Phase 2 final candidate complete.
 Status: PHASE 2 AWAITING OWNER APPROVAL.
 
 AUTHORITATIVE DOCUMENTS
@@ -19,14 +19,14 @@ Read all four in full before implementation or resumption. This tracker records 
 
 PHASE 1 - COMPLETE PIPELINE AND ORIGINAL DESIGN FOUNDATION
 
-Status: APPROVED (Design v1.1.0 at commit 2f334b2; explicit owner approval received 2026-12-19 to proceed with Phase 2).
+Status: APPROVED (Design v1.1.0 at commit c25a33d; explicit owner approval received 2026-12-19 to proceed with Phase 2).
 
 1. [x] Inspect workspace, study required Apple design and technical materials, establish original visual direction and commission representative artwork.
 2. [x] Implement the complete shared design model and offline production pipeline: authoring, catalogue, resolution, composition, optimization, SVG/PNG/ICO/ICNS/WebP exports, validation and previews.
 3. [x] Complete and curate the prescribed 35-entry reference baseline, including required states, appearances, optical selections and justified bounded additions. Establish actual shared visual definitions.
 4. [x] Verify independent SVG consumption, required exports, reproducible builds, extension workflow and all technical/visual acceptance criteria. Correct defects and deliver the actual reference collection, source, pipeline, documentation and evidence.
 
-PHASE 1 APPROVAL GATE: APPROVED (2026-12-19, Design v1.1.0 commit 2f334b2).
+PHASE 1 APPROVAL GATE: APPROVED (2026-12-19, Design v1.1.0 commit c25a33d).
 
 PHASE 2 - COMPLETE STOCK LINUX ICON INVENTORY AND ORIGINAL COLLECTION
 
@@ -42,14 +42,14 @@ Stop after the verified final candidate is delivered. Publication, licensing, re
 
 CURRENT CHECKPOINT
 
-Authorized work: Phase 2 final candidate delivered for owner review.
-Source/specification revision: Approved Phase 1 baseline Design v1.1.0 (commit 2f334b2), Vetrio pipeline v0.1.0.
+Authorized work: Local repository integration, reproducible production build optimization, and GitHub Actions workflow (.github/workflows/build.yml) completed locally; Phase 2 final candidate remains awaiting owner visual approval.
+Source/specification revision: Approved Phase 1 baseline Design v1.1.0 (commit c25a33d), Vetrio pipeline v0.1.0, CI workflow added in .github/workflows/build.yml.
 Research evidence: research/apple-design-study.md, research/coverage-audit.md, research/phase2-verification.md.
-Implementation/artwork: design/ (v1.1.0), artwork/ (231 canonical descriptors, 998 resolved selections), compatibility/ (304 linux-names, 612 mime-types, 45 tilanux-names, inventory.json).
-Verification results and artifacts: vetrio validate PASS (231/998/3); pytest 7/7 PASS; opt maxDiff 0.00; librsvg 2.54.7 illustrative worst 1.41/255; all 14 contact sheets in dist/previews/ inspected and refined.
-Approved visual baseline: Design v1.1.0 (commit 2f334b2, approved 2026-12-19).
-Outstanding decisions or blockers: QtSvg (libqt6svg6) not installed in container; GitHub PAT absent so commits remain local on main ahead of origin/main (76e6d2f).
-Next action: Await owner review and approval of the Phase 2 final candidate before publication, push, or Tilanux integration.
+Implementation/artwork: design/ (v1.1.0), artwork/ (231 canonical descriptors, 998 resolved selections), compatibility/ (304 linux-names, 612 mime-types, 45 tilanux-names, inventory.json), pipeline/ (per-selection PNG cache, C histogram alpha check, deterministic multi-worker export), .github/workflows/build.yml.
+Verification results and artifacts: vetrio validate PASS (231/998/3); pytest 7/7 PASS (8.34s); full vetrio build --out dist PASS in 124.45s (3,631 artifacts: 1,001 SVG, 2,282 PNG, 87 ICO, 87 ICNS, 174 WebP, 3 compatibility maps, 14 contact sheets, 42 MB); 3,631/3,631 SHA-256 verified; 174/174 webpinfo PASS; optimization maxDiff 0.00 (256 checked); librsvg 2.54.7 checked 254 (illustrative worst application/character-map 1.41/255, symbolic worst action/view-grid 13.88/255).
+Approved visual baseline: Design v1.1.0 (commit c25a33d, approved 2026-12-19).
+Outstanding decisions or blockers: QtSvg (libqt6svg6) not installed in container and remains unverified.
+Next action: Verify the GitHub Actions build run and vetrio-build-artifacts archive after pushing main, and await explicit owner visual approval of Phase 2 before any release or Tilanux integration.
 
 TRACKER MAINTENANCE
 

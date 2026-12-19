@@ -24,11 +24,17 @@ def write_icns(
     svg_bytes: bytes,
     out_path: Path,
     slots: tuple[tuple[str, int], ...] = DEFAULT_ICNS_SLOTS,
+    png_cache: dict[int, bytes] | None = None,
 ) -> tuple[str, ...]:
     icns = icnsutil.IcnsFile()
     keys: list[str] = []
     for key, sz in slots:
-        png_data = render_png_bytes(svg_bytes, sz, sz)
+        if png_cache is not None and sz in png_cache:
+            png_data = png_cache[sz]
+        else:
+            png_data = render_png_bytes(svg_bytes, sz, sz)
+            if png_cache is not None:
+                png_cache[sz] = png_data
         icns.add_media(key=key, data=png_data)
         keys.append(key)
 

@@ -38,7 +38,7 @@ vetrio list
 # Validate design tokens, descriptors, compatibility maps, and composed SVGs
 vetrio validate
 
-# Build the complete Phase 1 reference collection (SVG, PNG, ICO, ICNS, WebP, manifest, previews)
+# Build the complete collection (SVG, PNG, ICO, ICNS, WebP, catalogue, compatibility maps, previews)
 vetrio build --out dist
 
 # Build a single icon subset without replacing a full catalogue
@@ -50,6 +50,26 @@ vetrio preview --out dist/previews
 # Run focused pipeline tests
 .venv/bin/pytest tests/test_pipeline.py -v
 ```
+
+`vetrio build --out dist` runs atomically via a staging directory and uses multi-worker export (`ProcessPoolExecutor`, up to 4 workers) with per-selection PNG caching so repeated formats never re-rasterize the same SVG.
+
+## Build Artifacts & GitHub Actions
+
+`.github/workflows/build.yml` runs on pushes to `main`, pull requests, and manual dispatch (`workflow_dispatch`) using a pinned `ubuntu-24.04` runner, Python 3.11, `librsvg2-bin`, and `webp`. It executes the exact same local commands (`pytest`, `vetrio validate`, `vetrio build --out dist`), verifies every artifact's SHA-256 and byte size against `catalogue.json`, checks all WebP exports with `webpinfo`, and uploads `vetrio-build-artifacts` (30-day retention).
+
+Generated `dist/` contents (gitignored; reproducible locally or downloadable from the Actions run):
+
+- `svg/` — self-contained standalone SVGs (including combined parent + emblem SVGs).
+- `png/` — deterministic multi-size PNG exports (`16`–`512`).
+- `ico/` — multi-image Windows ICO containers (`16`–`256`).
+- `icns/` — Apple ICNS containers (`icp4`–`ic10`, up to `1024px`).
+- `webp/` — lossless RGBA WebP exports (`128`, `256`).
+- `compatibility/` — validated `linux-names.json`, `mime-types.json`, and `tilanux-names.json`.
+- `previews/` — 14 family-grouped PNG contact sheets for visual inspection.
+- `catalogue.json` — full icon inventory, export metadata, SHA-256 hashes, optimization fidelity report, and `librsvg` comparison metrics.
+- `validation/` (in CI artifacts) — `summary.json`, `pytest.xml`, and `pytest.log`.
+
+A passing build verifies technical integrity only; it does not constitute owner visual approval or release authorization.
 
 ## Authoring a New Icon
 
@@ -63,15 +83,16 @@ When modifying a shared token in `design/tokens/` or geometry fragment in `desig
 
 ## Layout
 
+- `.github/workflows/build.yml` — reproducible CI build, validation, and artifact upload workflow.
 - `design/` — grids/families (`families/families.json`), palette/lighting/materials (`tokens/`), shared SVG fragments (`geometry/`).
-- `artwork/` — authoritative editable SVG artwork and `icon.json` descriptors.
-- `compatibility/` — representative Linux name and MIME compatibility samples.
+- `artwork/` — authoritative editable SVG artwork and `icon.json` descriptors (231 canonical concepts).
+- `compatibility/` — validated Linux name, MIME type, and Tilanux name compatibility maps plus `inventory.json`.
 - `pipeline/` — offline intake, resolver, SVG composer, optimizer, exporters, validator, previewer, atomic builder, and CLI.
-- `research/` — Apple design study notes and Phase 1 verification record.
+- `research/` — Apple design study notes, coverage audit, and Phase 1/2 verification records.
 - `tests/` — integration and invariant test suite.
 - `dist/` — generated output (gitignored; reproducible via `vetrio build --out dist`).
 
 ## Verified Limitations
 
-- Cross-renderer verification covers `resvg` (0.48.1) and `librsvg` (`rsvg-convert` 2.54.7). `QtSvg` (`libqt6svg6`) was not installed in this environment and remains unverified.
-- Compatibility mappings are Phase 1 samples only; full stock Linux and Tilanux auditing begins only after explicit Phase 1 approval.
+- Cross-renderer verification covers `resvg` (`resvg-py==0.5.0`) and `librsvg` (`rsvg-convert` 2.54.7). `QtSvg` (`libqt6svg6`) was not installed in this environment and remains unverified.
+- Phase 2 artwork and collection remain a final candidate awaiting explicit owner visual approval prior to release or Tilanux integration.

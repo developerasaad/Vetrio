@@ -132,7 +132,7 @@ def validate_rendered_png(
 
     alpha = rgba.getchannel("A")
     extrema = alpha.getextrema()
-    nonzero = sum(1 for a in alpha.get_flattened_data() if a > 0)
+    nonzero = sum(alpha.histogram()[1:])
     if nonzero == 0:
         raise VetrioError(f"{label}: rendered image is completely transparent")
 
