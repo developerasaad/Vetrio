@@ -2,8 +2,13 @@
   <g id="body">
     <rect x="28" y="54" width="200" height="148" rx="22"/>
   </g>
-  <rect x="42" y="68" width="172" height="120" rx="14" fill="#F0F4FA"/>
-  <rect x="42" y="68" width="172" height="120" rx="14" fill="none" stroke="#9DA9BA" stroke-width="2"/>
-  <line x1="42" y1="158" x2="214" y2="158" stroke="#C4CDD9" stroke-width="2"/>
-  <line x1="128" y1="158" x2="128" y2="188" stroke="#C4CDD9" stroke-width="2"/>
+  <!-- Recessed precision-glass surface with defined dark seam and click zones -->
+  <rect x="42" y="68" width="172" height="120" rx="14" fill="#232B38"/>
+  <rect x="42" y="68" width="172" height="120" rx="14" fill="none" stroke="#0C1118" stroke-opacity="0.7" stroke-width="2.5"/>
+  <line x1="42" y1="158" x2="214" y2="158" stroke="#3D4756" stroke-width="2.5"/>
+  <line x1="128" y1="161" x2="128" y2="188" stroke="#3D4756" stroke-width="2.5"/>
+  <!-- Soft upper sheen on the dark surface -->
+  <rect x="46" y="72" width="164" height="34" rx="10" fill="#FFFFFF" fill-opacity="0.07"/>
+  <!-- Accent touch indicator dot -->
+  <circle cx="128" cy="118" r="7" fill="#7FD4FF" fill-opacity="0.85"/>
 </svg>

@@ -5,6 +5,6 @@
       <stop offset="1" stop-color="#37408C"/>
     </linearGradient>
   </defs>
-  <circle cx="12" cy="12" r="10.2" fill="url(#embsymli-bg)" stroke="#FFFFFF" stroke-width="1.15"/>
+  <circle cx="12" cy="12" r="10.2" fill="url(#embsymli-bg)" stroke="#FFFFFF" stroke-width="1.8"/>
   <path d="M 8 15.5 C 8 11.2 10.8 9.2 14.5 9.2 L 15.6 9.2 M 13 6.8 L 15.8 9.2 L 13 11.8" fill="none" stroke="#FFFFFF" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -8,12 +8,12 @@
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="blueto-clip">
-      <rect x="32" y="32" width="192" height="192" rx="44"/>
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
     
   </defs>
   <g id="body">
-    <rect x="32" y="32" width="192" height="192" rx="44"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject">
     <path d="M 100 98 L 156 154 L 128 182 L 128 74 L 156 102 L 100 158" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" filter="url(#blueto-sh)"/>

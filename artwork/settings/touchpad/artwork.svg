@@ -8,21 +8,23 @@
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="touchp-clip">
-      <rect x="32" y="32" width="192" height="192" rx="44"/>
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
     
   </defs>
   <g id="body">
-    <rect x="32" y="32" width="192" height="192" rx="44"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject">
     <g filter="url(#touchp-sh)">
-      <rect x="60" y="76" width="136" height="104" rx="18" fill="#2A3240"/>
-      <rect x="68" y="84" width="120" height="88" rx="12" fill="#3D4859"/>
-      <line x1="68" y1="146" x2="188" y2="146" stroke="#222936" stroke-width="3"/>
-      <line x1="128" y1="146" x2="128" y2="172" stroke="#222936" stroke-width="3"/>
-      <circle cx="128" cy="116" r="14" fill="#FFFFFF" fill-opacity="0.18"/>
-      <circle cx="128" cy="116" r="6" fill="#FFFFFF" fill-opacity="0.78"/>
+      <rect x="58" y="70" width="140" height="112" rx="20" fill="#2A3240"/>
+      <rect x="58" y="70" width="140" height="112" rx="20" fill="none" stroke="#0D1219" stroke-opacity="0.5" stroke-width="2"/>
+      <line x1="62" y1="138" x2="194" y2="138" stroke="#171D28" stroke-width="4"/>
+      <line x1="128" y1="139" x2="128" y2="178" stroke="#171D28" stroke-width="4"/>
+      <rect x="70" y="82" width="50" height="46" rx="9" fill="#FFFFFF" fill-opacity="0.10"/>
+      <circle cx="103" cy="108" r="9" fill="#7FD4FF" fill-opacity="0.9"/>
+      <circle cx="153" cy="108" r="9" fill="#7FD4FF" fill-opacity="0.9"/>
+      <circle cx="128" cy="162" r="8" fill="#7FD4FF" fill-opacity="0.75"/>
     </g>
   </g>
 </svg>

@@ -7,7 +7,7 @@
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "smoked-glass",
+      "material": "matte",
       "palette": "graphite",
       "shadow": "ground"
     },

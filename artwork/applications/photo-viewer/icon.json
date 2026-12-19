@@ -7,8 +7,8 @@
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "paper",
-      "palette": "alabaster",
+      "material": "smoked-glass",
+      "palette": "cobalt",
       "shadow": "ground"
     }
   },

@@ -8,20 +8,19 @@
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="fonts-clip">
-      <rect x="32" y="32" width="192" height="192" rx="44"/>
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
     
   </defs>
   <g id="body">
-    <rect x="32" y="32" width="192" height="192" rx="44"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject">
-    <g fill="none" stroke="#1E2734" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M 74 166 L 106 86 L 138 166"/>
-      <line x1="85" y1="142" x2="127" y2="142"/>
-      <circle cx="164" cy="145" r="21"/>
-      <line x1="185" y1="124" x2="185" y2="166"/>
+  <g id="subject" transform="translate(128,128) scale(0.94) translate(-128,-128)">
+    <g fill="none" stroke="#1E2734" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 70 172 L 102 86 L 134 172"/>
+      <line x1="80" y1="146" x2="124" y2="146"/>
+      <path d="M 160 130 C 150 138 150 156 160 162 C 170 168 182 160 182 146 C 182 132 170 126 160 130 Z"/>
+      <line x1="160" y1="130" x2="160" y2="172"/>
     </g>
-    <line x1="74" y1="182" x2="186" y2="182" stroke="#C25638" stroke-width="4" stroke-linecap="round"/>
   </g>
 </svg>

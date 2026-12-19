@@ -9,9 +9,9 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catacces-sh)">
-    <g fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><circle cx="96" cy="158" r="18"/><circle cx="160" cy="158" r="18"/><line x1="108" y1="145" x2="156" y2="78"/><line x1="148" y1="145" x2="100" y2="78"/></g>
+    <g fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><circle cx="101.227" cy="160.772" r="18"/><circle cx="162.693" cy="160.772" r="18"/><line x1="112.752" y1="148.287" x2="158.851" y2="83.94"/><line x1="151.168" y1="148.287" x2="105.069" y2="83.94"/></g>
   </g>
 </svg>

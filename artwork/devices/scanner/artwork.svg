@@ -2,23 +2,28 @@
   <defs>
     <linearGradient id="scn-beam" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#60D4E8" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#60D4E8" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#60D4E8" stop-opacity="0.5"/>
       <stop offset="1" stop-color="#60D4E8" stop-opacity="0"/>
     </linearGradient>
   </defs>
+  <!-- Flatbed scanner: raised lid slab above the scan bed, hinged at the back -->
   <g id="body">
-    <rect x="34" y="54" width="188" height="148" rx="22"/>
+    <rect x="34" y="118" width="188" height="84" rx="20"/>
   </g>
-  <rect x="52" y="72" width="152" height="112" rx="12" fill="#1D2634"/>
-  <!-- Placed paper preview -->
-  <rect x="74" y="84" width="108" height="88" rx="6" fill="#F2F5FA"/>
-  <g fill="#BCC6D4">
-    <rect x="88" y="100" width="60" height="5" rx="2.5"/>
-    <rect x="88" y="114" width="80" height="5" rx="2.5"/>
-    <rect x="88" y="128" width="70" height="5" rx="2.5"/>
-    <rect x="88" y="142" width="52" height="5" rx="2.5"/>
+  <!-- Scan bed: dark glass with sweeping optical line -->
+  <rect x="52" y="136" width="152" height="48" rx="10" fill="#1D2634"/>
+  <rect x="52" y="136" width="152" height="48" rx="10" fill="none" stroke="#0C1118" stroke-opacity="0.7" stroke-width="2"/>
+  <rect x="52" y="150" width="152" height="20" fill="url(#scn-beam)"/>
+  <line x1="58" y1="160" x2="198" y2="160" stroke="#A6F6FF" stroke-width="3.5"/>
+  <!-- Raised lid: distinct upper slab with hinge edge and document being scanned -->
+  <rect x="44" y="44" width="168" height="60" rx="14" fill="#D8DEE9"/>
+  <rect x="44" y="44" width="168" height="60" rx="14" fill="none" stroke="#9AA6B8" stroke-width="2"/>
+  <rect x="58" y="52" width="110" height="44" rx="6" fill="#F4F7FC"/>
+  <g fill="#B4BFCE">
+    <rect x="70" y="62" width="52" height="5" rx="2.5"/>
+    <rect x="70" y="74" width="70" height="5" rx="2.5"/>
+    <rect x="70" y="86" width="60" height="5" rx="2.5"/>
   </g>
-  <!-- Sweeping cyan optical bar -->
-  <rect x="52" y="104" width="152" height="44" fill="url(#scn-beam)"/>
-  <line x1="52" y1="126" x2="204" y2="126" stroke="#A6F6FF" stroke-width="4"/>
+  <rect x="196" y="52" width="8" height="44" rx="4" fill="#8C99AD"/>
+  <circle cx="200" cy="74" r="4.5" fill="#52D99A"/>
 </svg>

@@ -9,7 +9,7 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catgames-sh)">
     <path d="M 94 98 L 162 98 C 180 98 192 114 196 142 C 198 160 188 172 176 172 C 166 172 162 162 154 154 L 102 154 C 94 162 90 172 80 172 C 68 172 58 160 60 142 C 64 114 76 98 94 98 Z" fill="#FFFFFF"/><path d="M 90 116 L 90 138 M 79 127 L 101 127" stroke="#5A306B" stroke-width="7" stroke-linecap="round"/><circle cx="162" cy="120" r="6" fill="#5A306B"/><circle cx="176" cy="134" r="6" fill="#5A306B"/>

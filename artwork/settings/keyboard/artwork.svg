@@ -17,21 +17,21 @@
   </g>
   <g id="subject">
     <g filter="url(#keyboa-sh)">
-      <rect x="56" y="82" width="144" height="92" rx="16" fill="#2A3240"/>
+      <rect x="71.9345" y="92.1804" width="144" height="92" rx="16" fill="#2A3240"/>
       <g fill="#E6ECF5">
-        <rect x="68" y="96" width="18" height="16" rx="4"/>
-        <rect x="92" y="96" width="18" height="16" rx="4"/>
-        <rect x="116" y="96" width="18" height="16" rx="4"/>
-        <rect x="140" y="96" width="18" height="16" rx="4"/>
-        <rect x="164" y="96" width="24" height="16" rx="4"/>
-        <rect x="68" y="120" width="24" height="16" rx="4"/>
-        <rect x="98" y="120" width="18" height="16" rx="4"/>
-        <rect x="122" y="120" width="18" height="16" rx="4"/>
-        <rect x="146" y="120" width="18" height="16" rx="4"/>
-        <rect x="170" y="120" width="18" height="16" rx="4"/>
-        <rect x="68" y="144" width="24" height="16" rx="4"/>
-        <rect x="98" y="144" width="60" height="16" rx="4"/>
-        <rect x="164" y="144" width="24" height="16" rx="4"/>
+        <rect x="81.2787" y="103.082" width="18" height="16" rx="4"/>
+        <rect x="99.9672" y="103.082" width="18" height="16" rx="4"/>
+        <rect x="118.656" y="103.082" width="18" height="16" rx="4"/>
+        <rect x="137.344" y="103.082" width="18" height="16" rx="4"/>
+        <rect x="156.032" y="103.082" width="24" height="16" rx="4"/>
+        <rect x="81.2787" y="121.771" width="24" height="16" rx="4"/>
+        <rect x="104.639" y="121.771" width="18" height="16" rx="4"/>
+        <rect x="123.328" y="121.771" width="18" height="16" rx="4"/>
+        <rect x="142.016" y="121.771" width="18" height="16" rx="4"/>
+        <rect x="160.705" y="121.771" width="18" height="16" rx="4"/>
+        <rect x="81.2787" y="140.459" width="24" height="16" rx="4"/>
+        <rect x="104.639" y="140.459" width="60" height="16" rx="4"/>
+        <rect x="156.032" y="140.459" width="24" height="16" rx="4"/>
       </g>
     </g>
   </g>

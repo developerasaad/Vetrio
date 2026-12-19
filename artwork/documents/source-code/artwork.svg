@@ -14,6 +14,7 @@
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
+  <rect x="44" y="42" width="7" height="172" rx="0" fill="#2C6BB5" fill-opacity="0.88"/>
   <!-- Recessed pale syntax panel -->
   <rect x="64" y="76" width="128" height="114" rx="12" fill="url(#code-bg)"/>
   <rect x="64" y="76" width="128" height="114" rx="12" fill="none" stroke="#8F9EB5" stroke-opacity="0.22" stroke-width="1"/>

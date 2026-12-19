@@ -9,7 +9,7 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catoffic-sh)">
     <rect x="78" y="68" width="100" height="120" rx="14" fill="#FFFFFF"/><rect x="96" y="92" width="44" height="10" rx="5" fill="#275CA6"/><rect x="96" y="116" width="64" height="7" rx="3.5" fill="#9EB8DB"/><rect x="96" y="134" width="64" height="7" rx="3.5" fill="#9EB8DB"/><rect x="96" y="152" width="48" height="7" rx="3.5" fill="#9EB8DB"/>

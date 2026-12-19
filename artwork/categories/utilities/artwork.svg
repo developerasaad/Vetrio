@@ -18,7 +18,7 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <!-- Crossed precision workshop instruments: satin-metal driver + sculpted open-end wrench -->
   <g id="tools" filter="url(#ut-sh)">

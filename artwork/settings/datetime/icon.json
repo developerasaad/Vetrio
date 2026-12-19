@@ -8,7 +8,7 @@
   "layers": {
     "body": {
       "material": "smoked-glass",
-      "palette": "graphite",
+      "palette": "cobalt",
       "shadow": "ground"
     },
     "subject": {

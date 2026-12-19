@@ -9,9 +9,9 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catother-sh)">
-    <g fill="#453422"><rect x="78" y="78" width="42" height="42" rx="12"/><rect x="136" y="78" width="42" height="42" rx="12"/><rect x="78" y="136" width="42" height="42" rx="12"/><circle cx="157" cy="157" r="21"/></g>
+    <g fill="#453422"><rect x="57.7536" y="71.2512" width="42" height="42" rx="12"/><rect x="139.239" y="71.2512" width="42" height="42" rx="12"/><rect x="57.7536" y="152.737" width="42" height="42" rx="12"/><circle cx="168.743" cy="182.241" r="21"/></g>
   </g>
 </svg>

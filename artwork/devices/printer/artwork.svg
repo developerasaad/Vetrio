@@ -1,18 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <!-- Upper loaded sheet -->
-  <rect x="74" y="34" width="108" height="58" rx="8" fill="#F4F6FA" stroke="#B8C2D1" stroke-width="2"/>
+  <!-- Upper loaded sheet, tilted back behind the printer body -->
+  <rect x="78" y="30" width="100" height="56" rx="8" fill="#F4F6FA" stroke="#B8C2D1" stroke-width="2"/>
   <g id="body">
-    <rect x="28" y="84" width="200" height="92" rx="22"/>
+    <rect x="28" y="82" width="200" height="92" rx="22"/>
   </g>
-  <rect x="44" y="106" width="168" height="16" rx="8" fill="#313B4A"/>
-  <circle cx="192" cy="114" r="5" fill="#52D99A"/>
-  <rect x="60" y="111" width="38" height="6" rx="3" fill="#8C99AD" fill-opacity="0.55"/>
-  <!-- Lower output slot & printed sheet -->
-  <rect x="62" y="152" width="132" height="14" rx="5" fill="#212834"/>
-  <rect x="74" y="158" width="108" height="66" rx="8" fill="#FFFFFF" stroke="#B8C2D1" stroke-width="2"/>
+  <!-- Recessed intake slot with defined dark seam -->
+  <rect x="46" y="104" width="164" height="14" rx="7" fill="#26303E"/>
+  <circle cx="196" cy="111" r="5" fill="#52D99A"/>
+  <!-- Clean gap between body and output tray -->
+  <rect x="66" y="158" width="124" height="10" rx="5" fill="#1B222D" fill-opacity="0.85"/>
+  <!-- Output sheet emerging forward with clear separation -->
+  <rect x="76" y="168" width="104" height="62" rx="8" fill="#FFFFFF" stroke="#A9B4C4" stroke-width="2"/>
   <g fill="#B4BFCE">
-    <rect x="92" y="176" width="72" height="5" rx="2.5"/>
-    <rect x="92" y="190" width="58" height="5" rx="2.5"/>
-    <rect x="92" y="204" width="66" height="5" rx="2.5"/>
+    <rect x="92" y="182" width="72" height="5" rx="2.5"/>
+    <rect x="92" y="194" width="58" height="5" rx="2.5"/>
+    <rect x="92" y="206" width="66" height="5" rx="2.5"/>
   </g>
 </svg>

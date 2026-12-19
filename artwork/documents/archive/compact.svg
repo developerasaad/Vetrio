@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Compact 16-24px profile: parcel silhouette + lid seam + bold strap, no teeth. -->
+  <g id="box">
+    <path d="M 60 36 L 196 36 C 210 36 220 46 220 60 L 220 198 C 220 212 208.8 224 194 224 L 62 224 C 47.2 224 36 212 36 198 L 36 60 C 36 46 46 36 60 36 Z" fill="#A8895F"/>
+  </g>
+  <g id="lid">
+    <path d="M 60 36 L 196 36 C 210 36 220 46 220 60 L 220 96 C 220 103 214.5 108 208 108 L 48 108 C 41.5 108 36 103 36 96 L 36 60 C 36 46 46 36 60 36 Z" fill="#D8C3A0"/>
+    <line x1="36" y1="109" x2="220" y2="109" stroke="#59452E" stroke-opacity="0.5" stroke-width="3"/>
+  </g>
+  <g id="strap">
+    <rect x="113" y="36" width="30" height="188" fill="#3A332B"/>
+  </g>
+  <g id="clasp">
+    <rect x="104" y="128" width="48" height="34" rx="8" fill="#E8EDF4"/>
+  </g>
+</svg>

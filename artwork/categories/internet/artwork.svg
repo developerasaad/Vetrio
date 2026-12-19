@@ -9,7 +9,7 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catinter-sh)">
     <g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"><circle cx="128" cy="128" r="56"/><ellipse cx="128" cy="128" rx="26" ry="56"/><line x1="74" y1="112" x2="182" y2="112"/><line x1="74" y1="144" x2="182" y2="144"/></g>

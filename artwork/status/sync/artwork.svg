@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <g id="arrows" fill="none" stroke="#1F2630" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <g id="arrows" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
     <path d="M 5.5 11.2 A 6.8 6.8 0 0 1 17.2 7.5"/>
     <polyline points="14.5,7.8 17.6,8 17.4,4.9"/>
     <path d="M 18.5 12.8 A 6.8 6.8 0 0 1 6.8 16.5"/>
     <polyline points="9.5,16.2 6.4,16 6.6,19.1"/>
   </g>
   <circle id="err" cx="18.2" cy="18.2" r="3.4" fill="#C0343B" stroke="#FFFFFF" stroke-width="1"/>
+  <circle id="done" cx="18.2" cy="18.2" r="3.4" fill="#2D7F53" stroke="#FFFFFF" stroke-width="1" opacity="0"/>
+  <path id="donecheck" d="M 16.9 18.2 L 17.8 19.1 L 19.6 17.3" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
 </svg>

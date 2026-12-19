@@ -8,7 +8,7 @@
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="wallpa-clip">
-      <rect x="32" y="32" width="192" height="192" rx="44"/>
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
     <linearGradient id="wallpa-sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#355891"/>
@@ -17,14 +17,14 @@
     </linearGradient>
   </defs>
   <g id="body">
-    <rect x="32" y="32" width="192" height="192" rx="44"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject">
     <g clip-path="url(#wallpa-clip)">
-      <rect x="32" y="32" width="192" height="192" fill="url(#wallpa-sky)"/>
-      <circle cx="164" cy="86" r="24" fill="#FDE6B3"/>
-      <path d="M 32 162 L 96 106 L 148 152 L 180 124 L 224 164 L 224 224 L 32 224 Z" fill="#293E69"/>
-      <path d="M 32 184 L 84 138 L 154 202 L 224 150 L 224 224 L 32 224 Z" fill="#172442"/>
+      <rect x="24" y="24" width="208" height="208" fill="url(#wallpa-sky)"/>
+      <circle cx="164" cy="82" r="24" fill="#FDE6B3"/>
+      <path d="M 24 160 L 88 104 L 140 150 L 172 122 L 232 162 L 232 232 L 24 232 Z" fill="#293E69"/>
+      <path d="M 24 182 L 76 136 L 146 200 L 232 148 L 232 232 L 24 232 Z" fill="#172442"/>
     </g>
   </g>
 </svg>

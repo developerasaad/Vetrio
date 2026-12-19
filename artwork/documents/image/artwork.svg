@@ -19,7 +19,7 @@
       <stop offset="1" stop-color="#F7C974" stop-opacity="0.0"/>
     </radialGradient>
     <clipPath id="img-frame-clip">
-      <rect x="64" y="74" width="128" height="106" rx="10"/>
+      <rect x="64" y="80" width="128" height="100" rx="10"/>
     </clipPath>
   </defs>
   <g id="sheet">
@@ -33,7 +33,7 @@
   </g>
   <!-- Editorial framed landscape illustration -->
   <g clip-path="url(#img-frame-clip)">
-    <rect x="64" y="74" width="128" height="106" fill="url(#img-sky)"/>
+    <rect x="64" y="80" width="128" height="100" fill="url(#img-sky)"/>
     <circle cx="96" cy="108" r="24" fill="url(#img-sun)"/>
     <circle cx="96" cy="108" r="10.5" fill="#FFF8E3"/>
     <!-- Far layered ridge -->
@@ -41,7 +41,7 @@
     <!-- Foreground sculpted hill -->
     <path d="M 60 166 C 84 148 112 146 138 164 C 158 150 178 148 198 162 L 198 184 L 60 184 Z" fill="url(#img-near)"/>
   </g>
-  <rect x="64" y="74" width="128" height="106" rx="10" fill="none" stroke="#1F3047" stroke-opacity="0.18" stroke-width="1.2"/>
+  <rect x="64" y="80" width="128" height="100" rx="10" fill="none" stroke="#1F3047" stroke-opacity="0.18" stroke-width="1.2"/>
   <!-- Quiet editorial caption bars below image -->
   <rect x="68" y="196" width="76" height="5.5" rx="2.75" fill="#8C99AD" fill-opacity="0.72"/>
   <rect x="68" y="209" width="46" height="4.5" rx="2.25" fill="#C2CBD9"/>

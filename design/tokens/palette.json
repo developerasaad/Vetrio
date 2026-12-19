@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "colorSpace": "sRGB",
   "description": "Refined Vetrio palette roles and semantic colour definitions with sharper dark, clear, and tinted contrast.",
   "palettes": {
@@ -191,9 +191,9 @@
     },
     "clear-light": {
       "description": "High-definition static translucent light glass with crisp darkened perimeter and clear subject contrast.",
-      "opacityMultiplier": 0.84,
-      "tintBase": "#D6E0ED",
-      "edgeDark": "#3F4F66",
+      "opacityMultiplier": 0.88,
+      "tintBase": "#C4D2E4",
+      "edgeDark": "#33425C",
       "edgeLight": "#FFFFFF",
       "subjectColor": "#1A2230"
     },
@@ -214,7 +214,7 @@
     "tinted-dark": {
       "description": "Curated slate-cobalt tint profile for dark backgrounds with crisp highlight separation.",
       "tintColor": "#5E98CF",
-      "surfaceMix": 0.50,
+      "surfaceMix": 0.5,
       "subjectColor": "#0D1927"
     }
   }

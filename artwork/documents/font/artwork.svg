@@ -14,9 +14,10 @@
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
+  <rect x="44" y="42" width="7" height="172" rx="0" fill="#454FA3" fill-opacity="0.88"/>
   
-  <g fill="none" stroke="#252E3D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M 80 134 L 104 76 L 128 134"/><line x1="88" y1="116" x2="120" y2="116"/><circle cx="155" cy="119" r="15"/><line x1="170" y1="104" x2="170" y2="134"/></g><line x1="72" y1="147" x2="184" y2="147" stroke="#BFC8D6" stroke-width="2"/>
-  <rect x="68" y="170" width="120" height="40" rx="9" fill="url(#docfont-band)"/>
-  <rect x="69" y="171" width="118" height="38" rx="8" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
-  <g fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"><path d="M 95 200 L 95 180 L 109 180 M 95 190 L 106 190"/><ellipse cx="126" cy="190" rx="8.5" ry="10"/><path d="M 145 200 L 145 180 L 159 200 L 159 180"/></g>
+  <g fill="none" stroke="#252E3D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M 76 148 L 102 72 L 128 148"/><line x1="84" y1="126" x2="120" y2="126"/><circle cx="158" cy="122" r="17"/><line x1="176" y1="105" x2="176" y2="139"/></g>
+  <line x1="72" y1="162" x2="184" y2="162" stroke="#BFC8D6" stroke-width="2"/>
+  <rect x="70" y="174" width="42" height="8" rx="4" fill="#BFC8D6"/>
+  <rect x="70" y="190" width="30" height="8" rx="4" fill="#BFC8D6" fill-opacity="0.7"/>
 </svg>

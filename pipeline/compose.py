@@ -11,7 +11,7 @@ from typing import Any
 from lxml import etree
 
 from .catalogue import ensure_within, load_xml_file
-from .color import mix_hex, transform_artwork_color, transform_color, transform_palette
+from .color import luminance, mix_hex, transform_artwork_color, transform_color, transform_palette
 from .model import DesignSystem, LayerBinding, PaletteRamp, ResolvedSelection, VetrioError
 
 SVG_NS = "http://www.w3.org/2000/svg"
@@ -178,6 +178,41 @@ def _add_shadow_filter(defs: etree._Element, filter_id: str, shadow_cfg: dict[st
     etree.SubElement(merge, f"{{{SVG_NS}}}feMergeNode", **{"in": "SourceGraphic"})
 
 
+def _add_contact_shadow_filter(defs: etree._Element, filter_id: str, shadow_cfg: dict[str, Any], appearance: str) -> None:
+    """Ring-style contact shadow: tight offset, defined shadow edge, no outward bloom.
+
+    Emits a shadow-only filter primitive chain without feMerge of the source, so the
+    receiving element paints its own fill on top (the layer above its own shadow).
+    """
+    opacity = float(shadow_cfg["opacity"])
+    if appearance == "dark":
+        opacity = min(0.5, opacity * 1.3)
+    elif appearance in ("clear-light", "clear-dark"):
+        opacity = opacity * 0.6
+    flt = etree.SubElement(
+        defs,
+        f"{{{SVG_NS}}}filter",
+        id=filter_id,
+        x="-12%",
+        y="-12%",
+        width="124%",
+        height="126%",
+        **{"color-interpolation-filters": "sRGB"},
+    )
+    # Slight blur keeps the ring soft enough not to read as a hard offset duplicate.
+    etree.SubElement(flt, f"{{{SVG_NS}}}feGaussianBlur", **{"in": "SourceAlpha", "stdDeviation": f"{float(shadow_cfg['blur']) * 0.45:.2f}", "result": "soften"})
+    etree.SubElement(flt, f"{{{SVG_NS}}}feOffset", **{"in": "soften", "dx": "0", "dy": f"{float(shadow_cfg['dy']):.2f}", "result": "offsetBlur"})
+    etree.SubElement(flt, f"{{{SVG_NS}}}feFlood", **{"flood-color": design_shadow_color(shadow_cfg), "flood-opacity": f"{opacity:.3f}", "result": "color"})
+    etree.SubElement(flt, f"{{{SVG_NS}}}feComposite", **{"in": "color", "in2": "offsetBlur", "operator": "in", "result": "shadow"})
+    merge = etree.SubElement(flt, f"{{{SVG_NS}}}feMerge")
+    etree.SubElement(merge, f"{{{SVG_NS}}}feMergeNode", **{"in": "shadow"})
+    etree.SubElement(merge, f"{{{SVG_NS}}}feMergeNode", **{"in": "SourceGraphic"})
+
+
+def design_shadow_color(shadow_cfg: dict[str, Any]) -> str:
+    return str(shadow_cfg.get("color", "#0A101A"))
+
+
 def _apply_material_to_element(
     elem: etree._Element,
     layer_id: str,
@@ -237,7 +272,7 @@ def _apply_material_to_element(
             elem.set("stroke", _resolve_color_token(binding.stroke_color, design, appearance))
         return
 
-    # gradient-rim recipe: emit deterministic gradient + razor-sharp outer keyline + strictly clipped inner specular rim.
+    # gradient-rim and layered-glass recipes: deterministic gradient + paired edge definition.
     opacity_mult = float(app_cfg.get("opacityMultiplier", 1.0)) if appearance in ("clear-light", "clear-dark") else 1.0
     grad_id = f"fill-{layer_id}"
     stops: list[tuple[float, str, float]] = []
@@ -245,10 +280,7 @@ def _apply_material_to_element(
         col = getattr(ramp, st["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
         op = float(st.get("opacity", 1.0)) * mat.fill_opacity * opacity_mult
         stops.append((float(st["offset"]), col, min(1.0, op)))
-    # Differentiate vertical paper/metal falloff from subtle upper-left glass lighting.
-    mat_raw = design.materials[binding.material].raw if hasattr(design.materials[binding.material], "raw") else {}
     _add_gradient(defs, grad_id, gx1, gy1, gx2, gy2, stops)
-    _ = mat_raw
 
     # Identify primary target shapes inside this layer (skip shapes marked data-role='detail').
     targets = [elem] if elem.tag in _BASIC_SHAPES else [
@@ -257,9 +289,16 @@ def _apply_material_to_element(
     if not targets:
         targets = [c for c in elem.iter() if c.tag in _BASIC_SHAPES and c.get("data-role") != "detail"]
 
+    # Translucent planes above underlying content receive the material's ring-style
+    # contact shadow so stacked layers read as physically separated without artwork hacks.
+    if mat.recipe_type == "layered-glass" and mat.contact_shadow and not elem.get("filter"):
+        cs_id = f"cs-{layer_id}"
+        _add_contact_shadow_filter(defs, cs_id, mat.contact_shadow, appearance)
+        elem.set("filter", f"url(#{cs_id})")
+
     for idx, shape in enumerate(targets):
         shape.set("fill", f"url(#{grad_id})")
-        # Add subtle outer darkened keyline directly on the base shape (no thick halo).
+        # Fine darkened outer keyline defines the silhouette against any backdrop.
         if mat.outer_keyline:
             kd_role = mat.outer_keyline["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark")
             kd_col = getattr(ramp, kd_role)
@@ -271,8 +310,10 @@ def _apply_material_to_element(
             shape.set("stroke-opacity", f"{kd_op:.3f}")
             shape.set("stroke-linejoin", "round")
 
-        # Add strictly INSIDE-CLIPPED directional upper-left specular rim so edges stay razor-crisp.
-        if mat.rim_stroke:
+        # Directional upper specular rim, strictly INSIDE-clipped so edges stay razor-crisp.
+        # Placement follows the documented lightness relationship: brighter interior than
+        # surroundings reads best with an inner rim; darker surfaces rely on the outer keyline.
+        if mat.rim_stroke and luminance(getattr(ramp, "mid")) > 0.16:
             rim_grad_id = f"rim-{layer_id}-{idx}"
             clip_id = f"clip-{layer_id}-{idx}"
             rs = mat.rim_stroke
@@ -309,7 +350,7 @@ def _apply_material_to_element(
             rim_clone.attrib.pop("filter", None)
             rim_clone.set("fill", "none")
             rim_clone.set("stroke", f"url(#{rim_grad_id})")
-            # Double width because inner clip keeps exactly the inward half — zero outward bleed!
+            # Double width because inner clip keeps exactly the inward half — zero outward bleed.
             rim_clone.set("stroke-width", f"{float(rs['width']) * 2.0:.2f}")
             rim_clone.set("stroke-opacity", "1")
             rim_clone.set("stroke-linejoin", "round")

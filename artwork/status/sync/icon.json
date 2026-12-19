@@ -21,20 +21,32 @@
       ],
       "elementAttrs": {
         "arrows": {
-          "opacity": "0.45"
+          "opacity": "0.6"
+        },
+        "done": {
+          "opacity": "1"
+        },
+        "donecheck": {
+          "opacity": "1"
         }
       }
     },
     "active": {
       "description": "Synchronizing.",
       "hideLayers": [
-        "err"
+        "err",
+        "done",
+        "donecheck"
       ]
     },
     "error": {
       "description": "Sync error.",
       "showLayers": [
         "err"
+      ],
+      "hideLayers": [
+        "done",
+        "donecheck"
       ]
     }
   }

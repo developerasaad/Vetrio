@@ -9,7 +9,7 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catsyste-sh)">
     <g fill="#FFFFFF" transform="translate(128,128)"><path d="M -13 -60 L 13 -60 L 16 -43 C 22 -41 28 -38 33 -33 L 49 -40 L 62 -20 L 49 -7 C 51 -1 51 4 49 10 L 62 23 L 49 43 L 33 36 C 28 41 22 44 16 46 L 13 62 L -13 62 L -16 46 C -22 44 -28 41 -33 36 L -49 43 L -62 23 L -49 10 C -51 4 -51 -1 -49 -7 L -62 -20 L -49 -40 L -33 -33 C -28 -38 -22 -41 -16 -43 Z"/><circle cx="0" cy="1" r="22" fill="#465266"/></g>

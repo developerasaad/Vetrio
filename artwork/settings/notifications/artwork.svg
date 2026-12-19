@@ -8,18 +8,18 @@
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="notifi-clip">
-      <rect x="32" y="32" width="192" height="192" rx="44"/>
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
     
   </defs>
   <g id="body">
-    <rect x="32" y="32" width="192" height="192" rx="44"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject">
     <g filter="url(#notifi-sh)" fill="#FFFFFF">
-      <path d="M 128 68 C 102 68 88 88 88 112 L 88 142 L 74 160 L 182 160 L 168 142 L 168 112 C 168 88 154 68 128 68 Z"/>
-      <path d="M 114 168 C 114 176 120 182 128 182 C 136 182 142 176 142 168 Z"/>
+      <path d="M 122.3 77.8 C 99.2 77.8 86.8 95.5 86.8 116.7 L 86.8 143.2 L 74.5 159.1 L 170.0 159.1 L 157.6 143.2 L 157.6 116.7 C 157.6 95.5 145.3 77.8 122.3 77.8 Z"/>
+      <path d="M 109.9 166.2 C 109.9 173.4 115.2 178.6 122.3 178.6 C 129.4 178.6 134.5 173.4 134.5 166.2 Z"/>
     </g>
-    <circle cx="164" cy="84" r="14" fill="#FDE078" stroke="#A62A32" stroke-width="4"/>
+    <circle cx="154.088" cy="91.9532" r="14" fill="#FDE078" stroke="#A62A32" stroke-width="4"/>
   </g>
 </svg>

@@ -8,7 +8,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "indigo",
+      "palette": "cerulean",
       "shadow": "ground"
     },
     "subject": {

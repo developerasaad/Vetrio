@@ -6,11 +6,32 @@
   "description": "Rigid linen-sand archive parcel with precision dark zipper track and brushed titanium pull clasp.",
   "source": "artwork.svg",
   "layers": {
-    "box": { "material": "matte", "palette": "sand", "shadow": "ground" },
-    "lid": { "preserveGeometryPaint": true },
-    "strap": { "preserveGeometryPaint": true },
-    "clasp": { "preserveGeometryPaint": true }
+    "box": {
+      "material": "matte",
+      "palette": "sand",
+      "shadow": "ground"
+    },
+    "lid": {
+      "preserveGeometryPaint": true
+    },
+    "strap": {
+      "preserveGeometryPaint": true
+    },
+    "clasp": {
+      "preserveGeometryPaint": true
+    }
   },
   "provenance": "original",
-  "keywords": ["archive", "zip", "tar", "compressed", "bundle"]
+  "keywords": [
+    "archive",
+    "zip",
+    "tar",
+    "compressed",
+    "bundle"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

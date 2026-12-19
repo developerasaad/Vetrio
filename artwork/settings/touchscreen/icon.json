@@ -8,7 +8,7 @@
   "layers": {
     "body": {
       "material": "matte",
-      "palette": "plum",
+      "palette": "slate",
       "shadow": "ground"
     },
     "subject": {

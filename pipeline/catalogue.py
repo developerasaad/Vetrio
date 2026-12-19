@@ -126,6 +126,7 @@ def load_design_system(root: Path) -> DesignSystem:
             outer_keyline=spec.get("outerKeyline"),
             fill_opacity=fill_opacity,
             supports_appearances=sup,
+            contact_shadow=spec.get("contactShadow"),
         )
 
     families: dict[str, FamilyPolicy] = {}

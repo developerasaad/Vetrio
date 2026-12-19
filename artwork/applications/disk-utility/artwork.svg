@@ -36,18 +36,16 @@
     <circle cx="198" cy="200" r="4"/>
   </g>
   <!-- Precision brushed platter + specular sweep wedges -->
-  <circle cx="128" cy="116" r="56" fill="url(#du-platter)" filter="url(#du-sh)"/>
-  <path d="M 128 116 L 94 72 A 56 56 0 0 1 136 60 Z" fill="#FFFFFF" fill-opacity="0.28"/>
-  <path d="M 128 116 L 164 159 A 56 56 0 0 1 120 172 Z" fill="#FFFFFF" fill-opacity="0.16"/>
-  <circle cx="128" cy="116" r="19" fill="#3D4655"/>
-  <circle cx="128" cy="116" r="12" fill="#C4CDD9"/>
-  <circle cx="128" cy="116" r="5" fill="#2A3240"/>
+  <circle cx="128" cy="120" r="60" fill="url(#du-platter)" filter="url(#du-sh)"/>
+  <path d="M 128 120 L 92 74 A 60 60 0 0 1 138 61 Z" fill="#FFFFFF" fill-opacity="0.30"/>
+  <path d="M 128 120 L 166 162 A 60 60 0 0 1 118 176 Z" fill="#FFFFFF" fill-opacity="0.16"/>
+  <circle cx="128" cy="120" r="20" fill="#3D4655"/>
+  <circle cx="128" cy="120" r="13" fill="#C4CDD9"/>
+  <circle cx="128" cy="120" r="5.5" fill="#2A3240"/>
   <!-- Sculpted actuator arm -->
-  <path d="M 78 184 L 118 140 L 126 146 L 92 192 Z" fill="url(#du-arm)" filter="url(#du-sh)"/>
-  <circle cx="84" cy="186" r="11" fill="#A0ACC0"/>
-  <circle cx="84" cy="186" r="5" fill="#2B3442"/>
+  <path d="M 74 196 L 112 148 L 122 154 L 90 202 Z" fill="url(#du-arm)" filter="url(#du-sh)"/>
+  <circle cx="82" cy="196" r="11" fill="#A0ACC0"/>
+  <circle cx="82" cy="196" r="5" fill="#2B3442"/>
   <!-- Segmented capacity / health LED bar along bottom -->
-  <rect x="118" y="186" width="38" height="10" rx="5" fill="#3F9F72"/>
-  <rect x="160" y="186" width="22" height="10" rx="5" fill="#387EC2"/>
-  <rect x="186" y="186" width="12" height="10" rx="5" fill="#515D70"/>
+  <rect x="150" y="192" width="44" height="10" rx="5" fill="#3F9F72"/>
 </svg>

@@ -23,10 +23,10 @@
   <path d="M 36 91 L 220 91 C 228 91 235 97.5 236 107 L 236 122 L 20 122 L 20 107 C 21 97.5 28 91 36 91 Z" fill="url(#fldfavor-band)"/>
   <line x1="36" y1="91.4" x2="220" y2="91.4" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1"/>
   <line x1="28" y1="204" x2="228" y2="204" stroke="#361E04" stroke-opacity="0.14" stroke-width="1.1"/>
-  <g transform="translate(0,1.6)" opacity="0.24" fill="#FFFFFF" stroke="#FFFFFF">
+  <g transform="translate(0,9.6)" opacity="0.24" fill="#FFFFFF" stroke="#FFFFFF">
     <path d="M 128 124 L 136.5 142.5 L 157 144.8 L 141.8 158.8 L 145.9 179 L 128 168.8 L 110.1 179 L 114.2 158.8 L 99 144.8 L 119.5 142.5 Z" fill="#FFFFFF" stroke="none"/>
   </g>
-  <g id="mark" opacity="0.68">
+  <g id="mark" opacity="0.68" transform="translate(0,8)">
     <path d="M 128 124 L 136.5 142.5 L 157 144.8 L 141.8 158.8 L 145.9 179 L 128 168.8 L 110.1 179 L 114.2 158.8 L 99 144.8 L 119.5 142.5 Z" fill="#543006" stroke="none"/>
   </g>
 </svg>

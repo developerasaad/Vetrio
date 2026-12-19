@@ -30,6 +30,7 @@ class MaterialRecipe:
     outer_keyline: dict[str, Any] | None
     fill_opacity: float
     supports_appearances: tuple[str, ...]
+    contact_shadow: dict[str, Any] | None = None
 
 
 @dataclass(frozen=True)

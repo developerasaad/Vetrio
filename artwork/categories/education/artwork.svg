@@ -9,7 +9,7 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#cateduca-sh)">
     <g fill="#FFFFFF"><polygon points="128,74 192,106 128,138 64,106"/><path d="M 88 124 L 88 160 C 106 174 150 174 168 160 L 168 124 L 128 144 Z"/><line x1="184" y1="112" x2="184" y2="158" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/></g>

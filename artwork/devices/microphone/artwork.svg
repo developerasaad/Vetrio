@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <path d="M 76 112 C 76 150 98 176 128 176 C 158 176 180 150 180 112" fill="none" stroke="#5A6678" stroke-width="11" stroke-linecap="round"/>
-  <line x1="128" y1="176" x2="128" y2="216" stroke="#5A6678" stroke-width="11" stroke-linecap="round"/>
-  <rect x="88" y="212" width="80" height="16" rx="8" fill="#465162"/>
+  <path d="M 70 108 C 70 148 96 178 128 178 C 160 178 186 148 186 108" fill="none" stroke="#5A6678" stroke-width="12" stroke-linecap="round"/>
+  <line x1="128" y1="178" x2="128" y2="212" stroke="#5A6678" stroke-width="12" stroke-linecap="round"/>
+  <rect x="82" y="208" width="92" height="18" rx="9" fill="#465162"/>
   <g id="body">
-    <rect x="94" y="28" width="68" height="122" rx="34"/>
+    <rect x="90" y="30" width="76" height="134" rx="38"/>
   </g>
-  <g stroke="#5D697C" stroke-width="3" stroke-linecap="round" opacity="0.65">
-    <line x1="104" y1="54" x2="152" y2="54"/>
-    <line x1="100" y1="68" x2="156" y2="68"/>
-    <line x1="100" y1="82" x2="156" y2="82"/>
-    <line x1="100" y1="96" x2="156" y2="96"/>
-    <line x1="104" y1="110" x2="152" y2="110"/>
+  <g stroke="#F0F5FC" stroke-width="4" stroke-linecap="round" opacity="0.55">
+    <line x1="102" y1="58" x2="154" y2="58"/>
+    <line x1="98" y1="74" x2="158" y2="74"/>
+    <line x1="98" y1="90" x2="158" y2="90"/>
+    <line x1="98" y1="106" x2="158" y2="106"/>
+    <line x1="102" y1="122" x2="154" y2="122"/>
+    <line x1="110" y1="138" x2="146" y2="138"/>
   </g>
 </svg>

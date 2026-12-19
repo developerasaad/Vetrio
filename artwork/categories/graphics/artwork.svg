@@ -9,7 +9,7 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catgraph-sh)">
     <circle cx="108" cy="112" r="34" fill="#FFFFFF" fill-opacity="0.92"/><circle cx="152" cy="118" r="34" fill="#C94A52" fill-opacity="0.88"/><circle cx="122" cy="154" r="34" fill="#2B6EB5" fill-opacity="0.86"/>

@@ -16,10 +16,10 @@
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <!-- Subtle recessed drive bay shelf -->
-  <rect x="58" y="160" width="140" height="32" rx="12" fill="url(#ins-tray)"/>
-  <rect x="58" y="160" width="140" height="32" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="1.5"/>
-  <circle cx="174" cy="176" r="5" fill="#D4FBE0"/>
-  <rect x="76" y="173" width="66" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="60" y="162" width="136" height="36" rx="12" fill="#1D3A2A" fill-opacity="0.55"/>
+  <rect x="60" y="162" width="136" height="36" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="68" y="170" width="84" height="20" rx="8" fill="#FFFFFF" fill-opacity="0.85"/>
+  <circle cx="182" cy="180" r="6.5" fill="#D4FBE0"/>
   <!-- Bold sculpted downward install arrow -->
   <g filter="url(#ins-sh)">
     <path d="M 112 60 C 112 54 116 50 122 50 L 134 50 C 140 50 144 54 144 60 L 144 108 L 164 108 C 171 108 175 116 170 122 L 134 157 C 131 160 125 160 122 157 L 86 122 C 81 116 85 108 92 108 L 112 108 Z" fill="#FFFFFF"/>

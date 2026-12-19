@@ -23,10 +23,10 @@
   <path d="M 36 91 L 220 91 C 228 91 235 97.5 236 107 L 236 122 L 20 122 L 20 107 C 21 97.5 28 91 36 91 Z" fill="url(#flddeskt-band)"/>
   <line x1="36" y1="91.4" x2="220" y2="91.4" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1"/>
   <line x1="28" y1="204" x2="228" y2="204" stroke="#0B223C" stroke-opacity="0.14" stroke-width="1.1"/>
-  <g transform="translate(0,1.6)" opacity="0.24" fill="#FFFFFF" stroke="#FFFFFF">
+  <g transform="translate(128,171.6) scale(1.12) translate(-128,-152)" opacity="0.24" fill="#FFFFFF" stroke="#FFFFFF">
     <g fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><rect x="98" y="130" width="60" height="38" rx="6"/><line x1="128" y1="168" x2="128" y2="178"/><line x1="112" y1="179" x2="144" y2="179"/></g>
   </g>
-  <g id="mark" opacity="0.68">
+  <g id="mark" opacity="0.68" transform="translate(128,170) scale(1.12) translate(-128,-152)">
     <g fill="none" stroke="#0D3A61" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><rect x="98" y="130" width="60" height="38" rx="6"/><line x1="128" y1="168" x2="128" y2="178"/><line x1="112" y1="179" x2="144" y2="179"/></g>
   </g>
 </svg>

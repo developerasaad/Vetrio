@@ -7,11 +7,15 @@
   <g id="body">
     <path d="M 128 24 C 185.44 24 232 70.56 232 128 C 232 185.44 185.44 232 128 232 C 70.56 232 24 185.44 24 128 C 24 70.56 70.56 24 128 24 Z M 128 102 C 113.64 102 102 113.64 102 128 C 102 142.36 113.64 154 128 154 C 142.36 154 154 142.36 154 128 C 154 113.64 142.36 102 128 102 Z" fill-rule="evenodd"/>
   </g>
+  <!-- Disc surface: bold defined spectral bands, not pale pastel washes -->
   <g clip-path="url(#opt-clip)">
-    <path d="M 128 128 L 52 50 L 116 20 Z" fill="#6BB8E8" fill-opacity="0.30"/>
-    <path d="M 128 128 L 116 20 L 176 32 Z" fill="#B882D9" fill-opacity="0.22"/>
-    <path d="M 128 128 L 204 206 L 140 236 Z" fill="#6BD1B0" fill-opacity="0.26"/>
+    <path d="M 128 128 L 52 50 L 116 20 Z" fill="#4FA3DE" fill-opacity="0.55"/>
+    <path d="M 128 128 L 116 20 L 176 32 Z" fill="#8F62C4" fill-opacity="0.42"/>
+    <path d="M 128 128 L 204 206 L 140 236 Z" fill="#37B08C" fill-opacity="0.48"/>
+    <path d="M 128 128 L 236 128 L 210 190 Z" fill="#E0A33B" fill-opacity="0.36"/>
   </g>
-  <circle cx="128" cy="128" r="38" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
-  <circle cx="128" cy="128" r="26" fill="none" stroke="#4D596B" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- Crisp hub: strong ring + center, readable at 24px -->
+  <circle cx="128" cy="128" r="40" fill="none" stroke="#F4F8FC" stroke-opacity="0.9" stroke-width="3"/>
+  <circle cx="128" cy="128" r="26" fill="#1A222E" fill-opacity="0.85"/>
+  <circle cx="128" cy="128" r="10" fill="#F4F8FC" fill-opacity="0.92"/>
 </svg>

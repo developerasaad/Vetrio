@@ -31,13 +31,13 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Framed proof photo -->
+  <!-- Framed proof photo: studio portrait composition (no landscape motif) -->
   <g clip-path="url(#prv-img-clip)">
     <rect x="46" y="48" width="164" height="148" fill="url(#prv-sky)"/>
-    <circle cx="158" cy="84" r="18" fill="#FFF3CF"/>
-    <path d="M 46 168 L 106 102 L 154 156 L 178 130 L 210 166 L 210 198 L 46 198 Z" fill="url(#prv-mt1)"/>
-    <path d="M 46 196 L 88 140 L 138 196 Z" fill="url(#prv-mt2)"/>
-    <path d="M 118 196 L 174 134 L 210 176 L 210 198 Z" fill="#2E756A" fill-opacity="0.9"/>
+    <circle cx="128" cy="112" r="42" fill="#7FA8CF" fill-opacity="0.35"/>
+    <circle cx="128" cy="104" r="26" fill="#37567C"/>
+    <path d="M 76 196 C 76 156 100 138 128 138 C 156 138 180 156 180 196 Z" fill="#37567C"/>
+    <rect x="46" y="188" width="164" height="8" fill="#FFFFFF" fill-opacity="0.25"/>
   </g>
   <rect x="46" y="48" width="164" height="148" rx="18" fill="none" stroke="#182434" stroke-opacity="0.18" stroke-width="1.5"/>
   <!-- Bottom caption stub -->

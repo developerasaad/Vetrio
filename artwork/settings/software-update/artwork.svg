@@ -8,14 +8,14 @@
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="softwa-clip">
-      <rect x="32" y="32" width="192" height="192" rx="44"/>
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
     
   </defs>
   <g id="body">
-    <rect x="32" y="32" width="192" height="192" rx="44"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject">
+  <g id="subject" transform="translate(128,128) scale(0.93) translate(-128,-128)">
     <g fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" filter="url(#softwa-sh)">
       <path d="M 80 120 C 84 94 104 76 130 76 C 149 76 165 86 173 102"/>
       <polyline points="154,104 176,106 176,84"/>

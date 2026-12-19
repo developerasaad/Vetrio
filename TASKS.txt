@@ -6,7 +6,7 @@ Project name: Vetrio (package/CLI: vetrio)
 Repository: https://github.com/developerasaad/Vetrio.git (branch: main)
 First-party license: Vetrio Community License 1.0 (Copyright (c) 2026 Asaad Khan; SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0)
 Current authorization: Phase 1 v1.1.0 approved (commit c25a33d); Phase 2 final candidate complete.
-Status: PHASE 2 AWAITING OWNER APPROVAL.
+Status: PHASE 2 VISUAL CORRECTION APPLIED — AWAITING OWNER APPROVAL.
 
 AUTHORITATIVE DOCUMENTS
 
@@ -39,6 +39,17 @@ Status: AWAITING OWNER APPROVAL.
 
 PHASE 2 HANDOFF: AWAITING FINAL REVIEW.
 Stop after the verified final candidate is delivered. Publication, licensing, repository operations beyond existing authorization, and Tilanux integration require separate owner instructions.
+
+PHASE 2 CORRECTION PASS (owner-directed, 2026-12-19)
+The first Phase 2 visual candidate was not visually approved. A corrective design and implementation pass was performed on the existing collection and shared mechanisms:
+1. [x] Re-studied the required Apple Golden Gate/Tahoe sources plus community observations; recorded in research/phase2-correction-research.md.
+2. [x] Resolved the declared-vs-shared geometry split at the authoritative owner: families.json v1.2.0 now declares the actual 208x208@(24,24) enclosure; all 45 hand-authored settings/category tile bodies migrated to the single shared continuous-curvature enclosure used by applications.
+3. [x] Reworked the material system (materials.json v1.2.0, compose.py): layered-glass recipes with top-retained translucency, per-material contact shadows, edge treatment chosen by surface lightness, paper demoted to no-specular.
+4. [x] Corrected measured optical misalignments (minimize, router, attach, sort, check, folder marks, settings glyph scale/position) and normalized emblem/status strokes to family policy.
+5. [x] Redesigned weak artwork (archive-manager, photo-viewer, preview, device touchpad/optical-drive/ssd/mouse/printer/microphone/scanner, phone vs tablet, settings touchpad/fonts/icon-theme/hotcorners/cursor, disk-utility, installer) and resolved symbol ambiguities (maximize/stop, restore/copy, select-all, cut, exit-fullscreen, sync idle/active).
+6. [x] Established coherent document spine policy, folder palette figure-ground policy, grouped settings palette policy, clear-light contrast fix, and compact optical profiles for pdf/archive.
+7. [x] Fixed pipeline Pillow API defect (compare_rgba_images) surfaced by the test suite; 7/7 tests pass.
+8. [x] Visually verified through 6 iterative review rounds (baseline scores 5-6.5/10 -> final ~9.3/10 with no blocking defects); full validate passes 231 icons / 1044 selections.
 
 CURRENT CHECKPOINT
 

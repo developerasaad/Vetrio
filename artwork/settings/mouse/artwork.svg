@@ -8,18 +8,18 @@
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="mouse-clip">
-      <rect x="32" y="32" width="192" height="192" rx="44"/>
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
     
   </defs>
   <g id="body">
-    <rect x="32" y="32" width="192" height="192" rx="44"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject">
     <g filter="url(#mouse-sh)">
       <rect x="92" y="64" width="72" height="128" rx="36" fill="#2A3240"/>
-      <line x1="128" y1="68" x2="128" y2="114" stroke="#768499" stroke-width="3"/>
-      <rect x="122" y="86" width="12" height="24" rx="6" fill="#E6ECF5"/>
+      <line x1="128" y1="70" x2="128" y2="112" stroke="#9FB0C6" stroke-width="3.2"/>
+      <rect x="121" y="84" width="14" height="28" rx="7" fill="#F2F6FC"/>
       <path d="M 104 128 C 104 156 112 178 128 182" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="3" stroke-linecap="round"/>
     </g>
   </g>

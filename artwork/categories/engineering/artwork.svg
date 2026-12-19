@@ -9,7 +9,7 @@
     </filter>
   </defs>
   <g id="body">
-    <rect x="34" y="34" width="188" height="188" rx="42"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catengin-sh)">
     <g fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><circle cx="128" cy="82" r="14"/><line x1="120" y1="95" x2="88" y2="178"/><line x1="136" y1="95" x2="168" y2="178"/><path d="M 96 144 C 116 154 140 154 160 144"/></g>
