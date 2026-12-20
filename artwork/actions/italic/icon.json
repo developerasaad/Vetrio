@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/italic",
+  "family": "action",
+  "title": "Italic",
+  "description": "Italic.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "italic",
+    "action"
+  ],
+  "recolorable": true
+}

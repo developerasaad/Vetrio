@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "settings/vpn",
+  "family": "settings",
+  "title": "VPN",
+  "description": "A keyhole inside a translucent shield.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "vpn",
+    "preferences",
+    "system"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "teal",
+      "shadow": "ground"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient data-role="face" id="page" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FFFCF1" stop-opacity="1"/>
+      <stop offset="1" stop-color="#F0E9DF" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="shade" id="fold" x1="0" y1="0" x2=".8" y2=".8">
+      <stop offset="0" stop-color="#FFFDF9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#B3C1D5" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path d="M25 85H231V144Q231 166 214 181L180 214Q164 230 143 230H109Q52 230 38 214Q25 199 25 144Z" fill="url(#page)"/>
+  <path d="M54 123H191M54 157H142" fill="none" stroke="#526477" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M153 229Q180 220 174 187Q172 174 184 175Q215 179 230 154Q225 176 200 200Q177 224 153 229Z" fill="url(#fold)"/>
+</svg>

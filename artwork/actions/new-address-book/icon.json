@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/new-address-book",
+  "family": "action",
+  "title": "New Address Book",
+  "description": "New Address Book.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "new",
+    "address",
+    "book",
+    "action"
+  ],
+  "recolorable": true
+}

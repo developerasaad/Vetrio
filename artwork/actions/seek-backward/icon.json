@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/seek-backward",
+  "family": "action",
+  "title": "Seek Backward",
+  "description": "Seek Backward.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "seek",
+    "backward",
+    "action"
+  ],
+  "recolorable": true
+}

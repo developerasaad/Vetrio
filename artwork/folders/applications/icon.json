@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "folder/applications",
+  "family": "folder",
+  "title": "Applications Folder",
+  "description": "Applications folder with a centered inset mark.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "applications",
+    "folder"
+  ],
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "cerulean",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "cerulean"
+    }
+  }
+}

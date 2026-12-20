@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/hotspot",
+  "family": "status",
+  "title": "Hotspot",
+  "description": "Hotspot.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "hotspot",
+    "status"
+  ],
+  "recolorable": true
+}

@@ -9,6 +9,7 @@ import io
 import json
 import shutil
 import tempfile
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -22,7 +23,7 @@ from pipeline.exports.webp import write_webp
 from pipeline.licenses import LICENSE_ID, LICENSE_NAME
 from pipeline.model import VetrioError
 from pipeline.optimize import optimize_svg
-from pipeline.resolve import resolve_selection
+from pipeline.resolve import default_selections, resolve_selection
 from pipeline.validation import (
     compare_rgba_images,
     validate_icns_file,
@@ -76,7 +77,11 @@ def test_design_system_and_catalogue_load_cleanly() -> None:
     design = load_design_system(REPO_ROOT)
     icons = discover_icons(REPO_ROOT, design)
     compat = load_compatibility_maps(REPO_ROOT, icons)
-    assert len(icons) == 231
+    inventory = json.loads((REPO_ROOT / "compatibility/inventory.json").read_text())
+    assert inventory["designVersion"] == design.version
+    assert inventory["canonicalIds"] == sorted(icons)
+    assert inventory["canonicalIconCount"] == len(icons)
+    assert inventory["familyCounts"] == Counter(i.family for i in icons.values())
     assert "application/terminal" in icons
     assert "application/calendar" in icons
     assert "settings/fingerprint" in icons
@@ -311,3 +316,58 @@ def test_clear_transmits_the_background_without_erasing_the_subject() -> None:
                 field = alpha.getpixel((48, 18))
                 assert 70 < field < 205, (name, appearance, field)
                 assert alpha.crop((23, 23, 73, 73)).getextrema()[1] > field + 40
+
+
+def test_stock_name_coverage_and_distinct_commands() -> None:
+    inventory = json.loads((REPO_ROOT / "compatibility/inventory.json").read_text())
+    spec = inventory["referenceSources"]["freedesktop"]
+    names = set(spec["names"])
+    excluded = {n for n in names if n.startswith("face-") or n == "flag-aa"}
+    assert len(names) == 288
+    assert set(spec["excluded"]) == excluded
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    linux = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    assert set(linux) & names == names - excluded
+    for group in (
+        ("media-seek-forward", "media-skip-forward", "go-next"),
+        ("mail-reply-all", "mail-reply-sender", "mail-forward"),
+        ("document-save", "document-save-as"),
+        ("audio-volume-low", "audio-volume-medium", "audio-volume-high"),
+        ("battery-caution", "battery-low"),
+        ("camera-photo", "camera-video", "camera-web"),
+    ):
+        assert len({json.dumps(linux[key], sort_keys=True) for key in group}) == len(group)
+    for key, target in linux.items():
+        if key.endswith("-symbolic") and key[:-9] in linux:
+            base = linux[key[:-9]]
+            if isinstance(base, dict) and base["id"].startswith("status/"):
+                assert target == base, key
+
+
+def test_all_named_states_are_exported_and_visually_distinct() -> None:
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    for icon in icons.values():
+        if len(icon.states) < 2:
+            continue
+        variants = default_selections(icon)
+        for appearance in icon.appearances:
+            seen = set()
+            for state in icon.states:
+                args = dict(appearance=appearance, state=state, rtl=False, optical_size=None)
+                assert args in variants, (icon.id, args)
+                svg = optimize_svg(compose_svg(resolve_selection(icon, design, **args), design))
+                with Image.open(io.BytesIO(render_png_bytes(svg, 24))) as image:
+                    pixels = image.convert("RGBA").tobytes()
+                    assert pixels not in seen, (icon.id, args)
+                    seen.add(pixels)
+
+
+def test_parallel_and_serial_exports_match(tmp_path: Path) -> None:
+    ids = ["application/recovery", "action/reply-all", "status/weather", "document/json"]
+    def build(jobs: int) -> list[dict]:
+        return build_all(REPO_ROOT, tmp_path / str(jobs), icon_ids=ids, formats=("svg", "png"),
+                         jobs=jobs, with_previews=False, check_librsvg=False)["artifacts"]
+
+    assert build(1) == build(2)

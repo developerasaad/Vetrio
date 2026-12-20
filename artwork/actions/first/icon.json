@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/first",
+  "family": "action",
+  "title": "First Item",
+  "description": "First Item.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "first",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

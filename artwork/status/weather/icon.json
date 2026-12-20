@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "id": "status/weather",
+  "family": "status",
+  "title": "Weather",
+  "description": "Weather.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "weather",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "clear",
+  "states": {
+    "clear": {
+      "description": "Clear.",
+      "hideLayers": [
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-severe-alert"
+      ]
+    },
+    "clear-night": {
+      "description": "Clear night.",
+      "hideLayers": [
+        "state-clear",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-severe-alert"
+      ]
+    },
+    "few-clouds": {
+      "description": "Few clouds.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-severe-alert"
+      ]
+    },
+    "few-clouds-night": {
+      "description": "Few clouds night.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-overcast",
+        "state-fog",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-severe-alert"
+      ]
+    },
+    "overcast": {
+      "description": "Overcast.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-fog",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-severe-alert"
+      ]
+    },
+    "fog": {
+      "description": "Fog.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-severe-alert"
+      ]
+    },
+    "showers": {
+      "description": "Showers.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-severe-alert"
+      ]
+    },
+    "showers-scattered": {
+      "description": "Showers scattered.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-showers",
+        "state-snow",
+        "state-storm",
+        "state-severe-alert"
+      ]
+    },
+    "snow": {
+      "description": "Snow.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-showers",
+        "state-showers-scattered",
+        "state-storm",
+        "state-severe-alert"
+      ]
+    },
+    "storm": {
+      "description": "Storm.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-severe-alert"
+      ]
+    },
+    "severe-alert": {
+      "description": "Severe alert.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm"
+      ]
+    }
+  }
+}

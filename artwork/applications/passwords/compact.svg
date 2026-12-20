@@ -1,0 +1,24 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient data-role="shade" id="gold" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FFFCC4" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FFD73B" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FF8C12" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g transform="translate(160 104) scale(1.34)">
+    <g transform="rotate(38 0 0)">
+      <path d="M-24 16A31 31 0 1 1 24 16L12 25V72L0 86L-12 74V63L-3 54L-12 45V25ZM-8 -9A8 8 0 1 0 8 -9A8 8 0 1 0 -8 -9Z" fill="url(#opal)" fill-rule="evenodd" stroke="url(#rim)" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

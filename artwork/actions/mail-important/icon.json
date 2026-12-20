@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/mail-important",
+  "family": "action",
+  "title": "Flag Message",
+  "description": "Flag Message.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "mail",
+    "important",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

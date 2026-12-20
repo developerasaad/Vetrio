@@ -10,29 +10,76 @@
   "states": {
     "full": {
       "description": "Full charge.",
-      "hideLayers": ["bolt"],
-      "elementAttrs": { "level": { "width": "13.2", "fill": "#2D7F53" } }
+      "hideLayers": [
+        "bolt"
+      ],
+      "elementAttrs": {
+        "level": {
+          "width": "13.2",
+          "fill": "#2D7F53"
+        }
+      }
     },
     "medium": {
       "description": "Partial charge.",
-      "hideLayers": ["bolt"],
-      "elementAttrs": { "level": { "width": "7.8", "fill": "#1F2630" } }
+      "hideLayers": [
+        "bolt"
+      ],
+      "elementAttrs": {
+        "level": {
+          "width": "7.8",
+          "fill": "#1F2630"
+        }
+      }
     },
     "low": {
       "description": "Low charge warning level.",
-      "hideLayers": ["bolt"],
-      "elementAttrs": { "level": { "width": "3.0", "fill": "#B8373C" } }
+      "hideLayers": [
+        "bolt"
+      ],
+      "elementAttrs": {
+        "level": {
+          "width": "3.0",
+          "fill": "#B8373C"
+        }
+      }
     },
     "empty": {
       "description": "Depleted battery.",
-      "hideLayers": ["level", "bolt"]
+      "hideLayers": [
+        "level",
+        "bolt"
+      ]
     },
     "charging": {
       "description": "Actively charging.",
-      "showLayers": ["bolt"],
-      "elementAttrs": { "level": { "width": "9.0", "fill": "#2D7F53" } }
+      "showLayers": [
+        "bolt"
+      ],
+      "elementAttrs": {
+        "level": {
+          "width": "9.0",
+          "fill": "#2D7F53"
+        }
+      }
+    },
+    "caution": {
+      "description": "Critical charge.",
+      "hideLayers": [
+        "bolt"
+      ],
+      "elementAttrs": {
+        "level": {
+          "width": "1.5",
+          "fill": "#B8373C"
+        }
+      }
     }
   },
   "provenance": "original",
-  "keywords": ["battery", "power", "charge"]
+  "keywords": [
+    "battery",
+    "power",
+    "charge"
+  ]
 }

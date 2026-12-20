@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "application/color-picker",
+  "family": "application",
+  "title": "Color Picker",
+  "description": "Six translucent swatches beneath a glass dropper.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "color",
+    "picker",
+    "accessories"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  }
+}

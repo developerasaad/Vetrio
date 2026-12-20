@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/location",
+  "family": "action",
+  "title": "Find Location",
+  "description": "Find Location.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "location",
+    "action"
+  ],
+  "recolorable": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "application/downloads",
+  "family": "application",
+  "title": "Downloads",
+  "description": "A descending arrow and a translucent receiving tray.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "downloads",
+    "download",
+    "manager",
+    "utilities"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "indigo",
+      "shadow": "ground"
+    }
+  }
+}

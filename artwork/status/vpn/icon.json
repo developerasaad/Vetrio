@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/vpn",
+  "family": "status",
+  "title": "VPN",
+  "description": "VPN.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "vpn",
+    "status"
+  ],
+  "recolorable": true
+}

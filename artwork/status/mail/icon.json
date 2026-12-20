@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "status/mail",
+  "family": "status",
+  "title": "Mail",
+  "description": "Mail.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "mail",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "read",
+  "states": {
+    "read": {
+      "description": "Read.",
+      "hideLayers": [
+        "state-replied",
+        "state-signed",
+        "state-verified"
+      ]
+    },
+    "replied": {
+      "description": "Replied.",
+      "hideLayers": [
+        "state-read",
+        "state-signed",
+        "state-verified"
+      ]
+    },
+    "signed": {
+      "description": "Signed.",
+      "hideLayers": [
+        "state-read",
+        "state-replied",
+        "state-verified"
+      ]
+    },
+    "verified": {
+      "description": "Verified.",
+      "hideLayers": [
+        "state-read",
+        "state-replied",
+        "state-signed"
+      ]
+    }
+  }
+}

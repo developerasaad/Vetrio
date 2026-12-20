@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/launcher",
+  "family": "action",
+  "title": "Application Launcher",
+  "description": "Application Launcher.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "launcher",
+    "action"
+  ],
+  "recolorable": true
+}

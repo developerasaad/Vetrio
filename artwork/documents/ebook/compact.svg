@@ -1,0 +1,20 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <g transform="translate(128 139) scale(1.24) translate(-128 -110)">
+    <path d="M72 80Q100 72 123 86V145Q100 131 72 139ZM184 80Q156 72 133 86V145Q156 131 184 139Z" fill="#E09543"/>
+    <path d="M145 79L162 76V110L153 102L145 110Z" fill="#FFE8BF"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path d="M66.092 89.316 A73 73 0 1 1 56.109 140.676" fill="none" stroke="url(#opal)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 59L65 91L96 88" fill="none" stroke="url(#opal)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 88V130L156 149" fill="none" stroke="url(#opal)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

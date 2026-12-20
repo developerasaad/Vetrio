@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/passwords",
+  "family": "application",
+  "title": "Passwords",
+  "description": "Two interlocking key silhouettes in gold and porcelain.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "passwords",
+    "utilities",
+    "password",
+    "manager"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

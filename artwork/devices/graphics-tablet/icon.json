@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "device/graphics-tablet",
+  "family": "device",
+  "title": "Graphics Tablet",
+  "description": "Pressure stylus crossing a slate drawing surface.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "graphics",
+    "tablet",
+    "input"
+  ],
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "slate",
+      "shadow": "ground"
+    }
+  }
+}

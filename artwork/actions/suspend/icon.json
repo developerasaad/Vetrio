@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/suspend",
+  "family": "action",
+  "title": "Sleep",
+  "description": "Sleep.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "suspend",
+    "action"
+  ],
+  "recolorable": true
+}

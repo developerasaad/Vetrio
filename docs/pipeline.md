@@ -52,9 +52,12 @@ The `pipeline` package is organized by responsibility:
 ## Build flow
 
 `vetrio build` loads the design system and all descriptors, then resolves
-each declared state in Default. The primary state receives the other
-supported appearances. Compact and RTL selections use the primary state in
-Default. Family definitions limit which profiles a descriptor can request.
+each named state in every declared appearance. Icons without states receive
+one selection per appearance. The primary state also supplies the Default
+compact drawing and RTL mirror when declared. Workers receive the validated
+descriptor and shared design definitions from the parent process. This
+keeps catalogue discovery to one pass for the export jobs.
+
 For each selection it composes the SVG, validates it,
 optimizes it, and validates the result again. Raster and container formats
 are then exported from the final SVG, with a per-selection PNG cache so
@@ -82,6 +85,15 @@ optimization fidelity report and the cross-renderer metrics. `dist/` also
 receives copies of the validated compatibility maps, the preview contact
 sheets, and — for distribution — copies of `LICENSE` and `NOTICE`, so
 generated archives carry complete licensing information.
+
+## Checking an extension
+
+The tests compare the canonical IDs, family counts and design version with
+`compatibility/inventory.json`. They also check the pinned Freedesktop name
+list against the Linux map, compare named states at 24 px and verify that a
+representative serial build matches a parallel build. Review both 24 px
+symbol sheets on dark backgrounds alongside the light sheets. Long state
+labels determine the minimum column width.
 
 ## CI
 

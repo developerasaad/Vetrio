@@ -1,0 +1,31 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient data-role="pane" id="green" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#A9EE88" stop-opacity="1"/>
+      <stop offset="1" stop-color="#37C795" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="field" id="river" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#85EEFD" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2B9FFB" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="mark" id="pin" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FF716B" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#F02C49" stop-opacity="1"/>
+      <stop offset="1" stop-color="#BC0D49" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path d="M24 128C24 76 24 54 39 39Q49 29 68 27L101 132L25 157Z" fill="url(#green)"/>
+  <path d="M99 231C113 195 163 206 177 169Q197 127 232 124V128C232 180 232 202 217 217C202 232 180 232 128 232Z" fill="url(#river)"/>
+  <path d="M71 35L123 224M33 155L223 90" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M204 188L154 151L82 180" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 163C144 163 102 117 102 92A48 48 0 0 1 198 92C198 117 156 163 150 163ZM132 91A18 18 0 1 0 168 91A18 18 0 1 0 132 91Z" fill="url(#pin)" fill-rule="evenodd" stroke="url(#rim)" stroke-width="2"/>
+</svg>

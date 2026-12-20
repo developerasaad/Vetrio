@@ -1,0 +1,39 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient data-role="recess" id="deep" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#101B35" stop-opacity="1"/>
+      <stop offset="1" stop-color="#334567" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="blue" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#48DEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#188EFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#3245CA" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <rect x="23" y="57" width="210" height="148" rx="24" fill="none"/>
+  </g>
+  <rect x="46" y="69" width="175" height="124" rx="14" fill="url(#deep)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M76 151Q124 64 90 147Q80 174 129 131" fill="none" stroke="#40B9FE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#touch)">
+    <g transform="rotate(33 163 108)">
+      <rect x="153" y="23" width="20" height="148" rx="10" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M153 161H173L163 190Z" fill="url(#opal)"/>
+      <rect x="153" y="46" width="20" height="12" rx="2" fill="url(#blue)"/>
+    </g>
+  </g>
+  <circle cx="35" cy="130" r="5" fill="url(#well)"/>
+</svg>

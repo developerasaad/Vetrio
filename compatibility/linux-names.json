@@ -5,20 +5,27 @@
   "mappings": {
     "accessories-calculator": "application/calculator",
     "accessories-character-map": "application/character-map",
+    "accessories-color-picker": "application/color-picker",
     "accessories-dictionary": "application/dictionary",
+    "accessories-notes": "application/notes",
     "accessories-screenshot": "application/screenshot",
     "accessories-screenshot-tool": "application/screenshot",
     "accessories-text-editor": "application/text-editor",
-    "address-book-new": "application/contacts",
+    "address-book-new": "action/new-address-book",
+    "address-book-new-symbolic": "action/new-address-book",
     "airplane-mode-symbolic": "status/airplane",
     "application-certificate": "document/certificate",
-    "application-exit": "action/logout",
+    "application-epub+zip": "document/ebook",
+    "application-exit": "action/quit",
+    "application-exit-symbolic": "action/quit",
+    "application-json": "document/json",
     "application-pdf": "document/pdf",
     "application-vnd.sqlite3": "document/database",
     "application-x-archive": "document/archive",
     "application-x-cd-image": "document/disk-image",
     "application-x-executable": "document/executable",
     "application-x-generic": "document/generic",
+    "application-x-shellscript": "document/shell-script",
     "application-zip": "document/archive",
     "applications-accessories": "category/accessories",
     "applications-development": "category/development",
@@ -27,18 +34,40 @@
     "applications-games": "category/games",
     "applications-graphics": "category/graphics",
     "applications-internet": "category/internet",
+    "applications-maps": "application/maps",
     "applications-multimedia": "category/multimedia",
     "applications-office": "category/office",
     "applications-other": "category/other",
     "applications-science": "category/science",
     "applications-system": "category/system",
     "applications-utilities": "category/utilities",
-    "appointment-new": "application/calendar",
+    "applications-weather": "application/weather",
+    "appointment-missed": {
+      "id": "status/appointment",
+      "state": "missed"
+    },
+    "appointment-missed-symbolic": {
+      "id": "status/appointment",
+      "state": "missed"
+    },
+    "appointment-new": "action/new-appointment",
+    "appointment-new-symbolic": "action/new-appointment",
+    "appointment-soon": {
+      "id": "status/appointment",
+      "state": "soon"
+    },
+    "appointment-soon-symbolic": {
+      "id": "status/appointment",
+      "state": "soon"
+    },
     "ark": "application/archive-manager",
-    "audio-card": "device/speaker",
+    "audio-card": "device/audio-interface",
     "audio-headphones": "device/headphones",
     "audio-headset": "device/headphones",
+    "audio-headset-symbolic": "status/headset",
     "audio-input-microphone": "device/microphone",
+    "audio-interface": "device/audio-interface",
+    "audio-recorder": "application/sound-recorder",
     "audio-speakers": "device/speaker",
     "audio-volume-high": {
       "id": "status/volume",
@@ -58,11 +87,11 @@
     },
     "audio-volume-medium": {
       "id": "status/volume",
-      "state": "high"
+      "state": "medium"
     },
     "audio-volume-medium-symbolic": {
       "id": "status/volume",
-      "state": "high"
+      "state": "medium"
     },
     "audio-volume-muted": {
       "id": "status/volume",
@@ -79,11 +108,11 @@
     },
     "battery-caution": {
       "id": "status/battery",
-      "state": "low"
+      "state": "caution"
     },
     "battery-caution-symbolic": {
       "id": "status/battery",
-      "state": "low"
+      "state": "caution"
     },
     "battery-charging-symbolic": {
       "id": "status/battery",
@@ -105,6 +134,10 @@
       "id": "status/battery",
       "state": "low"
     },
+    "battery-low-symbolic": {
+      "id": "status/battery",
+      "state": "low"
+    },
     "bluetooth-active-symbolic": {
       "id": "status/bluetooth",
       "state": "on"
@@ -117,49 +150,85 @@
       "id": "status/bluetooth",
       "state": "off"
     },
-    "camera-photo": "application/camera",
-    "camera-video": "device/webcam",
+    "call-start": "action/call-start",
+    "call-start-symbolic": "action/call-start",
+    "call-stop": "action/call-stop",
+    "call-stop-symbolic": "action/call-stop",
+    "camera-on": "status/camera-active",
+    "camera-photo": "device/camera",
+    "camera-photo-symbolic": "device/camera",
+    "camera-video": "device/video-camera",
     "camera-web": "device/webcam",
+    "color-picker": "application/color-picker",
     "computer": "system-object/computer",
     "computer-laptop": "device/laptop",
-    "contact-new": "application/contacts",
+    "contact-new": "action/new-contact",
+    "contact-new-symbolic": "action/new-contact",
     "dialog-error": "status/error",
-    "dialog-information": "application/system-information",
+    "dialog-error-symbolic": "status/error",
+    "dialog-information": "status/info",
+    "dialog-information-symbolic": "status/info",
     "dialog-password": "action/lock",
+    "dialog-password-symbolic": "action/lock",
     "dialog-question": "action/help",
+    "dialog-question-symbolic": "action/help",
     "dialog-warning": "status/warning",
+    "dialog-warning-symbolic": "status/warning",
+    "disk-image-writer": "application/disk-image-writer",
     "display-brightness-symbolic": {
       "id": "status/brightness",
       "state": "high"
     },
     "document-new": "action/new-file",
+    "document-new-symbolic": "action/new-file",
     "document-open": "action/open",
     "document-open-recent": "folder/recent",
+    "document-open-symbolic": "action/open",
     "document-page-setup": "action/settings",
+    "document-page-setup-symbolic": "action/settings",
     "document-print": "action/print",
     "document-print-preview": "application/preview",
+    "document-print-symbolic": "action/print",
     "document-properties": "action/info",
+    "document-properties-symbolic": "action/info",
     "document-revert": "action/undo",
+    "document-revert-symbolic": "action/undo",
     "document-save": "action/save",
-    "document-save-as": "action/save",
+    "document-save-as": "action/save-as",
+    "document-save-as-symbolic": "action/save-as",
+    "document-save-symbolic": "action/save",
+    "document-scanner": "application/document-scanner",
     "document-send": "action/send",
+    "document-send-symbolic": "action/send",
     "dolphin": "application/file-manager",
+    "download-manager": "application/downloads",
     "drive-harddisk": "device/hdd",
+    "drive-harddisk-external": "device/external-drive",
     "drive-harddisk-solidstate": "device/ssd",
     "drive-harddisk-utility": "application/disk-utility",
     "drive-optical": "device/optical-drive",
-    "drive-removable-media": "device/usb-drive",
+    "drive-removable-media": "device/external-drive",
     "drive-removable-media-usb": "device/usb-drive",
-    "edit-clear": "action/delete",
+    "edit-clear": "action/clear",
+    "edit-clear-symbolic": "action/clear",
     "edit-copy": "action/copy",
+    "edit-copy-symbolic": "action/copy",
     "edit-cut": "action/cut",
+    "edit-cut-symbolic": "action/cut",
     "edit-delete": "action/delete",
+    "edit-delete-symbolic": "action/delete",
     "edit-find": "action/search",
-    "edit-find-replace": "action/edit",
+    "edit-find-replace": "action/find-replace",
+    "edit-find-replace-symbolic": "action/find-replace",
+    "edit-find-symbolic": "action/search",
     "edit-paste": "action/paste",
+    "edit-paste-symbolic": "action/paste",
     "edit-redo": "action/redo",
+    "edit-redo-symbolic": "action/redo",
     "edit-select-all": "action/select-all",
+    "edit-select-all-symbolic": "action/select-all",
     "edit-undo": "action/undo",
+    "edit-undo-symbolic": "action/undo",
     "emblem-default": "emblem/default",
     "emblem-documents": "emblem/documents",
     "emblem-downloads": "emblem/downloads",
@@ -179,19 +248,28 @@
     "emblem-warning": "emblem/warning",
     "eog": "application/photo-viewer",
     "file-roller": "application/archive-manager",
+    "find-location": "action/location",
+    "find-location-symbolic": "action/location",
     "folder": "folder/folder",
+    "folder-applications": "folder/applications",
+    "folder-backup": "folder/backup",
     "folder-cloud": "folder/cloud",
+    "folder-code": "folder/code",
+    "folder-development": "folder/code",
     "folder-documents": "folder/documents",
     "folder-download": "folder/downloads",
     "folder-downloads": "folder/downloads",
     "folder-drag-accept": "folder/folder",
     "folder-home": "folder/home",
     "folder-images": "folder/pictures",
+    "folder-locked": "folder/locked",
     "folder-music": "folder/music",
     "folder-network": "folder/network",
     "folder-new": "action/new-folder",
+    "folder-new-symbolic": "action/new-folder",
     "folder-open": "folder/folder",
     "folder-pictures": "folder/pictures",
+    "folder-private": "folder/locked",
     "folder-publicshare": "folder/public",
     "folder-recent": "folder/recent",
     "folder-remote": "folder/remote",
@@ -200,54 +278,187 @@
     "folder-videos": "folder/videos",
     "folder-visiting": "folder/folder",
     "font-x-generic": "document/font",
+    "format-indent-less": "action/indent-less",
+    "format-indent-less-symbolic": "action/indent-less",
+    "format-indent-more": "action/indent-more",
+    "format-indent-more-symbolic": "action/indent-more",
+    "format-justify-center": "action/align-center",
+    "format-justify-center-symbolic": "action/align-center",
+    "format-justify-fill": "action/align-fill",
+    "format-justify-fill-symbolic": "action/align-fill",
+    "format-justify-left": "action/align-left",
+    "format-justify-left-symbolic": "action/align-left",
+    "format-justify-right": "action/align-right",
+    "format-justify-right-symbolic": "action/align-right",
+    "format-text-bold": "action/bold",
+    "format-text-bold-symbolic": "action/bold",
+    "format-text-direction-ltr": "action/text-ltr",
+    "format-text-direction-ltr-symbolic": "action/text-ltr",
+    "format-text-direction-rtl": "action/text-rtl",
+    "format-text-direction-rtl-symbolic": "action/text-rtl",
+    "format-text-italic": "action/italic",
+    "format-text-italic-symbolic": "action/italic",
+    "format-text-strikethrough": "action/strikethrough",
+    "format-text-strikethrough-symbolic": "action/strikethrough",
+    "format-text-underline": "action/underline",
+    "format-text-underline-symbolic": "action/underline",
     "gnome-calculator": "application/calculator",
     "gnome-clocks": "application/clock",
     "gnome-control-center": "application/system-settings",
     "gnome-disks": "application/disk-utility",
     "gnome-system-monitor": "application/activity-monitor",
-    "go-bottom": "action/down",
+    "go-bottom": "action/bottom",
+    "go-bottom-symbolic": "action/bottom",
     "go-down": "action/down",
-    "go-first": "action/back",
+    "go-down-symbolic": "action/down",
+    "go-first": "action/first",
+    "go-first-symbolic": "action/first",
     "go-home": "action/home",
-    "go-jump": "action/forward",
-    "go-last": "action/forward",
+    "go-home-symbolic": "action/home",
+    "go-jump": "action/jump",
+    "go-jump-symbolic": "action/jump",
+    "go-last": "action/last",
+    "go-last-symbolic": "action/last",
     "go-next": "action/forward",
+    "go-next-symbolic": "action/forward",
     "go-previous": "action/back",
-    "go-top": "action/up",
+    "go-previous-symbolic": "action/back",
+    "go-top": "action/top",
+    "go-top-symbolic": "action/top",
     "go-up": "action/up",
+    "go-up-symbolic": "action/up",
     "help-about": "action/info",
+    "help-about-symbolic": "action/info",
     "help-browser": "application/help",
     "help-contents": "application/help",
     "help-faq": "application/help",
+    "image-loading": {
+      "id": "status/image",
+      "state": "loading"
+    },
+    "image-loading-symbolic": {
+      "id": "status/image",
+      "state": "loading"
+    },
+    "image-missing": {
+      "id": "status/image",
+      "state": "missing"
+    },
+    "image-missing-symbolic": {
+      "id": "status/image",
+      "state": "missing"
+    },
+    "image-svg+xml": "document/svg",
+    "image-svg+xml-compressed": "document/svg",
     "image-x-generic": "document/image",
     "input-gaming": "device/gamepad",
     "input-keyboard": "device/keyboard",
     "input-mouse": "device/mouse",
-    "input-tablet": "device/tablet",
+    "input-tablet": "device/graphics-tablet",
     "input-touchpad": "device/touchpad",
+    "insert-image": "action/insert-image",
+    "insert-image-symbolic": "action/insert-image",
     "insert-link": "action/link",
+    "insert-link-symbolic": "action/link",
+    "insert-object": "action/insert-object",
+    "insert-object-symbolic": "action/insert-object",
+    "insert-text": "action/insert-text",
+    "insert-text-symbolic": "action/insert-text",
     "internet-mail": "application/mail",
     "internet-web-browser": "application/browser",
     "kate": "application/text-editor",
     "konsole": "application/terminal",
     "list-add": "action/add",
+    "list-add-symbolic": "action/add",
     "list-remove": "action/remove",
+    "list-remove-symbolic": "action/remove",
+    "location-services-active": "status/location-active",
     "mail-attachment": "action/attach",
+    "mail-attachment-symbolic": "action/attach",
     "mail-client": "application/mail",
-    "mail-forward": "action/forward",
+    "mail-forward": "action/forward-message",
+    "mail-forward-symbolic": "action/forward-message",
+    "mail-mark-important": "action/mail-important",
+    "mail-mark-important-symbolic": "action/mail-important",
+    "mail-mark-junk": "action/junk",
+    "mail-mark-junk-symbolic": "action/junk",
+    "mail-mark-notjunk": "action/not-junk",
+    "mail-mark-notjunk-symbolic": "action/not-junk",
+    "mail-mark-read": "action/mark-read",
+    "mail-mark-read-symbolic": "action/mark-read",
     "mail-mark-unread": "status/mail-unread",
-    "mail-message-new": "action/edit",
-    "mail-reply-all": "action/reply",
+    "mail-mark-unread-symbolic": "status/mail-unread",
+    "mail-message-new": "action/compose",
+    "mail-message-new-symbolic": "action/compose",
+    "mail-read": {
+      "id": "status/mail",
+      "state": "read"
+    },
+    "mail-read-symbolic": {
+      "id": "status/mail",
+      "state": "read"
+    },
+    "mail-replied": {
+      "id": "status/mail",
+      "state": "replied"
+    },
+    "mail-replied-symbolic": {
+      "id": "status/mail",
+      "state": "replied"
+    },
+    "mail-reply-all": "action/reply-all",
+    "mail-reply-all-symbolic": "action/reply-all",
     "mail-reply-sender": "action/reply",
+    "mail-reply-sender-symbolic": "action/reply",
     "mail-send": "action/send",
+    "mail-send-receive": "action/send-receive",
+    "mail-send-receive-symbolic": "action/send-receive",
+    "mail-send-symbolic": "action/send",
+    "mail-signed": {
+      "id": "status/mail",
+      "state": "signed"
+    },
+    "mail-signed-symbolic": {
+      "id": "status/mail",
+      "state": "signed"
+    },
+    "mail-signed-verified": {
+      "id": "status/mail",
+      "state": "verified"
+    },
+    "mail-signed-verified-symbolic": {
+      "id": "status/mail",
+      "state": "verified"
+    },
     "mail-unread": "status/mail-unread",
+    "mail-unread-symbolic": "status/mail-unread",
+    "maps": "application/maps",
+    "media-eject": "action/eject",
+    "media-eject-symbolic": "action/eject",
     "media-flash": "device/sdcard",
-    "media-floppy": "device/hdd",
+    "media-floppy": "device/floppy",
     "media-optical": "device/optical-drive",
     "media-playback-pause": "action/pause",
+    "media-playback-pause-symbolic": "action/pause",
     "media-playback-start": "action/play",
+    "media-playback-start-symbolic": "action/play",
     "media-playback-stop": "action/stop",
-    "media-tape": "document/archive",
+    "media-playback-stop-symbolic": "action/stop",
+    "media-playlist-repeat": "action/repeat",
+    "media-playlist-repeat-symbolic": "action/repeat",
+    "media-playlist-shuffle": "action/shuffle",
+    "media-playlist-shuffle-symbolic": "action/shuffle",
+    "media-record": "action/record",
+    "media-record-symbolic": "action/record",
+    "media-seek-backward": "action/seek-backward",
+    "media-seek-backward-symbolic": "action/seek-backward",
+    "media-seek-forward": "action/seek-forward",
+    "media-seek-forward-symbolic": "action/seek-forward",
+    "media-skip-backward": "action/skip-backward",
+    "media-skip-backward-symbolic": "action/skip-backward",
+    "media-skip-forward": "action/skip-forward",
+    "media-skip-forward-symbolic": "action/skip-forward",
+    "media-tape": "device/tape",
     "message-rfc822": "document/email",
     "microphone-sensitivity-high-symbolic": {
       "id": "status/microphone",
@@ -260,6 +471,7 @@
     "modem": "device/router",
     "mpv": "application/video-player",
     "multimedia-audio-player": "application/music-player",
+    "multimedia-audio-recorder": "application/sound-recorder",
     "multimedia-player": "application/music-player",
     "multimedia-video-player": "application/video-player",
     "multimedia-volume-control": "settings/sound",
@@ -267,12 +479,54 @@
       "id": "status/ethernet",
       "state": "limited"
     },
+    "network-error-symbolic": {
+      "id": "status/ethernet",
+      "state": "limited"
+    },
+    "network-idle": {
+      "id": "status/network-traffic",
+      "state": "idle"
+    },
+    "network-idle-symbolic": {
+      "id": "status/network-traffic",
+      "state": "idle"
+    },
     "network-offline": {
       "id": "status/ethernet",
       "state": "off"
     },
+    "network-offline-symbolic": {
+      "id": "status/ethernet",
+      "state": "off"
+    },
+    "network-receive": {
+      "id": "status/network-traffic",
+      "state": "receive"
+    },
+    "network-receive-symbolic": {
+      "id": "status/network-traffic",
+      "state": "receive"
+    },
     "network-router": "device/router",
-    "network-server": "folder/network",
+    "network-server": "device/server",
+    "network-transmit": {
+      "id": "status/network-traffic",
+      "state": "transmit"
+    },
+    "network-transmit-receive": {
+      "id": "status/network-traffic",
+      "state": "both"
+    },
+    "network-transmit-receive-symbolic": {
+      "id": "status/network-traffic",
+      "state": "both"
+    },
+    "network-transmit-symbolic": {
+      "id": "status/network-traffic",
+      "state": "transmit"
+    },
+    "network-vpn": "status/vpn",
+    "network-vpn-symbolic": "status/vpn",
     "network-wired": {
       "id": "status/ethernet",
       "state": "connected"
@@ -289,6 +543,7 @@
       "id": "status/wifi",
       "state": "full"
     },
+    "network-wireless-hotspot": "status/hotspot",
     "network-wireless-offline-symbolic": {
       "id": "status/wifi",
       "state": "off"
@@ -307,6 +562,7 @@
     },
     "network-workgroup": "folder/network",
     "night-light-symbolic": "status/night-light",
+    "notes": "application/notes",
     "notifications-disabled-symbolic": {
       "id": "status/notification",
       "state": "muted"
@@ -315,6 +571,14 @@
       "id": "status/notification",
       "state": "active"
     },
+    "object-flip-horizontal": "action/flip-horizontal",
+    "object-flip-horizontal-symbolic": "action/flip-horizontal",
+    "object-flip-vertical": "action/flip-vertical",
+    "object-flip-vertical-symbolic": "action/flip-vertical",
+    "object-rotate-left": "action/rotate-left",
+    "object-rotate-left-symbolic": "action/rotate-left",
+    "object-rotate-right": "action/rotate-right",
+    "object-rotate-right-symbolic": "action/rotate-right",
     "office-address-book": "application/contacts",
     "office-calendar": "application/calendar",
     "open-menu-symbolic": "action/menu",
@@ -326,6 +590,7 @@
     "org.gnome.Terminal": "application/terminal",
     "org.gnome.TextEditor": "application/text-editor",
     "package-x-generic": "document/package",
+    "password-manager": "application/passwords",
     "pda": "device/phone",
     "phone": "device/phone",
     "preferences-desktop": "settings/general",
@@ -344,19 +609,47 @@
     "preferences-other": "settings/general",
     "preferences-system": "application/system-settings",
     "preferences-system-bluetooth": "settings/bluetooth",
+    "preferences-system-location": "settings/location",
     "preferences-system-network": "settings/network",
     "preferences-system-network-wifi": "settings/wifi",
     "preferences-system-notifications": "settings/notifications",
     "preferences-system-power": "settings/power",
+    "preferences-system-printers": "settings/printers",
     "preferences-system-privacy": "settings/privacy",
+    "preferences-system-sharing": "settings/sharing",
+    "preferences-system-storage": "settings/storage",
     "preferences-system-time": "application/clock",
     "preferences-system-users": "settings/accounts",
+    "preferences-system-vpn": "settings/vpn",
     "printer": "device/printer",
-    "printer-error": "status/error",
+    "printer-error": {
+      "id": "status/printer",
+      "state": "error"
+    },
+    "printer-error-symbolic": {
+      "id": "status/printer",
+      "state": "error"
+    },
+    "printer-printing": {
+      "id": "status/printer",
+      "state": "printing"
+    },
+    "printer-printing-symbolic": {
+      "id": "status/printer",
+      "state": "printing"
+    },
     "process-stop": "action/stop",
+    "process-stop-symbolic": "action/stop",
+    "process-working": "status/busy",
+    "process-working-symbolic": "status/busy",
     "rhythmbox": "application/music-player",
     "scanner": "device/scanner",
+    "scanner-utility": "application/document-scanner",
     "security-high": {
+      "id": "status/security",
+      "state": "high"
+    },
+    "security-high-symbolic": {
       "id": "status/security",
       "state": "high"
     },
@@ -364,13 +657,40 @@
       "id": "status/security",
       "state": "low"
     },
+    "security-low-symbolic": {
+      "id": "status/security",
+      "state": "low"
+    },
     "security-medium": {
       "id": "status/security",
       "state": "medium"
     },
+    "security-medium-symbolic": {
+      "id": "status/security",
+      "state": "medium"
+    },
+    "security-vpn": "status/vpn",
+    "server": "device/server",
     "smartphone": "device/phone",
-    "software-update-available": "settings/software-update",
-    "software-update-urgent": "status/warning",
+    "software-update-available": {
+      "id": "status/update",
+      "state": "available"
+    },
+    "software-update-available-symbolic": {
+      "id": "status/update",
+      "state": "available"
+    },
+    "software-update-urgent": {
+      "id": "status/update",
+      "state": "urgent"
+    },
+    "software-update-urgent-symbolic": {
+      "id": "status/update",
+      "state": "urgent"
+    },
+    "sound-recorder": "application/sound-recorder",
+    "start-here": "action/launcher",
+    "start-here-symbolic": "action/launcher",
     "sync-error": {
       "id": "status/sync",
       "state": "error"
@@ -379,24 +699,91 @@
       "id": "status/sync",
       "state": "active"
     },
+    "sync-synchronizing-symbolic": {
+      "id": "status/sync",
+      "state": "active"
+    },
+    "system-backup": "application/backups",
     "system-file-manager": "application/file-manager",
     "system-help": "application/help",
     "system-lock-screen": "action/lock",
+    "system-lock-screen-symbolic": "action/lock",
     "system-log-out": "action/logout",
+    "system-log-out-symbolic": "action/logout",
+    "system-log-viewer": "application/system-log",
     "system-reboot": "action/restart",
+    "system-reboot-symbolic": "action/restart",
+    "system-recovery": "application/recovery",
     "system-run": "application/terminal",
     "system-search": "action/search",
+    "system-search-symbolic": "action/search",
     "system-shutdown": "action/power",
+    "system-shutdown-symbolic": "action/power",
     "system-software-install": "application/installer",
     "system-software-update": "settings/software-update",
+    "system-suspend": "action/suspend",
+    "system-switch-user": "action/switch-user",
+    "task-due": {
+      "id": "status/task",
+      "state": "due"
+    },
+    "task-due-symbolic": {
+      "id": "status/task",
+      "state": "due"
+    },
+    "task-past-due": {
+      "id": "status/task",
+      "state": "past-due"
+    },
+    "task-past-due-symbolic": {
+      "id": "status/task",
+      "state": "past-due"
+    },
     "text-html": "document/html",
+    "text-markdown": "document/markdown",
     "text-x-generic": "document/text",
     "text-x-generic-template": "document/template",
     "text-x-script": "document/source-code",
+    "text-x-shellscript": "document/shell-script",
+    "tools-check-spelling": "action/spell-check",
+    "tools-check-spelling-symbolic": "action/spell-check",
     "totem": "application/video-player",
+    "transform-crop": "action/crop",
+    "user-available": {
+      "id": "status/presence",
+      "state": "available"
+    },
+    "user-available-symbolic": {
+      "id": "status/presence",
+      "state": "available"
+    },
+    "user-away": {
+      "id": "status/presence",
+      "state": "away"
+    },
+    "user-away-symbolic": {
+      "id": "status/presence",
+      "state": "away"
+    },
     "user-bookmarks": "folder/favorites",
     "user-desktop": "folder/desktop",
     "user-home": "system-object/user-home",
+    "user-idle": {
+      "id": "status/presence",
+      "state": "idle"
+    },
+    "user-idle-symbolic": {
+      "id": "status/presence",
+      "state": "idle"
+    },
+    "user-offline": {
+      "id": "status/presence",
+      "state": "offline"
+    },
+    "user-offline-symbolic": {
+      "id": "status/presence",
+      "state": "offline"
+    },
     "user-trash": {
       "id": "system-object/trash",
       "state": "empty"
@@ -405,30 +792,135 @@
       "id": "system-object/trash",
       "state": "full"
     },
+    "utilities-backup": "application/backups",
+    "utilities-downloads": "application/downloads",
     "utilities-file-archiver": "application/archive-manager",
+    "utilities-log-viewer": "application/system-log",
+    "utilities-passwords": "application/passwords",
+    "utilities-recovery": "application/recovery",
     "utilities-system-monitor": "application/activity-monitor",
     "utilities-terminal": "application/terminal",
     "video-display": "device/display",
     "video-x-generic": "document/video",
     "view-fullscreen": "action/fullscreen",
+    "view-fullscreen-symbolic": "action/fullscreen",
     "view-grid": "action/view-grid",
     "view-list": "action/view-list",
     "view-more-symbolic": "action/more",
     "view-refresh": "action/refresh",
+    "view-refresh-symbolic": "action/refresh",
     "view-restore": "action/restore",
+    "view-restore-symbolic": "action/restore",
     "view-sort-ascending": "action/sort-asc",
+    "view-sort-ascending-symbolic": "action/sort-asc",
     "view-sort-descending": "action/sort-desc",
+    "view-sort-descending-symbolic": "action/sort-desc",
+    "weather": "application/weather",
+    "weather-clear": {
+      "id": "status/weather",
+      "state": "clear"
+    },
+    "weather-clear-night": {
+      "id": "status/weather",
+      "state": "clear-night"
+    },
+    "weather-clear-night-symbolic": {
+      "id": "status/weather",
+      "state": "clear-night"
+    },
+    "weather-clear-symbolic": {
+      "id": "status/weather",
+      "state": "clear"
+    },
+    "weather-few-clouds": {
+      "id": "status/weather",
+      "state": "few-clouds"
+    },
+    "weather-few-clouds-night": {
+      "id": "status/weather",
+      "state": "few-clouds-night"
+    },
+    "weather-few-clouds-night-symbolic": {
+      "id": "status/weather",
+      "state": "few-clouds-night"
+    },
+    "weather-few-clouds-symbolic": {
+      "id": "status/weather",
+      "state": "few-clouds"
+    },
+    "weather-fog": {
+      "id": "status/weather",
+      "state": "fog"
+    },
+    "weather-fog-symbolic": {
+      "id": "status/weather",
+      "state": "fog"
+    },
+    "weather-overcast": {
+      "id": "status/weather",
+      "state": "overcast"
+    },
+    "weather-overcast-symbolic": {
+      "id": "status/weather",
+      "state": "overcast"
+    },
+    "weather-severe-alert": {
+      "id": "status/weather",
+      "state": "severe-alert"
+    },
+    "weather-severe-alert-symbolic": {
+      "id": "status/weather",
+      "state": "severe-alert"
+    },
+    "weather-showers": {
+      "id": "status/weather",
+      "state": "showers"
+    },
+    "weather-showers-scattered": {
+      "id": "status/weather",
+      "state": "showers-scattered"
+    },
+    "weather-showers-scattered-symbolic": {
+      "id": "status/weather",
+      "state": "showers-scattered"
+    },
+    "weather-showers-symbolic": {
+      "id": "status/weather",
+      "state": "showers"
+    },
+    "weather-snow": {
+      "id": "status/weather",
+      "state": "snow"
+    },
+    "weather-snow-symbolic": {
+      "id": "status/weather",
+      "state": "snow"
+    },
+    "weather-storm": {
+      "id": "status/weather",
+      "state": "storm"
+    },
+    "weather-storm-symbolic": {
+      "id": "status/weather",
+      "state": "storm"
+    },
     "web-browser": "application/browser",
     "window-close": "action/close",
+    "window-close-symbolic": "action/close",
     "window-new": "action/new-window",
+    "window-new-symbolic": "action/new-window",
     "x-office-address-book": "application/contacts",
     "x-office-calendar": "document/calendar",
     "x-office-document": "document/office-document",
     "x-office-presentation": "document/presentation",
     "x-office-spreadsheet": "document/spreadsheet",
     "zoom-fit-best": "action/zoom-fit",
+    "zoom-fit-best-symbolic": "action/zoom-fit",
     "zoom-in": "action/zoom-in",
-    "zoom-original": "action/zoom-fit",
-    "zoom-out": "action/zoom-out"
+    "zoom-in-symbolic": "action/zoom-in",
+    "zoom-original": "action/zoom-original",
+    "zoom-original-symbolic": "action/zoom-original",
+    "zoom-out": "action/zoom-out",
+    "zoom-out-symbolic": "action/zoom-out"
   }
 }

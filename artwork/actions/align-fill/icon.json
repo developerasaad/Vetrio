@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/align-fill",
+  "family": "action",
+  "title": "Justify",
+  "description": "Justify.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "align",
+    "fill",
+    "action"
+  ],
+  "recolorable": true
+}

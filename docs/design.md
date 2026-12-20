@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 231 canonical concepts. Each family is defined in
+Ten families cover the 335 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -85,7 +85,7 @@ The compositor removes these annotations from exported SVGs.
 Run a full build to clear stale files. Replace requests for tinted artwork or
 illustrative monochrome with Default or Dark. Clear is available only for the
 two families listed above. Check the catalogue for the exact file paths and
-available states. Names and compatibility maps are unchanged.
+available states. See [coverage changes](coverage.md) for the updated name mappings.
 
 ## Optical sizes
 
@@ -93,7 +93,7 @@ Icons that need legibility at small sizes declare `opticalSizes.compact` in
 their descriptor, pointing at a dedicated compact drawing (`compact.svg`).
 The build uses the compact drawing for default PNG, ICO and ICNS frames up
 to 32 px, while the default SVG remains the full drawing; SVG consumers can
-choose the `--compact` variant at small sizes. Thirty-two icons currently
+choose the `--compact` variant at small sizes. Forty-three icons currently
 declare compact masters — all document icons plus a set of applications
 including Clock, Calendar, System Settings, Disk Utility and Terminal. When
 authoring a new optical master, check the actual 16, 24 and 32 px exports
@@ -101,13 +101,17 @@ against the 48 px version, with the light and dark sheets inspected together.
 
 ## State and direction
 
-Some icons declare states (for example `trash` with `empty` and `full`, or
-battery level variations) as layer visibility overrides and element
-attribute changes resolved at selection time. Directional icons declare an
-RTL flag; the composer mirrors the drawing inside a clean root transform for
-right-to-left locales. Recolorable symbolic icons use `currentColor` in the
-authored source, with a fixed-ink equivalent substituted when rasterized
-standalone.
+A named state describes what the icon communicates. Appearance controls its
+treatment. A disconnected network stays disconnected in Dark, and a full
+Trash keeps its contents. Descriptors use layer visibility or element
+attributes to express the differences. Each state must have a distinct
+drawing at 24 px even when it shares the same colour as its neighbours.
+
+Use the direction flag when the meaning changes with reading order. Reply
+All and First Item mirror for RTL. Seek Forward, Rotate Left, Align Left and
+the two explicit text-direction controls retain their physical directions.
+Recolorable Default SVGs use `currentColor` for the main ink. A host can set
+this colour when embedding the SVG inline.
 
 ## Coverage and compatibility
 

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/save-as",
+  "family": "action",
+  "title": "Save As",
+  "description": "Save As.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "save",
+    "as",
+    "action"
+  ],
+  "recolorable": true
+}

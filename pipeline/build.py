@@ -45,30 +45,6 @@ def _sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def _build_single_icon(
-    root_str: str,
-    staging_str: str,
-    icon_id: str,
-    formats: tuple[str, ...],
-    check_opt_fidelity: bool,
-    check_librsvg: bool,
-) -> tuple[dict[str, Any], list[ExportArtifact], list[dict[str, Any]], list[dict[str, Any]]]:
-    """Compose, validate, and export one icon's selections into staging."""
-    root = Path(root_str)
-    staging = Path(staging_str)
-    design = load_design_system(root)
-    all_icons = discover_icons(root, design)
-    icon = all_icons[icon_id]
-    return _process_icon(
-        icon,
-        design,
-        staging,
-        formats=formats,
-        check_opt_fidelity=check_opt_fidelity,
-        check_librsvg=check_librsvg,
-    )
-
-
 def _process_icon(
     icon: IconDescriptor,
     design: Any,
@@ -342,13 +318,13 @@ def build_all(
             with concurrent.futures.ProcessPoolExecutor(max_workers=worker_count) as pool:
                 futures = [
                     pool.submit(
-                        _build_single_icon,
-                        str(root),
-                        str(staging),
-                        icon_id,
-                        formats,
-                        check_opt_fidelity,
-                        check_librsvg,
+                        _process_icon,
+                        selected_icons[icon_id],
+                        design,
+                        staging,
+                        formats=formats,
+                        check_opt_fidelity=check_opt_fidelity,
+                        check_librsvg=check_librsvg,
                     )
                     for icon_id in sorted(selected_icons.keys())
                 ]

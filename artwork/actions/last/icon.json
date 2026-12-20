@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/last",
+  "family": "action",
+  "title": "Last Item",
+  "description": "Last Item.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "last",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

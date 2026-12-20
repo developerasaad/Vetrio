@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/skip-forward",
+  "family": "action",
+  "title": "Next Track",
+  "description": "Next Track.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "skip",
+    "forward",
+    "action"
+  ],
+  "recolorable": true
+}

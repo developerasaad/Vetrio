@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/camera-active",
+  "family": "status",
+  "title": "Camera Active",
+  "description": "Camera Active.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "camera",
+    "active",
+    "status"
+  ],
+  "recolorable": true
+}

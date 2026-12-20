@@ -1,0 +1,21 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-role="pane" data-ref="geometry/optics.svg#ice"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g filter="url(#touch)">
+    <path d="M128 43L199 69V115Q199 174 128 211Q57 174 57 115V69Z" fill="url(#ice)" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="128" cy="112" r="21" fill="url(#opal)"/>
+    <rect x="120" y="120" width="16" height="40" rx="8" fill="url(#opal)"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "application/disk-image-writer",
+  "family": "application",
+  "title": "Disk Image Writer",
+  "description": "A silver disc with an inset write head.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "disk",
+    "image",
+    "writer"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "application/maps",
+  "family": "application",
+  "title": "Maps",
+  "description": "A hollow vermilion pin at a river crossing.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "maps",
+    "applications"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "sand",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

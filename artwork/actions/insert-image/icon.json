@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/insert-image",
+  "family": "action",
+  "title": "Insert Image",
+  "description": "Insert Image.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "insert",
+    "image",
+    "action"
+  ],
+  "recolorable": true
+}

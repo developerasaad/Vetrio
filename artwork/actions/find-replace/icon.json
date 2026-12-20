@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/find-replace",
+  "family": "action",
+  "title": "Find and Replace",
+  "description": "Find and Replace.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "find",
+    "replace",
+    "action"
+  ],
+  "recolorable": true
+}

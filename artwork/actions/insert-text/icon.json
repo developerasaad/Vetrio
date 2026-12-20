@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/insert-text",
+  "family": "action",
+  "title": "Insert Text",
+  "description": "Insert Text.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "insert",
+    "text",
+    "action"
+  ],
+  "recolorable": true
+}

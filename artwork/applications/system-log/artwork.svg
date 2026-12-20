@@ -1,0 +1,40 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient data-role="recess" id="deep" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#101B35" stop-opacity="1"/>
+      <stop offset="1" stop-color="#334567" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="aqua" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#A9FFFA" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#14EAC5" stop-opacity="1"/>
+      <stop offset="1" stop-color="#00AAB4" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="gold" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FFFCC4" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FFD73B" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FF8C12" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g filter="url(#touch)">
+    <rect x="47" y="54" width="162" height="148" rx="19" fill="url(#deep)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <circle cx="73" cy="85" r="5" fill="url(#aqua)"/>
+  <rect x="92" y="81.5" width="82" height="7" rx="3.5" fill="url(#opal)"/>
+  <circle cx="73" cy="114" r="5" fill="url(#aqua)"/>
+  <rect x="92" y="110.5" width="59" height="7" rx="3.5" fill="url(#opal)"/>
+  <circle cx="73" cy="143" r="5" fill="url(#gold)"/>
+  <rect x="92" y="139.5" width="90" height="7" rx="3.5" fill="url(#opal)"/>
+  <circle cx="73" cy="172" r="5" fill="url(#aqua)"/>
+  <rect x="92" y="168.5" width="39" height="7" rx="3.5" fill="url(#opal)"/>
+</svg>

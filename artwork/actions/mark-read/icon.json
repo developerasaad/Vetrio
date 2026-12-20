@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/mark-read",
+  "family": "action",
+  "title": "Mark as Read",
+  "description": "Mark as Read.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "mark",
+    "read",
+    "action"
+  ],
+  "recolorable": true
+}

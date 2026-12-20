@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "status/presence",
+  "family": "status",
+  "title": "User Presence",
+  "description": "User Presence.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "presence",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "available",
+  "states": {
+    "available": {
+      "description": "Available.",
+      "hideLayers": [
+        "state-away",
+        "state-idle",
+        "state-offline"
+      ]
+    },
+    "away": {
+      "description": "Away.",
+      "hideLayers": [
+        "state-available",
+        "state-idle",
+        "state-offline"
+      ]
+    },
+    "idle": {
+      "description": "Idle.",
+      "hideLayers": [
+        "state-available",
+        "state-away",
+        "state-offline"
+      ]
+    },
+    "offline": {
+      "description": "Offline.",
+      "hideLayers": [
+        "state-available",
+        "state-away",
+        "state-idle"
+      ]
+    }
+  }
+}

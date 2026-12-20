@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "folder/backup",
+  "family": "folder",
+  "title": "Backup Folder",
+  "description": "Backup folder with a centered inset mark.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "backup",
+    "folder"
+  ],
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "teal",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "teal"
+    }
+  }
+}

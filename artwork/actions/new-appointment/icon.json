@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/new-appointment",
+  "family": "action",
+  "title": "New Appointment",
+  "description": "New Appointment.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "new",
+    "appointment",
+    "action"
+  ],
+  "recolorable": true
+}

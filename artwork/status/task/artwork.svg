@@ -1,0 +1,18 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g fill="none" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 20H6Q3 20 3 17V7Q3 4 6 4H16Q19 4 19 7V9M7 9H14M7 13H10" fill="none"/>
+    <g id="state-due">
+      <circle cx="17.5" cy="16.5" r="4.5" fill="none"/>
+      <path d="M17.5 14.5V16.8L19 17.7" fill="none"/>
+    </g>
+    <g id="state-past-due">
+      <path d="M18 12V16" fill="none"/>
+      <circle cx="18" cy="20" r="1.1" fill="#1F2630" stroke="none"/>
+    </g>
+  </g>
+</svg>

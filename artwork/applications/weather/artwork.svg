@@ -1,0 +1,28 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <linearGradient data-role="shade" id="gold" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FFFCC4" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FFD73B" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FF8C12" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="mist" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".96"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#D0E8FF" stop-opacity=".77"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <circle cx="91" cy="98" r="47" fill="url(#gold)" stroke="url(#rim)" stroke-width="2"/>
+  <g filter="url(#lift)">
+    <path d="M78 194C25 194 28 120 78 121C84 66 164 58 177 118C227 118 232 194 184 194Z" fill="url(#mist)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+</svg>

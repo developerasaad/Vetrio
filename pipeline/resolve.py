@@ -99,12 +99,10 @@ def default_selections(icon: IconDescriptor) -> list[dict[str, Any]]:
     """Enumerate primary build selections declared by an icon descriptor."""
     selections: list[dict[str, Any]] = []
     states = list(icon.states.keys()) if icon.states else [None]
-    for st in states:
-        selections.append({"appearance": "default", "state": st, "optical_size": None, "rtl": False})
+    for appearance in icon.appearances:
+        for state in states:
+            selections.append({"appearance": appearance, "state": state, "optical_size": None, "rtl": False})
     primary_state = icon.default_state if icon.states else None
-    for app in icon.appearances:
-        if app != "default":
-            selections.append({"appearance": app, "state": primary_state, "optical_size": None, "rtl": False})
     for opt in sorted(icon.optical_sizes):
         selections.append({"appearance": "default", "state": primary_state, "optical_size": opt, "rtl": False})
     if icon.directional:

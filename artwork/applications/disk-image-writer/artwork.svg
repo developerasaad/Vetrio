@@ -1,0 +1,47 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-role="pane" data-ref="geometry/optics.svg#ice"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient data-role="pane" id="disc" x1="0" y1=".1" x2="1" y2=".9">
+      <stop offset="0" stop-color="#FFF7DE" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#8DC8EF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#B2AFE3" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFF3C8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="mark" id="gold" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FFFCC4" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FFD73B" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FF8C12" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="recess" id="deep" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#101B35" stop-opacity="1"/>
+      <stop offset="1" stop-color="#334567" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g filter="url(#touch)">
+    <circle cx="128" cy="128" r="81" fill="url(#disc)" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="128" cy="128" r="63" fill="none" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M128 128L76 66Q103 43 143 48Z" fill="url(#ice)"/>
+    <path d="M128 128L180 190Q153 213 113 208Z" fill="url(#ice)"/>
+    <circle cx="128" cy="128" r="29" fill="url(#alloy)"/>
+    <circle cx="128" cy="128" r="17" fill="url(#deep)"/>
+  </g>
+  <g filter="url(#lift)">
+    <g transform="rotate(37 166 170)">
+      <rect x="155" y="113" width="23" height="92" rx="6" fill="url(#gold)" stroke="url(#rim)" stroke-width="2"/>
+      <path d="M155 204L166.5 222L178 204Z" fill="url(#opal)"/>
+    </g>
+  </g>
+</svg>

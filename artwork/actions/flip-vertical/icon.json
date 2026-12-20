@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/flip-vertical",
+  "family": "action",
+  "title": "Flip Vertical",
+  "description": "Flip Vertical.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "flip",
+    "vertical",
+    "action"
+  ],
+  "recolorable": true
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/align-center",
+  "family": "action",
+  "title": "Align Center",
+  "description": "Align Center.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "align",
+    "center",
+    "action"
+  ],
+  "recolorable": true
+}

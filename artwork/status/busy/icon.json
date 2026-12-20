@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/busy",
+  "family": "status",
+  "title": "Busy",
+  "description": "Static progress indicator for a busy process.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "busy",
+    "status"
+  ],
+  "recolorable": true
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/indent-more",
+  "family": "action",
+  "title": "Increase Indent",
+  "description": "Increase Indent.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "indent",
+    "more",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

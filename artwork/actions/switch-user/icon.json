@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/switch-user",
+  "family": "action",
+  "title": "Switch User",
+  "description": "Switch User.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "switch",
+    "user",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

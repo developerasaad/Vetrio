@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/spell-check",
+  "family": "action",
+  "title": "Check Spelling",
+  "description": "Check Spelling.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "spell",
+    "check",
+    "action"
+  ],
+  "recolorable": true
+}

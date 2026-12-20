@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "settings/sharing",
+  "family": "settings",
+  "title": "Sharing",
+  "description": "An outgoing arrow over an open sharing tray.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "sharing",
+    "preferences",
+    "system"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cobalt",
+      "shadow": "ground"
+    }
+  }
+}

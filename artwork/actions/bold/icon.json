@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/bold",
+  "family": "action",
+  "title": "Bold",
+  "description": "Bold.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "bold",
+    "action"
+  ],
+  "recolorable": true
+}

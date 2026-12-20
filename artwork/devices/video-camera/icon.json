@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "device/video-camera",
+  "family": "device",
+  "title": "Video Camera",
+  "description": "A camera body and projecting lens hood.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "video",
+    "camera"
+  ],
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  }
+}

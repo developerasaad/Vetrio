@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "application/system-log",
+  "family": "application",
+  "title": "System Log",
+  "description": "A compact log with an amber warning entry.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "system",
+    "log",
+    "utilities",
+    "viewer"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "slate",
+      "shadow": "ground"
+    }
+  }
+}

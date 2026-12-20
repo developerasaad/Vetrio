@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "settings/printers",
+  "family": "settings",
+  "title": "Printers",
+  "description": "Output sheet between a printer and a paper tray.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "printers",
+    "preferences",
+    "system"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "slate",
+      "shadow": "ground"
+    }
+  }
+}

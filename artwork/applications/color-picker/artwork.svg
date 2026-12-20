@@ -1,0 +1,69 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <linearGradient data-role="mark" id="petal0" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FF5057" stop-opacity=".99"/>
+      <stop offset="1" stop-color="#FF5057" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="petal1" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FFAA00" stop-opacity=".99"/>
+      <stop offset="1" stop-color="#FFAA00" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient data-role="mark" id="petal2" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#AADB16" stop-opacity=".99"/>
+      <stop offset="1" stop-color="#AADB16" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="petal3" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#13DFC7" stop-opacity=".99"/>
+      <stop offset="1" stop-color="#13DFC7" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient data-role="mark" id="petal4" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#2883FC" stop-opacity=".99"/>
+      <stop offset="1" stop-color="#2883FC" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="petal5" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#A054FF" stop-opacity=".99"/>
+      <stop offset="1" stop-color="#A054FF" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient data-role="recess" id="deep" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#101B35" stop-opacity="1"/>
+      <stop offset="1" stop-color="#334567" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g transform="rotate(0 128 128)">
+    <rect x="94" y="42" width="68" height="111" rx="34" fill="url(#petal0)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g transform="rotate(60 128 128)">
+    <rect x="94" y="42" width="68" height="111" rx="34" fill="url(#petal1)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g transform="rotate(120 128 128)">
+    <rect x="94" y="42" width="68" height="111" rx="34" fill="url(#petal2)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g transform="rotate(180 128 128)">
+    <rect x="94" y="42" width="68" height="111" rx="34" fill="url(#petal3)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g transform="rotate(240 128 128)">
+    <rect x="94" y="42" width="68" height="111" rx="34" fill="url(#petal4)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g transform="rotate(300 128 128)">
+    <rect x="94" y="42" width="68" height="111" rx="34" fill="url(#petal5)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g filter="url(#lift)">
+    <g transform="rotate(42 128 128)">
+      <rect x="113" y="92" width="30" height="97" rx="10" fill="url(#deep)" stroke="url(#rim)" stroke-width="2"/>
+      <rect x="108" y="54" width="40" height="56" rx="19" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
+      <rect x="96" y="98" width="64" height="14" rx="7" fill="url(#opal)"/>
+      <rect x="122" y="171" width="12" height="31" rx="6" fill="url(#deep)"/>
+    </g>
+  </g>
+</svg>

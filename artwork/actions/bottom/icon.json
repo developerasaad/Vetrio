@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/bottom",
+  "family": "action",
+  "title": "Go to Bottom",
+  "description": "Go to Bottom.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "bottom",
+    "action"
+  ],
+  "recolorable": true
+}

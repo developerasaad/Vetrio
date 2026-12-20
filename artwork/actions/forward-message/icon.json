@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/forward-message",
+  "family": "action",
+  "title": "Forward Message",
+  "description": "Forward Message.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "forward",
+    "message",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "device/tape",
+  "family": "device",
+  "title": "Magnetic Tape",
+  "description": "Two visible spools inside a tape cartridge.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "tape",
+    "media"
+  ],
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient data-role="recess" id="deep" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#101B35" stop-opacity="1"/>
+      <stop offset="1" stop-color="#334567" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="steel" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FCFEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#E7EBF4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#95A0B4" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="mark" id="aqua" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#A9FFFA" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#14EAC5" stop-opacity="1"/>
+      <stop offset="1" stop-color="#00AAB4" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <rect x="43" y="44" width="170" height="168" rx="30" fill="none"/>
+  </g>
+  <rect x="55" y="57" width="146" height="66" rx="21" fill="url(#deep)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="69" y="83" width="83" height="13" rx="6.5" fill="url(#steel)"/>
+  <circle cx="180" cy="89" r="7" fill="url(#aqua)"/>
+  <rect x="55" y="133" width="146" height="66" rx="21" fill="url(#deep)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="69" y="159" width="83" height="13" rx="6.5" fill="url(#steel)"/>
+  <circle cx="180" cy="165" r="7" fill="url(#aqua)"/>
+</svg>

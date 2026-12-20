@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/compose",
+  "family": "action",
+  "title": "Compose Message",
+  "description": "Compose Message.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "compose",
+    "action"
+  ],
+  "recolorable": true
+}

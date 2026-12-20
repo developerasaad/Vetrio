@@ -10,18 +10,45 @@
   "states": {
     "high": {
       "description": "High audio output.",
-      "hideLayers": ["mute-cross"]
+      "hideLayers": [
+        "mute-cross"
+      ]
     },
     "low": {
       "description": "Low audio output.",
-      "hideLayers": ["wave-outer", "mute-cross"]
+      "hideLayers": [
+        "wave-outer",
+        "mute-cross"
+      ]
     },
     "muted": {
       "description": "Audio muted.",
-      "hideLayers": ["wave-inner", "wave-outer"],
-      "showLayers": ["mute-cross"]
+      "hideLayers": [
+        "wave-inner",
+        "wave-outer"
+      ],
+      "showLayers": [
+        "mute-cross"
+      ]
+    },
+    "medium": {
+      "description": "Medium audio output.",
+      "hideLayers": [
+        "mute-cross"
+      ],
+      "elementAttrs": {
+        "wave-outer": {
+          "stroke-opacity": "0.32"
+        }
+      }
     }
   },
   "provenance": "original",
-  "keywords": ["volume", "audio", "sound", "speaker", "mute"]
+  "keywords": [
+    "volume",
+    "audio",
+    "sound",
+    "speaker",
+    "mute"
+  ]
 }

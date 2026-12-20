@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "folder/code",
+  "family": "folder",
+  "title": "Source Code Folder",
+  "description": "Source Code folder with a centered inset mark.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "code",
+    "folder"
+  ],
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "indigo",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "indigo"
+    }
+  }
+}

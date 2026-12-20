@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/rotate-left",
+  "family": "action",
+  "title": "Rotate Left",
+  "description": "Rotate Left.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "rotate",
+    "left",
+    "action"
+  ],
+  "recolorable": true
+}

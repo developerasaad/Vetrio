@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/text-ltr",
+  "family": "action",
+  "title": "Text Direction LTR",
+  "description": "Text Direction LTR.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "text",
+    "ltr",
+    "action"
+  ],
+  "recolorable": true
+}

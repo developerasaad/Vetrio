@@ -22,21 +22,24 @@ holder.
 - **Repository:** https://github.com/developerasaad/Vetrio
 - **License:** Vetrio Community License 1.0 (`LicenseRef-Vetrio-Community-1.0`) — see
   [LICENSE](LICENSE), [NOTICE](NOTICE) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)
-- **Status:** Design 1.6 candidate, awaiting visual approval.
+- **Status:** Design 1.7 candidate · Phase 2, Chunk 1 (stock Linux).
 
 ## The collection
 
-The library covers 231 canonical icon concepts across ten families:
-25 applications, 32 settings, 15 folders, 3 system objects, 22 documents,
-22 devices, 13 categories, 65 actions, 18 status indicators and 16 emblems.
-Each concept is authored as editable vector source
-(`artwork/<family>/<name>/artwork.svg`) with a machine-readable descriptor
-(`icon.json`).
+Vetrio includes **335 icons** across ten families. The stock collection
+covers 37 applications, 37 settings, 19 folders, 3 system objects, 27
+documents, 29 devices, 13 categories, 121 actions, 33 status indicators
+and 16 emblems.
 
-The full build resolves 708 selections across appearances, states, compact
-drawings and RTL directions. It adds three examples of combined emblems.
-The 3,141 assets include 711 standalone SVGs, 2,082 PNGs from 16 to 512 px,
-87 ICO files, 87 ICNS files and 174 lossless WebP images.
+Design 1.7 adds 104 concepts, including Recovery, Backups, Passwords,
+document scanning, removable storage, text formatting and media controls.
+Every named state now ships in every appearance supported by its icon.
+See the [coverage notes](docs/coverage.md) for compatibility changes.
+
+Each icon has an editable SVG and a descriptor under `artwork/`. A full
+build produces 1,163 selections plus three emblem compositions. The 4,794
+assets include 1,166 standalone SVGs, 3,168 PNGs, 115 ICO files, 115 ICNS
+files and 230 lossless WebP images.
 
 | Family | Appearances |
 | --- | --- |
@@ -49,8 +52,8 @@ show through the glass surfaces. Choose Clear Light on light backgrounds and
 Clear Dark on dark backgrounds. Assets are static and self-contained.
 
 Three compatibility maps translate external naming systems into Vetrio
-canonical ids: `compatibility/linux-names.json` (304 keys),
-`compatibility/mime-types.json` (612 keys, covering all 23 Shared MIME Info
+canonical ids: `compatibility/linux-names.json` (577 keys),
+`compatibility/mime-types.json` (614 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (45 keys).
 See `compatibility/inventory.json` for the pinned upstream reference sources
 and coverage dispositions behind these maps.
@@ -58,7 +61,7 @@ and coverage dispositions behind these maps.
 Applications, settings and categories share a 208-unit enclosure. Folders,
 documents and devices keep their own silhouettes. Actions, status indicators
 and emblems use a 24×24 grid. See [the design guide](docs/design.md) for
-the construction rules and the appearance changes in 1.6.
+the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
@@ -89,7 +92,8 @@ vetrio preview --out dist/previews             # contact sheets only
 `vetrio new action/pin --family action` scaffolds an empty editable
 canvas and descriptor for authoring a new icon. Author the vector geometry in
 the artwork file, bind layers to approved materials from `design/tokens/`,
-then validate and build as above. Changing a shared token or geometry
+then update the canonical IDs and counts in `compatibility/inventory.json`.
+Add any relevant mappings and run the checks above. Changing a shared token or geometry
 fragment requires a full build with the preview sheets regenerated and
 reviewed.
 
@@ -105,7 +109,7 @@ byte sizes for every artifact.
 
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — editable original SVG artwork and descriptors (231 concepts).
+- `artwork/` — editable original SVG artwork and descriptors (335 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,
@@ -119,6 +123,7 @@ byte sizes for every artifact.
 
 ## Documentation
 
+- [docs/coverage.md](docs/coverage.md) — stock icon coverage and lookup examples.
 - [docs/design.md](docs/design.md) — the visual language, families, materials
   and appearance system.
 - [docs/pipeline.md](docs/pipeline.md) — architecture of the build pipeline,

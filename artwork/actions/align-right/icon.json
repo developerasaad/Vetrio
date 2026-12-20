@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/align-right",
+  "family": "action",
+  "title": "Align Right",
+  "description": "Align Right.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "align",
+    "right",
+    "action"
+  ],
+  "recolorable": true
+}

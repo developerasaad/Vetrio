@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/update",
+  "family": "status",
+  "title": "Software Update",
+  "description": "Software Update.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "update",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "available",
+  "states": {
+    "available": {
+      "description": "Available.",
+      "hideLayers": [
+        "state-urgent"
+      ]
+    },
+    "urgent": {
+      "description": "Urgent.",
+      "hideLayers": [
+        "state-available"
+      ]
+    }
+  }
+}

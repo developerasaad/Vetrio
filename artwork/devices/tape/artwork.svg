@@ -1,0 +1,29 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <linearGradient data-role="recess" id="deep" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#101B35" stop-opacity="1"/>
+      <stop offset="1" stop-color="#334567" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="sandstone" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FFF7D6" stop-opacity="1"/>
+      <stop offset="1" stop-color="#E6BD75" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <rect x="24" y="61" width="208" height="134" rx="23" fill="none"/>
+  </g>
+  <rect x="35" y="72" width="186" height="94" rx="13" fill="url(#sandstone)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="53" y="97" width="150" height="47" rx="23.5" fill="url(#deep)"/>
+  <circle cx="78" cy="120" r="17" fill="url(#alloy)"/>
+  <circle cx="78" cy="120" r="9" fill="url(#deep)"/>
+  <circle cx="178" cy="120" r="17" fill="url(#alloy)"/>
+  <circle cx="178" cy="120" r="9" fill="url(#deep)"/>
+  <path d="M88 181H168" fill="none" stroke="#607188" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

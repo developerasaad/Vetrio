@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/external-drive",
+  "family": "device",
+  "title": "External Drive",
+  "description": "A compact removable volume with a USB port.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "external",
+    "drive",
+    "removable",
+    "media",
+    "harddisk"
+  ],
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  }
+}

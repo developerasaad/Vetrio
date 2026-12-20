@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/crop",
+  "family": "action",
+  "title": "Crop",
+  "description": "Crop.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "crop",
+    "action"
+  ],
+  "recolorable": true
+}

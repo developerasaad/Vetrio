@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "application/notes",
+  "family": "application",
+  "title": "Notes",
+  "description": "A folded ivory note with a warm binding strip.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "notes",
+    "accessories"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "amber",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

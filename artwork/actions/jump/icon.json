@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/jump",
+  "family": "action",
+  "title": "Jump to Location",
+  "description": "Jump to Location.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "jump",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

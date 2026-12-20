@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/headset",
+  "family": "status",
+  "title": "Headset",
+  "description": "Headset.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "headset",
+    "status"
+  ],
+  "recolorable": true
+}

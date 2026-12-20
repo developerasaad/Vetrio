@@ -1,0 +1,31 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient data-role="mark" id="signal" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FF836A" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FF303E" stop-opacity="1"/>
+      <stop offset="1" stop-color="#DE1039" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <rect x="38.5" y="119.0" width="9" height="18" rx="4.5" fill="url(#opal)"/>
+  <rect x="55.5" y="104.0" width="9" height="48" rx="4.5" fill="url(#opal)"/>
+  <rect x="72.5" y="82.0" width="9" height="92" rx="4.5" fill="url(#opal)"/>
+  <rect x="89.5" y="99.5" width="9" height="57" rx="4.5" fill="url(#opal)"/>
+  <rect x="106.5" y="66.0" width="9" height="124" rx="4.5" fill="url(#opal)"/>
+  <rect x="123.5" y="46.0" width="9" height="164" rx="4.5" fill="url(#opal)"/>
+  <rect x="140.5" y="90.0" width="9" height="76" rx="4.5" fill="url(#opal)"/>
+  <rect x="157.5" y="74.5" width="9" height="107" rx="4.5" fill="url(#opal)"/>
+  <rect x="174.5" y="96.0" width="9" height="64" rx="4.5" fill="url(#opal)"/>
+  <rect x="191.5" y="112.0" width="9" height="32" rx="4.5" fill="url(#opal)"/>
+  <rect x="208.5" y="120.0" width="9" height="16" rx="4.5" fill="url(#opal)"/>
+  <rect x="123" y="46" width="10" height="164" rx="5" fill="url(#signal)"/>
+  <circle cx="128" cy="128" r="8" fill="url(#signal)"/>
+</svg>

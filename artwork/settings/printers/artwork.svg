@@ -1,0 +1,31 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient data-role="recess" id="deep" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#101B35" stop-opacity="1"/>
+      <stop offset="1" stop-color="#334567" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="mark" id="aqua" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#A9FFFA" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#14EAC5" stop-opacity="1"/>
+      <stop offset="1" stop-color="#00AAB4" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g filter="url(#touch)">
+    <rect x="82" y="49" width="92" height="80" rx="9" fill="url(#opal)"/>
+    <rect x="46" y="90" width="164" height="84" rx="17" fill="url(#deep)" stroke="url(#rim)" stroke-width="2"/>
+    <rect x="75" y="132" width="106" height="71" rx="7" fill="url(#opal)"/>
+    <path d="M95 154H161M95 175H141" fill="none" stroke="#5276A9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="183" cy="111" r="5" fill="url(#aqua)"/>
+  </g>
+</svg>

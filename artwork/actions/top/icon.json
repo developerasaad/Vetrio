@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/top",
+  "family": "action",
+  "title": "Go to Top",
+  "description": "Go to Top.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "top",
+    "action"
+  ],
+  "recolorable": true
+}

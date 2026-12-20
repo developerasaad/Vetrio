@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/record",
+  "family": "action",
+  "title": "Record",
+  "description": "Record.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "record",
+    "action"
+  ],
+  "recolorable": true
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/quit",
+  "family": "action",
+  "title": "Quit Application",
+  "description": "Quit Application.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "quit",
+    "action"
+  ],
+  "recolorable": true
+}

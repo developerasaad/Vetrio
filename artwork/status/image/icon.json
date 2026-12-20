@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/image",
+  "family": "status",
+  "title": "Image",
+  "description": "Image.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "image",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "loading",
+  "states": {
+    "loading": {
+      "description": "Loading.",
+      "hideLayers": [
+        "state-missing"
+      ]
+    },
+    "missing": {
+      "description": "Missing.",
+      "hideLayers": [
+        "state-loading"
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/location-active",
+  "family": "status",
+  "title": "Location Active",
+  "description": "Location Active.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "location",
+    "active",
+    "status"
+  ],
+  "recolorable": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "device/audio-interface",
+  "family": "device",
+  "title": "Audio Interface",
+  "description": "A gain dial and level bars on a slim audio interface.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "audio",
+    "interface",
+    "card"
+  ],
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  }
+}

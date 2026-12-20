@@ -1,0 +1,26 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-role="pane" data-ref="geometry/optics.svg#ice"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g filter="url(#touch)">
+    <circle cx="128" cy="128" r="55" fill="url(#ice)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g filter="url(#lift)">
+    <path d="M66.092 89.316 A73 73 0 1 1 56.109 140.676" fill="none" stroke="url(#opal)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M62 59L65 91L96 88" fill="none" stroke="url(#opal)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M128 88V130L156 149" fill="none" stroke="url(#opal)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="128" cy="129" r="8" fill="url(#opal)"/>
+</svg>

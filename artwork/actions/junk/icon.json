@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/junk",
+  "family": "action",
+  "title": "Mark as Junk",
+  "description": "Mark as Junk.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "junk",
+    "action"
+  ],
+  "recolorable": true
+}

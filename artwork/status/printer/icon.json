@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/printer",
+  "family": "status",
+  "title": "Printer",
+  "description": "Printer.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "printer",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "printing",
+  "states": {
+    "printing": {
+      "description": "Printing.",
+      "hideLayers": [
+        "state-error"
+      ]
+    },
+    "error": {
+      "description": "Error.",
+      "hideLayers": [
+        "state-printing"
+      ]
+    }
+  }
+}

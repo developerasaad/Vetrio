@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/flip-horizontal",
+  "family": "action",
+  "title": "Flip Horizontal",
+  "description": "Flip Horizontal.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "flip",
+    "horizontal",
+    "action"
+  ],
+  "recolorable": true
+}

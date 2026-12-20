@@ -64,7 +64,9 @@ def _render_grid_sheet(
 ) -> Path:
     pad = 36
     header_h = 74
-    cell_w = max(icon_size + 56, 152)
+    f_lbl = _font(11)
+    label_width = max((f_lbl.getbbox(label)[2] for label, _ in cells), default=0)
+    cell_w = max(icon_size + 56, 152, label_width + 14)
     cell_h = icon_size + 54
     rows = max(1, (len(cells) + cols - 1) // cols)
     w = pad * 2 + cols * cell_w
@@ -74,7 +76,6 @@ def _render_grid_sheet(
     draw = ImageDraw.Draw(canvas)
     f_title = _font(22)
     f_sub = _font(13)
-    f_lbl = _font(11)
 
     draw.text((pad, 20), title, fill=ink, font=f_title)
     draw.text((pad, 48), subtitle, fill=(ink[0], ink[1], ink[2], 185), font=f_sub)
@@ -232,6 +233,15 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
         out_path=out_dir / "status-emblems-24px.png",
     ))
 
+    for family in ("action", "status"):
+        written.append(_render_grid_sheet(
+            f"Vetrio · {family.title()} symbols (Dark)",
+            "24 px · all named states",
+            collect([family], appearance="dark"),
+            icon_size=24, cols=10, bg=DARK_BG, ink=INK_LIGHT, rule=RULE_DARK,
+            out_path=out_dir / f"{family}-dark-24px.png",
+        ))
+
     # 9. Appearance matrix for representative icons.
     matrix_ids = [
         "application/terminal",
@@ -252,8 +262,8 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     mat = Image.new("RGBA", (mw, mh), LIGHT_BG)
     draw = ImageDraw.Draw(mat)
     f_title = _font(21)
-    f_sub = _font(13)
     f_lbl = _font(11)
+    f_sub = _font(13)
     draw.text((pad, 20), "Vetrio · Appearance Matrix", fill=INK_DARK, font=f_title)
     draw.text((pad, 48), "Default, Dark and Clear · blank cells indicate unsupported appearances", fill=(90, 100, 115, 255), font=f_sub)
     for ci, app in enumerate(all_apps):

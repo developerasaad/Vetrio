@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/indent-less",
+  "family": "action",
+  "title": "Decrease Indent",
+  "description": "Decrease Indent.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "indent",
+    "less",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

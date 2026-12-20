@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/new-contact",
+  "family": "action",
+  "title": "New Contact",
+  "description": "New Contact.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "new",
+    "contact",
+    "action"
+  ],
+  "recolorable": true
+}

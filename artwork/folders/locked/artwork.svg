@@ -1,0 +1,25 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+  </defs>
+  <g id="back">
+    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
+  </g>
+  <g id="sheet">
+    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
+  </g>
+  <g id="front">
+    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
+  </g>
+  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
+  <g id="mark" opacity=".76" data-role="paper-ink">
+    <path d="M110 151V139A18 18 0 0 1 146 139V151" fill="none" data-role="paper-ink" stroke="#102D54" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M106 145H150Q156 145 156 151V178Q156 184 150 184H106Q100 184 100 178V151Q100 145 106 145ZM123 159V171H133V159Z" data-role="paper-ink" fill="#102D54" fill-rule="evenodd"/>
+  </g>
+</svg>

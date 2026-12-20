@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/skip-backward",
+  "family": "action",
+  "title": "Previous Track",
+  "description": "Previous Track.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "skip",
+    "backward",
+    "action"
+  ],
+  "recolorable": true
+}

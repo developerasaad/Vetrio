@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/text-rtl",
+  "family": "action",
+  "title": "Text Direction RTL",
+  "description": "Text Direction RTL.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "text",
+    "rtl",
+    "action"
+  ],
+  "recolorable": true
+}

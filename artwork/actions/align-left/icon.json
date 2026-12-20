@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/align-left",
+  "family": "action",
+  "title": "Align Left",
+  "description": "Align Left.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "align",
+    "left",
+    "action"
+  ],
+  "recolorable": true
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/call-stop",
+  "family": "action",
+  "title": "End Call",
+  "description": "End Call.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "call",
+    "stop",
+    "action"
+  ],
+  "recolorable": true
+}

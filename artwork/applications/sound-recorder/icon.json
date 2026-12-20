@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/sound-recorder",
+  "family": "application",
+  "title": "Sound Recorder",
+  "description": "A white waveform with a single red recording cursor.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "sound",
+    "recorder",
+    "audio",
+    "multimedia"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

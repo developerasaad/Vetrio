@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/send-receive",
+  "family": "action",
+  "title": "Send and Receive",
+  "description": "Send and Receive.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "send",
+    "receive",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "folder/locked",
+  "family": "folder",
+  "title": "Locked Folder",
+  "description": "Locked folder with a centered inset mark.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "locked",
+    "folder"
+  ],
+  "layers": {
+    "back": {
+      "material": "matte",
+      "palette": "slate",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "slate"
+    }
+  }
+}

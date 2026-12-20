@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "settings/storage",
+  "family": "settings",
+  "title": "Storage",
+  "description": "Three volume levels with a highlighted upper surface.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "storage",
+    "preferences",
+    "system"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "indigo",
+      "shadow": "ground"
+    }
+  }
+}

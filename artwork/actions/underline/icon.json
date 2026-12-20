@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/underline",
+  "family": "action",
+  "title": "Underline",
+  "description": "Underline.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "underline",
+    "action"
+  ],
+  "recolorable": true
+}

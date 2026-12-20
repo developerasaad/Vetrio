@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/not-junk",
+  "family": "action",
+  "title": "Mark as Safe",
+  "description": "Mark as Safe.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "not",
+    "junk",
+    "action"
+  ],
+  "recolorable": true
+}

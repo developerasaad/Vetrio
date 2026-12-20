@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/appointment",
+  "family": "status",
+  "title": "Appointment",
+  "description": "Appointment.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "appointment",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "soon",
+  "states": {
+    "soon": {
+      "description": "Soon.",
+      "hideLayers": [
+        "state-missed"
+      ]
+    },
+    "missed": {
+      "description": "Missed.",
+      "hideLayers": [
+        "state-soon"
+      ]
+    }
+  }
+}

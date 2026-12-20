@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/clear",
+  "family": "action",
+  "title": "Clear",
+  "description": "Clear.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "clear",
+    "action"
+  ],
+  "recolorable": true
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "application/recovery",
+  "family": "application",
+  "title": "Recovery",
+  "description": "A return arrow over the system volume.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "recovery",
+    "system",
+    "utilities"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cobalt",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

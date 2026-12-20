@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/reply-all",
+  "family": "action",
+  "title": "Reply All",
+  "description": "Reply All.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "reply",
+    "all",
+    "action"
+  ],
+  "recolorable": true,
+  "directional": true
+}

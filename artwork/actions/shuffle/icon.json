@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/shuffle",
+  "family": "action",
+  "title": "Shuffle",
+  "description": "Shuffle.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "shuffle",
+    "action"
+  ],
+  "recolorable": true
+}

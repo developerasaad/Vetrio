@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/zoom-original",
+  "family": "action",
+  "title": "Actual Size",
+  "description": "Actual Size.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "zoom",
+    "original",
+    "action"
+  ],
+  "recolorable": true
+}
