@@ -1,3 +1,8 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g id="body">
     <rect x="28" y="54" width="200" height="148" rx="22"/>

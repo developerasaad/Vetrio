@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Command-line interface for Vetrio offline icon production."""
 
 from __future__ import annotations

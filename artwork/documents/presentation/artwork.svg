@@ -1,3 +1,8 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient gradientUnits="userSpaceOnUse" id="label-ink" data-role="paper-ink" x1="68" y1="170" x2="188" y2="207">

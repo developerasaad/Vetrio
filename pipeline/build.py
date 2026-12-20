@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Deterministic staging, export orchestration, validation, manifest generation, and publication."""
 
 from __future__ import annotations
@@ -18,6 +21,7 @@ from .exports.ico import DEFAULT_ICO_SIZES, write_ico
 from .exports.png import render_png_bytes, write_png
 from .exports.svg import write_svg
 from .exports.webp import write_webp
+from .licenses import AUTHOR, COPYRIGHT, LICENSE_ID, LICENSE_NAME, PRODUCT
 from .model import ExportArtifact, IconDescriptor, VetrioError
 from .optimize import optimize_svg
 from .preview import generate_reference_previews
@@ -382,6 +386,15 @@ def build_all(
                     encoding="utf-8",
                 )
 
+        # Include the complete license and notice with distributable output.
+        if not is_subset:
+            for notice_name in ("LICENSE", "NOTICE"):
+                notice_src = root / notice_name
+                if notice_src.is_file():
+                    (staging / notice_name).write_text(
+                        notice_src.read_text(encoding="utf-8"), encoding="utf-8"
+                    )
+
         # Demonstrate real combined parent + emblem SVG export if requested in full build.
         if not is_subset and "svg" in formats:
             combos = [
@@ -425,10 +438,16 @@ def build_all(
 
         manifest = {
             "schema": 1,
-            "product": "Vetrio",
+            "product": PRODUCT,
             "version": __version__,
             "designVersion": design.version,
             "buildScope": "subset" if is_subset else "full",
+            "license": {
+                "name": LICENSE_NAME,
+                "id": LICENSE_ID,
+                "copyright": COPYRIGHT,
+                "author": AUTHOR,
+            },
             "counts": {
                 "canonicalConcepts": len(catalogue_entries),
                 "totalArtifacts": len(artifacts),

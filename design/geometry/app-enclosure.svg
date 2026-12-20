@@ -1,3 +1,8 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <!-- Original Vetrio v1.1 taut architectural continuous-corner enclosure (208x208 centered at 128,128). -->
   <path id="app-enclosure-shape" d="M 128 24 C 180 24 202 24 217 39 C 232 54 232 76 232 128 C 232 180 232 202 217 217 C 202 232 180 232 128 232 C 76 232 54 232 39 217 C 24 202 24 180 24 128 C 24 76 24 54 39 39 C 54 24 76 24 128 24 Z"/>

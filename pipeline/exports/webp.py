@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Lossless RGBA WebP exporter preserving alpha fidelity."""
 
 from __future__ import annotations
@@ -7,6 +10,7 @@ from pathlib import Path
 
 from PIL import Image
 
+from ..licenses import WEBP_XMP
 from .png import render_png_bytes
 
 
@@ -25,4 +29,4 @@ def write_webp(
     with Image.open(io.BytesIO(raw)) as img:
         rgba = img.convert("RGBA")
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        rgba.save(out_path, format="WEBP", lossless=True, quality=100, method=6)
+        rgba.save(out_path, format="WEBP", lossless=True, quality=100, method=6, xmp=WEBP_XMP)

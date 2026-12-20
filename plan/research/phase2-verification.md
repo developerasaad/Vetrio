@@ -1,3 +1,8 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
 # Vetrio Phase 2 — Verification & Visual Review Record
 
 - **Date:** 2026-12-19

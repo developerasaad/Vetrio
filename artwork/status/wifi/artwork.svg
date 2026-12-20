@@ -1,3 +1,8 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
   <path id="arc-outer" d="M 3.2 9.4 C 8.1 4.6 15.9 4.6 20.8 9.4" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round"/>
   <path id="arc-mid" d="M 6.4 12.8 C 9.5 9.7 14.5 9.7 17.6 12.8" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round"/>

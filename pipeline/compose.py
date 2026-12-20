@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Deterministic native SVG composer applying shared geometry fragments, materials, and appearances."""
 
 from __future__ import annotations
@@ -12,10 +15,12 @@ from lxml import etree
 
 from .catalogue import ensure_within, load_xml_file
 from .color import luminance, mix_hex, transform_artwork_color, transform_color, transform_palette
+from .licenses import SVG_RIGHTS
 from .model import DesignSystem, LayerBinding, PaletteRamp, ResolvedSelection, VetrioError
 
 SVG_NS = "http://www.w3.org/2000/svg"
 XLINK_NS = "http://www.w3.org/1999/xlink"
+DC_NS = "http://purl.org/dc/elements/1.1/"
 NSMAP = {None: SVG_NS}
 
 _URL_REF_RE = re.compile(r"url\(#([^)\s]+)\)")
@@ -519,6 +524,9 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
     title_el.text = selection.icon.title
     desc_el = etree.SubElement(out_root, f"{{{SVG_NS}}}desc")
     desc_el.text = selection.icon.description
+    meta_el = etree.SubElement(out_root, f"{{{SVG_NS}}}metadata")
+    rights_el = etree.SubElement(meta_el, f"{{{DC_NS}}}rights")
+    rights_el.text = SVG_RIGHTS
 
     # Copy children of source SVG into output root, preserving defs and groups.
     for child in src_root:
@@ -620,7 +628,12 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
         cx = vb[0] + vb[2]
         content_children = [
             c for c in list(out_root)
-            if c.tag not in (f"{{{SVG_NS}}}defs", f"{{{SVG_NS}}}title", f"{{{SVG_NS}}}desc")
+            if c.tag not in (
+                f"{{{SVG_NS}}}defs",
+                f"{{{SVG_NS}}}title",
+                f"{{{SVG_NS}}}desc",
+                f"{{{SVG_NS}}}metadata",
+            )
         ]
         mirror_g = etree.Element(f"{{{SVG_NS}}}g", transform=f"translate({cx:g},0) scale(-1,1)")
         for child in content_children:
@@ -668,7 +681,7 @@ def compose_with_emblem(
     # Copy emblem defs into parent defs.
     p_defs = _ensure_defs(parent_root)
     for child in list(emblem_root):
-        if child.tag in (f"{{{SVG_NS}}}title", f"{{{SVG_NS}}}desc"):
+        if child.tag in (f"{{{SVG_NS}}}title", f"{{{SVG_NS}}}desc", f"{{{SVG_NS}}}metadata"):
             continue
         if child.tag == f"{{{SVG_NS}}}defs":
             for d in list(child):

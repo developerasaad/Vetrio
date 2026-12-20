@@ -1,18 +1,25 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Focused integration and invariant tests for the Vetrio offline pipeline."""
 
 from __future__ import annotations
 
+import io
 import json
 import shutil
 import tempfile
 from pathlib import Path
 
 import pytest
+from PIL import Image
 
 from pipeline.build import build_all
 from pipeline.catalogue import discover_icons, load_compatibility_maps, load_design_system
 from pipeline.cli import main as cli_main
 from pipeline.compose import compose_svg
+from pipeline.exports.webp import write_webp
+from pipeline.licenses import LICENSE_ID, LICENSE_NAME
 from pipeline.model import VetrioError
 from pipeline.optimize import optimize_svg
 from pipeline.resolve import resolve_selection
@@ -26,6 +33,43 @@ from pipeline.validation import (
 from pipeline.exports.png import render_png_bytes
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+def test_exported_assets_carry_license_metadata() -> None:
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    sel = resolve_selection(icons["application/terminal"], design)
+    final_svg = optimize_svg(compose_svg(sel, design))
+    assert b"LicenseRef-Vetrio-Community-1.0" in final_svg
+    assert b"Asaad Khan" in final_svg
+
+    png = render_png_bytes(final_svg, 48, 48)
+    with Image.open(io.BytesIO(png)) as img:
+        assert img.info.get("License") == f"{LICENSE_NAME} ({LICENSE_ID})"
+        assert img.info.get("Copyright") == "Copyright (c) 2026 Asaad Khan"
+
+    with tempfile.TemporaryDirectory() as tmp:
+        webp_path = Path(tmp) / "t.webp"
+        write_webp(final_svg, webp_path, 128)
+        with Image.open(webp_path) as w:
+            assert w.info.get("xmp", b"") .decode("utf-8").count("LicenseRef-Vetrio-Community-1.0") >= 1
+
+
+def test_manifest_records_license_and_notices_ship() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) / "dist"
+        manifest = build_all(
+            REPO_ROOT,
+            out,
+            icon_ids=["application/terminal"],
+            formats=("svg", "png"),
+            with_previews=False,
+        )
+        assert manifest["license"]["id"] == LICENSE_ID
+        assert manifest["license"]["name"] == LICENSE_NAME
+        # Subset builds intentionally omit the notice documents; full builds ship them.
+        assert manifest["buildScope"] == "subset"
+        assert not (out / "LICENSE").exists()
 
 
 def test_design_system_and_catalogue_load_cleanly() -> None:

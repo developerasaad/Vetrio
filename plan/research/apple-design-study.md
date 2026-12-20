@@ -1,3 +1,8 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
 # Apple Design Study — Phase 1 Research Record
 
 Retrieved: 2026-12-19 (official Markdown routes, developer pages, and WWDC transcripts via HTTP; no browser agent used).

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Apple ICNS exporter using icnsutil with verified native PNG slots."""
 
 from __future__ import annotations

@@ -1,12 +1,44 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Deterministic PNG rasterizer backed by resvg (resvg-py)."""
 
 from __future__ import annotations
 
+import struct
+import zlib
 from pathlib import Path
 
 import resvg_py
 
+from ..licenses import PNG_TEXT_FIELDS
 from ..model import VetrioError
+
+PNG_SIG = b"\x89PNG\r\n\x1a\n"
+
+
+def _text_chunk(key: str, value: str) -> bytes:
+    payload = key.encode("latin-1") + b"\x00" + value.encode("latin-1")
+    return struct.pack(">I", len(payload)) + b"tEXt" + payload + struct.pack(">I", zlib.crc32(b"tEXt" + payload) & 0xFFFFFFFF)
+
+
+def splice_license_text(png: bytes) -> bytes:
+    """Insert license tEXt chunks after IHDR without touching image data."""
+    if not png.startswith(PNG_SIG):
+        raise VetrioError("renderer produced a stream without a PNG signature")
+    pos = 8
+    insert_at = -1
+    while pos + 12 <= len(png):
+        (length,) = struct.unpack(">I", png[pos : pos + 4])
+        tag = png[pos + 4 : pos + 8]
+        if tag == b"IHDR":
+            insert_at = pos + 12 + length
+            break
+        pos += 12 + length
+    if insert_at < 0:
+        raise VetrioError("PNG stream has no IHDR chunk")
+    chunks = b"".join(_text_chunk(k, v) for k, v in PNG_TEXT_FIELDS)
+    return png[:insert_at] + chunks + png[insert_at:]
 
 
 def render_png_bytes(svg_bytes: bytes, width: int, height: int | None = None) -> bytes:
@@ -18,7 +50,7 @@ def render_png_bytes(svg_bytes: bytes, width: int, height: int | None = None) ->
     if "currentColor" in svg_text:
         svg_text = svg_text.replace("currentColor", "#1F2630")
     try:
-        return resvg_py.svg_to_bytes(
+        raw = resvg_py.svg_to_bytes(
             svg_string=svg_text,
             width=width,
             height=h,
@@ -26,6 +58,7 @@ def render_png_bytes(svg_bytes: bytes, width: int, height: int | None = None) ->
         )
     except Exception as exc:
         raise VetrioError(f"resvg failed to rasterize {width}x{h} PNG: {exc}") from exc
+    return splice_license_text(raw)
 
 
 def write_png(svg_bytes: bytes, out_path: Path, size: int) -> bytes:

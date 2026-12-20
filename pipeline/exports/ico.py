@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Multi-image Windows ICO exporter rendering each target size directly from vector source."""
 
 from __future__ import annotations

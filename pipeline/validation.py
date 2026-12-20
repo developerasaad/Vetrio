@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Structural SVG, rendered pixel, optimization fidelity, cross-renderer, and container validation."""
 
 from __future__ import annotations

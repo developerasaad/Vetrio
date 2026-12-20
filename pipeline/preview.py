@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Static visual review contact sheet generator built directly from final rendered outputs."""
 
 from __future__ import annotations

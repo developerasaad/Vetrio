@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 name: Build and Validate Vetrio
 
 on:
@@ -94,6 +97,41 @@ jobs:
           for required_compat in ("linux-names.json", "mime-types.json", "tilanux-names.json"):
               if not (dist / "compatibility" / required_compat).is_file():
                   raise SystemExit(f"ERROR: missing compatibility map {required_compat}")
+
+          # Distribution notices must ship with the generated archive.
+          for notice_name in ("LICENSE", "NOTICE"):
+              if not (dist / notice_name).is_file():
+                  raise SystemExit(f"ERROR: missing {notice_name} in distributable output")
+          if "Vetrio Community License 1.0" not in (dist / "LICENSE").read_text(encoding="utf-8"):
+              raise SystemExit("ERROR: dist/LICENSE does not carry the Vetrio Community License")
+
+          # Every generated asset must carry first-party license metadata.
+          lic = cat.get("license", {})
+          if lic.get("id") != "LicenseRef-Vetrio-Community-1.0":
+              raise SystemExit(f"ERROR: catalogue license metadata invalid: {lic}")
+
+          from PIL import Image
+
+          svg_files = sorted((dist / "svg").rglob("*.svg"))
+          missing_meta = [str(p.relative_to(dist)) for p in svg_files if b"LicenseRef-Vetrio-Community-1.0" not in p.read_bytes()]
+          if missing_meta:
+              raise SystemExit(f"ERROR: {len(missing_meta)} SVG artifact(s) missing license metadata, e.g. {missing_meta[:3]}")
+
+          png_files = sorted((dist / "png").rglob("*.png"))
+          bad_png = []
+          for pf in png_files:
+              with Image.open(pf) as im:
+                  if im.info.get("License") != "Vetrio Community License 1.0 (LicenseRef-Vetrio-Community-1.0)":
+                      bad_png.append(str(pf.relative_to(dist)))
+                      if len(bad_png) >= 3:
+                          break
+          if bad_png:
+              raise SystemExit(f"ERROR: PNG artifact(s) missing license tEXt metadata, e.g. {bad_png}")
+
+          webp_files = sorted((dist / "webp").rglob("*.webp"))
+          bad_webp = [str(p.relative_to(dist)) for p in webp_files if b"LicenseRef-Vetrio-Community-1.0" not in Image.open(p).info.get("xmp", b"")]
+          if bad_webp:
+              raise SystemExit(f"ERROR: {len(bad_webp)} WebP artifact(s) missing license XMP, e.g. {bad_webp[:3]}")
 
           previews = sorted(p.name for p in (dist / "previews").glob("*.png"))
           if len(previews) < 14:

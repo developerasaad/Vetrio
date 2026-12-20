@@ -1,3 +1,8 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <!-- Upper loaded sheet, tilted back behind the printer body -->
   <rect x="78" y="30" width="100" height="56" rx="8" fill="#F4F6FA" stroke="#B8C2D1" stroke-width="2"/>

@@ -1,3 +1,8 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <!-- Original Vetrio v1.1 editorial document sheet with crisp curved dog-ear corner fold and cast shadow. -->
   <path id="doc-sheet-shape" d="M 60 20 L 168 20 L 212 64 L 212 220 C 212 228.84 204.84 236 196 236 L 60 236 C 51.16 236 44 228.84 44 220 L 44 36 C 44 27.16 51.16 20 60 20 Z"/>

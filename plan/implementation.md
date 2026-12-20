@@ -1,3 +1,8 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
 ICON LIBRARY - IMPLEMENTATION
 
 Owner: Asaad Khan
@@ -26,7 +31,7 @@ Implement exactly two phases:
 
 All numbered steps within these phases are implementation sequence and review points, not separate project phases. Complete the actual required system; do not produce a partial prototype and call the remainder a future phase. At the end of Phase 1 stop and wait for explicit owner approval before starting the full inventory and artwork production of Phase 2. A working CLI, passing tests or agent-approved reference collage does not waive this gate. If the owner requests changes to the appearance or pipeline, complete those inside Phase 1 and regenerate the candidate set. Only an explicit approval of the complete Phase 1 foundation authorizes the next phase.
 
-The plan does not authorize a release, branch rewrite, force-push, OS integration or unrelated work. (Repository https://github.com/developerasaad/Vetrio.git on main; checkpoint commits/pushes are explicitly authorized by the owner, and the repository was initially published under the MIT License and subsequently relicensed to the Vetrio Community License 1.0 with the owner's authorization.) Use the repository and source control arrangements actually supplied by the owner; do not invent them. No existing Tilanux files are to be modified by this project. The package can be consumed by Tilanux directly at a later independently authorized step.
+The plan does not authorize a release, branch rewrite, force-push, OS integration or unrelated work. (Repository https://github.com/developerasaad/Vetrio.git on main; checkpoint commits/pushes are explicitly authorized by the owner. The repository was initially published under the MIT License and was subsequently relicensed to the Vetrio Community License 1.0 with the owner's authorization.) Use the repository and source control arrangements actually supplied by the owner; do not invent them. No existing Tilanux files are to be modified by this project. The package can be consumed by Tilanux directly at a later independently authorized step.
 
 Execution principles:
 - Implement real functionality, not empty module skeletons, stub exporters, mock outputs or superficial tests that prove only a theoretical architecture.

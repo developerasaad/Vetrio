@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 """Selection resolution linking canonical icons, states, appearances, and optical variants."""
 
 from __future__ import annotations
