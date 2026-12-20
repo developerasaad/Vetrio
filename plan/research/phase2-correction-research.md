@@ -3,6 +3,9 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
+
+> Historical evidence for the stock baseline. Follow [the current plan](../implementation.md) for active work.
+
 # Apple Design Study — Phase 2 Correction Research Addendum
 
 Retrieved: 2026-12-19 (official Markdown routes, product pages, WWDC transcripts via HTTP; no browser agent used).

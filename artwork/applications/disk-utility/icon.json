@@ -3,7 +3,7 @@
   "id": "application/disk-utility",
   "family": "application",
   "title": "Disk Utility",
-  "description": "A three-part storage map floats above a single machined spindle.",
+  "description": "An open partition ring exposes a calibrated blue segment over a dark hub.",
   "source": "artwork.svg",
   "layers": {
     "body": {

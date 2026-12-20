@@ -544,7 +544,7 @@ def _append_mark(out, selection):
     frame.append(src)
 
 
-def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
+def compose_svg(selection: ResolvedSelection, design: DesignSystem, *, planes=None) -> bytes:
     """Compose a complete, standalone, self-contained SVG from source + shared definitions."""
     src_root = load_xml_file(selection.source_path, f"{selection.icon.id} source")
     prefix = _slug_prefix(selection)
@@ -626,6 +626,8 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
         matches = out_root.xpath(".//*[@id=$lid]", lid=layer_id)
         if not matches:
             raise VetrioError(f"{selection.icon.id}: declared layer #{layer_id} not found in {selection.source_path}")
+        if binding.material == "frosted-glass" and not binding.shadow:
+            matches[0].set("data-surface", "frost")
         _apply_material_to_element(
             matches[0],
             layer_id,
@@ -687,6 +689,29 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
     # Namespace all local IDs deterministically and rewrite all local references.
     _rewrite_local_ids(out_root, prefix)
 
+    surfaces = {}
+    for el in out_root.xpath(".//*[@data-surface]"):
+        role = el.attrib.pop("data-surface")
+        if role not in {"glass", "frost", "satin"} or el.getparent() != out_root or selection.family.kind != "illustrative":
+            raise VetrioError(f"Invalid top-level optical surface in {selection.icon.id}")
+        surfaces[el] = role
+    if surfaces and planes is not None:
+        # Retain the complete definitions in every plane. Keep paint order intact.
+        groups = []
+        for child in out_root:
+            if not isinstance(child.tag, str) or etree.QName(child).localname in {"defs", "title", "desc", "metadata"}:
+                continue
+            role = surfaces.get(child, "flat")
+            if role != "flat" or not groups or groups[-1][0] != role:
+                groups.append((role, []))
+            groups[-1][1].append(child)
+        if len(groups) > 16:
+            raise VetrioError("Too many optical planes")
+        for role, children in groups:
+            part = etree.Element(out_root.tag, nsmap=NSMAP, attrib=out_root.attrib)
+            part.append(copy.deepcopy(defs))
+            part.extend(copy.deepcopy(children))
+            planes.append((role, etree.tostring(part)))
     return etree.tostring(out_root, xml_declaration=True, encoding="utf-8", pretty_print=True)
 
 

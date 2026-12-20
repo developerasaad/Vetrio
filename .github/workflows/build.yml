@@ -37,11 +37,29 @@ jobs:
       - name: Install native verification tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends librsvg2-bin webp
+          sudo apt-get install -y --no-install-recommends librsvg2-bin webp cmake pkg-config \
+            libopencv-core-dev libopencv-imgproc-dev liblcms2-dev libpng-dev libxml2-dev librsvg2-dev
           command -v rsvg-convert >/dev/null
           command -v webpinfo >/dev/null
           rsvg-convert --version
           webpinfo -version
+
+      - name: Build and test the shared library and C consumer
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_LIBDIR=lib
+          cmake --build build --parallel 2
+          ctest --test-dir build --output-on-failure
+          cmake --install build --prefix "$PWD/native"
+          cc integrations/examples/consumer.c -Inative/include -Lnative/lib -lvetrio -o /tmp/consumer
+          LD_LIBRARY_PATH="$PWD/native/lib" /tmp/consumer
+          tar -czf vetrio-linux-x86_64.tar.gz -C native .
+
+      - name: Check native memory and undefined behaviour
+        run: |
+          flags="-fsanitize=address,undefined -fno-omit-frame-pointer"
+          cmake -S . -B build/sanitize -DCMAKE_BUILD_TYPE=Debug -DCMAKE_C_FLAGS="$flags" -DCMAKE_CXX_FLAGS="$flags"
+          cmake --build build/sanitize --parallel 2
+          UBSAN_OPTIONS=halt_on_error=1 ctest --test-dir build/sanitize --output-on-failure
 
       - name: Install pinned Python dependencies and Vetrio CLI
         run: |
@@ -55,7 +73,7 @@ jobs:
       - name: Run pipeline tests
         run: |
           mkdir -p "$RUNNER_TEMP/vetrio-validation"
-          pytest tests/test_pipeline.py -v --junitxml="$RUNNER_TEMP/vetrio-validation/pytest.xml" | tee "$RUNNER_TEMP/vetrio-validation/pytest.log"
+          python -m pytest -v --junitxml="$RUNNER_TEMP/vetrio-validation/pytest.xml" | tee "$RUNNER_TEMP/vetrio-validation/pytest.log"
 
       - name: Validate source artwork, design definitions, and compatibility maps
         run: |
@@ -224,6 +242,14 @@ jobs:
           PY
           cp "$RUNNER_TEMP/vetrio-validation/pytest.xml" dist/validation/pytest.xml
           cp "$RUNNER_TEMP/vetrio-validation/pytest.log" dist/validation/pytest.log
+
+      - name: Upload Linux library and development headers
+        uses: actions/upload-artifact@v4
+        with:
+          name: vetrio-linux-x86_64
+          path: vetrio-linux-x86_64.tar.gz
+          if-no-files-found: error
+          retention-days: 30
 
       - name: Upload Vetrio build artifacts
         uses: actions/upload-artifact@v4

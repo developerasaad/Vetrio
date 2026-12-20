@@ -154,8 +154,8 @@ def compare_rgba_images(a_bytes: bytes, b_bytes: bytes) -> dict[str, float]:
         rb = ib.convert("RGBA")
         if ra.size != rb.size:
             raise VetrioError(f"Cannot compare differently sized images: {ra.size} vs {rb.size}")
-        pa = list(ra.getdata())
-        pb = list(rb.getdata())
+        pa = list(ra.get_flattened_data())
+        pb = list(rb.get_flattened_data())
     total = len(pa) * 4
     diff_sum = 0
     max_diff = 0

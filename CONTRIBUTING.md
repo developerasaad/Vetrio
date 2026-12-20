@@ -38,10 +38,9 @@ permission before submitting files.
 
 - For stock icons, draw original artwork using the [family rules](docs/design.md).
   Do not trace or import artwork from reference sets.
-- For a branded application, follow the [integration guide](docs/third-party.md)
-  and [rights review](docs/licensing.md). Start with the official vector.
-  If permission or identity is unclear, submit a research note with links
-  and leave the native icon in place. Never substitute a redraw.
+- For installed applications improve [adaptation](docs/third-party.md) with
+  reproducible input classes. Avoid app-specific code. Review [rights](docs/licensing.md)
+  before submitting any external fixture.
 - For production code, use the existing offline build and shared tokens.
   Read [the current checkpoint](plan/tasks.md) and [rules](plan/rules.md).
   Automated contributors follow [AGENTS.md](AGENTS.md) as well.

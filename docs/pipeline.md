@@ -8,7 +8,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 The pipeline is the offline production system that turns the editable
 artwork and design tokens in this repository into finished, validated icon
 assets. It runs entirely offline, needs no network access, and is deterministic:
-the same inputs always produce byte-identical outputs. This page documents its
+compare checksums on the same pinned environment. This page documents its
 architecture, the exports and the validation it performs.
 
 ## Modules
@@ -60,7 +60,7 @@ keeps catalogue discovery to one pass for the export jobs.
 
 For each selection it composes the SVG, validates it,
 optimizes it, and validates the result again. Raster and container formats
-are then exported from the final SVG, with a per-selection PNG cache so
+are then exported from the resolved drawing, with a per-selection PNG cache so
 repeated formats never re-rasterize the same drawing, and compact optical
 masters are preferred for PNG, ICO and ICNS frames up to 32 px.
 
@@ -86,15 +86,22 @@ receives copies of the validated compatibility maps, the preview contact
 sheets, and — for distribution — copies of `LICENSE` and `NOTICE`, so
 generated archives carry complete licensing information.
 
-## Optional applications
+## Native composition
 
-The [integration guide](third-party.md) describes the descriptor and the
-offline notice generator. `provenance.py` checks pinned inputs, license
-references and review fields. `compose.py` inserts the isolated source
-after resolving the enclosure. The manifest’s root license applies to
-first-party contributions. Each imported entry carries its own provenance.
-The bundle includes relevant notices, terms and sources. Exact optional
-aliases remain separate from the three stock maps.
+Build the [native core](api.md) before the full collection. The composer
+resolves local resources and appearance once and emits standalone vectors.
+For a sampled surface it also supplies ordered planes with local definitions.
+resvg rasterizes the geometry. The Python binding passes those layers to
+`vetrio_render_layers`. The core computes transmission, contact shading,
+frost and directional edges. Unmarked illustrations and symbols use the
+portable master directly. Folder fronts inherit frost from their binding.
+Standalone SVGs and vector preview sheets omit sampled optics.
+
+The production cache supplies native PNGs to all requested container sizes,
+including compact drawings through 32 px. Rebuild the library after changing
+lighting tokens. The pipeline checks their hash. [Installed applications](third-party.md)
+use a separate API. The legacy provenance validators still protect the isolated
+regression fixture.
 
 ## Checking an extension
 
@@ -109,7 +116,7 @@ labels determine the minimum column width.
 
 `.github/workflows/build.yml` runs on pushes to `main`, pull requests and
 manual dispatch on an `ubuntu-24.04` runner with Python 3.11, `librsvg2-bin`
-and `webp`. It executes the same commands used locally — `pytest`,
+and `webp`. It also builds the native library, runs CTest and sanitizer checks, verifies an installed C consumer and archives the Linux library. It executes the same commands used locally — `pytest`,
 `vetrio validate`, `vetrio build --out dist` — then verifies every
 artifact's SHA-256 and byte size against the manifest, runs `webpinfo` over
 all WebP exports, and uploads the whole `dist/` tree as a workflow artifact.

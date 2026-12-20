@@ -3,18 +3,15 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
-# Browser and internet applications
+# Upgrading application lookups
 
-The optional [application map](../compatibility/third-party.json) currently
-accepts `chromium` and `org.chromium.Chromium`. Both select
-`application/chromium`. Look up the exact, case-sensitive key only when
-the user has enabled alternatives. Use `svg/application/chromium.svg` or
-`svg/application/chromium--dark.svg` according to the catalogue.
+Remove the old Chromium files and both keys `chromium` and
+`org.chromium.Chromium` from deployed overrides. Install into a clean
+directory. Resolve the installed application's icon through the host and
+follow [adaptive processing](third-party.md). This applies to all browsers
+and internet applications. Generic `web-browser` still selects the original
+Vetrio `application/browser`.
 
-On a miss, retain the application’s icon. Leave absolute paths, unreviewed
-channels and other browsers alone. The generic `web-browser` key remains
-`application/browser`. Remove old optional files and mappings when
-upgrading from 1.9. Overlaying the new archive can retain withdrawn redraws.
-
-See the [review of all 16 identities](../plan/research/internet.md), the
-[contributor workflow](third-party.md) and [notices](../THIRD_PARTY_NOTICES.md).
+The [Design 2.0 review](../plan/research/internet.md) records the earlier
+rights decisions. The preserved Chromium files now exercise regression
+tests only. See [fixture notices](../tests/fixtures/THIRD_PARTY_NOTICES.md).

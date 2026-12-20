@@ -368,11 +368,15 @@ def test_parallel_and_serial_exports_match(tmp_path: Path) -> None:
     assert build(1) == build(2)
 
 
-def test_optional_application_map_is_exact_and_separate(tmp_path: Path) -> None:
+def test_optional_application_map_is_exact_and_separate(tmp_path: Path, imported_workspace) -> None:
     icons = discover_icons(REPO_ROOT, load_design_system(REPO_ROOT))
     folder = tmp_path / "compatibility"
     shutil.copytree(REPO_ROOT / "compatibility", folder)
     path = folder / "third-party.json"
+    data = load_compatibility_maps(tmp_path, icons)[path.name]
+    assert not data["mappings"] and "application/chromium" not in icons
+    icons.update(discover_icons(imported_workspace, load_design_system(imported_workspace)))
+    shutil.copy(REPO_ROOT / "tests/fixtures/third-party.json", path)
     data = load_compatibility_maps(tmp_path, icons)[path.name]
     keys = data["mappings"]
     assert "com.google.Chrome" not in keys
@@ -391,26 +395,9 @@ def test_optional_application_map_is_exact_and_separate(tmp_path: Path) -> None:
         load_compatibility_maps(tmp_path, icons)
 
 
-def test_internet_icons_remain_distinct_in_small_exports() -> None:
+def test_imported_geometry_and_paint_survive_dark_and_optimization(imported_workspace) -> None:
     design = load_design_system(REPO_ROOT)
-    icons = discover_icons(REPO_ROOT, design)
-    targets = load_compatibility_maps(REPO_ROOT, icons)["third-party.json"]["mappings"]
-    for appearance in design.families["application"].default_appearances:
-        seen = set()
-        for uid in sorted(set(targets.values())):
-            icon = icons[uid]
-            opt = "compact" if appearance == "default" and "compact" in icon.optical_sizes else None
-            selection = resolve_selection(icon, design, appearance=appearance, optical_size=opt)
-            svg = optimize_svg(compose_svg(selection, design))
-            with Image.open(io.BytesIO(render_png_bytes(svg, 24))) as image:
-                pixels = image.convert("RGBA").tobytes()
-                assert pixels not in seen, (uid, appearance)
-                seen.add(pixels)
-
-
-def test_imported_geometry_and_paint_survive_dark_and_optimization() -> None:
-    design = load_design_system(REPO_ROOT)
-    icon = discover_icons(REPO_ROOT, design)["application/chromium"]
+    icon = discover_icons(imported_workspace, design)["application/chromium"]
     source = etree.parse(str(icon.descriptor_path.parent / "upstream.svg"))
     def paths(root):
         return [(el.get("d"), el.get("fill")) for el in root.findall(".//{*}path")]
@@ -476,10 +463,12 @@ def test_attach_is_centered_on_the_action_grid() -> None:
 @pytest.fixture
 def imported_workspace(tmp_path):
     ws = tmp_path / "repository"
-    for directory in ("design", "licenses", "artwork/applications/chromium"):
+    shutil.copytree(REPO_ROOT / "tests/fixtures/chromium", ws / "artwork/applications/chromium")
+    for directory in ("design", "licenses"):
         shutil.copytree(REPO_ROOT / directory, ws / directory)
     for name in ("LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"):
         shutil.copy(REPO_ROOT / name, ws)
+    shutil.copy(REPO_ROOT / "tests/fixtures/THIRD_PARTY_NOTICES.md", ws)
     return ws
 
 
@@ -523,15 +512,15 @@ def test_unsafe_mark_rejected_even_with_valid_hash(imported_workspace, payload):
         compose_svg(resolve_selection(icon, design), design)
 
 
-def test_subset_rights_and_integrity(tmp_path):
+def test_subset_rights_and_integrity(tmp_path, imported_workspace):
     out = tmp_path / "selection"
     uid = "application/chromium"
-    manifest = build_all(REPO_ROOT, out, icon_ids=[uid], with_previews=False, jobs=1)
+    manifest = build_all(imported_workspace, out, icon_ids=[uid], with_previews=False, jobs=1)
     origin = manifest["icons"][0]["provenance"]["upstream"]
     for name, digest in origin["licenseFiles"].items():
         assert hashlib.sha256((out / name).read_bytes()).hexdigest() == digest
     assert (out / "sources" / uid / "upstream.svg").read_bytes() == (
-        REPO_ROOT / "artwork/applications/chromium/upstream.svg").read_bytes()
+        imported_workspace / "artwork/applications/chromium/upstream.svg").read_bytes()
     assert "BSD-3-Clause" in (out / "THIRD_PARTY_NOTICES.md").read_text()
     for line in (out / "SUBSET-SHA256SUMS").read_text().splitlines():
         digest, path = line.split("  ")

@@ -5,22 +5,33 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <linearGradient data-role="veil" id="facet" x1=".8" y1=".12" x2=".45" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".32"/><stop offset="0.5" stop-color="#ABCBFF" stop-opacity=".64"/><stop offset="1" stop-color="#C3A5FF" stop-opacity=".97"/></linearGradient>
-    <radialGradient data-role="pane" id="aura" cx=".1" cy=".12" r=".92">
-      <stop offset="0" stop-color="#FD5496" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#9B47F5" stop-opacity="1"/>
-      <stop offset="1" stop-color="#4871EF" stop-opacity=".2"/>
-    </radialGradient>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="field" data-role="field" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0.0000" stop-color="#372669" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#181637" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#090B23" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="violet" data-role="face" x1="0" y1="0" x2=".75" y2=".68">
+      <stop offset="0.0000" stop-color="#FFAA78" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#F74397" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#7638FA" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="blue" data-role="face" x1=".3" y1="1" x2=".53" y2=".12">
+      <stop offset="0.0000" stop-color="#49F6FF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#048AFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#8025F4" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="prism" data-role="face" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FBE8FF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#CCBDF9" stop-opacity="1"/>
+    </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <path d="M24 128C24 76 24 54 39 39C54 24 76 24 128 24C180 24 202 24 217 39C232 54 232 76 232 128C164 95 82 120 24.7 175Z" fill="url(#aura)"/>
-  <g transform="translate(-6 0)" filter="url(#lift)">
-    <path d="M77 66Q77 45 96 56L205 116Q225 128 205 140L96 200Q77 211 77 190Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
-    <path d="M77 66Q77 45 96 56L205 116Q225 128 205 140L96 200Q77 211 77 190Q146 129 77 66Z" fill="url(#facet)"/>
-  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#field)"/>
+  <path d="M63 83C63 55 86 45 110 58L199 109Q218 120 206 140L133 152L87 181C73 190 63 181 63 164Z" fill="url(#violet)" data-surface="glass"/>
+  <path d="M63 78C64 97 84 114 115 114L189 114C210 114 216 137 197 148L107 200C85 213 63 200 63 175Z" fill="url(#blue)" data-surface="glass" opacity=".91"/>
+  <path d="M102 96Q102 85 112 91L169 123Q178 128 169 134L112 166Q102 172 102 161Z" fill="url(#prism)" filter="url(#touch)" data-surface="satin"/>
 </svg>

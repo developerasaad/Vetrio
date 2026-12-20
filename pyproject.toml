@@ -7,8 +7,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vetrio"
-version = "0.1.0"
-description = "Source-available curated vector icon library and offline asset production pipeline."
+version = "0.2.0"
+description = "Vetrio stock artwork, native optical processing and offline exports."
 readme = "README.md"
 license = "LicenseRef-Vetrio-Community-1.0"
 license-files = ["LICENSE", "NOTICE"]
@@ -31,7 +31,7 @@ dev = [
 vetrio = "pipeline.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["pipeline*"]
+include = ["pipeline*", "integrations.python"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

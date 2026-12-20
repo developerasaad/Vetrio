@@ -3,7 +3,7 @@
   "id": "application/character-map",
   "family": "application",
   "title": "Character Map",
-  "description": "A single looped ampersand in pearl on plum.",
+  "description": "A custom pearl AE ligature set against deep mulberry glass.",
   "source": "artwork.svg",
   "layers": {
     "body": {

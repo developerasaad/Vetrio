@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "phase": 2,
-  "designVersion": "2.0.0",
-  "canonicalIconCount": 336,
+  "phase": 3,
+  "designVersion": "3.0.0",
+  "canonicalIconCount": 335,
   "familyCounts": {
     "action": 121,
-    "application": 38,
+    "application": 37,
     "category": 13,
     "device": 29,
     "document": 27,
@@ -516,7 +516,6 @@
     "application/calendar",
     "application/camera",
     "application/character-map",
-    "application/chromium",
     "application/clock",
     "application/color-picker",
     "application/contacts",

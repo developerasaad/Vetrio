@@ -53,7 +53,6 @@ example, a PDA uses the phone drawing. The Linux map also contains
 desktop-specific names and symbolic aliases. The 577 keys therefore
 measure lookup coverage, not the number of drawings.
 
-Design 2.0 keeps the same 335 stock IDs and three lookup tables.
-The [internet collection](internet.md) adds Chromium
-through a separate table. A request for `web-browser` still resolves to
-`application/browser` even if the installed default browser is Firefox.
+Design 3.0 retains all 335 stock IDs and the three stock lookup tables.
+The optional application table is empty. Resolve installed identities through
+the [host](third-party.md). Generic `web-browser` selects `application/browser`.

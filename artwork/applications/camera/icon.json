@@ -3,7 +3,7 @@
   "id": "application/camera",
   "family": "application",
   "title": "Camera",
-  "description": "Six iris blades and a violet coated optical lens.",
+  "description": "A coated lens gathers blue light around a deep optical pupil.",
   "source": "artwork.svg",
   "layers": {
     "body": {

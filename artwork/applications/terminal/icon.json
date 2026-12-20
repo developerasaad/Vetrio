@@ -3,7 +3,7 @@
   "id": "application/terminal",
   "family": "application",
   "title": "Terminal",
-  "description": "An illuminated mint chevron and opal cursor on smoked glass.",
+  "description": "An angled pearl prompt and a short cyan cursor on ink glass.",
   "source": "artwork.svg",
   "layers": {
     "body": {

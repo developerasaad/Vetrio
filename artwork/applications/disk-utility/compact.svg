@@ -6,55 +6,40 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient id="steel" x1=".37" y1="0" x2=".63" y2="1">
-      <stop offset="0" stop-color="#FCFDFE" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#D2D9E2" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#A8B5C6" stop-opacity="1"/>
-      <stop offset="1" stop-color="#F5FAFF" stop-opacity="1"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <linearGradient id="field" data-role="field" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0.0000" stop-color="#4D5F79" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#253049" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#0A1125" stop-opacity="1"/>
     </linearGradient>
-    <radialGradient id="well" cx=".48" cy=".12" r=".77">
-      <stop offset="0" stop-color="#0A101D" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#1B293C" stop-opacity="1"/>
-      <stop offset="1" stop-color="#44556C" stop-opacity="1"/>
-    </radialGradient>
-    <radialGradient id="crown" cx=".35" cy=".18" r=".78">
-      <stop offset="0" stop-color="#FDFEFF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#CFD9E4" stop-opacity="1"/>
-      <stop offset="1" stop-color="#8B9BAE" stop-opacity="1"/>
-    </radialGradient>
-    <linearGradient id="azure" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#A8ECFF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#299EFF" stop-opacity="1"/>
-      <stop offset="1" stop-color="#2054DE" stop-opacity="1"/>
+    <linearGradient id="free" data-role="face" x1=".4" y1="0" x2=".72" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#E9F5FF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#ADBDD6" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="aqua" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#59FADC" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#17C7B6" stop-opacity="1"/>
-      <stop offset="1" stop-color="#078C9F" stop-opacity="1"/>
+    <linearGradient id="sector" data-role="face" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0.0000" stop-color="#92FDFF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#36BBFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#1361F6" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="slice" data-role="face" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0.0000" stop-color="#3EAAFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#2356DB" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="hub" data-role="face" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0.0000" stop-color="#111731" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#445A7B" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g filter="url(#lift)">
-    <circle cx="128" cy="128" r="89" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2.6"/>
-    <circle cx="128" cy="128" r="84" fill="url(#well)"/>
-    <circle cx="128" cy="128" r="78" fill="none" stroke="url(#rim)" stroke-width="1.6"/>
-  </g>
-  <g filter="url(#touch)">
-    <path d="M129.62 97.04L131.93 53.10A75 75 0 0 1 194.83 162.05L155.62 142.07A31 31 0 0 0 129.62 97.04Z" fill="url(#azure)" stroke="url(#rim)" stroke-width="2.6"/>
-  </g>
-  <g filter="url(#touch)">
-    <path d="M153.70 145.33L190.18 169.94A75 75 0 0 1 86.06 190.18L110.67 153.70A31 31 0 0 0 153.70 145.33Z" fill="url(#aqua)" stroke="url(#rim)" stroke-width="2.6"/>
-  </g>
-  <g filter="url(#touch)">
-    <path d="M107.66 151.40L78.80 184.60A75 75 0 0 1 122.77 53.18L125.84 97.08A31 31 0 0 0 107.66 151.40Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
-  </g>
-  <circle cx="128" cy="128" r="24" fill="url(#alloy)"/>
-  <circle cx="128" cy="128" r="18" fill="url(#well)"/>
-  <circle cx="128" cy="128" r="9" fill="url(#steel)"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#field)"/>
+  <circle cx="128" cy="128" r="82" fill="url(#hub)" filter="url(#touch)"/>
+  <path d="M121 46V92A37 37 0 1 0 163 141L207 154A83 83 0 1 1 121 46Z" fill="url(#free)" data-surface="satin" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M132 39A86 86 0 0 1 217 121L171 121A41 41 0 0 0 132 84Z" fill="url(#sector)" data-surface="glass" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M165 129L210 129L209 146L164 134Z" fill="url(#slice)"/>
+  <circle cx="128" cy="128" r="19" fill="url(#alloy)"/>
+  <circle cx="128" cy="128" r="8" fill="url(#hub)"/>
 </svg>

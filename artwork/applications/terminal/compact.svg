@@ -5,29 +5,28 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    <linearGradient id="wash" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#29DECE" stop-opacity=".17"/>
-      <stop offset="1" stop-color="#0B192F" stop-opacity="0"/>
+    <linearGradient id="field" data-role="field" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0.0000" stop-color="#D1DBEB" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#707D92" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#445065" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="mint" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#A9FFF1" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#40F6BA" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0BCFAF" stop-opacity="1"/>
+    <linearGradient id="ink" data-role="field" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0.0000" stop-color="#222D40" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#0B101E" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#040712" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="cursor" data-role="face" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0.0000" stop-color="#A5FCFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#48C3FC" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <path d="M 24.113,155.314 Q 115.715,65.156 231.309,82.576 C 232,94.568 232,109.355 232,128 C 232,180 232,202 217,217 C 202,232 180,232 128,232 C 76,232 54,232 39,217 C 26.943,204.943 24.577,188.363 24.113,155.314 Z" fill="url(#wash)"/>
-    <g filter="url(#lift)">
-      <path d="M72 83L125 128L72 173" fill="none" stroke="url(#mint)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-      <rect x="132" y="161" width="62" height="19" rx="8" fill="url(#opal)"/>
-    </g>
-  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#field)"/>
+  <rect x="32" y="32" width="192" height="192" rx="47" fill="url(#ink)" stroke="url(#rim)" stroke-width="2" data-surface="glass"/>
+  <path d="M75 88L119 128L75 168" fill="none" stroke="url(#opal)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="133" y="160" width="59" height="16" rx="6" fill="url(#cursor)"/>
 </svg>

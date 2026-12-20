@@ -3,6 +3,9 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
+
+> Historical evidence for the stock baseline. Follow [the current plan](../implementation.md) for active work.
+
 # Phase 2 · Stock extension
 
 Design 1.7 starts from Vetrio c074750. Tilanux main was still at

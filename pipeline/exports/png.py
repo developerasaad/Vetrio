@@ -72,3 +72,19 @@ def write_png(svg_bytes: bytes, out_path: Path, size: int) -> bytes:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_bytes(data)
     return data
+
+
+def render_planes(planes, size: int, appearance: str) -> bytes:
+    """Rasterize authored geometry and delegate all sampled optics to libvetrio."""
+    import io
+    from PIL import Image
+    from integrations.python import compose
+
+    try:
+        layers = [(role, render_png_bytes(svg, size)) for role, svg in planes]
+        rgba = compose(layers, size, appearance)
+    except (OSError, RuntimeError, ValueError) as exc:
+        raise VetrioError(f"Native composition failed. Build libvetrio first. {exc}") from exc
+    output = io.BytesIO()
+    Image.frombytes("RGBA", (size, size), rgba).save(output, "PNG")
+    return splice_license_text(output.getvalue())

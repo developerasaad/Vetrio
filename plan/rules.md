@@ -24,24 +24,14 @@ Read these files in full before beginning or resuming implementation:
 
 Read the relevant existing source, research records, design definitions, approved reference artwork and verification evidence. The documents complement one another; the tracker, a previous conversation, a shortened instruction, an agent summary, a third-party reference or a successful test cannot replace the governing contract. Do not silently resolve a genuine contradiction in favor of whichever requirement is easier. Identify the specific conflict, investigate and obtain a decision if necessary.
 
-The product is an independent library of original, finished vector assets and the reusable offline pipeline for creating, extending, composing, validating and exporting them. It serves stock Linux desktop icon requirements, including Tilanux, and may be consumed directly by any compatible project. Linux is the coverage target, not the design reference. The visual authority is the original design system established under design.md, informed by public Apple Golden Gate design guidance.
+The stock collection remains independently consumable. The native core owns optical
+processing for layered artwork and supplied images. Use the public C ABI for integrations.
+Keep the two input policies separate. Never substitute a wrapper, logo redraw, generated
+background or per-brand exception. Keep functional symbols free of material processing.
 
-Do not convert the project into a desktop theme, OS integration, rendering engine, compositor, UI framework, shader runtime, icon editor, design website, online generator, font system, Apple Icon Composer substitute or third-party logo collection. Do not modify Tilanux or require its source or installed desktop at build or consumer runtime. The library must produce independently usable standalone SVGs. Existing rasterizers and encoders are permitted as offline production tools, not as project-owned runtime dependencies.
-
-Implement the entire approved capability rather than the easiest subset, a demonstration, or a superficial implementation that passes a weak test. Do not expand the project with speculative features, multiple equivalent mechanisms or requirements inferred from another project. Necessary small details within the agreed contract are ordinary engineering work, not a reason to stop for repeated approval. Material changes to scope, architecture, appearance authority, dependency strategy or public asset contract require explicit owner approval, with concrete evidence and consequences recorded in the relevant existing specification. An implementation problem does not authorize rewriting the specification to accommodate it.
-
-### 1.1 Exactly two phases
-
-1. **Phase 1:** Study the required design materials; establish original shared visual definitions; build the complete reusable production pipeline; create the prescribed 35-entry baseline (including concept states, with only the justified bounded additions allowed by the specifications); demonstrate all required formats, authoring/extension workflows and validation; present actual artifacts and evidence for owner review.
-2. **Phase 2:** After explicit Phase 1 approval, establish the evidence-backed deduplicated stock Linux inventory; create and curate the full original collection with the same approved design and pipeline; deliver all required actual files, mappings, catalogue and verification evidence.
-
-The steps within implementation.md are not additional phases. No preliminary engineering phase, separate experimental product or deferred workstream may replace part of either phase.
-
-Phase 1 must stop at the defined approval gate. Do not start the full inventory audit or mass production of the complete icon collection because the CLI works, a preview exists, tests pass, available context remains, or the agent considers the art attractive. Continue improving Phase 1 within its scope if review or validation fails. Only explicit owner approval of the complete reference foundation, including any required corrections, authorizes Phase 2. Record the accepted revision and decision; do not invent approval, infer it from general encouragement or treat the owner's earlier permission to implement Phase 1 as approval of its result.
-
-Once Phase 2 is authorized, perform its ordinary research, production, correction and verification without requesting approval for every icon, batch or inventory classification. Do not introduce arbitrary intermediate stop gates. Investigate missing matters independently when possible; ask only if an unresolved material scope/design decision, access limitation or required permission prevents appropriate progress. Complete the final candidate and stop for owner handoff. No automatic release, remote publication or OS integration.
-
-A continuation request, interrupted session, tool failure or context compaction grants no new authorization. Read the actual phase status and continue only the work already authorized. A phase is not completed by renaming a task or recording an unsupported result.
+The initial two phases established the stock baseline. Follow implementation.md for the
+native migration, verification and handoff. No release, Tilanux edits or history rewrite
+are part of this work.
 
 ## 2. Research discipline and evidence
 
@@ -81,7 +71,6 @@ Do not use any Linux theme as a visual reference, mood board, path source, base 
 
 Keep external source checkouts, temporary extracted packs and reference artifacts outside production artwork and outside normal build inputs. Audit actual versions, including generated/installed names, aliases, fallback/inheritance and package composition where relevant. An upstream repository directory count or advertised size is not an authoritative inventory count. Resolve relevant sources with actual commits, tags, package versions or equivalent reproducible references; record missing sources rather than extrapolating unobserved entries.
 
-Phase 1 may inspect enough functional evidence to ensure the representative collection and data model are meaningful. The full authoritative coverage audit and mass artwork production belong to Phase 2. Do not guess a final total now or prematurely finish Phase 2 under the label of Phase 1 research.
 
 ### 2.4 Research records
 
@@ -109,9 +98,8 @@ The Vetrio Community License 1.0 covers first-party material. Follow LICENSE, CO
 
 Where an ordinary build dependency, permitted code reuse or redistributable tool is necessary, inspect its actual license and applicable obligations at the selected revision. Preserve required notices and relevant attribution. Distinguish a tool used locally to generate assets from code or data actually redistributed in the package; do not assert that a tool's license automatically applies to every generated SVG or that it never can. Check relevant terms, copied code/data and method of distribution. Research source metadata and original art must not silently import licensing obligations through copying.
 
-Optional branded applications have a separate admission rule. Follow docs/third-party.md. Verify the official vector, redistribution, adaptation, license compatibility and trademark conditions independently. Preserve original bytes and notices. Record genuine additions separately. Never infer permission from an application license alone or use a redraw to bypass review.
 
-Leave unresolved applications unmapped. Record the reason and evidence in plan/research. No network downloads during builds. Validate source, enclosure and license hashes, regenerate notices and review source, Default and Dark before integration.
+No network downloads during builds. Keep third-party test sources separate, review their terms, verify hashes and preserve original notices.
 
 ## 4. Design execution and curation
 
@@ -121,7 +109,7 @@ Follow design.md and the approved design definitions as the sole visual authorit
 
 Each concept starts with its meaning, usage context, silhouette, optical proportions and construction. Determine the appropriate family and visual treatment before applying material. Reuse authored shared geometry only where it is semantically and visually genuine. An icon must communicate before gloss, detail or shadow.
 
-- Stock applications require individually composed original forms. For approved brands, preserve the mark and use only the permitted enclosure treatment.
+- Stock applications require individually composed original forms. Preserve third-party identity and its existing background.
 - Folders, places, files, storage, devices, settings, actions, status, emblems and categories must have purposeful family relationships rather than being forced into the same launcher silhouette.
 - Functional small symbols should be concise, legible and optically balanced. Do not exaggerate detail or depth to make a toolbar mark look as elaborate as an app icon.
 - Avoid childish, cartoon, emoji, generic sticker, toy-like plastic, excessively saturated, neon, ornamental or indiscriminately glossy treatment. Do not equate softness or arbitrary rounding with refinement.
@@ -134,7 +122,6 @@ Respect actual optical sizes and the relationship between intrinsic shape, art b
 
 Shared grids, optical conventions, palette roles, ink/stroke roles, material recipes, enclosure/base geometry, common construction components, lighting, depth and appearance selections belong to the shared design model as specified. Source artwork owns its individual semantic concept, composition, editable path geometry and justified bespoke detail. The pipeline resolves and applies the declared design relationships; it does not decide the icon's artistic metaphor at runtime.
 
-During Phase 1, settle actual original values through authored candidates and real review. Use precise values only once they are chosen and supported; example measurements or external platform observations do not become approved tokens automatically. Record the resulting definitions in the proper editable machine-readable resources and the meaningful design decisions in design.md. Do not keep two independently maintained numerical authorities.
 
 After Phase 1 approval, maintain the exact approved reference revision. An extension may add needed geometry, family treatments or material roles within the approved language. Use existing definitions first. A repeated legitimate need may justify a carefully designed shared addition. Do not add a new palette, material or independent family rule simply to avoid solving one icon correctly. Significant changes affecting the approved reference or visual identity require appropriate owner review. A build tool change must not silently alter finished art.
 
@@ -150,9 +137,9 @@ Do not optimize for contact sheets alone. A visually attractive enlarged image d
 
 ## 5. Coverage, naming and production integrity
 
-Stock desktop Linux requirements and optional application integrations are separate inventories. Keep exact approved names in compatibility/third-party.json. On a miss leave the native icon alone.
+Keep stock lookups separate from host application artwork. The third-party map is empty for compatibility. Use the supplied source and adaptive API for installed applications.
 
-In Phase 2 distinguish:
+For stock coverage distinguish:
 
 - source observations, including the original name, context, state, source revision and requirement evidence;
 - deduplicated canonical concepts, including distinct meanings that warrant actual independent artwork;
@@ -170,7 +157,6 @@ When extending the library, follow the actual authoring workflow and update the 
 
 ## 6. Implementation quality and architecture discipline
 
-Implement the permitted Python-based offline pipeline and native SVG/data source organization established in architecture.md. Use existing supported composition tools, rasterizers and image/format encoders as specified, checking the actual APIs and file formats. Choose the single supported implementation path for each responsibility. Do not introduce a competing graphics language, engine, plugin framework or general-purpose configuration environment.
 
 ### 6.1 Correct ownership, minimal engineering
 
@@ -244,7 +230,6 @@ On a failure, inspect the real logs, intermediate structure and output where rel
 
 Produce the prescribed review fixtures, including reference and family comparisons, practical sizes, appearances, supported backgrounds and actual exported assets. Inspect the rendered images, not merely their file paths, SVG source, tool summaries or a hypothetical image. Refer to real artifact IDs/paths and meaningful review findings. A static generated sheet may aid inspection; it must represent the actual outputs of the production mechanism, not separately drawn examples.
 
-At Phase 1, review the coherent representative collection and demonstrate how original artwork, shared definitions, all required exports, selections and extension behavior actually work. Deliver the real candidate to the owner. At Phase 2, review each required canonical concept and meaningful selection within its context and compare families across the entire set. Automation is useful for producing contact sheets and detecting structural or measurable issues; it cannot approve design quality, replace actual visual inspection, or grant owner acceptance.
 
 Do not mark required artwork finished merely by generation. Preserve the distinction between authored/implemented, technically verified, visually reviewed and owner-approved. Do not label an uninspected collection curated, use an unavailable preview as proof of appearance or measure quality by closeness to a proprietary design.
 
@@ -261,7 +246,6 @@ Before reporting an authorized phase as ready for handoff, verify the actual req
 3. The prescribed actual technical and visual checks have run successfully where required, or a specific unresolved blocker is reported without a false completion claim.
 4. Verify rights, attribution and source integrity. Exclude unauthorized references, secrets and unrelated files from the repository and outputs.
 5. The current source state, deliverable locations and acceptance evidence are preserved and inspectable; TASKS reflects actual status and any mandatory approval.
-6. At Phase 1, stop for explicit owner approval. At Phase 2, deliver the final verified candidate and stop. Do not run ahead into another project or release.
 
 Where a required check cannot be performed, do not lower the gate or move mandatory work into an invented future phase. Preserve the blocker and request only the missing decision or capability. Continue independent authorized work if possible. Actual owner approval is recorded separately from model evaluation and engineering success.
 
@@ -342,7 +326,7 @@ Do not use context compaction as an excuse for bloated trackers or duplicate spe
 
 ## 11. Task tracking and final working discipline
 
-Maintain the single compact `tasks.md` specified in the architecture and implementation plan. Use a small number of coherent high-level work items spanning the actual two phases. Do not create a tracker for every leaf function, source path, research page, individual icon, file size, alias or test. The canonical inventory and catalogue track detailed artwork coverage. Research notes track evidence. Neither belongs duplicated inside the task list.
+Maintain the single compact `tasks.md` specified in the architecture and implementation plan. Use a small number of coherent high-level work items spanning the current milestone. Do not create a tracker for every leaf function, source path, research page, individual icon, file size, alias or test. The canonical inventory and catalogue track detailed artwork coverage. Research notes track evidence. Neither belongs duplicated inside the task list.
 
 Update the tracker at meaningful completion or handoff boundaries with current phase authorization, relevant finished/verified work, evidence/revision references, actual blockers and next concrete action. Use honest status distinctions, including pending, in progress, verified, blocked or awaiting owner approval as applicable. A task entry cannot grant scope, weaken acceptance, establish licensing, replace the design authority or manufacture an accomplished phase. No artificial metrics for task count or lines written. Do not append extensive raw logs, conversations, daily narratives or repeated descriptions of the implementation plan.
 

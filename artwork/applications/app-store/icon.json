@@ -3,7 +3,7 @@
   "id": "application/app-store",
   "family": "application",
   "title": "App Store",
-  "description": "Four app tiles inset into a stack of three translucent software layers.",
+  "description": "A striped glass canopy above a recessed shop entrance.",
   "source": "artwork.svg",
   "layers": {
     "body": {

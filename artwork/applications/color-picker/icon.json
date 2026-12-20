@@ -3,7 +3,7 @@
   "id": "application/color-picker",
   "family": "application",
   "title": "Color Picker",
-  "description": "Six translucent swatches beneath a glass dropper.",
+  "description": "A sampling lens selects a hue from a continuous sheet of colour.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [

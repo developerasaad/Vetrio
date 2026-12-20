@@ -5,37 +5,32 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a source-available icon library and offline production pipeline
-for Linux desktops. The stock artwork is original. Optional applications
-use verified upstream vectors with separately credited Vetrio layers.
-Use the standalone SVG, PNG, ICO, ICNS or WebP files directly in your project.
+Vetrio provides original stock icons for Linux desktops and a C++20 library
+for compositing layered artwork and adapting installed icons. Use exported
+SVG, PNG, ICO, ICNS and WebP files directly. Embedding [libvetrio](docs/api.md)
+is optional for consumers.
 
 - **First-party author and copyright holder:** Asaad Khan
 - **Repository:** https://github.com/developerasaad/Vetrio
 - **License:** Vetrio Community License 1.0 (`LicenseRef-Vetrio-Community-1.0`) — see
   [LICENSE](LICENSE), [NOTICE](NOTICE) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)
-- **Status:** Design 2.0.0 candidate · Phase 2, Chunk 2 (browsers and internet).
+- **Status** — Design 3.0.0 candidate, native ABI 1. Linux is the current build target.
 
 ## The collection
 
-Vetrio includes **336 icons** across ten families. The 335-icon stock collection
-covers 37 applications, 37 settings, 19 folders, 3 system objects, 27
-documents, 29 devices, 13 categories, 121 actions, 33 status indicators
-and 16 emblems.
+335 original icons cover 37 applications, 37 settings, 19 folders, 3 system
+objects, 27 documents, 29 devices, 13 categories, 121 actions, 33 status
+indicators and 16 emblems. Default and Dark are the supported appearances.
+Functional symbols can inherit the host’s ink through `currentColor`.
 
-Every family supports Default and Dark. The [optional Chromium integration](docs/internet.md)
-uses the upstream mark in both appearances. Replace the old output directory
-when upgrading. The other 15 applications use their native icons.
+A full build produces 833 selections and three emblem compositions. The
+4,134 assets include 836 standalone SVGs, 2,838 PNGs, 115 ICO files, 115
+ICNS files and 230 lossless WebP images. Vector exports use portable effects.
+The raster profile uses native optics where artwork declares a surface.
 
-Each icon has an editable SVG and a descriptor under `artwork/`. A full
-build produces 835 selections plus three emblem compositions. The 4,149
-assets include 838 standalone SVGs, 2,847 PNGs, 116 ICO files, 116 ICNS
-files and 232 lossless WebP images.
-
-Use Default for the original artwork and Dark for dark surfaces. Both
-retain the stock designs from 1.9.0.
-Functional symbols can still inherit the host’s ink through `currentColor`.
-See the [upgrade notes](docs/design.md#upgrading-to-19) before replacing an existing build.
+For installed applications, supply the original artwork to the [adaptive
+API](docs/third-party.md). Replace old output directories when upgrading.
+The bundled Chromium wrapper and its two lookups were withdrawn in 3.0.
 
 Three stock compatibility maps translate external naming systems into Vetrio
 canonical ids: `compatibility/linux-names.json` (577 keys),
@@ -51,9 +46,14 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The pipeline is offline and reproducible, on Python 3.11+:
+On Debian 13 with Python 3.11 or later, build the native library before
+running the full pipeline. The tools work offline once installed.
 
 ```bash
+sudo apt install build-essential cmake pkg-config librsvg2-dev libxml2-dev libpng-dev liblcms2-dev libopencv-core-dev libopencv-imgproc-dev python3-venv
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel
+ctest --test-dir build --output-on-failure
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/pip install setuptools wheel
@@ -64,7 +64,7 @@ Optional external tools: `rsvg-convert` (librsvg, cross-renderer comparison)
 and `webpinfo` (libwebp, WebP verification); the pipeline skips those checks
 when the tools are absent.
 
-Day-to-day commands:
+Activate the environment with `source .venv/bin/activate` before using the CLI.
 
 ```bash
 vetrio list                                   # canonical icons and their states/variants
@@ -72,7 +72,7 @@ vetrio validate                               # design tokens, descriptors, maps
 vetrio build --out dist                        # full collection into dist/
 vetrio build application/terminal --out dist-terminal  # single icon subset
 vetrio preview --out dist/previews             # contact sheets only
-.venv/bin/pytest tests/test_pipeline.py -v    # test suite
+.venv/bin/python -m pytest -v    # test suite
 ```
 
 `vetrio new action/pin --family action` scaffolds an empty editable
@@ -93,9 +93,11 @@ byte sizes for every artifact.
 
 ## Layout
 
+- `core/` — C++ implementation and [public C interface](docs/api.md).
+- `integrations/` — Python bindings and a standalone C consumer.
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — SVG sources and descriptors (336 concepts).
+- `artwork/` — SVG sources and descriptors (335 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,
@@ -111,9 +113,9 @@ byte sizes for every artifact.
 
 - [AGENTS.md](AGENTS.md) — working instructions for coding agents.
 - [docs/licensing.md](docs/licensing.md) — ownership and redistribution.
-- [docs/third-party.md](docs/third-party.md) — upstream artwork workflow.
+- [docs/third-party.md](docs/third-party.md) — adaptive image processing.
 
-- [docs/internet.md](docs/internet.md) — optional applications, identifiers and fallback behavior.
+- [docs/internet.md](docs/internet.md) — upgrading older application mappings.
 - [docs/coverage.md](docs/coverage.md) — stock icon coverage and lookup examples.
 - [docs/design.md](docs/design.md) — the visual language, families, materials
   and appearance system.

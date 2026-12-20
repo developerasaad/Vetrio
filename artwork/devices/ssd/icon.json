@@ -3,7 +3,7 @@
   "id": "device/ssd",
   "family": "device",
   "title": "Solid-State Drive",
-  "description": "A solid-state volume with an inset silicon die.",
+  "description": "Three solid-state memory cells form a single inset blue array.",
   "source": "artwork.svg",
   "layers": {
     "body": {

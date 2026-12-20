@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 336 canonical concepts. Each family is defined in
+Ten families cover the 335 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -88,7 +88,7 @@ Icons that need legibility at small sizes declare `opticalSizes.compact` in
 their descriptor, pointing at a dedicated compact drawing (`compact.svg`).
 The build uses the compact drawing for default PNG, ICO and ICNS frames up
 to 32 px, while the default SVG remains the full drawing; SVG consumers can
-choose the `--compact` variant at small sizes. Fifty-eight icons currently
+choose the `--compact` variant at small sizes. Forty-three icons currently
 declare compact masters — all document icons plus a set of applications
 including Clock, Calendar, System Settings, Disk Utility and Terminal. When
 authoring a new optical master, check the actual 16, 24 and 32 px exports
@@ -121,9 +121,12 @@ validator checks that every mapping target exists in the catalogue.
 
 ## Application identity
 
-Keep the original foreground, including negative space and colour. Use one
-uniform placement on the shared canvas. Dark changes the enclosure only.
-Inspect both appearances at small sizes. See [integration](third-party.md).
+For installed artwork preserve the full canvas and original geometry. See
+[adaptive processing](third-party.md). For original illustrations mark a
+top-level painted SVG group or shape with `data-surface="glass"`, `"frost"`
+or `"satin"` to request sampled optics in raster exports. Leave type,
+small marks and foreground details on separate flat planes. The layer order
+follows document order. The portable SVG omits these authoring attributes.
 
 ## Alignment
 

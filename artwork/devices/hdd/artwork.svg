@@ -6,8 +6,6 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
     <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
       <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
       <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
@@ -26,15 +24,10 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <g id="body">
     <rect x="29" y="59" width="198" height="142" rx="31" fill="none"/>
   </g>
-  <g filter="url(#touch)">
-    <circle cx="128" cy="111" r="43" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2"/>
-    <circle cx="128" cy="111" r="38" fill="url(#steel)"/>
-    <path d="M128 111V73A38 38 0 0 1 161 130Z" fill="url(#blue)"/>
-    <circle cx="128" cy="111" r="28" fill="none" stroke="#556781" stroke-width="1" opacity=".42"/>
-    <circle cx="128" cy="111" r="13" fill="url(#well)"/>
-    <circle cx="128" cy="111" r="6" fill="url(#steel)"/>
-  </g>
-  <rect x="51" y="165" width="154" height="22" rx="11" fill="url(#well)" stroke="url(#rim)" stroke-width="2"/>
-  <path d="M67 176H154" fill="none" stroke="#68778E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="188" cy="176" r="4" fill="#6DF3C5"/>
+  <circle cx="128" cy="111" r="40" fill="url(#blue)" data-surface="satin" stroke="url(#rim)" stroke-width="2"/>
+  <circle cx="128" cy="111" r="14" fill="url(#steel)"/>
+  <circle cx="128" cy="111" r="6" fill="url(#well)"/>
+  <path d="M138 97L158 85A40 40 0 0 1 168 112L145 111Z" fill="#FFFFFF" opacity=".42"/>
+  <rect x="54" y="165" width="148" height="16" rx="8" fill="url(#well)"/>
+  <rect x="165" y="170" width="24" height="6" rx="3" fill="#7EF3D0"/>
 </svg>

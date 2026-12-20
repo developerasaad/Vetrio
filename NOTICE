@@ -1,11 +1,11 @@
 Vetrio
 Copyright (c) 2026 Asaad Khan
 
-First-party Vetrio pipeline source code, design definitions, documentation,
+First-party Vetrio core and pipeline source code, design definitions, documentation,
 and original vector artwork are licensed under the Vetrio Community License
 1.0 (see LICENSE, SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0).
 
-Third-party build-time tools and Python packages used by the offline pipeline
+Native dependencies, build tools and Python packages
 retain their own licenses and copyright notices and are not relicensed under
 the Vetrio Community License:
 
@@ -14,9 +14,12 @@ the Vetrio Community License:
 - Pillow (MIT-CMU / HPND) — https://pillow.readthedocs.io/
 - icnsutil (MIT) — https://github.com/relikd/icnsutil
 - resvg / resvg-py (MPL-2.0 / MIT) — https://github.com/linebender/resvg
-- librsvg / rsvg-convert (LGPL-2.1-or-later, optional comparison renderer)
+- librsvg / rsvg-convert (LGPL-2.1-or-later, native SVG decoder and comparison renderer)
 - libwebp / webpinfo (BSD-3-Clause, optional verification tool)
 - pytest (MIT, development test runner)
+- OpenCV core and imgproc (Apache-2.0 and BSD notices), libpng (libpng),
+  Little CMS 2 (MIT), libxml2 (MIT), GLib (LGPL-2.1-or-later), Cairo
+  (LGPL-2.1 or MPL-1.1). See docs/dependencies.md in the source tree.
 
 The Vetrio Community License covers Vetrio contributions only. When a
 bundle includes third-party artwork, keep THIRD_PARTY_NOTICES.md and the

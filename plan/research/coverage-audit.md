@@ -3,6 +3,9 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
+
+> Historical evidence for the stock baseline. Follow [the current plan](../implementation.md) for active work.
+
 # Vetrio Phase 2 — Coverage Audit & Non-Visual Metadata Record
 
 - **Date:** 2026-12-19

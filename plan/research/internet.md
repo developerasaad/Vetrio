@@ -3,6 +3,9 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
+
+> Historical evidence for the stock baseline. Follow [the current plan](../implementation.md) for active work.
+
 # Phase 2 · Browsers and internet
 
 Design 2.0.0 replaces the independent brand drawings from 1.9.0.

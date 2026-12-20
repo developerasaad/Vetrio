@@ -1,8 +1,5 @@
 {
   "schema": 1,
-  "description": "Exact optional application identifiers. Keep the native icon when a key is absent.",
-  "mappings": {
-    "chromium": "application/chromium",
-    "org.chromium.Chromium": "application/chromium"
-  }
+  "description": "Reserved for compatibility. Resolve installed application artwork through the host.",
+  "mappings": {}
 }

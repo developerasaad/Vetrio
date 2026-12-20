@@ -3,7 +3,7 @@
   "id": "application/video-player",
   "family": "application",
   "title": "Video Player",
-  "description": "A luminous triangular play key set against a violet ribbon.",
+  "description": "A folded strip of light opens around a playback aperture.",
   "source": "artwork.svg",
   "layers": {
     "body": {

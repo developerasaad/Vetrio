@@ -18,7 +18,7 @@ from .catalogue import discover_icons, load_compatibility_maps, load_design_syst
 from .compose import compose_svg, compose_with_emblem
 from .exports.icns import DEFAULT_ICNS_SLOTS, write_icns
 from .exports.ico import DEFAULT_ICO_SIZES, write_ico
-from .exports.png import render_png_bytes, write_png
+from .exports.png import render_png_bytes, write_png, render_planes
 from .exports.svg import write_svg
 from .exports.webp import write_webp
 from .provenance import check_notices, package_notices
@@ -73,7 +73,8 @@ def _process_icon(
             rtl=sc["rtl"],
         )
         entry_selections.append(resolved.selection_key)
-        raw_svg = compose_svg(resolved, design)
+        planes = []
+        raw_svg = compose_svg(resolved, design, planes=planes)
         validate_svg_bytes(raw_svg, f"{resolved.selection_key} (composed)")
         final_svg = optimize_svg(raw_svg)
         svg_meta = validate_svg_bytes(final_svg, f"{resolved.selection_key} (optimized)")
@@ -137,14 +138,22 @@ def _process_icon(
             and not resolved.rtl
             and (resolved.state is None or resolved.state == icon.default_state)
         )
-        # Prime the shared cache so PNG, ICO and ICNS use the same optical master.
-        if is_primary and "compact" in icon.optical_sizes and set(formats) & {"png", "ico", "icns"}:
+        allow_native = (icon.export_native_containers if icon.export_native_containers is not None
+                        else family.supports_native_containers)
+        compact_planes = []
+        compact_svg = None
+        if is_primary and "compact" in icon.optical_sizes and set(formats) & {"png", "ico", "icns", "webp"}:
             compact = resolve_selection(icon, design, optical_size="compact", state=resolved.state)
-            compact_svg = optimize_svg(compose_svg(compact, design))
+            compact_svg = optimize_svg(compose_svg(compact, design, planes=compact_planes))
             validate_svg_bytes(compact_svg, compact.selection_key)
-            for size in (16, 22, 24, 32):
-                png_cache[size] = render_png_bytes(compact_svg, size)
-
+        needed = set()
+        if is_primary and allow_native:
+            if "ico" in formats:
+                needed.update(DEFAULT_ICO_SIZES)
+            if "icns" in formats:
+                needed.update(size for _, size in DEFAULT_ICNS_SLOTS)
+            if "webp" in formats:
+                needed.update((128, 256))
         if "png" in formats:
             png_sizes = icon.png_sizes or family.default_png_sizes
             # Emit all configured sizes for default base; 128/24 for alternate appearances to stay purposeful.
@@ -154,6 +163,23 @@ def _process_icon(
                 target_sizes = (16, 22, 24, 32)
             else:
                 target_sizes = png_sizes
+            needed.update(target_sizes)
+        if needed and (planes or compact_planes):
+            from integrations.python import library
+            try:
+                digest = library().vetrio_get_design_hash().decode()
+            except (OSError, AttributeError, RuntimeError) as exc:
+                raise VetrioError("Build libvetrio with CMake before exporting optical layers") from exc
+            if digest != _sha256_file(design.root / "design/tokens/lighting.json"):
+                raise VetrioError("The lighting tokens have changed. Rebuild libvetrio.")
+        for size in sorted(needed):
+            small = compact_svg is not None and size <= 32
+            surfaces = compact_planes if small else planes
+            if surfaces:
+                png_cache[size] = render_planes(surfaces, size, resolved.appearance)
+            elif small:
+                png_cache[size] = render_png_bytes(compact_svg, size)
+        if "png" in formats:
             for sz in target_sizes:
                 rel = f"png/{sz}/{resolved.output_stem}.png"
                 if sz in png_cache:
@@ -181,11 +207,6 @@ def _process_icon(
                     size_bytes=len(png_bytes),
                 ))
 
-        allow_native = (
-            icon.export_native_containers
-            if icon.export_native_containers is not None
-            else family.supports_native_containers
-        )
         if is_primary and allow_native:
             if "ico" in formats:
                 rel = f"ico/{resolved.output_stem}.ico"
@@ -419,6 +440,7 @@ def build_all(
             "product": PRODUCT,
             "version": __version__,
             "designVersion": design.version,
+            "profiles": {"svg": "portable-vector", "raster": "authored-surfaces-v1"},
             "buildScope": "subset" if is_subset else "full",
             "license": {
                 "scope": "Vetrio contributions only. See icon provenance for upstream terms.",

@@ -3,7 +3,7 @@
   "id": "device/hdd",
   "family": "device",
   "title": "Hard Drive",
-  "description": "A storage volume marked by a blue sector on a silver platter.",
+  "description": "A blue recording surface rests in a shallow silver volume.",
   "source": "artwork.svg",
   "layers": {
     "body": {

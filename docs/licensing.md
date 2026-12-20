@@ -38,12 +38,10 @@ an original enclosure. Changes to Vetrio material remain subject to section
 3, including marking modifications. Never insert a Vetrio header into a
 preserved upstream source or replace the upstream author.
 
-The current integration profile accepts an intact vector plus a separately
-licensed Vetrio enclosure. If a term requires the entire composition to use
-another license, forbids this treatment, requires additional source we cannot
-provide, or leaves permission unresolved, omit the integration. Separate
-layers alone do not establish legal compatibility. Refer exceptional cases to
-the maintainer for a rights review before any import or licensing change.
+The adaptive API consumes caller-supplied images locally. Keep source ownership
+and processing permission separate. The former Chromium enclosure remains
+only in the [test fixtures](../tests/fixtures/THIRD_PARTY_NOTICES.md). Stock
+builds exclude it. [Native dependencies](dependencies.md) retain their own terms.
 
 ## Distribution
 
