@@ -1,38 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="keyboa-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
-      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
-      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+    <filter id="kbd-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="keyboa-clip">
-      <rect x="32" y="32" width="192" height="192" rx="44"/>
-    </clipPath>
-    
+    <linearGradient id="kbd-key" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#E8EDF4"/>
+      <stop offset="1" stop-color="#B9C3D2"/>
+    </linearGradient>
+    <linearGradient id="kbd-deck" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#3A4556"/>
+      <stop offset="0.5" stop-color="#2B3442"/>
+      <stop offset="1" stop-color="#1B2230"/>
+    </linearGradient>
   </defs>
   <g id="body">
-    <rect x="32" y="32" width="192" height="192" rx="44"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject">
-    <g filter="url(#keyboa-sh)">
-      <rect x="71.9345" y="92.1804" width="144" height="92" rx="16" fill="#2A3240"/>
-      <g fill="#E6ECF5">
-        <rect x="81.2787" y="103.082" width="18" height="16" rx="4"/>
-        <rect x="99.9672" y="103.082" width="18" height="16" rx="4"/>
-        <rect x="118.656" y="103.082" width="18" height="16" rx="4"/>
-        <rect x="137.344" y="103.082" width="18" height="16" rx="4"/>
-        <rect x="156.032" y="103.082" width="24" height="16" rx="4"/>
-        <rect x="81.2787" y="121.771" width="24" height="16" rx="4"/>
-        <rect x="104.639" y="121.771" width="18" height="16" rx="4"/>
-        <rect x="123.328" y="121.771" width="18" height="16" rx="4"/>
-        <rect x="142.016" y="121.771" width="18" height="16" rx="4"/>
-        <rect x="160.705" y="121.771" width="18" height="16" rx="4"/>
-        <rect x="81.2787" y="140.459" width="24" height="16" rx="4"/>
-        <rect x="104.639" y="140.459" width="60" height="16" rx="4"/>
-        <rect x="156.032" y="140.459" width="24" height="16" rx="4"/>
-      </g>
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
+  <g id="subject" filter="url(#kbd-sh)">
+    <rect x="46" y="82" width="164" height="96" rx="16" fill="url(#kbd-deck)"/>
+    <rect x="46" y="82" width="164" height="96" rx="16" fill="none" stroke="#0C1118" stroke-opacity="0.6" stroke-width="1.6"/>
+    <path d="M 50 86 L 206 86" stroke="#8FA0B5" stroke-opacity="0.35" stroke-width="1.6"/>
+    <!-- Key rows -->
+    <g fill="url(#kbd-key)" stroke="#8C99AB" stroke-width="1">
+      <rect x="58" y="96" width="26" height="20" rx="5"/><rect x="90" y="96" width="26" height="20" rx="5"/><rect x="122" y="96" width="26" height="20" rx="5"/><rect x="154" y="96" width="26" height="20" rx="5"/>
+      <rect x="58" y="122" width="26" height="20" rx="5"/><rect x="90" y="122" width="26" height="20" rx="5"/><rect x="122" y="122" width="26" height="20" rx="5"/><rect x="154" y="122" width="26" height="20" rx="5"/>
+      <rect x="58" y="148" width="34" height="20" rx="5"/><rect x="98" y="148" width="60" height="20" rx="5"/><rect x="164" y="148" width="34" height="20" rx="5"/>
+    </g>
+    <!-- Key top lights -->
+    <g stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2">
+      <path d="M 61 98 L 81 98"/><path d="M 93 98 L 113 98"/><path d="M 125 98 L 145 98"/><path d="M 157 98 L 177 98"/>
     </g>
   </g>
 </svg>

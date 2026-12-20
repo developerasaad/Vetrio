@@ -1,15 +1,27 @@
 {
   "schema": 1,
-  "version": "1.2.0",
-  "description": "Vetrio static SVG material recipes resolved at build time. Each recipe expresses the layer's optical role in the authored depth stack (backdrop, structure, surface, translucent plane) with Golden Gate-inspired treatment: sharper paired edge definition, restrained top-retained translucency, and deliberate per-layer material choice. Edge placement (inner rim vs outer keyline) is chosen from each surface's lightness relationship rather than applied uniformly.",
+  "version": "1.3.0",
+  "description": "Vetrio static SVG material recipes resolved at build time. Each recipe expresses the layer's optical role in the authored depth stack. v1.3 adds the inward-optical treatment envelope: directional specular reflections (upper-left key light with faint counter-light below), an inner material boundary hairline for translucent planes, interior luminosity control for recessed surfaces, and stronger contact-shadow separation between stacked layers. Edge placement is chosen from each surface's lightness relationship rather than applied uniformly.",
   "materials": {
     "clear-glass": {
       "description": "Translucent optical plane above underlying content: top-retained colour, increased transmission below, paired inner specular rim plus fine outer darkened keyline.",
       "type": "layered-glass",
       "gradientStops": [
-        { "offset": 0.0, "role": "light", "opacity": 0.97 },
-        { "offset": 0.42, "role": "mid", "opacity": 0.90 },
-        { "offset": 1.0, "role": "dark", "opacity": 0.86 }
+        {
+          "offset": 0.0,
+          "role": "light",
+          "opacity": 0.97
+        },
+        {
+          "offset": 0.42,
+          "role": "mid",
+          "opacity": 0.9
+        },
+        {
+          "offset": 1.0,
+          "role": "dark",
+          "opacity": 0.86
+        }
       ],
       "rimStroke": {
         "role": "rimLight",
@@ -25,20 +37,57 @@
         "opacity": 0.28
       },
       "contactShadow": {
-        "dy": 2.0,
-        "blur": 2.5,
-        "opacity": 0.14
+        "dy": 2.4,
+        "blur": 2.6,
+        "opacity": 0.18
       },
       "fillOpacity": 0.95,
-      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+      "supportsAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ],
+      "innerBoundary": {
+        "role": "rimLight",
+        "width": 1.0,
+        "opacity": 0.34
+      },
+      "counterLight": {
+        "role": "rimLight",
+        "width": 1.0,
+        "opacity": 0.16
+      },
+      "innerLuminosity": {
+        "cx": 0.5,
+        "cy": 0.32,
+        "r": 0.42,
+        "role": "light",
+        "opacity": 0.1
+      }
     },
     "frosted-glass": {
       "description": "Diffused translucent structural plane (folder fronts, layered panels): quieter surface, defined contour, subtle top emphasis.",
       "type": "layered-glass",
       "gradientStops": [
-        { "offset": 0.0, "role": "light", "opacity": 0.98 },
-        { "offset": 0.55, "role": "mid", "opacity": 0.94 },
-        { "offset": 1.0, "role": "dark", "opacity": 0.97 }
+        {
+          "offset": 0.0,
+          "role": "light",
+          "opacity": 0.98
+        },
+        {
+          "offset": 0.55,
+          "role": "mid",
+          "opacity": 0.94
+        },
+        {
+          "offset": 1.0,
+          "role": "dark",
+          "opacity": 0.97
+        }
       ],
       "rimStroke": {
         "role": "rimLight",
@@ -54,28 +103,65 @@
         "opacity": 0.22
       },
       "contactShadow": {
-        "dy": 2.5,
+        "dy": 2.8,
         "blur": 3.0,
-        "opacity": 0.13
+        "opacity": 0.16
       },
       "fillOpacity": 0.96,
-      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+      "supportsAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ],
+      "innerBoundary": {
+        "role": "rimLight",
+        "width": 1.0,
+        "opacity": 0.34
+      },
+      "counterLight": {
+        "role": "rimLight",
+        "width": 1.0,
+        "opacity": 0.16
+      },
+      "innerLuminosity": {
+        "cx": 0.5,
+        "cy": 0.3,
+        "r": 0.4,
+        "role": "light",
+        "opacity": 0.07
+      }
     },
     "smoked-glass": {
       "description": "Deep optical display surface: crisp perimeter definition, controlled upper catch-light, high-contrast interior for fine marks.",
       "type": "layered-glass",
       "gradientStops": [
-        { "offset": 0.0, "role": "light", "opacity": 1.0 },
-        { "offset": 0.38, "role": "mid", "opacity": 1.0 },
-        { "offset": 1.0, "role": "dark", "opacity": 1.0 }
+        {
+          "offset": 0.0,
+          "role": "light",
+          "opacity": 1.0
+        },
+        {
+          "offset": 0.38,
+          "role": "mid",
+          "opacity": 1.0
+        },
+        {
+          "offset": 1.0,
+          "role": "dark",
+          "opacity": 1.0
+        }
       ],
       "rimStroke": {
         "role": "rimLight",
         "endRole": "rimDark",
         "width": 1.05,
-        "opacityStart": 0.40,
-        "opacityMid": 0.10,
-        "opacityEnd": 0.30
+        "opacityStart": 0.4,
+        "opacityMid": 0.1,
+        "opacityEnd": 0.3
       },
       "outerKeyline": {
         "role": "rimDark",
@@ -83,21 +169,62 @@
         "opacity": 0.42
       },
       "contactShadow": {
-        "dy": 2.0,
-        "blur": 2.5,
-        "opacity": 0.18
+        "dy": 2.2,
+        "blur": 2.4,
+        "opacity": 0.22
       },
       "fillOpacity": 1.0,
-      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+      "supportsAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ],
+      "innerBoundary": {
+        "role": "rimLight",
+        "width": 1.0,
+        "opacity": 0.34
+      },
+      "counterLight": {
+        "role": "rimLight",
+        "width": 1.0,
+        "opacity": 0.16
+      },
+      "innerLuminosity": {
+        "cx": 0.5,
+        "cy": 0.34,
+        "r": 0.44,
+        "role": "light",
+        "opacity": 0.05
+      }
     },
     "satin-metal": {
       "description": "Precision anodized hardware surface: restrained sheen across the face, crisp machined edge definition, no mirror polish.",
       "type": "gradient-rim",
       "gradientStops": [
-        { "offset": 0.0, "role": "light", "opacity": 1.0 },
-        { "offset": 0.30, "role": "mid", "opacity": 1.0 },
-        { "offset": 0.66, "role": "light", "opacity": 0.985 },
-        { "offset": 1.0, "role": "dark", "opacity": 1.0 }
+        {
+          "offset": 0.0,
+          "role": "light",
+          "opacity": 1.0
+        },
+        {
+          "offset": 0.3,
+          "role": "mid",
+          "opacity": 1.0
+        },
+        {
+          "offset": 0.66,
+          "role": "light",
+          "opacity": 0.985
+        },
+        {
+          "offset": 1.0,
+          "role": "dark",
+          "opacity": 1.0
+        }
       ],
       "rimStroke": {
         "role": "rimLight",
@@ -110,41 +237,86 @@
       "outerKeyline": {
         "role": "rimDark",
         "width": 0.9,
-        "opacity": 0.30
+        "opacity": 0.3
       },
       "fillOpacity": 1.0,
-      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+      "supportsAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ],
+      "counterLight": {
+        "role": "rimLight",
+        "width": 0.9,
+        "opacity": 0.14
+      }
     },
     "paper": {
       "description": "Opaque matte-crisp sheet: crisp directional ramp, hairline outer definition, no specular rim (paper is not glass).",
       "type": "gradient-rim",
       "gradientStops": [
-        { "offset": 0.0, "role": "light", "opacity": 1.0 },
-        { "offset": 0.68, "role": "mid", "opacity": 1.0 },
-        { "offset": 1.0, "role": "dark", "opacity": 1.0 }
+        {
+          "offset": 0.0,
+          "role": "light",
+          "opacity": 1.0
+        },
+        {
+          "offset": 0.68,
+          "role": "mid",
+          "opacity": 1.0
+        },
+        {
+          "offset": 1.0,
+          "role": "dark",
+          "opacity": 1.0
+        }
       ],
       "rimStroke": null,
       "outerKeyline": {
         "role": "rimDark",
         "width": 0.9,
-        "opacity": 0.30
+        "opacity": 0.34
       },
       "fillOpacity": 1.0,
-      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+      "supportsAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ]
     },
     "matte": {
       "description": "Refined velvety opaque surface with understated tonal depth and quiet hairline edge.",
       "type": "gradient-rim",
       "gradientStops": [
-        { "offset": 0.0, "role": "light", "opacity": 1.0 },
-        { "offset": 0.58, "role": "mid", "opacity": 1.0 },
-        { "offset": 1.0, "role": "dark", "opacity": 1.0 }
+        {
+          "offset": 0.0,
+          "role": "light",
+          "opacity": 1.0
+        },
+        {
+          "offset": 0.58,
+          "role": "mid",
+          "opacity": 1.0
+        },
+        {
+          "offset": 1.0,
+          "role": "dark",
+          "opacity": 1.0
+        }
       ],
       "rimStroke": {
         "role": "rimLight",
         "endRole": "rimDark",
         "width": 0.9,
-        "opacityStart": 0.30,
+        "opacityStart": 0.3,
         "opacityMid": 0.07,
         "opacityEnd": 0.15
       },
@@ -154,13 +326,29 @@
         "opacity": 0.22
       },
       "fillOpacity": 1.0,
-      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+      "supportsAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ]
     },
     "flat": {
-      "description": "Pure solid fill or stroke with no gradient, bevel, or gloss — used for glyphs and functional symbols.",
+      "description": "Pure solid fill or stroke with no gradient, bevel, or gloss \u2014 used for glyphs and functional symbols.",
       "type": "flat",
       "fillOpacity": 1.0,
-      "supportsAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+      "supportsAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ]
     }
   }
 }

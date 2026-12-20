@@ -1,21 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="power-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
-      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
-      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+    <filter id="pow-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="power-clip">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    
+    <linearGradient id="pow-bolt" x1="0.3" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFE9A8"/>
+      <stop offset="0.5" stop-color="#F0C060"/>
+      <stop offset="1" stop-color="#D89828"/>
+    </linearGradient>
+    <radialGradient id="pow-plate" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#4A4130"/>
+      <stop offset="1" stop-color="#2E2A1E"/>
+    </radialGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject">
-    <path d="M 138 62 L 84 136 L 122 136 L 114 194 L 172 118 L 132 118 Z" fill="#FFFFFF" filter="url(#power-sh)"/>
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
+  <g id="subject" filter="url(#pow-sh)">
+    <!-- Recessed round plate -->
+    <circle cx="128" cy="124" r="74" fill="url(#pow-plate)"/>
+    <circle cx="128" cy="124" r="74" fill="none" stroke="#0C1118" stroke-opacity="0.55" stroke-width="2"/>
+    <circle cx="128" cy="124" r="70" fill="none" stroke="#FFE9A8" stroke-opacity="0.08" stroke-width="1.4"/>
+    <!-- Bolt: extruded with side face -->
+    <path d="M 118 64 L 88 132 L 112 132 L 100 186 L 148 112 L 122 112 L 142 64 Z" fill="url(#pow-bolt)" stroke="#B08018" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M 121 68 L 95 128" stroke="#FFF6D8" stroke-opacity="0.85" stroke-width="2.6" stroke-linecap="round"/>
   </g>
 </svg>

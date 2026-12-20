@@ -1,27 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="shortc-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
-      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
-      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+    <filter id="shc-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="shortc-clip">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    
+    <linearGradient id="shc-key" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#E8EDF4"/>
+      <stop offset="1" stop-color="#B9C3D2"/>
+    </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject">
-    <g fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" filter="url(#shortc-sh)">
-      <rect x="108" y="108" width="40" height="40"/>
-      <path d="M 108 108 L 90 108 C 79 108 79 74 90 74 C 108 74 108 86 108 108 Z"/>
-      <path d="M 148 108 L 166 108 C 177 108 177 74 166 74 C 148 74 148 86 148 108 Z"/>
-      <path d="M 108 148 L 90 148 C 79 148 79 182 90 182 C 108 182 108 170 108 148 Z"/>
-      <path d="M 148 148 L 166 148 C 177 148 177 182 166 182 C 148 182 148 170 148 148 Z"/>
-    </g>
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
+  <g id="subject" filter="url(#shc-sh)">
+    <!-- Big keycap with side thickness -->
+    <rect x="60" y="86" width="136" height="112" rx="22" fill="#39434F"/>
+    <rect x="56" y="78" width="136" height="112" rx="22" fill="url(#shc-key)" stroke="#8C99AB" stroke-width="1.6"/>
+    <!-- Command symbol: carved groove with bevel -->
+    <path d="M 100 128 C 100 114 86 112 80 120 C 74 128 80 140 90 138 L 108 138 C 118 138 128 148 128 148 C 128 148 138 138 148 138 L 166 138 C 176 140 182 128 176 120 C 170 112 156 114 156 128 C 156 142 170 144 176 136 C 182 128 176 116 166 118 L 148 118 C 138 118 128 108 128 108 C 128 108 118 118 108 118 L 90 118 C 80 116 74 128 80 136 C 86 144 100 142 100 128 Z" fill="none" stroke="#39434F" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 100 128 C 100 114 86 112 80 120" fill="none" stroke="#54606F" stroke-width="10" stroke-linecap="round"/>
+    <!-- Keycap top light -->
+    <path d="M 64 84 L 184 84" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 60 92 L 60 176" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
   </g>
 </svg>

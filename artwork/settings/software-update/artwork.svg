@@ -1,26 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="softwa-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
-      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
-      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+    <filter id="upd-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="softwa-clip">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    
+    <linearGradient id="upd-arrow" x1="0.25" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#F4F7FA"/><stop offset="0.5" stop-color="#C4CEDA"/><stop offset="1" stop-color="#8C99AB"/>
+    </linearGradient>
+    <radialGradient id="upd-core" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#4A8EC8"/><stop offset="1" stop-color="#1F5FA8"/>
+    </radialGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject" transform="translate(128,128) scale(0.93) translate(-128,-128)">
-    <g fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" filter="url(#softwa-sh)">
-      <path d="M 80 120 C 84 94 104 76 130 76 C 149 76 165 86 173 102"/>
-      <polyline points="154,104 176,106 176,84"/>
-      <path d="M 176 136 C 172 162 152 180 126 180 C 107 180 91 170 83 154"/>
-      <polyline points="102,152 80,150 80,172"/>
-    </g>
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
+  <g id="subject" filter="url(#upd-sh)">
+    <!-- Ring arrows: thick machined arcs -->
+    <path d="M 78 128 A 50 50 0 0 1 158 92" fill="none" stroke="url(#upd-arrow)" stroke-width="17" stroke-linecap="round"/>
+    <path d="M 178 128 A 50 50 0 0 1 98 164" fill="none" stroke="url(#upd-arrow)" stroke-width="17" stroke-linecap="round"/>
+    <!-- Arrow heads: solid steel -->
+    <path d="M 150 74 L 172 84 L 156 102 Z" fill="#8C99AB"/>
+    <path d="M 106 182 L 84 172 L 100 154 Z" fill="#8C99AB"/>
+    <!-- Core emblem: update dot -->
+    <circle cx="128" cy="128" r="26" fill="url(#upd-core)" stroke="#143A66" stroke-width="1.6"/>
+    <path d="M 128 114 L 128 142 M 116 130 L 128 142 L 140 130" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Arrow top lights -->
+    <path d="M 80 122 A 50 50 0 0 1 120 88" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2.6" stroke-linecap="round"/>
   </g>
 </svg>

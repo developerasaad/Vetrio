@@ -12,6 +12,9 @@
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catother-sh)">
+    <!-- Embossed pips: carved sockets with lit upper bevel -->
+    <g fill="#3A2C1C" transform="translate(0,2.5)"><rect x="57.7536" y="71.2512" width="42" height="42" rx="12"/><rect x="139.239" y="71.2512" width="42" height="42" rx="12"/><rect x="57.7536" y="152.737" width="42" height="42" rx="12"/><circle cx="168.743" cy="182.241" r="21"/></g>
     <g fill="#453422"><rect x="57.7536" y="71.2512" width="42" height="42" rx="12"/><rect x="139.239" y="71.2512" width="42" height="42" rx="12"/><rect x="57.7536" y="152.737" width="42" height="42" rx="12"/><circle cx="168.743" cy="182.241" r="21"/></g>
+    <g fill="none" stroke="#F4E8D0" stroke-opacity="0.5" stroke-width="2"><path d="M 60.5 74.5 L 96.5 74.5"/><path d="M 142 74.5 L 178 74.5"/><path d="M 60.5 156 L 96.5 156"/><path d="M 151 164.5 A 19 19 0 0 1 168.7 163.5"/></g>
   </g>
 </svg>

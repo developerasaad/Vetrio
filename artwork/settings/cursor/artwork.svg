@@ -1,23 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="cursor-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
-      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
-      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+    <filter id="cur-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="cursor-clip">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    
+    <linearGradient id="cur-body" x1="0.25" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#E8EDF4"/>
+      <stop offset="1" stop-color="#B4BFCE"/>
+    </linearGradient>
+    <linearGradient id="cur-side" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#9AA6B6"/>
+      <stop offset="1" stop-color="#6E7A8C"/>
+    </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject">
-    <g filter="url(#cursor-sh)">
-      <path d="M 94 70 L 94 176 L 120 152 L 138 188 L 154 180 L 136 144 L 172 142 Z" fill="#FFFFFF" stroke="#1E2634" stroke-width="4" stroke-linejoin="round"/>
-    </g>
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
+  <g id="subject" filter="url(#cur-sh)">
+    <!-- Extruded pointer: main face -->
+    <path d="M 92 62 L 92 178 L 120 154 L 138 192 L 162 180 L 144 142 L 176 142 Z" fill="url(#cur-body)" stroke="#8C99AB" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Side thickness -->
+    <path d="M 92 178 L 120 154 L 138 192 L 120 200 Z" fill="url(#cur-side)"/>
+    <path d="M 138 192 L 162 180 L 144 188 Z" fill="url(#cur-side)"/>
+    <!-- Upper facet light -->
+    <path d="M 94 66 L 94 170" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M 96 66 L 112 148" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Face light -->
+    <path d="M 96 68 L 96 164" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="3" stroke-linecap="round"/>
+    <!-- Click ripple on the surface -->
+    <ellipse cx="120" cy="196" rx="42" ry="10" fill="#08131F" fill-opacity="0.30"/>
+    <path d="M 152 200 C 168 200 180 196 188 188" fill="none" stroke="#8FA0B5" stroke-opacity="0.55" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Pointer cast shadow -->
+    <path d="M 96 66 L 96 182 L 124 158 L 142 196 L 166 184 L 148 146 L 180 146 Z" fill="#08131F" fill-opacity="0.28" transform="translate(4,5)"/>
   </g>
 </svg>

@@ -8,6 +8,11 @@
       <stop offset="0" stop-color="#D64850"/>
       <stop offset="1" stop-color="#A82931"/>
     </linearGradient>
+    <linearGradient id="pdf-fold-light" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8A93A5" stop-opacity="0.30"/>
+    </linearGradient>
   </defs>
   <g id="sheet">
     <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
@@ -18,6 +23,10 @@
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
+  <!-- Lit fold face: key-lit paper plane over the crease -->
+  <path d="M 166 20 L 166 53 C 166 59.08 170.92 64 177 64 L 210 64 Z" fill="url(#pdf-fold-light)"/>
+  <!-- Badge contact shadow -->
+  <rect x="64" y="164" width="128" height="50" rx="11" fill="#263245" fill-opacity="0.16"/>
   <!-- Editorial vertical crimson spine indicator -->
   <rect x="44" y="42" width="7" height="172" rx="0" fill="url(#pdf-accent)" fill-opacity="0.88"/>
   <!-- Structured publication layout grid (original geometric composition) -->
@@ -27,7 +36,7 @@
   <rect x="76" y="94" width="28" height="4" rx="2" fill="#C94B53" fill-opacity="0.45"/>
   <rect x="76" y="104" width="32" height="4" rx="2" fill="#C94B53" fill-opacity="0.45"/>
 
-  <rect x="130" y="76" width="56" height="5" rx="2.5" fill="#B6C0D0"/>
+  <rect x="130" y="76" width="56" height="5" rx="2.5" fill="url(#pdf-fold-light)" fill-opacity="0.9" stroke="#B6C0D0" stroke-opacity="0.5" stroke-width="0.5"/>
   <rect x="130" y="88" width="56" height="5" rx="2.5" fill="#B6C0D0"/>
   <rect x="130" y="100" width="44" height="5" rx="2.5" fill="#B6C0D0"/>
   <rect x="130" y="112" width="50" height="5" rx="2.5" fill="#B6C0D0"/>

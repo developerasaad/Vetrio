@@ -31,6 +31,9 @@ class MaterialRecipe:
     fill_opacity: float
     supports_appearances: tuple[str, ...]
     contact_shadow: dict[str, Any] | None = None
+    inner_boundary: dict[str, Any] | None = None
+    inner_luminosity: dict[str, Any] | None = None
+    counter_light: dict[str, Any] | None = None
 
 
 @dataclass(frozen=True)

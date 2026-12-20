@@ -152,6 +152,63 @@ def _add_gradient(
         etree.SubElement(lg, f"{{{SVG_NS}}}stop", **attrs)
 
 
+def _add_radial_gradient(
+    defs: etree._Element,
+    grad_id: str,
+    cx: float,
+    cy: float,
+    r: float,
+    color: str,
+    opacity: float,
+) -> None:
+    """Object-space radial light pool (interior luminosity), fading fully to transparent."""
+    rg = etree.SubElement(
+        defs,
+        f"{{{SVG_NS}}}radialGradient",
+        id=grad_id,
+        gradientUnits="userSpaceOnUse",
+        cx=f"{cx:.2f}",
+        cy=f"{cy:.2f}",
+        r=f"{max(0.1, r):.2f}",
+    )
+    for offset, op in ((0.0, opacity), (0.55, opacity * 0.45), (1.0, 0.0)):
+        attrs = {"offset": f"{offset:.3f}", "stop-color": color}
+        if op < 0.999:
+            attrs["stop-opacity"] = f"{op:.3f}"
+        etree.SubElement(rg, f"{{{SVG_NS}}}stop", **attrs)
+
+
+_NUM_RE = re.compile(r"-?\d+(?:\.\d+)?")
+
+
+def _shape_bbox(shape: etree._Element) -> tuple[float, float, float, float] | None:
+    """Best-effort object-space bounding box for basic shapes (no live measurement needed)."""
+    tag = shape.tag
+    if tag == f"{{{SVG_NS}}}rect":
+        try:
+            x, y = float(shape.get("x", 0)), float(shape.get("y", 0))
+            w, h = float(shape.get("width")), float(shape.get("height"))
+            return x, y, w, h
+        except (TypeError, ValueError):
+            return None
+    if tag in (f"{{{SVG_NS}}}circle", f"{{{SVG_NS}}}ellipse"):
+        try:
+            cx, cy = float(shape.get("cx", 0)), float(shape.get("cy", 0))
+            rx = float(shape.get("r", shape.get("rx", 0)))
+            ry = float(shape.get("r", shape.get("ry", 0)))
+            return cx - rx, cy - ry, rx * 2, ry * 2
+        except (TypeError, ValueError):
+            return None
+    if tag == f"{{{SVG_NS}}}path":
+        d = shape.get("d", "")
+        nums = [float(n) for n in _NUM_RE.findall(d)]
+        if len(nums) < 4:
+            return None
+        xs, ys = nums[0::2], nums[1::2]
+        return min(xs), min(ys), max(xs) - min(xs), max(ys) - min(ys)
+    return None
+
+
 def _add_shadow_filter(defs: etree._Element, filter_id: str, shadow_cfg: dict[str, Any], appearance: str) -> None:
     """Emit SVG 1.1-portable drop shadow (supported identically by resvg, librsvg, and QtSvg)."""
     opacity = float(shadow_cfg["opacity"])
@@ -358,6 +415,93 @@ def _apply_material_to_element(
             parent = shape.getparent()
             if parent is not None:
                 parent.insert(parent.index(shape) + 1, rim_clone)
+
+        # v1.3 inward optical envelope (layered-glass + satin-metal planes) — all
+        # strictly inside-clipped so the silhouette stays razor-crisp:
+        #   1. inner material boundary hairline (thin transparent-edge separation)
+        #   2. interior luminosity (soft light pooling near the key light)
+        #   3. counter-light (faint return light on the lowest edge)
+        if mat.recipe_type == "layered-glass" or (mat.recipe_type == "gradient-rim" and mat.counter_light):
+            env_clip_id = f"envclip-{layer_id}-{idx}"
+            if mat.rim_stroke and luminance(getattr(ramp, "mid")) > 0.16:
+                env_clip_id = f"clip-{layer_id}-{idx}"
+            else:
+                clip_el = etree.SubElement(defs, f"{{{SVG_NS}}}clipPath", id=env_clip_id)
+                clip_shape = copy.deepcopy(shape)
+                for strip_attr in ("id", "fill", "stroke", "stroke-width", "stroke-opacity", "stroke-linejoin", "filter", "opacity", "clip-path"):
+                    clip_shape.attrib.pop(strip_attr, None)
+                clip_el.append(clip_shape)
+
+            if mat.inner_boundary:
+                ib = mat.inner_boundary
+                ib_col = getattr(ramp, ib["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
+                ib_op = float(ib["opacity"])
+                if appearance == "dark":
+                    ib_op *= float(app_cfg.get("highlightScale", 1.0))
+                ib_grad_id = f"ib-{layer_id}-{idx}"
+                _add_gradient(
+                    defs, ib_grad_id, gx1, gy1, gx2, gy2,
+                    [(0.0, ib_col, min(1.0, ib_op)), (0.55, ib_col, ib_op * 0.30), (1.0, ib_col, 0.02)],
+                )
+                ib_clone = copy.deepcopy(shape)
+                ib_clone.attrib.pop("id", None)
+                ib_clone.attrib.pop("filter", None)
+                ib_clone.set("fill", "none")
+                ib_clone.set("stroke", f"url(#{ib_grad_id})")
+                ib_clone.set("stroke-width", f"{float(ib['width']) * 2.0:.2f}")
+                ib_clone.set("stroke-opacity", "1")
+                ib_clone.set("stroke-linejoin", "round")
+                ib_clone.set("clip-path", f"url(#{env_clip_id})")
+                parent = shape.getparent()
+                if parent is not None:
+                    parent.insert(parent.index(shape) + 1, ib_clone)
+
+            if mat.inner_luminosity:
+                il = mat.inner_luminosity
+                # Object-space luminosity: resolve the shape's own bbox for the radial pool.
+                bbox = _shape_bbox(shape)
+                if bbox is not None:
+                    bx, by, bw, bh = bbox
+                    lum_grad_id = f"lum-{layer_id}-{idx}"
+                    cxr = bx + bw * float(il["cx"])
+                    cyr = by + bh * float(il["cy"])
+                    rr = max(bw, bh) * float(il["r"])
+                    lum_col = getattr(ramp, il["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
+                    _add_radial_gradient(defs, lum_grad_id, cxr, cyr, rr, lum_col, float(il["opacity"]))
+                    lum_clone = copy.deepcopy(shape)
+                    lum_clone.attrib.pop("id", None)
+                    lum_clone.attrib.pop("filter", None)
+                    lum_clone.set("fill", f"url(#{lum_grad_id})")
+                    lum_clone.set("stroke", "none")
+                    lum_clone.set("clip-path", f"url(#{env_clip_id})")
+                    parent = shape.getparent()
+                    if parent is not None:
+                        parent.insert(parent.index(shape) + 1, lum_clone)
+
+            if mat.counter_light:
+                cl = mat.counter_light
+                cl_col = getattr(ramp, cl["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
+                cl_op = float(cl["opacity"])
+                if appearance == "dark":
+                    cl_op *= 1.25
+                cl_grad_id = f"cl-{layer_id}-{idx}"
+                # Reverse gradient: light pooled at the BOTTOM edge (return light).
+                _add_gradient(
+                    defs, cl_grad_id, gx1, 1.0, gx2, 0.0,
+                    [(0.0, cl_col, min(1.0, cl_op)), (0.5, cl_col, cl_op * 0.25), (1.0, cl_col, 0.0)],
+                )
+                cl_clone = copy.deepcopy(shape)
+                cl_clone.attrib.pop("id", None)
+                cl_clone.attrib.pop("filter", None)
+                cl_clone.set("fill", "none")
+                cl_clone.set("stroke", f"url(#{cl_grad_id})")
+                cl_clone.set("stroke-width", f"{float(cl['width']) * 2.0:.2f}")
+                cl_clone.set("stroke-opacity", "1")
+                cl_clone.set("stroke-linejoin", "round")
+                cl_clone.set("clip-path", f"url(#{env_clip_id})")
+                parent = shape.getparent()
+                if parent is not None:
+                    parent.insert(parent.index(shape) + 1, cl_clone)
 
 
 def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:

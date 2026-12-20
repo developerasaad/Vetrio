@@ -1,38 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <radialGradient id="brw-face" cx="0.38" cy="0.28" r="0.72">
-      <stop offset="0" stop-color="#68C3F2"/>
-      <stop offset="0.55" stop-color="#287AC2"/>
-      <stop offset="1" stop-color="#15477D"/>
-    </radialGradient>
-    <filter id="brw-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
-      <feOffset in="b" dx="0" dy="3" result="ob"/>
-      <feFlood flood-color="#09111E" flood-opacity="0.32" result="c"/>
+    <filter id="brw-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <radialGradient id="brw-case" cx="0.38" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#F4F7FA"/><stop offset="0.5" stop-color="#C4CEDA"/><stop offset="1" stop-color="#7E8B9E"/>
+    </radialGradient>
+    <radialGradient id="brw-face" cx="0.42" cy="0.36" r="0.7">
+      <stop offset="0" stop-color="#1E3A5C"/><stop offset="0.6" stop-color="#14304E"/><stop offset="1" stop-color="#0C2238"/>
+    </radialGradient>
+    <linearGradient id="brw-north" x1="0.3" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#F2806A"/><stop offset="1" stop-color="#C24034"/>
+    </linearGradient>
+    <clipPath id="brw-dome"><circle cx="128" cy="122" r="62"/></clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <circle cx="128" cy="128" r="78" fill="url(#brw-face)" filter="url(#brw-sh)"/>
-  <circle cx="128" cy="128" r="70" fill="none" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.5"/>
-  <!-- Fine compass bezel ticks -->
-  <g stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="2.4" stroke-linecap="round">
-    <line x1="128" y1="60" x2="128" y2="70"/>
-    <line x1="128" y1="186" x2="128" y2="196"/>
-    <line x1="60" y1="128" x2="70" y2="128"/>
-    <line x1="186" y1="128" x2="196" y2="128"/>
-    <line x1="80" y1="80" x2="86" y2="86"/>
-    <line x1="176" y1="80" x2="170" y2="86"/>
-    <line x1="80" y1="176" x2="86" y2="170"/>
-    <line x1="176" y1="176" x2="170" y2="170"/>
-  </g>
-  <!-- Sculpted dual-tone compass needle -->
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
   <g filter="url(#brw-sh)">
-    <polygon points="164,92 140,140 116,116" fill="#E35454"/>
-    <polygon points="92,164 116,116 140,140" fill="#F4F7FC"/>
-    <circle cx="128" cy="128" r="5.5" fill="#FFFFFF"/>
+    <!-- Steel case with thickness -->
+    <circle cx="128" cy="122" r="72" fill="url(#brw-case)" stroke="#5E6B7E" stroke-width="2"/>
+    <circle cx="128" cy="126" r="72" fill="#5E6B7E" fill-opacity="0.5"/>
+    <circle cx="128" cy="122" r="72" fill="url(#brw-case)"/>
+    <circle cx="128" cy="122" r="66" fill="url(#brw-face)"/>
+    <g clip-path="url(#brw-dome)">
+      <!-- Rose ticks -->
+      <g stroke="#DCEEFC" stroke-opacity="0.65" stroke-width="2.4">
+        <line x1="128" y1="64" x2="128" y2="74"/><line x1="128" y1="170" x2="128" y2="180"/>
+        <line x1="70" y1="122" x2="80" y2="122"/><line x1="176" y1="122" x2="186" y2="122"/>
+      </g>
+      <circle cx="128" cy="122" r="46" fill="none" stroke="#DCEEFC" stroke-opacity="0.28" stroke-width="1.6"/>
+      <!-- Needle: red north + steel south, pivoted -->
+      <path d="M 128 82 L 140 122 L 116 122 Z" fill="url(#brw-north)"/>
+      <path d="M 128 162 L 140 122 L 116 122 Z" fill="#C4CEDA"/>
+      <path d="M 121 88 L 128 100" stroke="#F8B4A0" stroke-width="2" stroke-linecap="round"/>
+      <!-- Pivot cap -->
+      <circle cx="128" cy="122" r="8" fill="#F4F7FA" stroke="#5E6B7E" stroke-width="1.6"/>
+      <circle cx="126" cy="120" r="2.4" fill="#FFFFFF"/>
+    </g>
+    <!-- Glass dome specular -->
+    <ellipse cx="104" cy="88" rx="22" ry="12" transform="rotate(-32 104 88)" fill="#FFFFFF" fill-opacity="0.42"/>
+    <circle cx="128" cy="122" r="66" fill="none" stroke="#0C2238" stroke-opacity="0.7" stroke-width="2"/>
   </g>
 </svg>

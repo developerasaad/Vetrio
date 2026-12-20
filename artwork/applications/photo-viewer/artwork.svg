@@ -8,23 +8,57 @@
       <stop offset="1" stop-color="#123871"/>
     </linearGradient>
     <linearGradient id="phv-sun" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFDA6E"/>
-      <stop offset="1" stop-color="#F0A828"/>
+      <stop offset="0" stop-color="#F8D77E"/>
+      <stop offset="1" stop-color="#E2A135"/>
     </linearGradient>
+    <linearGradient id="phv-back-print" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4F7FB"/>
+      <stop offset="1" stop-color="#D8E0EB"/>
+    </linearGradient>
+    <filter id="phv-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
+      <feOffset in="b" dx="0" dy="5" result="ob"/>
+      <feFlood flood-color="#06101F" flood-opacity="0.34" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="phv-sh-back" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#06101F" flood-opacity="0.28" result="c"/>
+      <feComposite in="c" in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Photo scene: dusk sky, sun, ridgeline — one clean landscape metaphor with strong tonal contrast. -->
+  <!-- Dusk studio backdrop fills the tile -->
   <g clip-path="url(#phv-clip)">
     <rect x="24" y="24" width="208" height="208" fill="url(#phv-sky)"/>
-    <circle cx="128" cy="112" r="34" fill="url(#phv-sun)"/>
-    <path d="M 24 168 L 76 118 L 122 158 L 158 128 L 232 176 L 232 232 L 24 232 Z" fill="#1B2C4E"/>
-    <path d="M 24 196 L 84 152 L 152 208 L 232 168 L 232 232 L 24 232 Z" fill="#101D38"/>
+    <circle cx="128" cy="104" r="30" fill="url(#phv-sun)" fill-opacity="0.9"/>
+    <path d="M 24 170 L 76 122 L 122 160 L 158 130 L 232 178 L 232 232 L 24 232 Z" fill="#1B2C4E"/>
   </g>
-  <!-- Crisp white aperture ring reads over the scene even at 16px -->
-  <g id="detail" data-role="detail">
-    <circle cx="128" cy="132" r="42" fill="none" stroke="#FFFFFF" stroke-width="12"/>
-    <path d="M 128 109 L 148 132 L 128 155 L 108 132 Z" fill="#FFFFFF"/>
+  <!-- Photo-print stack: two prints beneath, one lifting off -->
+  <g filter="url(#phv-sh-back)">
+    <rect x="82" y="118" width="112" height="94" rx="7" fill="url(#phv-back-print)" transform="rotate(-7 138 165)"/>
+  </g>
+  <g filter="url(#phv-sh-back)">
+    <rect x="74" y="112" width="112" height="94" rx="7" fill="url(#phv-back-print)" transform="rotate(-3.5 130 159)"/>
+  </g>
+  <!-- Top print: glossy photo with its own landscape image and white border -->
+  <g filter="url(#phv-sh)">
+    <g transform="rotate(2 124 152)">
+      <rect x="64" y="104" width="114" height="96" rx="7" fill="#FFFFFF"/>
+      <g>
+        <rect x="71" y="111" width="100" height="74" fill="#9DC8EE"/>
+        <circle cx="146" cy="130" r="12" fill="#FFE9A8"/>
+        <path d="M 71 166 L 97 144 L 117 160 L 133 148 L 171 168 L 171 185 L 71 185 Z" fill="#3E6A50"/>
+        <path d="M 71 178 L 88 164 L 112 185 L 71 185 Z" fill="#2C4C38"/>
+      </g>
+      <!-- Glossy sheen on the photo face, upper-left per key light -->
+      <path d="M 71 111 L 171 111 L 148 130 L 94 130 Z" fill="#FFFFFF" fill-opacity="0.16"/>
+      <rect x="64" y="104" width="114" height="96" rx="7" fill="none" stroke="#C7D2DF" stroke-width="1.2"/>
+    </g>
   </g>
 </svg>

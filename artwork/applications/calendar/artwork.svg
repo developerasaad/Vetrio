@@ -7,6 +7,16 @@
       <stop offset="0" stop-color="#DF545B"/>
       <stop offset="1" stop-color="#B02C34"/>
     </linearGradient>
+    <linearGradient id="cal-paper" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#FBFCFE"/>
+      <stop offset="1" stop-color="#EDF1F7"/>
+    </linearGradient>
+    <linearGradient id="cal-hdr-light" x1="0" y1="0" x2="1" y2="0.35">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
     <linearGradient id="cal-ring" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#F2F5FA"/>
       <stop offset="0.5" stop-color="#B6C0CE"/>
@@ -23,13 +33,19 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
+  <!-- Soft elliptical ground shadow anchoring the object to the tile -->
+  <ellipse cx="128" cy="206" rx="74" ry="8" fill="#08131F" fill-opacity="0.22"/>
   <g clip-path="url(#cal-clip)">
     <rect x="24" y="24" width="208" height="62" fill="url(#cal-hdr)"/>
+    <rect x="24" y="24" width="208" height="62" fill="url(#cal-hdr-light)"/>
     <line x1="24" y1="86" x2="232" y2="86" stroke="#7A1C22" stroke-opacity="0.45" stroke-width="2"/>
     <rect x="24" y="88" width="208" height="8" fill="#1C2430" fill-opacity="0.06"/>
     <!-- Month bar ticks inside crimson header -->
     <rect x="92" y="54" width="72" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.90"/>
   </g>
+  <!-- Ring occlusion shadows where they pass through the header -->
+  <ellipse cx="72" cy="68" rx="10" ry="4" fill="#7A1C22" fill-opacity="0.30"/>
+  <ellipse cx="184" cy="68" rx="10" ry="4" fill="#7A1C22" fill-opacity="0.30"/>
   <!-- Machined binding rings -->
   <g filter="url(#cal-sh)">
     <rect x="66" y="40" width="12" height="30" rx="6" fill="url(#cal-ring)"/>
@@ -53,6 +69,7 @@
   </g>
   <!-- Active selected date pill -->
   <rect x="84" y="136" width="30" height="26" rx="7" fill="#C83841" filter="url(#cal-sh)"/>
+    <rect x="84" y="133" width="30" height="4" rx="2" fill="#7A1C22" fill-opacity="0.18"/>
   <circle cx="99" cy="149" r="4.5" fill="#FFFFFF"/>
   <!-- Quiet secondary numeric indicator bar -->
   <rect x="52" y="200" width="90" height="6" rx="3" fill="#B0BAC9" fill-opacity="0.65"/>

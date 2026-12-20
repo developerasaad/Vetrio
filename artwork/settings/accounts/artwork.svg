@@ -1,25 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="accoun-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
-      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
-      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+    <filter id="acct-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="accoun-clip">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    
+    <linearGradient id="acct-plate" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#4E5A6E"/>
+      <stop offset="0.5" stop-color="#39434F"/>
+      <stop offset="1" stop-color="#232B38"/>
+    </linearGradient>
+    <linearGradient id="acct-fig" x1="0.3" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#F4F7FA"/>
+      <stop offset="1" stop-color="#C4CEDA"/>
+    </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject">
-    <circle cx="128" cy="128" r="62" fill="#FFFFFF" fill-opacity="0.16"/>
-    <g filter="url(#accoun-sh)" fill="#FFFFFF">
-      <circle cx="128" cy="104" r="24"/>
-      <path d="M 80 176 C 80 148 102 135 128 135 C 154 135 176 148 176 176 C 176 181 172 184 167 184 L 89 184 C 84 184 80 181 80 176 Z"/>
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
+  <g id="subject" filter="url(#acct-sh)">
+    <!-- Brushed ID plate with raised bevel -->
+    <rect x="48" y="64" width="160" height="128" rx="20" fill="url(#acct-plate)" stroke="#0C1118" stroke-opacity="0.6" stroke-width="1.8"/>
+    <path d="M 52 66 L 100 66" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 50 70 L 204 70" stroke="#0C1118" stroke-opacity="0.5" stroke-width="2"/>
+    <!-- Extruded figure -->
+    <circle cx="104" cy="108" r="24" fill="url(#acct-fig)"/>
+    <path d="M 104 138 C 76 138 64 158 64 178 L 64 186 L 144 186 L 144 178 C 144 158 132 138 104 138 Z" fill="url(#acct-fig)"/>
+    <!-- Card lines on right: debossed into the plate -->
+    <g>
+      <rect x="156" y="110" width="40" height="9" rx="4.5" fill="#0C1118" fill-opacity="0.35"/>
+      <rect x="156" y="126" width="34" height="9" rx="4.5" fill="#0C1118" fill-opacity="0.3"/>
+      <rect x="156" y="142" width="40" height="9" rx="4.5" fill="#0C1118" fill-opacity="0.3"/>
+      <rect x="156" y="108" width="40" height="9" rx="4.5" fill="#AAB8C8"/>
+      <rect x="156" y="124" width="34" height="9" rx="4.5" fill="#98A8BC"/>
+      <rect x="156" y="140" width="40" height="9" rx="4.5" fill="#A0B0C4"/>
     </g>
+    <!-- Avatar drop shadow onto plate -->
+    <circle cx="106" cy="112" r="26" fill="#0C1118" fill-opacity="0.3" transform="translate(2,3)"/>
+    <!-- Figure top light -->
+    <circle cx="98" cy="102" r="7" fill="#FFFFFF" fill-opacity="0.85"/>
+    <path d="M 50 70 L 130 70" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2"/>
   </g>
 </svg>

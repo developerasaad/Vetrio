@@ -10,15 +10,6 @@
       "material": "matte",
       "palette": "sand",
       "shadow": "ground"
-    },
-    "lid": {
-      "preserveGeometryPaint": true
-    },
-    "strap": {
-      "preserveGeometryPaint": true
-    },
-    "clasp": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

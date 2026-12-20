@@ -9,10 +9,10 @@
   </g>
   <!-- Disc surface: bold defined spectral bands, not pale pastel washes -->
   <g clip-path="url(#opt-clip)">
-    <path d="M 128 128 L 52 50 L 116 20 Z" fill="#4FA3DE" fill-opacity="0.55"/>
-    <path d="M 128 128 L 116 20 L 176 32 Z" fill="#8F62C4" fill-opacity="0.42"/>
-    <path d="M 128 128 L 204 206 L 140 236 Z" fill="#37B08C" fill-opacity="0.48"/>
-    <path d="M 128 128 L 236 128 L 210 190 Z" fill="#E0A33B" fill-opacity="0.36"/>
+    <path d="M 128 128 L 52 50 L 116 20 Z" fill="#7FA8CE" fill-opacity="0.42"/>
+    <path d="M 128 128 L 116 20 L 176 32 Z" fill="#9A86C0" fill-opacity="0.34"/>
+    <path d="M 128 128 L 204 206 L 140 236 Z" fill="#6FAA9A" fill-opacity="0.38"/>
+    <path d="M 128 128 L 236 128 L 210 190 Z" fill="#C4AE82" fill-opacity="0.30"/>
   </g>
   <!-- Crisp hub: strong ring + center, readable at 24px -->
   <circle cx="128" cy="128" r="40" fill="none" stroke="#F4F8FC" stroke-opacity="0.9" stroke-width="3"/>

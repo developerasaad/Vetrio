@@ -1,17 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="ml-env" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#E4ECF5"/>
+    <linearGradient id="ml-tile" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#5FA8E8"/>
+      <stop offset="0.42" stop-color="#3D86D4"/>
+      <stop offset="1" stop-color="#1F5FA8"/>
     </linearGradient>
-    <linearGradient id="ml-flap" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F6F9FC"/>
-      <stop offset="1" stop-color="#CFDCEB"/>
+    <linearGradient id="ml-env" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.52" stop-color="#F4F8FC"/>
+      <stop offset="1" stop-color="#D5DFEC"/>
+    </linearGradient>
+    <linearGradient id="ml-flap" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FDFEFF"/>
+      <stop offset="0.6" stop-color="#EBF2FA"/>
+      <stop offset="1" stop-color="#C9D9EA"/>
+    </linearGradient>
+    <linearGradient id="ml-flap-shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E3C5C" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#1E3C5C" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ml-edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.25"/>
     </linearGradient>
     <filter id="ml-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
-      <feOffset in="b" dx="0" dy="3" result="ob"/>
-      <feFlood flood-color="#09111E" flood-opacity="0.32" result="c"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#0C2440" flood-opacity="0.34" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
@@ -19,10 +34,24 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
+  <!-- Soft elliptical ground shadow anchoring the object to the tile -->
+  <ellipse cx="128" cy="190" rx="78" ry="10" fill="#08131F" fill-opacity="0.22"/>
+  <!-- Envelope as a raised paper object on the tile -->
   <g filter="url(#ml-sh)">
-    <rect x="48" y="74" width="160" height="108" rx="16" fill="url(#ml-env)"/>
-    <path d="M 52 178 L 116 126 L 140 126 L 204 178 Z" fill="#DAE4F0" fill-opacity="0.72"/>
-    <path d="M 50 82 L 122 138 C 125.5 140.5 130.5 140.5 134 138 L 206 82 C 204 77 199 74 192 74 L 64 74 C 57 74 52 77 50 82 Z" fill="url(#ml-flap)"/>
-    <path d="M 52 84 L 122 138 C 125.5 140.5 130.5 140.5 134 138 L 204 84" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="1.5"/>
+    <!-- Letter body: bottom pocket plane -->
+    <rect x="48" y="78" width="160" height="104" rx="15" fill="url(#ml-env)"/>
+    <!-- Flap cast-shadow onto the body beneath the fold crease -->
+    <path d="M 50 86 L 122 140 C 125.5 142.6 130.5 142.6 134 140 L 206 86 L 206 110 L 134 158 C 130.5 160.6 125.5 160.6 122 158 L 50 110 Z" fill="url(#ml-flap-shadow)"/>
+    <!-- Physical folded flap plane above -->
+    <path d="M 49.5 84 C 49.5 80.1 55 77 62 77 L 194 77 C 201 77 206.5 80.1 206.5 84 L 134 142 C 130.5 144.6 125.5 144.6 122 142 Z" fill="url(#ml-flap)"/>
+    <!-- Sliver of top edge-light on the flap ridge (paper thickness) -->
+    <path d="M 52 80.5 C 52.5 78.5 56.5 78.5 62 78.5 L 194 78.5 C 199 78.5 203.5 79 205 80.8" fill="none" stroke="url(#ml-edge)" stroke-width="1.7" stroke-linecap="round"/>
+    <!-- Side seams: subtle occlusion where body sides meet the flap edges -->
+    <path d="M 49.5 84 L 49.5 88" stroke="#9FB4CC" stroke-opacity="0.4" stroke-width="1.2"/>
+    <path d="M 206.5 84 L 206.5 88" stroke="#9FB4CC" stroke-opacity="0.4" stroke-width="1.2"/>
+    <!-- Seal badge -->
+    <circle cx="128" cy="102" r="9" fill="#2C6BB5"/>
+    <circle cx="128" cy="102" r="3.6" fill="#D9E8FA"/>
+    <circle cx="128" cy="102" r="9" fill="none" stroke="#1A4C86" stroke-opacity="0.5" stroke-width="1"/>
   </g>
 </svg>

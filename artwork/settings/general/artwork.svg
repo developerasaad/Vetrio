@@ -1,25 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="genera-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
-      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
-      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
+    <filter id="gen-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="genera-clip">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    
+    <radialGradient id="gen-metal" cx="0.38" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#F4F7FA"/>
+      <stop offset="0.4" stop-color="#C4CEDA"/>
+      <stop offset="0.75" stop-color="#8C99AB"/>
+      <stop offset="1" stop-color="#5E6B7E"/>
+    </radialGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject">
-    <g filter="url(#genera-sh)" transform="translate(128,128)">
-      <path d="M -14 -64 L 14 -64 L 18 -46 C 24 -44 30 -40 35 -35 L 52 -42 L 66 -22 L 52 -8 C 54 -2 54 4 52 10 L 66 24 L 52 44 L 35 37 C 30 42 24 46 18 48 L 14 66 L -14 66 L -18 48 C -24 46 -30 42 -35 37 L -52 44 L -66 24 L -52 10 C -54 4 -54 -2 -52 -8 L -66 -22 L -52 -42 L -35 -35 C -30 -40 -24 -44 -18 -46 Z" fill="#FFFFFF"/>
-      <circle cx="0" cy="1" r="24" fill="#465266"/>
-      <circle cx="0" cy="1" r="12" fill="#E6ECF5"/>
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
+  <g id="subject" filter="url(#gen-sh)">
+    <g fill="url(#gen-metal)" stroke="#5E6B7E" stroke-width="1.4">
+      <path d="M 128 54 L 139 54 L 136 72 L 121 72 Z"/>
+      <path d="M 128 202 L 139 202 L 136 184 L 121 184 Z"/>
+      <path d="M 54 128 L 54 139 L 72 136 L 72 121 Z"/>
+      <path d="M 202 128 L 202 139 L 184 136 L 184 121 Z"/>
+      <path d="M 75 66 L 83 72 L 74 88 L 63 80 Z"/>
+      <path d="M 181 66 L 173 72 L 182 88 L 193 80 Z"/>
+      <path d="M 75 190 L 83 184 L 74 168 L 63 176 Z"/>
+      <path d="M 181 190 L 173 184 L 182 168 L 193 176 Z"/>
     </g>
+    <circle cx="128" cy="128" r="56" fill="url(#gen-metal)" stroke="#5E6B7E" stroke-width="2"/>
+    <circle cx="128" cy="128" r="56" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.6"/>
+    <circle cx="128" cy="128" r="28" fill="#C4CEDA" stroke="#5E6B7E" stroke-width="1.6"/>
+    <circle cx="128" cy="128" r="15" fill="#39434F"/>
+    <ellipse cx="105" cy="100" rx="15" ry="8" transform="rotate(-33 105 100)" fill="#FFFFFF" fill-opacity="0.55"/>
   </g>
 </svg>

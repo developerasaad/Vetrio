@@ -1,17 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="cateduca-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
-      <feOffset in="b" dx="0" dy="3" result="ob"/>
-      <feFlood flood-color="#0A121E" flood-opacity="0.30" result="c"/>
+    <filter id="edu-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <linearGradient id="edu-board" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#2E3A52"/>
+      <stop offset="0.5" stop-color="#222C40"/>
+      <stop offset="1" stop-color="#141B2A"/>
+    </linearGradient>
+    <linearGradient id="edu-face" x1="0.1" y1="0" x2="0.9" y2="0.8">
+      <stop offset="0" stop-color="#3B4A66"/>
+      <stop offset="1" stop-color="#1A2334"/>
+    </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject" filter="url(#cateduca-sh)">
-    <g fill="#FFFFFF"><polygon points="128,74 192,106 128,138 64,106"/><path d="M 88 124 L 88 160 C 106 174 150 174 168 160 L 168 124 L 128 144 Z"/><line x1="184" y1="112" x2="184" y2="158" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/></g>
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
+  <g id="subject" filter="url(#edu-sh)">
+    <!-- Board plane: diamond cap -->
+    <path d="M 128 78 L 216 116 L 128 154 L 40 116 Z" fill="url(#edu-face)"/>
+    <!-- Board thickness: extruded side -->
+    <path d="M 128 154 L 216 116 L 216 128 L 128 166 Z" fill="url(#edu-board)"/>
+    <path d="M 128 154 L 40 116 L 40 128 L 128 166 Z" fill="#0F1626"/>
+    <!-- Top face light -->
+    <path d="M 128 80 L 206 114" stroke="#8FA4C8" stroke-opacity="0.6" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Button + tassel -->
+    <circle cx="128" cy="124" r="6" fill="#C9A548"/>
+    <path d="M 128 130 C 128 146 126 156 118 166" stroke="#C9A548" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <circle cx="116" cy="170" r="7.5" fill="#C9A548"/>
+    <circle cx="114" cy="168" r="2.2" fill="#F2DC9E" fill-opacity="0.85"/>
+    <!-- Book beneath -->
+    <path d="M 78 190 L 178 190 L 186 206 L 70 206 Z" fill="#E8EDF4"/>
+    <line x1="128" y1="190" x2="128" y2="206" stroke="#B9C3D2" stroke-width="2"/>
   </g>
 </svg>

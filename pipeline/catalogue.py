@@ -127,6 +127,9 @@ def load_design_system(root: Path) -> DesignSystem:
             fill_opacity=fill_opacity,
             supports_appearances=sup,
             contact_shadow=spec.get("contactShadow"),
+            inner_boundary=spec.get("innerBoundary"),
+            inner_luminosity=spec.get("innerLuminosity"),
+            counter_light=spec.get("counterLight"),
         )
 
     families: dict[str, FamilyPolicy] = {}

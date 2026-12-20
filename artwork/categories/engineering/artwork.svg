@@ -12,6 +12,30 @@
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g id="subject" filter="url(#catengin-sh)">
-    <g fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><circle cx="128" cy="82" r="14"/><line x1="120" y1="95" x2="88" y2="178"/><line x1="136" y1="95" x2="168" y2="178"/><path d="M 96 144 C 116 154 140 154 160 144"/></g>
+    <!-- Cast shadow of the instrument -->
+    <g fill="none" stroke="#1B2530" stroke-opacity="0.35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" transform="translate(3,4)">
+      <line x1="120" y1="95" x2="88" y2="178"/><line x1="136" y1="95" x2="168" y2="178"/>
+    </g>
+    <!-- Steel legs with directional split shading -->
+    <defs>
+      <linearGradient id="eng-leg" x1="0" y1="0" x2="1" y2="0.3">
+        <stop offset="0" stop-color="#F4F7FA"/>
+        <stop offset="0.5" stop-color="#C4CEDA"/>
+        <stop offset="1" stop-color="#8C99AB"/>
+      </linearGradient>
+    </defs>
+    <line x1="120" y1="95" x2="88" y2="178" stroke="url(#eng-leg)" stroke-width="11" stroke-linecap="round"/>
+    <line x1="136" y1="95" x2="168" y2="178" stroke="url(#eng-leg)" stroke-width="11" stroke-linecap="round"/>
+    <line x1="121" y1="96" x2="90" y2="176" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="138" y1="96" x2="166" y2="176" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+    <!-- Hinge block -->
+    <circle cx="128" cy="86" r="14" fill="url(#eng-leg)" stroke="#5E6B7E" stroke-width="1.6"/>
+    <circle cx="128" cy="86" r="5.5" fill="#39434F"/>
+    <circle cx="126" cy="84" r="2" fill="#FFFFFF" fill-opacity="0.8"/>
+    <!-- Scribing arc arm -->
+    <path d="M 96 144 C 116 154 140 154 160 144" fill="none" stroke="#C4CEDA" stroke-width="5" stroke-linecap="round"/>
+    <!-- Needle points -->
+    <path d="M 88 178 L 85 186 L 91 180 Z" fill="#39434F"/>
+    <path d="M 168 178 L 171 186 L 165 180 Z" fill="#39434F"/>
   </g>
 </svg>

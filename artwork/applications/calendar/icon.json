@@ -8,7 +8,7 @@
   "layers": {
     "body": {
       "material": "paper",
-      "palette": "alabaster",
+      "palette": "paper",
       "shadow": "ground"
     }
   },

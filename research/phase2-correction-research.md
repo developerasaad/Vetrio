@@ -88,3 +88,25 @@ Purpose: Refresh the Golden Gate material understanding for the Phase 2 visual c
 6. Refraction cues: authored, clipped representations of underlying geometry only where a real translucent layer sits above real internal content; no blanket filters.
 7. Review discipline: every correction verified at actual desktop sizes (16/24/32/48) as well as large inspection sizes, on light, dark and busy backgrounds; appearance variants deliberately validated for contrast, not mathematically derived.
 8. Community observations (bolder color, flatter glass, sharper edges) corroborate but do not extend the official documented refinements; no private rendering algorithm is inferred.
+
+## Addendum — artwork refinement pass (2026-12-20)
+
+### Icons HIG (DOCUMENTED)
+- URL: https://developer.apple.com/design/human-interface-guidelines/icons.md
+- New key findings applied to this pass:
+  - Interface icons use streamlined shapes; app icons may use rich shading/texturing/highlighting. Both use consistent size, detail level, stroke weight and perspective; adjust dimensions per visual weight (lighter glyphs may need greater height to balance).
+  - Optical centering: asymmetric glyphs (e.g. download arrow) need small padding shifts; bake the adjustment into the asset so geometric centering == optical centering.
+  - Match interface icon weight to adjacent text weight.
+  - macOS document icons: folded top-right corner; composed of background fill + center image (half canvas, ~80% content within a 10% margin) + short capitalized term; reduce complexity for small sizes (remove fine lines at 16px).
+- Vetrio implication: symbol families are already optically padded in their 24-grid; full-color document artwork follows the margin/center-image discipline; small-size complexity reduction continues via compact optical profiles.
+
+### Golden Gate comparison re-read (OBSERVED, third-party)
+- Confirms the recorded observations (bolder colour, sharper defined edges, flattened glass, changed refraction). No material-recipe detail beyond the official documentation; no change to Vetrio's authority chain.
+
+### Refinement-pass material targets (derived from the documented guidance)
+1. Directional specular reflections follow the vertical/overhead light with slight upper-left bias — authored per surface role, not uniformly tiled.
+2. Localized edge highlights: rim strength varies along the perimeter (strong toward the key light, faint in shadow zones) — replace uniform-opacity rims with gradient-along-edge construction.
+3. Thin transparent material boundaries: translucent planes carry a hairline lighter boundary where they meet underlying surfaces (the "pick up colour/shape from behind" behaviour, expressed statically).
+4. Internal luminosity: recessed screens/displays get a subtle interior glow near their content instead of flat dark fills.
+5. Counter-light: the lowest edge of translucent volumes catches a faint upward return light (light spill), keeping glass volumes from reading as flat stickers.
+6. Material-dependent colour transmission: overlapped translucent layers shift toward the underlying hue in the overlap region (authored clipped shapes, not filters).

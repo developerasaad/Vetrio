@@ -1,36 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="scr-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#29384D"/>
-      <stop offset="1" stop-color="#141C28"/>
-    </linearGradient>
-    <radialGradient id="scr-lens" cx="0.38" cy="0.35" r="0.65">
-      <stop offset="0" stop-color="#6EB8E8"/>
-      <stop offset="0.55" stop-color="#2E5F8F"/>
-      <stop offset="1" stop-color="#162A42"/>
-    </radialGradient>
-    <filter id="scr-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
-      <feOffset in="b" dx="0" dy="3" result="ob"/>
-      <feFlood flood-color="#09111E" flood-opacity="0.32" result="c"/>
+    <filter id="scr-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
+      <feOffset in="b" dx="0" dy="4" result="ob"/>
+      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <linearGradient id="scr-frame" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#4E5A6E"/><stop offset="1" stop-color="#232B38"/>
+    </linearGradient>
+    <radialGradient id="scr-lens" cx="0.4" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#5AA5DF"/><stop offset="0.4" stop-color="#1F3E68"/><stop offset="1" stop-color="#06090F"/>
+    </radialGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <rect x="42" y="42" width="172" height="172" rx="28" fill="url(#scr-bg)"/>
-  <!-- Corner precision viewfinder brackets -->
-  <g fill="none" stroke="#F0F5FC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#scr-sh)">
-    <path d="M 64 96 L 64 74 C 64 68 68 64 74 64 L 96 64"/>
-    <path d="M 160 64 L 182 64 C 188 64 192 68 192 74 L 192 96"/>
-    <path d="M 192 160 L 192 182 C 192 188 188 192 182 192 L 160 192"/>
-    <path d="M 96 192 L 74 192 C 68 192 64 188 64 182 L 64 160"/>
+  <!-- Ground shadow -->
+  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
+  <g filter="url(#scr-sh)">
+    <!-- Corner brackets: extruded hardware, not strokes -->
+    <g fill="url(#scr-frame)" stroke="#0C1118" stroke-opacity="0.5" stroke-width="1.2">
+      <path d="M 44 88 L 44 56 C 44 50 50 44 56 44 L 88 44 L 88 58 L 58 58 C 54 58 52 60 52 64 L 52 88 Z"/>
+      <path d="M 212 88 L 212 56 C 212 50 206 44 200 44 L 168 44 L 168 58 L 198 58 C 202 58 204 60 204 64 L 204 88 Z"/>
+      <path d="M 44 168 L 44 200 C 44 206 50 212 56 212 L 88 212 L 88 198 L 58 198 C 54 198 52 196 52 192 L 52 168 Z"/>
+      <path d="M 212 168 L 212 200 C 212 206 206 212 200 212 L 168 212 L 168 198 L 198 198 C 202 198 204 196 204 192 L 204 168 Z"/>
+    </g>
+    <!-- Bracket top lights -->
+    <path d="M 54 50 L 86 50" stroke="#8FA0B5" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M 50 54 L 50 86" stroke="#8FA0B5" stroke-opacity="0.45" stroke-width="2"/>
+    <!-- Center lens: raised ring + glass -->
+    <circle cx="128" cy="128" r="46" fill="#39434F"/>
+    <circle cx="128" cy="124" r="46" fill="url(#scr-frame)" stroke="#0C1118" stroke-opacity="0.6" stroke-width="1.6"/>
+    <circle cx="128" cy="124" r="34" fill="#0C1118"/>
+    <circle cx="128" cy="124" r="30" fill="url(#scr-lens)"/>
+    <ellipse cx="116" cy="110" rx="9" ry="5.5" transform="rotate(-35 116 110)" fill="#FFFFFF" fill-opacity="0.45"/>
+    <circle cx="128" cy="124" r="46" fill="none" stroke="#8FA0B5" stroke-opacity="0.4" stroke-width="1.4"/>
   </g>
-  <!-- Center capture lens target -->
-  <circle cx="128" cy="128" r="34" fill="url(#scr-lens)" filter="url(#scr-sh)"/>
-  <circle cx="128" cy="128" r="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
-  <circle cx="128" cy="128" r="14" fill="none" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="3.5"/>
-  <circle cx="118" cy="116" r="5" fill="#FFFFFF" fill-opacity="0.55"/>
 </svg>
