@@ -3,7 +3,7 @@
   "id": "application/system-settings",
   "family": "application",
   "title": "System Settings",
-  "description": "A satin adjustment wheel with six radial bridges, a recessed track and a glass bearing.",
+  "description": "A cut gear seated in an anodized silver housing.",
   "source": "artwork.svg",
   "layers": {
     "body": {

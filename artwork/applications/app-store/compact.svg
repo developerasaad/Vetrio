@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <radialGradient id="lake" cx=".26" cy=".04" r="1.19">
+      <stop offset="0" stop-color="#17D5FF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#1488FF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#0052E7" stop-opacity="1"/>
+      <stop offset="1" stop-color="#13249B" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="lower" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#1CDDFF" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#69FBFF" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="middle" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#AEF7FF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#E4FFFF" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="upper" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#DBF7FF" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="cell" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#0053DA" stop-opacity="1"/>
+      <stop offset="1" stop-color="#00ADFD" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#lake)"/>
+  <g filter="url(#lift)">
+    <path d="M117 121Q128 115 139 121L207 157Q220 164 207 172L139 209Q128 215 117 209L49 172Q36 164 49 157Z" fill="url(#lower)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g filter="url(#lift)">
+    <path d="M117 83Q128 77 139 83L207 119Q220 126 207 134L139 171Q128 177 117 171L49 134Q36 126 49 119Z" fill="url(#middle)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g filter="url(#lift)">
+    <path d="M117 45Q128 39 139 45L207 81Q220 88 207 96L139 133Q128 139 117 133L49 96Q36 88 49 81Z" fill="url(#upper)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <path d="M125 76Q128 74 131 76L150 86Q155 89 150 92L131 102Q128 104 125 102L106 92Q101 89 106 86Z" fill="url(#cell)" transform="translate(0 -17)" stroke="#EFFAFF" stroke-width="3"/>
+  <path d="M125 76Q128 74 131 76L150 86Q155 89 150 92L131 102Q128 104 125 102L106 92Q101 89 106 86Z" fill="url(#cell)" transform="translate(-30 0)" stroke="#EFFAFF" stroke-width="3"/>
+  <path d="M125 76Q128 74 131 76L150 86Q155 89 150 92L131 102Q128 104 125 102L106 92Q101 89 106 86Z" fill="url(#cell)" transform="translate(30 0)" stroke="#EFFAFF" stroke-width="3"/>
+  <path d="M125 76Q128 74 131 76L150 86Q155 89 150 92L131 102Q128 104 125 102L106 92Q101 89 106 86Z" fill="url(#cell)" transform="translate(0 17)" stroke="#EFFAFF" stroke-width="3"/>
+</svg>

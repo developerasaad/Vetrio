@@ -3,7 +3,7 @@
   "id": "application/app-store",
   "family": "application",
   "title": "App Store",
-  "description": "A pale glass shopping bag stamped with three software tiles and an add sign.",
+  "description": "Four app tiles inset into a stack of three translucent software layers.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -19,5 +19,10 @@
     "software",
     "package",
     "catalog"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

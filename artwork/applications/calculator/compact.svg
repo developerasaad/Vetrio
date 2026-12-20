@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <linearGradient id="case" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#657080" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#393F4A" stop-opacity="1"/>
+      <stop offset="1" stop-color="#151921" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="lit" x1=".2" y1="0" x2=".75" y2="1">
+      <stop offset="0" stop-color="#95A0AF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#57606B" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="amber" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#FFBD37" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FF9600" stop-opacity="1"/>
+      <stop offset="1" stop-color="#EE6904" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#case)"/>
+  <path d="M128 128H232C232 180 232 202 217 217C202 232 180 232 128 232Z" fill="url(#amber)"/>
+  <path d="M128 128H24C24 76 24 54 39 39C54 24 76 24 128 24Z" fill="url(#lit)"/>
+  <path d="M128 26V230M26 128H230" fill="none" stroke="#161A23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130 26V230M26 130H230" fill="none" stroke="#FFF8E4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/>
+  <path d="M24 128C24 76 24 54 39 39C54 24 76 24 128 24C180 24 202 24 217 39Q225 47 228 64C143 63 97 89 24 146Z" fill="url(#shine)"/>
+  <g filter="url(#touch)">
+    <path d="M56 80H104M80 56V104M152 80H200M63 159L97 193M63 193L97 159M153 165H199M153 187H199" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

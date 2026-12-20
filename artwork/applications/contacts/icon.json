@@ -3,7 +3,7 @@
   "id": "application/contacts",
   "family": "application",
   "title": "Contacts",
-  "description": "Translucent overlapping address cards with a porcelain profile.",
+  "description": "A warm bound directory with a recessed profile and four enamel index tabs.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "address-book",
     "people",
     "directory"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

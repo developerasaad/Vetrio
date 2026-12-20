@@ -3,7 +3,7 @@
   "id": "application/file-manager",
   "family": "application",
   "title": "File Manager",
-  "description": "A cobalt folio opens around offset sheets behind an ice-blue folded cover.",
+  "description": "A two-tone document wallet with a translucent folded pocket and a porcelain index.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "file-manager",
     "explorer",
     "folders"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

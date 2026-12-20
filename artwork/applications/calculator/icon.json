@@ -3,7 +3,7 @@
   "id": "application/calculator",
   "family": "application",
   "title": "Calculator",
-  "description": "Four arithmetic keys with an amber equals key.",
+  "description": "Four flush keys in graphite glass, with an amber equals key.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "math",
     "numbers",
     "compute"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

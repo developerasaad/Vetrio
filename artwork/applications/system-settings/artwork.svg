@@ -1,243 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
-    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient id="steel" x1=".37" y1="0" x2=".63" y2="1">
-      <stop offset="0" stop-color="#FCFDFE" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#D2D9E2" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#A8B5C6" stop-opacity="1"/>
-      <stop offset="1" stop-color="#F5FAFF" stop-opacity="1"/>
+    <linearGradient id="steel" x1="0" y1="0" x2=".82" y2=".93">
+      <stop offset="0" stop-color="#77808C" stop-opacity="1"/>
+      <stop offset="0.2" stop-color="#F3F6FA" stop-opacity="1"/>
+      <stop offset="0.4" stop-color="#B1BBC5" stop-opacity="1"/>
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.8" stop-color="#8D97A4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#CED4DD" stop-opacity="1"/>
     </linearGradient>
-    <radialGradient id="well" cx=".48" cy=".12" r=".77">
-      <stop offset="0" stop-color="#0A101D" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#1B293C" stop-opacity="1"/>
-      <stop offset="1" stop-color="#44556C" stop-opacity="1"/>
+    <linearGradient id="rimmed" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#C4CCD5" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#838E9B" stop-opacity="1"/>
+      <stop offset="1" stop-color="#F6F7FC" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="well" cx=".48" cy=".37" r=".65">
+      <stop offset="0" stop-color="#212732" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#0C1019" stop-opacity="1"/>
+      <stop offset="1" stop-color="#383F4A" stop-opacity="1"/>
     </radialGradient>
-    <radialGradient id="crown" cx=".35" cy=".18" r=".78">
-      <stop offset="0" stop-color="#FDFEFF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#CFD9E4" stop-opacity="1"/>
-      <stop offset="1" stop-color="#8B9BAE" stop-opacity="1"/>
-    </radialGradient>
+    <linearGradient id="face" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#F9FBFE" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#DDE2E7" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#B3BAC5" stop-opacity="1"/>
+      <stop offset="1" stop-color="#8C96A3" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="wheel" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.25" stop-color="#E9ECF1" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#AAB1BD" stop-opacity="1"/>
+      <stop offset="0.75" stop-color="#818B99" stop-opacity="1"/>
+      <stop offset="1" stop-color="#CCD4DE" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="track" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#12171D" stop-opacity="1"/>
+      <stop offset="1" stop-color="#525E6A" stop-opacity="1"/>
+    </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g filter="url(#lift)">
-    <circle cx="128" cy="128" r="91" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2.6"/>
-    <circle cx="128" cy="128" r="87" fill="url(#well)"/>
-    <circle cx="128" cy="128" r="83" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
-    <g transform="rotate(0 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(6 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(12 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(18 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(24 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(30 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(36 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(42 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(48 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(54 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(60 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(66 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(72 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(78 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(84 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(90 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(96 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(102 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(108 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(114 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(120 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(126 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(132 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(138 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(144 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(150 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(156 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(162 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(168 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(174 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(180 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(186 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(192 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(198 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(204 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(210 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(216 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(222 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(228 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(234 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(240 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(246 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(252 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(258 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(264 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(270 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(276 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(282 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(288 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(294 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(300 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(306 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(312 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(318 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(324 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(330 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(336 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(342 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(348 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-    <g transform="rotate(354 128 128)">
-      <path d="M128 45V48" fill="none" stroke="#BBCADF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".66"/>
-    </g>
-  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#face)"/>
   <g filter="url(#touch)">
-    <path d="M113.54 64.63 Q118.99 63.63 119.30 61.57 L121.44 51.28 Q122.33 49.20 124.10 49.10 L131.90 49.10 Q133.67 49.20 134.56 51.28 L136.70 61.57 Q137.01 63.63 142.46 64.63 Q147.81 66.09 148.99 64.37 L155.38 56.03 Q157.08 54.55 158.72 55.22 L165.75 58.60 Q167.30 59.47 167.20 61.72 L164.66 71.92 Q164.05 73.91 168.53 77.18 Q172.71 80.82 174.52 79.78 L183.89 75.04 Q186.07 74.44 187.26 75.76 L192.12 81.85 Q193.14 83.30 192.07 85.29 L185.36 93.38 Q183.95 94.91 186.56 99.80 Q188.75 104.89 190.83 104.74 L201.34 104.53 Q203.56 104.94 204.06 106.64 L205.79 114.24 Q206.08 115.99 204.26 117.32 L194.70 121.69 Q192.76 122.46 193.00 128.00 Q192.76 133.54 194.70 134.31 L204.26 138.68 Q206.08 140.01 205.79 141.76 L204.06 149.36 Q203.56 151.06 201.34 151.47 L190.83 151.26 Q188.75 151.11 186.56 156.20 Q183.95 161.09 185.36 162.62 L192.07 170.71 Q193.14 172.70 192.12 174.15 L187.26 180.24 Q186.07 181.56 183.89 180.96 L174.52 176.22 Q172.71 175.18 168.53 178.82 Q164.05 182.09 164.66 184.08 L167.20 194.28 Q167.30 196.53 165.75 197.40 L158.72 200.78 Q157.08 201.45 155.38 199.97 L148.99 191.63 Q147.81 189.91 142.46 191.37 Q137.01 192.37 136.70 194.43 L134.56 204.72 Q133.67 206.80 131.90 206.90 L124.10 206.90 Q122.33 206.80 121.44 204.72 L119.30 194.43 Q118.99 192.37 113.54 191.37 Q108.19 189.91 107.01 191.63 L100.62 199.97 Q98.92 201.45 97.28 200.78 L90.25 197.40 Q88.70 196.53 88.80 194.28 L91.34 184.08 Q91.95 182.09 87.47 178.82 Q83.29 175.18 81.48 176.22 L72.11 180.96 Q69.93 181.56 68.74 180.24 L63.88 174.15 Q62.86 172.70 63.93 170.71 L70.64 162.62 Q72.05 161.09 69.44 156.20 Q67.25 151.11 65.17 151.26 L54.66 151.47 Q52.44 151.06 51.94 149.36 L50.21 141.76 Q49.92 140.01 51.74 138.68 L61.30 134.31 Q63.24 133.54 63.00 128.00 Q63.24 122.46 61.30 121.69 L51.74 117.32 Q49.92 115.99 50.21 114.24 L51.94 106.64 Q52.44 104.94 54.66 104.53 L65.17 104.74 Q67.25 104.89 69.44 99.80 Q72.05 94.91 70.64 93.38 L63.93 85.29 Q62.86 83.30 63.88 81.85 L68.74 75.76 Q69.93 74.44 72.11 75.04 L81.48 79.78 Q83.29 80.82 87.47 77.18 Q91.95 73.91 91.34 71.92 L88.80 61.72 Q88.70 59.47 90.25 58.60 L97.28 55.22 Q98.92 54.55 100.62 56.03 L107.01 64.37 Q108.19 66.09 113.54 64.63Z" fill="#516078" transform="translate(0 3)"/>
-    <path d="M113.54 64.63 Q118.99 63.63 119.30 61.57 L121.44 51.28 Q122.33 49.20 124.10 49.10 L131.90 49.10 Q133.67 49.20 134.56 51.28 L136.70 61.57 Q137.01 63.63 142.46 64.63 Q147.81 66.09 148.99 64.37 L155.38 56.03 Q157.08 54.55 158.72 55.22 L165.75 58.60 Q167.30 59.47 167.20 61.72 L164.66 71.92 Q164.05 73.91 168.53 77.18 Q172.71 80.82 174.52 79.78 L183.89 75.04 Q186.07 74.44 187.26 75.76 L192.12 81.85 Q193.14 83.30 192.07 85.29 L185.36 93.38 Q183.95 94.91 186.56 99.80 Q188.75 104.89 190.83 104.74 L201.34 104.53 Q203.56 104.94 204.06 106.64 L205.79 114.24 Q206.08 115.99 204.26 117.32 L194.70 121.69 Q192.76 122.46 193.00 128.00 Q192.76 133.54 194.70 134.31 L204.26 138.68 Q206.08 140.01 205.79 141.76 L204.06 149.36 Q203.56 151.06 201.34 151.47 L190.83 151.26 Q188.75 151.11 186.56 156.20 Q183.95 161.09 185.36 162.62 L192.07 170.71 Q193.14 172.70 192.12 174.15 L187.26 180.24 Q186.07 181.56 183.89 180.96 L174.52 176.22 Q172.71 175.18 168.53 178.82 Q164.05 182.09 164.66 184.08 L167.20 194.28 Q167.30 196.53 165.75 197.40 L158.72 200.78 Q157.08 201.45 155.38 199.97 L148.99 191.63 Q147.81 189.91 142.46 191.37 Q137.01 192.37 136.70 194.43 L134.56 204.72 Q133.67 206.80 131.90 206.90 L124.10 206.90 Q122.33 206.80 121.44 204.72 L119.30 194.43 Q118.99 192.37 113.54 191.37 Q108.19 189.91 107.01 191.63 L100.62 199.97 Q98.92 201.45 97.28 200.78 L90.25 197.40 Q88.70 196.53 88.80 194.28 L91.34 184.08 Q91.95 182.09 87.47 178.82 Q83.29 175.18 81.48 176.22 L72.11 180.96 Q69.93 181.56 68.74 180.24 L63.88 174.15 Q62.86 172.70 63.93 170.71 L70.64 162.62 Q72.05 161.09 69.44 156.20 Q67.25 151.11 65.17 151.26 L54.66 151.47 Q52.44 151.06 51.94 149.36 L50.21 141.76 Q49.92 140.01 51.74 138.68 L61.30 134.31 Q63.24 133.54 63.00 128.00 Q63.24 122.46 61.30 121.69 L51.74 117.32 Q49.92 115.99 50.21 114.24 L51.94 106.64 Q52.44 104.94 54.66 104.53 L65.17 104.74 Q67.25 104.89 69.44 99.80 Q72.05 94.91 70.64 93.38 L63.93 85.29 Q62.86 83.30 63.88 81.85 L68.74 75.76 Q69.93 74.44 72.11 75.04 L81.48 79.78 Q83.29 80.82 87.47 77.18 Q91.95 73.91 91.34 71.92 L88.80 61.72 Q88.70 59.47 90.25 58.60 L97.28 55.22 Q98.92 54.55 100.62 56.03 L107.01 64.37 Q108.19 66.09 113.54 64.63Z" fill="url(#steel)" stroke="url(#rim)" stroke-width="1.4"/>
-    <circle cx="128" cy="128" r="51" fill="url(#well)"/>
-    <circle cx="128" cy="128" r="52" fill="none" stroke="url(#alloy)" stroke-width="3"/>
-    <g transform="rotate(0 128 128)">
-      <path d="M122 77H134L137 105H119Z" fill="url(#steel)"/>
-    </g>
-    <g transform="rotate(60 128 128)">
-      <path d="M122 77H134L137 105H119Z" fill="url(#steel)"/>
-    </g>
-    <g transform="rotate(120 128 128)">
-      <path d="M122 77H134L137 105H119Z" fill="url(#steel)"/>
-    </g>
-    <g transform="rotate(180 128 128)">
-      <path d="M122 77H134L137 105H119Z" fill="url(#steel)"/>
-    </g>
-    <g transform="rotate(240 128 128)">
-      <path d="M122 77H134L137 105H119Z" fill="url(#steel)"/>
-    </g>
-    <g transform="rotate(300 128 128)">
-      <path d="M122 77H134L137 105H119Z" fill="url(#steel)"/>
-    </g>
-    <circle cx="128" cy="128" r="58" fill="none" stroke="#8793A5" stroke-width="1.2"/>
-    <circle cx="128" cy="128" r="59" fill="none" stroke="#FFFFFF" stroke-width="1" opacity=".65"/>
-    <circle cx="128" cy="128" r="30" fill="url(#alloy)"/>
-    <circle cx="128" cy="128" r="26" fill="url(#crown)" stroke="url(#rim)" stroke-width="2.6"/>
-    <circle cx="128" cy="128" r="15" fill="url(#well)"/>
-    <circle cx="128" cy="128" r="10" fill="url(#ice)"/>
+    <circle cx="128" cy="128" r="92" fill="url(#rimmed)"/>
+    <circle cx="128" cy="128" r="89" fill="url(#well)"/>
+    <circle cx="128" cy="128" r="86" fill="none" stroke="#040911" stroke-width="2"/>
   </g>
+  <path d="M123.23 55.16 Q125.23 55.05 125.29 54.05L125.72 45.03 Q125.80 44.03 126.46 44.01L129.54 44.01 Q130.20 44.03 130.28 45.03L130.71 54.05 Q130.77 55.05 132.49 55.14L132.77 55.16 Q134.77 55.32 134.96 54.33L136.57 45.44 Q136.78 44.46 137.44 44.53L140.49 44.93 Q141.14 45.03 141.09 46.04L140.34 55.04 Q140.27 56.04 141.96 56.35L142.24 56.40 Q144.20 56.82 144.52 55.87L147.27 47.27 Q147.61 46.32 148.25 46.48L151.22 47.27 Q151.86 47.46 151.68 48.45L149.76 57.27 Q149.56 58.26 151.19 58.78L151.47 58.87 Q153.36 59.55 153.79 58.64L157.64 50.47 Q158.10 49.58 158.72 49.82L161.56 51.00 Q162.17 51.26 161.86 52.22L158.80 60.72 Q158.48 61.67 160.03 62.40L160.29 62.53 Q162.07 63.44 162.63 62.60L167.51 55.01 Q168.08 54.18 168.66 54.50L171.33 56.04 Q171.89 56.38 171.46 57.29L167.32 65.31 Q166.87 66.21 168.32 67.14L168.56 67.30 Q170.21 68.44 170.87 67.68L176.70 60.79 Q177.37 60.04 177.91 60.43L180.35 62.31 Q180.86 62.72 180.32 63.57L175.17 70.98 Q174.61 71.81 175.92 72.93L176.13 73.12 Q177.62 74.46 178.37 73.79L185.05 67.72 Q185.82 67.07 186.30 67.52L188.48 69.70 Q188.93 70.18 188.28 70.95L182.21 77.63 Q181.54 78.38 182.69 79.65L182.88 79.87 Q184.19 81.39 185.02 80.83L192.43 75.68 Q193.28 75.14 193.69 75.65L195.57 78.09 Q195.96 78.63 195.21 79.30L188.32 85.13 Q187.56 85.79 188.54 87.21L188.70 87.44 Q189.79 89.13 190.69 88.68L198.71 84.54 Q199.62 84.11 199.96 84.67L201.50 87.34 Q201.82 87.92 200.99 88.49L193.40 93.37 Q192.56 93.93 193.34 95.46L193.47 95.71 Q194.33 97.52 195.28 97.20L203.78 94.14 Q204.74 93.83 205.00 94.44L206.18 97.28 Q206.42 97.90 205.53 98.36L197.36 102.21 Q196.45 102.64 197.03 104.26L197.13 104.53 Q197.74 106.44 198.73 106.24L207.55 104.32 Q208.54 104.14 208.73 104.78L209.52 107.75 Q209.68 108.39 208.73 108.73L200.13 111.48 Q199.18 111.80 199.54 113.48L199.60 113.76 Q199.96 115.73 200.96 115.66L209.96 114.91 Q210.97 114.86 211.07 115.51L211.47 118.56 Q211.54 119.22 210.56 119.43L201.67 121.04 Q200.68 121.23 200.82 122.94L200.84 123.23 Q200.95 125.23 201.95 125.29L210.97 125.72 Q211.97 125.80 211.99 126.46L211.99 129.54 Q211.97 130.20 210.97 130.28L201.95 130.71 Q200.95 130.77 200.86 132.49L200.84 132.77 Q200.68 134.77 201.67 134.96L210.56 136.57 Q211.54 136.78 211.47 137.44L211.07 140.49 Q210.97 141.14 209.96 141.09L200.96 140.34 Q199.96 140.27 199.65 141.96L199.60 142.24 Q199.18 144.20 200.13 144.52L208.73 147.27 Q209.68 147.61 209.52 148.25L208.73 151.22 Q208.54 151.86 207.55 151.68L198.73 149.76 Q197.74 149.56 197.22 151.19L197.13 151.47 Q196.45 153.36 197.36 153.79L205.53 157.64 Q206.42 158.10 206.18 158.72L205.00 161.56 Q204.74 162.17 203.78 161.86L195.28 158.80 Q194.33 158.48 193.60 160.03L193.47 160.29 Q192.56 162.07 193.40 162.63L200.99 167.51 Q201.82 168.08 201.50 168.66L199.96 171.33 Q199.62 171.89 198.71 171.46L190.69 167.32 Q189.79 166.87 188.86 168.32L188.70 168.56 Q187.56 170.21 188.32 170.87L195.21 176.70 Q195.96 177.37 195.57 177.91L193.69 180.35 Q193.28 180.86 192.43 180.32L185.02 175.17 Q184.19 174.61 183.07 175.92L182.88 176.13 Q181.54 177.62 182.21 178.37L188.28 185.05 Q188.93 185.82 188.48 186.30L186.30 188.48 Q185.82 188.93 185.05 188.28L178.37 182.21 Q177.62 181.54 176.35 182.69L176.13 182.88 Q174.61 184.19 175.17 185.02L180.32 192.43 Q180.86 193.28 180.35 193.69L177.91 195.57 Q177.37 195.96 176.70 195.21L170.87 188.32 Q170.21 187.56 168.79 188.54L168.56 188.70 Q166.87 189.79 167.32 190.69L171.46 198.71 Q171.89 199.62 171.33 199.96L168.66 201.50 Q168.08 201.82 167.51 200.99L162.63 193.40 Q162.07 192.56 160.54 193.34L160.29 193.47 Q158.48 194.33 158.80 195.28L161.86 203.78 Q162.17 204.74 161.56 205.00L158.72 206.18 Q158.10 206.42 157.64 205.53L153.79 197.36 Q153.36 196.45 151.74 197.03L151.47 197.13 Q149.56 197.74 149.76 198.73L151.68 207.55 Q151.86 208.54 151.22 208.73L148.25 209.52 Q147.61 209.68 147.27 208.73L144.52 200.13 Q144.20 199.18 142.52 199.54L142.24 199.60 Q140.27 199.96 140.34 200.96L141.09 209.96 Q141.14 210.97 140.49 211.07L137.44 211.47 Q136.78 211.54 136.57 210.56L134.96 201.67 Q134.77 200.68 133.06 200.82L132.77 200.84 Q130.77 200.95 130.71 201.95L130.28 210.97 Q130.20 211.97 129.54 211.99L126.46 211.99 Q125.80 211.97 125.72 210.97L125.29 201.95 Q125.23 200.95 123.51 200.86L123.23 200.84 Q121.23 200.68 121.04 201.67L119.43 210.56 Q119.22 211.54 118.56 211.47L115.51 211.07 Q114.86 210.97 114.91 209.96L115.66 200.96 Q115.73 199.96 114.04 199.65L113.76 199.60 Q111.80 199.18 111.48 200.13L108.73 208.73 Q108.39 209.68 107.75 209.52L104.78 208.73 Q104.14 208.54 104.32 207.55L106.24 198.73 Q106.44 197.74 104.81 197.22L104.53 197.13 Q102.64 196.45 102.21 197.36L98.36 205.53 Q97.90 206.42 97.28 206.18L94.44 205.00 Q93.83 204.74 94.14 203.78L97.20 195.28 Q97.52 194.33 95.97 193.60L95.71 193.47 Q93.93 192.56 93.37 193.40L88.49 200.99 Q87.92 201.82 87.34 201.50L84.67 199.96 Q84.11 199.62 84.54 198.71L88.68 190.69 Q89.13 189.79 87.68 188.86L87.44 188.70 Q85.79 187.56 85.13 188.32L79.30 195.21 Q78.63 195.96 78.09 195.57L75.65 193.69 Q75.14 193.28 75.68 192.43L80.83 185.02 Q81.39 184.19 80.08 183.07L79.87 182.88 Q78.38 181.54 77.63 182.21L70.95 188.28 Q70.18 188.93 69.70 188.48L67.52 186.30 Q67.07 185.82 67.72 185.05L73.79 178.37 Q74.46 177.62 73.31 176.35L73.12 176.13 Q71.81 174.61 70.98 175.17L63.57 180.32 Q62.72 180.86 62.31 180.35L60.43 177.91 Q60.04 177.37 60.79 176.70L67.68 170.87 Q68.44 170.21 67.46 168.79L67.30 168.56 Q66.21 166.87 65.31 167.32L57.29 171.46 Q56.38 171.89 56.04 171.33L54.50 168.66 Q54.18 168.08 55.01 167.51L62.60 162.63 Q63.44 162.07 62.66 160.54L62.53 160.29 Q61.67 158.48 60.72 158.80L52.22 161.86 Q51.26 162.17 51.00 161.56L49.82 158.72 Q49.58 158.10 50.47 157.64L58.64 153.79 Q59.55 153.36 58.97 151.74L58.87 151.47 Q58.26 149.56 57.27 149.76L48.45 151.68 Q47.46 151.86 47.27 151.22L46.48 148.25 Q46.32 147.61 47.27 147.27L55.87 144.52 Q56.82 144.20 56.46 142.52L56.40 142.24 Q56.04 140.27 55.04 140.34L46.04 141.09 Q45.03 141.14 44.93 140.49L44.53 137.44 Q44.46 136.78 45.44 136.57L54.33 134.96 Q55.32 134.77 55.18 133.06L55.16 132.77 Q55.05 130.77 54.05 130.71L45.03 130.28 Q44.03 130.20 44.01 129.54L44.01 126.46 Q44.03 125.80 45.03 125.72L54.05 125.29 Q55.05 125.23 55.14 123.51L55.16 123.23 Q55.32 121.23 54.33 121.04L45.44 119.43 Q44.46 119.22 44.53 118.56L44.93 115.51 Q45.03 114.86 46.04 114.91L55.04 115.66 Q56.04 115.73 56.35 114.04L56.40 113.76 Q56.82 111.80 55.87 111.48L47.27 108.73 Q46.32 108.39 46.48 107.75L47.27 104.78 Q47.46 104.14 48.45 104.32L57.27 106.24 Q58.26 106.44 58.78 104.81L58.87 104.53 Q59.55 102.64 58.64 102.21L50.47 98.36 Q49.58 97.90 49.82 97.28L51.00 94.44 Q51.26 93.83 52.22 94.14L60.72 97.20 Q61.67 97.52 62.40 95.97L62.53 95.71 Q63.44 93.93 62.60 93.37L55.01 88.49 Q54.18 87.92 54.50 87.34L56.04 84.67 Q56.38 84.11 57.29 84.54L65.31 88.68 Q66.21 89.13 67.14 87.68L67.30 87.44 Q68.44 85.79 67.68 85.13L60.79 79.30 Q60.04 78.63 60.43 78.09L62.31 75.65 Q62.72 75.14 63.57 75.68L70.98 80.83 Q71.81 81.39 72.93 80.08L73.12 79.87 Q74.46 78.38 73.79 77.63L67.72 70.95 Q67.07 70.18 67.52 69.70L69.70 67.52 Q70.18 67.07 70.95 67.72L77.63 73.79 Q78.38 74.46 79.65 73.31L79.87 73.12 Q81.39 71.81 80.83 70.98L75.68 63.57 Q75.14 62.72 75.65 62.31L78.09 60.43 Q78.63 60.04 79.30 60.79L85.13 67.68 Q85.79 68.44 87.21 67.46L87.44 67.30 Q89.13 66.21 88.68 65.31L84.54 57.29 Q84.11 56.38 84.67 56.04L87.34 54.50 Q87.92 54.18 88.49 55.01L93.37 62.60 Q93.93 63.44 95.46 62.66L95.71 62.53 Q97.52 61.67 97.20 60.72L94.14 52.22 Q93.83 51.26 94.44 51.00L97.28 49.82 Q97.90 49.58 98.36 50.47L102.21 58.64 Q102.64 59.55 104.26 58.97L104.53 58.87 Q106.44 58.26 106.24 57.27L104.32 48.45 Q104.14 47.46 104.78 47.27L107.75 46.48 Q108.39 46.32 108.73 47.27L111.48 55.87 Q111.80 56.82 113.48 56.46L113.76 56.40 Q115.73 56.04 115.66 55.04L114.91 46.04 Q114.86 45.03 115.51 44.93L118.56 44.53 Q119.22 44.46 119.43 45.44L121.04 54.33 Q121.23 55.32 122.94 55.18Z" fill="url(#steel)" stroke="url(#rim)" stroke-width="0.8"/>
+  <circle cx="128" cy="128" r="69" fill="url(#well)"/>
+  <circle cx="128" cy="128" r="70" fill="none" stroke="url(#rimmed)" stroke-width="2"/>
+  <circle cx="128" cy="128" r="65" fill="none" stroke="#030912" stroke-width="2"/>
+  <circle cx="128" cy="128" r="42" fill="url(#track)"/>
+  <path d="M128.00 80.00 Q133.27 80.29 133.63 79.32L136.92 69.68 Q137.39 68.74 139.24 69.06L147.73 71.34 Q149.50 71.99 149.43 73.03L147.46 83.03 Q147.29 84.05 151.34 86.06L152.00 86.43 Q156.42 89.32 157.22 88.66L164.89 81.95 Q165.76 81.37 167.21 82.58L173.42 88.79 Q174.63 90.24 174.05 91.11L167.34 98.78 Q166.68 99.58 169.19 103.35L169.57 104.00 Q171.95 108.71 172.97 108.54L182.97 106.57 Q184.01 106.50 184.66 108.27L186.94 116.76 Q187.26 118.61 186.32 119.08L176.68 122.37 Q175.71 122.73 175.99 127.25L176.00 128.00 Q175.71 133.27 176.68 133.63L186.32 136.92 Q187.26 137.39 186.94 139.24L184.66 147.73 Q184.01 149.50 182.97 149.43L172.97 147.46 Q171.95 147.29 169.94 151.34L169.57 152.00 Q166.68 156.42 167.34 157.22L174.05 164.89 Q174.63 165.76 173.42 167.21L167.21 173.42 Q165.76 174.63 164.89 174.05L157.22 167.34 Q156.42 166.68 152.65 169.19L152.00 169.57 Q147.29 171.95 147.46 172.97L149.43 182.97 Q149.50 184.01 147.73 184.66L139.24 186.94 Q137.39 187.26 136.92 186.32L133.63 176.68 Q133.27 175.71 128.75 175.99L128.00 176.00 Q122.73 175.71 122.37 176.68L119.08 186.32 Q118.61 187.26 116.76 186.94L108.27 184.66 Q106.50 184.01 106.57 182.97L108.54 172.97 Q108.71 171.95 104.66 169.94L104.00 169.57 Q99.58 166.68 98.78 167.34L91.11 174.05 Q90.24 174.63 88.79 173.42L82.58 167.21 Q81.37 165.76 81.95 164.89L88.66 157.22 Q89.32 156.42 86.81 152.65L86.43 152.00 Q84.05 147.29 83.03 147.46L73.03 149.43 Q71.99 149.50 71.34 147.73L69.06 139.24 Q68.74 137.39 69.68 136.92L79.32 133.63 Q80.29 133.27 80.01 128.75L80.00 128.00 Q80.29 122.73 79.32 122.37L69.68 119.08 Q68.74 118.61 69.06 116.76L71.34 108.27 Q71.99 106.50 73.03 106.57L83.03 108.54 Q84.05 108.71 86.06 104.66L86.43 104.00 Q89.32 99.58 88.66 98.78L81.95 91.11 Q81.37 90.24 82.58 88.79L88.79 82.58 Q90.24 81.37 91.11 81.95L98.78 88.66 Q99.58 89.32 103.35 86.81L104.00 86.43 Q108.71 84.05 108.54 83.03L106.57 73.03 Q106.50 71.99 108.27 71.34L116.76 69.06 Q118.61 68.74 119.08 69.68L122.37 79.32 Q122.73 80.29 127.25 80.01ZM117.18 92.62 A37 37 0 0 1 164.05 119.68 Q164.64 122.85 161.58 122.68 L149.04 121.57 Q145.74 121.19 145.98 119.23 A20 20 0 0 0 126.60 108.05 Q125.03 109.23 123.05 106.56 L115.82 96.26 Q114.14 93.69 117.18 92.62ZM164.05 136.32 A37 37 0 0 1 117.18 163.38 Q114.14 162.31 115.82 159.74 L123.05 149.44 Q125.03 146.77 126.60 147.95 A20 20 0 0 0 145.98 136.77 Q145.74 134.81 149.04 134.43 L161.58 133.32 Q164.64 133.15 164.05 136.32ZM102.77 155.06 A37 37 0 0 1 102.77 100.94 Q105.22 98.84 106.60 101.58 L111.91 113.00 Q113.23 116.04 111.42 116.82 A20 20 0 0 0 111.42 139.18 Q113.23 139.96 111.91 143.00 L106.60 154.42 Q105.22 157.16 102.77 155.06Z" fill="#050B12" fill-rule="evenodd" transform="translate(0 3)"/>
+  <g filter="url(#touch)">
+    <path d="M128.00 80.00 Q133.27 80.29 133.63 79.32L136.92 69.68 Q137.39 68.74 139.24 69.06L147.73 71.34 Q149.50 71.99 149.43 73.03L147.46 83.03 Q147.29 84.05 151.34 86.06L152.00 86.43 Q156.42 89.32 157.22 88.66L164.89 81.95 Q165.76 81.37 167.21 82.58L173.42 88.79 Q174.63 90.24 174.05 91.11L167.34 98.78 Q166.68 99.58 169.19 103.35L169.57 104.00 Q171.95 108.71 172.97 108.54L182.97 106.57 Q184.01 106.50 184.66 108.27L186.94 116.76 Q187.26 118.61 186.32 119.08L176.68 122.37 Q175.71 122.73 175.99 127.25L176.00 128.00 Q175.71 133.27 176.68 133.63L186.32 136.92 Q187.26 137.39 186.94 139.24L184.66 147.73 Q184.01 149.50 182.97 149.43L172.97 147.46 Q171.95 147.29 169.94 151.34L169.57 152.00 Q166.68 156.42 167.34 157.22L174.05 164.89 Q174.63 165.76 173.42 167.21L167.21 173.42 Q165.76 174.63 164.89 174.05L157.22 167.34 Q156.42 166.68 152.65 169.19L152.00 169.57 Q147.29 171.95 147.46 172.97L149.43 182.97 Q149.50 184.01 147.73 184.66L139.24 186.94 Q137.39 187.26 136.92 186.32L133.63 176.68 Q133.27 175.71 128.75 175.99L128.00 176.00 Q122.73 175.71 122.37 176.68L119.08 186.32 Q118.61 187.26 116.76 186.94L108.27 184.66 Q106.50 184.01 106.57 182.97L108.54 172.97 Q108.71 171.95 104.66 169.94L104.00 169.57 Q99.58 166.68 98.78 167.34L91.11 174.05 Q90.24 174.63 88.79 173.42L82.58 167.21 Q81.37 165.76 81.95 164.89L88.66 157.22 Q89.32 156.42 86.81 152.65L86.43 152.00 Q84.05 147.29 83.03 147.46L73.03 149.43 Q71.99 149.50 71.34 147.73L69.06 139.24 Q68.74 137.39 69.68 136.92L79.32 133.63 Q80.29 133.27 80.01 128.75L80.00 128.00 Q80.29 122.73 79.32 122.37L69.68 119.08 Q68.74 118.61 69.06 116.76L71.34 108.27 Q71.99 106.50 73.03 106.57L83.03 108.54 Q84.05 108.71 86.06 104.66L86.43 104.00 Q89.32 99.58 88.66 98.78L81.95 91.11 Q81.37 90.24 82.58 88.79L88.79 82.58 Q90.24 81.37 91.11 81.95L98.78 88.66 Q99.58 89.32 103.35 86.81L104.00 86.43 Q108.71 84.05 108.54 83.03L106.57 73.03 Q106.50 71.99 108.27 71.34L116.76 69.06 Q118.61 68.74 119.08 69.68L122.37 79.32 Q122.73 80.29 127.25 80.01ZM117.18 92.62 A37 37 0 0 1 164.05 119.68 Q164.64 122.85 161.58 122.68 L149.04 121.57 Q145.74 121.19 145.98 119.23 A20 20 0 0 0 126.60 108.05 Q125.03 109.23 123.05 106.56 L115.82 96.26 Q114.14 93.69 117.18 92.62ZM164.05 136.32 A37 37 0 0 1 117.18 163.38 Q114.14 162.31 115.82 159.74 L123.05 149.44 Q125.03 146.77 126.60 147.95 A20 20 0 0 0 145.98 136.77 Q145.74 134.81 149.04 134.43 L161.58 133.32 Q164.64 133.15 164.05 136.32ZM102.77 155.06 A37 37 0 0 1 102.77 100.94 Q105.22 98.84 106.60 101.58 L111.91 113.00 Q113.23 116.04 111.42 116.82 A20 20 0 0 0 111.42 139.18 Q113.23 139.96 111.91 143.00 L106.60 154.42 Q105.22 157.16 102.77 155.06Z" fill="url(#wheel)" fill-rule="evenodd" stroke="url(#rim)" stroke-width="1.4"/>
+  </g>
+  <circle cx="128" cy="128" r="21" fill="url(#steel)"/>
+  <circle cx="128" cy="128" r="17" fill="url(#wheel)"/>
+  <circle cx="128" cy="128" r="10" fill="url(#well)"/>
+  <circle cx="128" cy="128" r="7" fill="url(#track)"/>
 </svg>
