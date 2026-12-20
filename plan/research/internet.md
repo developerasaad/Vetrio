@@ -5,7 +5,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Phase 2 · Browsers and internet
 
-Design 1.8 extends a3cbe3a. This owner-requested batch covers independent
+Design 1.8.1 revises the drawings in 435c611. This owner-requested batch covers independent
 desktop alternatives, separate from the original stock scope. Third-party
 identities never replace a stock concept. The next batch is productivity.
 
@@ -35,22 +35,22 @@ software license is never recorded as permission to modify a trademark.
 
 | Product reference | Independent design decision |
 | --- | --- |
-| [Firefox](https://www.mozilla.org/en-US/foundation/trademarks/policy/) | Split amber flame and a violet bead. Keep the inner cut visible. |
-| [Chrome](https://about.google/brand-resource-center/guidance/) | Three curled segments and a porcelain ring. |
-| [Chromium](https://www.chromium.org/) | Open brushed collar, recessed hub and a dark field. |
-| [Opera](https://brand.opera.com/) | Broad ruby face and a narrow, darker return. Check the oval at 16 px. |
-| [Brave](https://brave.com/brave-branding-assets/) | Angular mask. Omit small jaw lines in compact. |
-| [Vivaldi](https://vivaldi.com/press/) | Two overlapping strokes and a pearl. Preserve both strokes in Clear. |
-| [Edge](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) | Teal breaking wave. Use a continuous horizontal lip. |
-| [LibreWolf](https://librewolf.net/license-disclaimers/) | Upward-facing profile with a single ridge behind it. |
-| [Web](https://apps.gnome.org/Epiphany/) | Green equator, inclined globe, heavier meridians at small sizes. |
-| [Falkon](https://www.falkon.org/) | Cropped white profile with an amber hook. |
-| [Thunderbird](https://www.thunderbird.net/) | Wing under a tilted envelope. Maintain separation from stock Mail. |
-| [Geary](https://wiki.gnome.org/Apps/Geary) | Upright letter behind a notched yellow tray. |
-| [FileZilla](https://filezilla-project.org/) | Stepped F and z with opposing terminals. |
-| [Transmission](https://transmissionbt.com/) | A single red lever over a recessed arrow. |
-| [qBittorrent](https://www.qbittorrent.org/) | Draw the bowl and descender in one path so the gradient has width. |
-| [Remmina](https://remmina.org/) | Two return arrows with a display in the open centre. Compact keeps the arrows. |
+| [Firefox](https://www.mozilla.org/en-US/foundation/trademarks/policy/) | A pointed muzzle and a curling flame tail enclose a violet globe. |
+| [Chrome](https://about.google/brand-resource-center/guidance/) | A blue lens inside a white ring with red, gold and green sectors. |
+| [Chromium](https://www.chromium.org/) | A blue lens inside a white ring with three blue sectors. |
+| [Opera](https://brand.opera.com/) | A scarlet O with a narrow opening and a deep carmine return. |
+| [Brave](https://brave.com/brave-branding-assets/) | A white lion face, stepped crown and separate jaw within a vermilion mane. |
+| [Vivaldi](https://vivaldi.com/press/) | A recessed red V with a curved inner stroke on a white medallion. |
+| [Edge](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) | An open blue spiral with a mint-green crest sweeping across the top. |
+| [LibreWolf](https://librewolf.net/license-disclaimers/) | An upturned white wolf in a fine white ring on cyan glass. |
+| [Web](https://apps.gnome.org/Epiphany/) | A globe of broad green and blue panels with gently curved polar caps. |
+| [Falkon](https://www.falkon.org/) | A long white falcon profile with a gold-edged breast on a lilac disc. |
+| [Thunderbird](https://www.thunderbird.net/) | A sapphire bird wraps two curved wings around a round white envelope. |
+| [Geary](https://wiki.gnome.org/Apps/Geary) | An ivory letter in a square golden tray with a deep front cutout. |
+| [FileZilla](https://filezilla-project.org/) | An italic white F joins the z across a deep red field. |
+| [Transmission](https://transmissionbt.com/) | A horizontal red handle rests over a silver transfer gate and a down arrow. |
+| [qBittorrent](https://www.qbittorrent.org/) | Opposed lowercase q and b in ice blue and white on a blue disc. |
+| [Remmina](https://remmina.org/) | Two interlocking angle marks inside a split blue and green ring. |
 
 These references establish neither clearance nor a right to distribute
 official logos. For GNOME see its [trademark guidelines](https://foundation.gnome.org/trademark-guidelines/).
@@ -60,7 +60,16 @@ bundles, store metadata or package branding.
 
 ## Review
 
-Compare all four appearances with the stock applications, inspect small
-Default exports and check actual SVG rendering. The build includes 15 new
-compact drawings. Vivaldi keeps one master because the two strokes and dot
-remain legible. Distribution review in a running Tilanux session is pending.
+The 1.8.1 comparison used project artwork for
+[GNOME Web](https://github.com/GNOME/epiphany/blob/main/data/icons/hicolor/scalable/apps/org.gnome.Epiphany.svg),
+[Geary](https://github.com/GNOME/geary/blob/main/icons/hicolor/scalable/apps/org.gnome.Geary.svg)
+and [Falkon](https://github.com/KDE/falkon/blob/master/src/lib/data/icons/falkon.svg).
+The [Dashboard Icons catalogue](https://github.com/homarr-labs/dashboard-icons/tree/main/svg)
+provided secondary visual references for the other applications. These
+comparisons concern the subjects and their proportions. Vetrio supplies
+the enclosure, materials, highlights and shadows.
+
+Inspect all four appearances and the small Default exports. Fifteen
+applications have separate compact drawings. Vivaldi keeps a single
+master because the V inside the disc remains clear at 16 px.
+Review in a running Tilanux session is pending.

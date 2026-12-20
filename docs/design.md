@@ -126,21 +126,30 @@ validator checks that every mapping target exists in the catalogue.
 
 ## Application identity
 
-The [browser and internet drawings](internet.md) share the application
-enclosure, lighting, shadow and optical sizes. The subject carries the
-identity. In Clear, Chrome has three interlocking blades around a pale
-ring. Chromium has an open collar around a recessed hub. Keep the
-break in that collar visible when simplifying the compact drawing.
+The [browser and internet drawings](internet.md) share an enclosure,
+lighting and shadow. Preserve each subject’s silhouette, internal spacing
+and colour relationships. Chrome and Chromium both need three sectors
+around a white ring. In Clear, the tone of the hub and the order of
+the light and dark sectors distinguish the two.
 
-Check both Clear backgrounds before adjusting the palette. Changing a
-colour alone cannot separate two silhouettes in glass. For example,
-Thunderbird wraps a folded letter in a wing. Geary seats it vertically
-in an open tray. Both must also remain distinct from stock Mail.
+Check the compact drawings at 16, 24 and 32 px. The stems of the q and b
+in qBittorrent must remain visible. The bird around Thunderbird’s letter
+and the open tray around Geary’s envelope distinguish both from stock Mail.
+
+## Alignment
+
+On the 256-unit grid, centre the folder mark near (128, 154) on the
+front panel. Inspect the mark separately from the tab and back sheet.
+Allow for the weight of asymmetric shapes such as the Music noteheads.
+
+The empty and full Trash states share a body, shadow and rim. Draw the
+papers above the rear wall and behind the front lip. Switching states
+should change only the contents of the opening and the space above it.
 
 ## Provenance
 
-All Vetrio geometry, materials, palettes and icon artwork are original
-first-party work authored for this project. Nothing is traced, copied or
-adapted from third-party icon sets or vendor design kits; public design
-documentation was consulted as educational reference only. Artwork carries a
-`provenance: original` declaration in its descriptor.
+Vetrio uses original vector drawings. For third-party applications, the
+team compares the rendered icons with public product artwork to check
+recognition. The source files contain no imported vendor paths or font
+outlines. Each descriptor records `provenance: original` for the drawing.
+Product names and marks belong to their respective owners.

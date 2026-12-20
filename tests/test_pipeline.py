@@ -13,7 +13,8 @@ from collections import Counter
 from pathlib import Path
 
 import pytest
-from PIL import Image
+from lxml import etree
+from PIL import Image, ImageChops, ImageDraw
 
 from pipeline.build import build_all
 from pipeline.catalogue import discover_icons, load_compatibility_maps, load_design_system
@@ -422,3 +423,50 @@ def test_qbittorrent_descender_survives_gradient_resolution() -> None:
         with Image.open(io.BytesIO(render_png_bytes(svg, 128))) as image:
             gray = image.convert("L")
             assert gray.getpixel((55, 94)) > gray.getpixel((46, 94)) + 60, args
+
+
+def test_folder_marks_align_with_the_front_panel() -> None:
+    icons = discover_icons(REPO_ROOT, load_design_system(REPO_ROOT))
+    for icon in icons.values():
+        if icon.family != "folder" or icon.id == "folder/folder":
+            continue
+        root = etree.parse(str(icon.source_path)).getroot()
+        for layer in list(root):
+            if layer.get("id") != "mark":
+                root.remove(layer)
+        png = render_png_bytes(etree.tostring(root), 256)
+        mask = Image.open(io.BytesIO(png)).getchannel("A").point(lambda a: 255 if a > 115 else 0)
+        left, top, right, bottom = mask.getbbox()
+        assert abs((left + right) / 2 - 128) <= 1.5, icon.id
+        assert abs((top + bottom) / 2 - 154) <= 3, icon.id
+        if icon.id == "folder/music":
+            # Both heads must connect to the beam through their stems.
+            ImageDraw.floodfill(mask, (110, 173), 0)
+            assert mask.getbbox() is None
+
+
+def test_trash_paper_stays_inside_the_opening() -> None:
+    design = load_design_system(REPO_ROOT)
+    icon = discover_icons(REPO_ROOT, design)["system-object/trash"]
+    for appearance in icon.appearances:
+        images = {}
+        for state in ("empty", "full"):
+            selection = resolve_selection(icon, design, appearance=appearance, state=state)
+            svg = optimize_svg(compose_svg(selection, design))
+            images[state] = Image.open(io.BytesIO(render_png_bytes(svg, 256))).convert("RGBA")
+        diff = ImageChops.difference(images["empty"], images["full"])
+        left, top, right, bottom = diff.getbbox(alpha_only=False)
+        assert abs((left + right) / 2 - 128) <= 3, appearance
+        assert 0 < top < 45 and 74 <= bottom <= 79, appearance
+        # A rear rim drawn over the paper would leave a dark line here.
+        assert diff.convert("L").getpixel((128, 72)) > 100, appearance
+
+
+def test_attach_is_centered_on_the_action_grid() -> None:
+    design = load_design_system(REPO_ROOT)
+    icon = discover_icons(REPO_ROOT, design)["action/attach"]
+    svg = compose_svg(resolve_selection(icon, design), design)
+    mask = Image.open(io.BytesIO(render_png_bytes(svg, 96))).getchannel("A")
+    left, top, right, bottom = mask.getbbox()
+    assert abs((left + right) / 2 - 48) <= 2
+    assert abs((top + bottom) / 2 - 48) <= 2

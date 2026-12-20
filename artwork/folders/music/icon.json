@@ -3,7 +3,7 @@
   "id": "folder/music",
   "family": "folder",
   "title": "Music Folder",
-  "description": "Audio library folder in terracotta-plum palette with debossed beamed note.",
+  "description": "Indigo audio library folder with a connected pair of beamed notes.",
   "source": "artwork.svg",
   "layers": {
     "back": {

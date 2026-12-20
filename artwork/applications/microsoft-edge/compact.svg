@@ -5,34 +5,26 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient data-role="field" id="sea" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#1458AD" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#084ABB" stop-opacity="1"/>
-      <stop offset="1" stop-color="#11267F" stop-opacity="1"/>
+    <linearGradient data-role="pane" id="sea" x1=".76" y1=".14" x2=".22" y2=".85">
+      <stop offset="0" stop-color="#218DE1" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#146BCC" stop-opacity="1"/>
+      <stop offset="1" stop-color="#163E94" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient data-role="face" id="foam" x1=".28" y1="0" x2=".89" y2=".6">
-      <stop offset="0" stop-color="#ABFCE1" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#26E0BB" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#02B1B8" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0875BC" stop-opacity="1"/>
+    <linearGradient data-role="veil" id="wave" x1=".15" y1=".14" x2=".55" y2=".85">
+      <stop offset="0" stop-color="#19C4F6" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#138BDF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#043783" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient data-role="pane" id="surf" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#47D6FF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#0C90EC" stop-opacity="1"/>
-      <stop offset="1" stop-color="#1147C3" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient data-role="recess" id="curl" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#22C4FF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#125FC7" stop-opacity="1"/>
-      <stop offset="1" stop-color="#142075" stop-opacity="1"/>
+    <linearGradient data-role="face" id="foam" x1=".12" y1=".35" x2=".98" y2=".51">
+      <stop offset="0" stop-color="#1CC5F3" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#13CBBE" stop-opacity="1"/>
+      <stop offset="1" stop-color="#7CE348" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#sea)"/>
-  <path d="M44 140C44 88 79 46 134 46C181 46 214 79 214 121Q214 145 188 145H110C151 109 96 74 44 140Z" fill="url(#foam)" stroke="url(#rim)" stroke-width="2"/>
-  <path d="M44 140C51 100 115 83 144 115C104 102 87 146 115 171Q138 192 192 172Q171 211 126 211C84 211 44 182 44 140Z" fill="url(#surf)" stroke="url(#rim)" stroke-width="2"/>
-  <path d="M144 115C110 113 113 146 143 155Q166 163 201 150C192 183 132 207 101 171C75 140 100 90 144 115Z" fill="url(#curl)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M45 124C41 164 79 212 128 212C163 212 190 193 204 164C180 178 139 176 116 153C94 130 129 99 152 132C152 93 95 66 45 124Z" fill="url(#sea)"/>
+  <path d="M46 144Q40 122 53 95C73 54 155 64 151 127C149 99 113 96 95 120C72 150 89 203 132 212C92 215 50 185 46 144Z" fill="url(#wave)"/>
+  <path d="M44 128C44 80 80 44 128 44C178 44 213 81 212 120C211 152 172 166 144 148C166 123 134 83 94 86Q57 88 44 128Z" fill="url(#foam)"/>
 </svg>

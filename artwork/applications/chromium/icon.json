@@ -3,7 +3,7 @@
   "id": "application/chromium",
   "family": "application",
   "title": "Chromium",
-  "description": "An open C of brushed cobalt around a recessed crystal hub.",
+  "description": "A blue lens inside a white ring with three blue sectors.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -15,7 +15,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "graphite",
+      "palette": "alabaster",
       "shadow": "ground"
     }
   },

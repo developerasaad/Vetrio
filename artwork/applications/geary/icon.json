@@ -3,7 +3,7 @@
   "id": "application/geary",
   "family": "application",
   "title": "Geary",
-  "description": "A letter rests in a notched honey-coloured inbox.",
+  "description": "An ivory letter in a square golden tray with a deep front cutout.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -15,7 +15,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "amber",
+      "palette": "alabaster",
       "shadow": "ground"
     }
   },

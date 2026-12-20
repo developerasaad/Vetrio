@@ -5,10 +5,14 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Browsers and internet applications
 
-Design 1.8 includes 16 optional application drawings. Each works as a
+Design 1.8.1 includes 16 optional application drawings. Each works as a
 standalone SVG. The 32 keys below are case-sensitive. Names identify the
 intended application. These drawings are independent alternatives and
 carry no endorsement from the projects listed here.
+
+The 1.8.1 revision restores details that distinguish these applications at
+dock size, including the fox around Firefox’s globe, Vivaldi’s white disc
+and Transmission’s horizontal handle. Existing IDs and filenames still work.
 
 ## Select an icon
 

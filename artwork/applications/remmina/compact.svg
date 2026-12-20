@@ -6,27 +6,24 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
     <linearGradient data-role="recess" id="blue" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#38C3FF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#157EE4" stop-opacity="1"/>
-      <stop offset="1" stop-color="#1146AB" stop-opacity="1"/>
+      <stop offset="0" stop-color="#46ABF4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#1885D9" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient data-role="face" id="green" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#97EE75" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#34C172" stop-opacity="1"/>
-      <stop offset="1" stop-color="#008E72" stop-opacity="1"/>
+    <linearGradient data-role="pane" id="green" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#28D196" stop-opacity="1"/>
+      <stop offset="1" stop-color="#009860" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g filter="url(#touch)">
-    <g transform="rotate(-11 128 128)">
-      <path d="M45 119C51 41 153 12 200 85L213 68L212 128L155 113L173 102C140 60 84 82 79 119Z" fill="url(#blue)" stroke="url(#rim)" stroke-width="2"/>
-    </g>
-    <g transform="rotate(169 128 128)">
-      <path d="M45 119C51 41 153 12 200 85L213 68L212 128L155 113L173 102C140 60 84 82 79 119Z" fill="url(#green)" stroke="url(#rim)" stroke-width="2"/>
-    </g>
+  <circle cx="128" cy="128" r="85" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M67 164A71 71 0 0 1 187 88L174 97A55 55 0 0 0 80 155Z" fill="url(#blue)"/>
+  <g transform="rotate(180 128 128)">
+    <path d="M67 164A71 71 0 0 1 187 88L174 97A55 55 0 0 0 80 155Z" fill="url(#green)"/>
   </g>
+  <path d="M99 85L142 115L99 144V126L116 115L99 103Z" fill="url(#green)"/>
+  <path d="M157 171L114 141L157 112V130L140 141L157 153Z" fill="url(#blue)"/>
 </svg>

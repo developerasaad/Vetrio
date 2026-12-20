@@ -3,7 +3,7 @@
   "id": "application/falkon",
   "family": "application",
   "title": "Falkon",
-  "description": "A white swept falcon profile with a single amber hook on violet.",
+  "description": "A long white falcon profile with a gold-edged breast on a lilac disc.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -15,7 +15,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "plum",
+      "palette": "alabaster",
       "shadow": "ground"
     }
   },

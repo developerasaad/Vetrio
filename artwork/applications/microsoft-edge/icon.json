@@ -3,7 +3,7 @@
   "id": "application/microsoft-edge",
   "family": "application",
   "title": "Microsoft Edge",
-  "description": "A crest of sea glass above an inward curl of deep blue water.",
+  "description": "An open blue spiral with a mint-green crest sweeping across the top.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -16,7 +16,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "cobalt",
+      "palette": "alabaster",
       "shadow": "ground"
     }
   },

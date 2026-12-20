@@ -53,7 +53,6 @@ example, a PDA uses the phone drawing. The Linux map also contains
 desktop-specific names and symbolic aliases. The 577 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The 335 stock designs and their three lookup tables remain unchanged in
-Design 1.8. The [internet collection](internet.md) adds 16 optional designs
+Design 1.8.1 keeps the same 335 stock IDs and three lookup tables. The [internet collection](internet.md) adds 16 optional designs
 through a separate table. A request for `web-browser` still resolves to
 `application/browser` even if the installed default browser is Firefox.

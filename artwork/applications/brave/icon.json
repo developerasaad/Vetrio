@@ -3,7 +3,7 @@
   "id": "application/brave",
   "family": "application",
   "title": "Brave",
-  "description": "A carved ivory lion mask set into an amber shield.",
+  "description": "A white lion face, stepped crown and separate jaw within a vermilion mane.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -15,7 +15,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "terracotta",
+      "palette": "alabaster",
       "shadow": "ground"
     }
   },

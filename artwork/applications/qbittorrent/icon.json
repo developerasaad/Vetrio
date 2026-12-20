@@ -3,7 +3,7 @@
   "id": "application/qbittorrent",
   "family": "application",
   "title": "qBittorrent",
-  "description": "A cyan descending q and a high pearl B share a narrow channel of blue.",
+  "description": "Opposed lowercase q and b in ice blue and white on a blue disc.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -15,7 +15,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "cobalt",
+      "palette": "alabaster",
       "shadow": "ground"
     }
   },

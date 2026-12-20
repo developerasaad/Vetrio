@@ -6,31 +6,46 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-    <radialGradient data-role="pane" id="sea" cx=".3" cy=".19" r=".9">
-      <stop offset="0" stop-color="#93F2FF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#2598E7" stop-opacity="1"/>
-      <stop offset="1" stop-color="#1655AF" stop-opacity="1"/>
-    </radialGradient>
-    <linearGradient data-role="recess" id="belt" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#C3FF9D" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#67D879" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0D956C" stop-opacity="1"/>
+    <linearGradient data-role="recess" id="ocean" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#3193DA" stop-opacity="1"/>
+      <stop offset="1" stop-color="#1754BE" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="west" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#50D48A" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2BA4A0" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="east" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#4FB7D1" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2872D4" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="veil" id="centre" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#39C1A4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#42A1C8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="veil" id="cap" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#5CE89C" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#95ECFF" stop-opacity=".38"/>
+    </linearGradient>
+    <linearGradient data-role="recess" id="pole" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#1252CB" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#2558A8" stop-opacity=".6"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g filter="url(#lift)">
-    <g transform="rotate(-25 128 128)">
-      <circle cx="128" cy="128" r="82" fill="url(#sea)" stroke="url(#rim)" stroke-width="2"/>
-      <path d="M46 128Q128 84 210 128Q169 174 71 187A82 82 0 0 1 46 128Z" fill="url(#belt)"/>
-      <path d="M48 127Q128 85 208 127M72 187Q169 174 208 130" fill="none" stroke="url(#opal)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-      <ellipse cx="128" cy="128" rx="38" ry="79" fill="none" stroke="url(#opal)" stroke-width="6"/>
-      <circle cx="128" cy="128" r="81" fill="none" stroke="url(#opal)" stroke-width="6"/>
-      <circle cx="128" cy="128" r="80" fill="url(#shine)"/>
-    </g>
+    <circle cx="128" cy="128" r="83" fill="url(#ocean)"/>
+    <path d="M128 45A83 83 0 0 0 128 211Z" fill="url(#west)"/>
+    <ellipse cx="128" cy="128" rx="47" ry="83" fill="url(#east)"/>
+    <path d="M128 45A47 83 0 0 0 128 211Z" fill="url(#centre)"/>
+    <path d="M128 45A47 83 0 0 0 128 211Z" fill="url(#west)" opacity=".12"/>
+    <path d="M45 128A83 83 0 0 1 211 128Z" fill="url(#cap)" opacity=".55"/>
+    <path d="M73 66A83 83 0 0 1 183 66Q129 98 73 66Z" fill="url(#cap)"/>
+    <path d="M73 190A83 83 0 0 0 183 190Q129 158 73 190Z" fill="url(#pole)"/>
+    <path d="M45 128A83 83 0 0 1 211 128Z" fill="url(#shine)"/>
   </g>
+  <circle cx="128" cy="128" r="82" fill="none" stroke="url(#rim)" stroke-width="2"/>
 </svg>

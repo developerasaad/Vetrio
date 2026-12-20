@@ -8,34 +8,55 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <radialGradient data-role="recess" id="planet" cx=".37" cy=".26" r=".68">
-      <stop offset="0" stop-color="#99F6FF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#448BFF" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#6F34F4" stop-opacity="1"/>
-      <stop offset="1" stop-color="#31138F" stop-opacity="1"/>
-    </radialGradient>
-    <linearGradient data-role="face" id="flame" x1=".74" y1=".1" x2=".42" y2="1">
-      <stop offset="0" stop-color="#FFF886" stop-opacity="1"/>
-      <stop offset="0.25" stop-color="#FFA11C" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#FF422D" stop-opacity="1"/>
-      <stop offset="0.75" stop-color="#EE0967" stop-opacity="1"/>
-      <stop offset="1" stop-color="#900DBC" stop-opacity="1"/>
+    <linearGradient data-role="pane" id="core" x1=".42" y1="0" x2=".58" y2=".66">
+      <stop offset="0" stop-color="#FFE02C" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#FF8322" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#E32360" stop-opacity="1"/>
+      <stop offset="1" stop-color="#8125C9" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient data-role="veil" id="flare" x1=".93" y1=".3" x2=".08" y2=".7">
-      <stop offset="0" stop-color="#FFF3AA" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#FFB21A" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#FF4817" stop-opacity="1"/>
-      <stop offset="1" stop-color="#FB1653" stop-opacity="1"/>
+    <radialGradient data-role="recess" id="orb" cx=".6" cy=".69" r=".7">
+      <stop offset="0" stop-color="#DA8DFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#8B3FFF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#5B22CC" stop-opacity="1"/>
+      <stop offset="1" stop-color="#27188D" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient data-role="face" id="tail" x1=".76" y1=".05" x2=".28" y2=".91">
+      <stop offset="0" stop-color="#FFF563" stop-opacity="1"/>
+      <stop offset="0.25" stop-color="#FFA82A" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FF531B" stop-opacity="1"/>
+      <stop offset="0.75" stop-color="#FD2049" stop-opacity="1"/>
+      <stop offset="1" stop-color="#D70472" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="tip" x1=".74" y1="0" x2=".4" y2=".87">
+      <stop offset="0" stop-color="#FFF677" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#FFC227" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#FF7D0A" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FF472E" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="veil" id="brush" x1=".64" y1=".4" x2=".06" y2=".96">
+      <stop offset="0" stop-color="#FFCC22" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#FF7620" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#FF3947" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FF0056" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="chest" x1=".23" y1=".31" x2=".48" y2=".96">
+      <stop offset="0" stop-color="#FF9E13" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#FF5B0C" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#FA165E" stop-opacity="1"/>
+      <stop offset="1" stop-color="#9208AE" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g filter="url(#touch)">
-    <circle cx="123" cy="121" r="57" fill="url(#planet)" stroke="url(#rim)" stroke-width="2"/>
-  </g>
   <g filter="url(#lift)">
-    <path d="M73 62Q81 81 98 90L112 98L90 110C71 127 86 162 121 162C161 162 171 128 148 99Q128 74 150 40C158 67 192 69 206 108C225 164 181 212 124 212C52 212 18 138 64 91L65 109Q62 84 73 62Z" fill="url(#flame)" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="124" cy="129" r="63" fill="url(#orb)"/>
+    <path d="M81 91Q81 67 110 49Q100 70 119 76L132 80Q148 85 154 99Q142 92 133 93C155 102 161 132 138 148Q119 161 94 143Z" fill="url(#core)"/>
+    <path d="M68 75Q57 95 65 113Q74 140 99 149C135 166 170 143 166 113C163 83 126 76 148 40Q153 53 177 68Q202 85 205 113L208 97C229 158 187 211 130 212C73 213 39 172 44 123Q45 101 68 75Z" fill="url(#tail)" stroke="url(#rim)" stroke-width="2"/>
   </g>
-  <path d="M93 206C159 215 224 132 158 61C200 89 236 144 183 191Q147 224 93 206Z" fill="url(#flare)"/>
+  <path d="M148 40C147 73 202 77 191 142C190 110 151 104 142 78Q136 60 148 40Z" fill="url(#tip)"/>
+  <g filter="url(#touch)">
+    <path d="M61 76Q74 64 78 56Q78 75 106 88L128 99Q126 108 105 108Q81 109 94 132C110 160 158 152 166 118Q171 155 131 173C82 193 33 143 61 76Z" fill="url(#brush)"/>
+  </g>
+  <path d="M64 109Q100 101 115 107C71 114 110 163 147 141Q124 164 85 138Q73 129 64 109Z" fill="url(#chest)"/>
 </svg>

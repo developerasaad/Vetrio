@@ -7,24 +7,37 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
     <linearGradient data-role="pane" id="box" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#FFEE9D" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#FFBC32" stop-opacity="1"/>
-      <stop offset="1" stop-color="#EF7416" stop-opacity="1"/>
+      <stop offset="0" stop-color="#FFDB24" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#F3AB00" stop-opacity="1"/>
+      <stop offset="1" stop-color="#E28B00" stop-opacity="1"/>
     </linearGradient>
     <linearGradient data-role="recess" id="slot" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#9E4B04" stop-opacity="1"/>
-      <stop offset="1" stop-color="#DF831F" stop-opacity="1"/>
+      <stop offset="0" stop-color="#D68C00" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFBF16" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="paper" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FFFCF4" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#F5EFE5" stop-opacity="1"/>
+      <stop offset="1" stop-color="#DBDBD5" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <rect x="43" y="95" width="170" height="107" rx="21" fill="url(#slot)" stroke="url(#rim)" stroke-width="2"/>
-  <rect x="62" y="63" width="132" height="101" rx="12" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
-  <path d="M69 73L117 111Q128 120 139 111L187 73" fill="none" stroke="#527493" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <g filter="url(#touch)">
-    <path d="M43 136H92L106 154H150L164 136H213V184Q213 207 189 207H67Q43 207 43 184Z" fill="url(#box)" stroke="url(#rim)" stroke-width="2"/>
+  <g filter="url(#lift)">
+    <rect x="48" y="48" width="160" height="162" rx="12" fill="url(#box)" stroke="url(#rim)" stroke-width="2"/>
+    <rect x="58" y="59" width="140" height="135" rx="6" fill="url(#slot)"/>
+    <rect x="60" y="77" width="136" height="99" rx="4" fill="url(#paper)"/>
+    <path d="M61 171L115 121H140L195 171Z" fill="url(#opal)"/>
+    <g filter="url(#touch)">
+      <path d="M60 77H196L140 133Q128 144 116 133Z" fill="url(#paper)"/>
+    </g>
   </g>
+  <g filter="url(#touch)">
+    <path d="M48 155H85V179Q85 186 92 186H164Q171 186 171 179V155H208V197Q208 210 195 210H61Q48 210 48 197Z" fill="url(#box)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <path d="M61 78L117 132Q128 142 139 132L195 78" fill="none" stroke="#9A855F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

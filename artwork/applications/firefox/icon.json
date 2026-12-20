@@ -3,7 +3,7 @@
   "id": "application/firefox",
   "family": "application",
   "title": "Firefox",
-  "description": "A forked amber flame sweeps up around a violet glass planet.",
+  "description": "A pointed muzzle and a curling flame tail enclose a violet globe.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -15,7 +15,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "graphite",
+      "palette": "alabaster",
       "shadow": "ground"
     }
   },

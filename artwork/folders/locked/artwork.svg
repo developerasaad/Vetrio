@@ -19,7 +19,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   </g>
   <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
   <g id="mark" opacity=".76" data-role="paper-ink">
-    <path d="M110 151V139A18 18 0 0 1 146 139V151" fill="none" data-role="paper-ink" stroke="#102D54" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M106 145H150Q156 145 156 151V178Q156 184 150 184H106Q100 184 100 178V151Q100 145 106 145ZM123 159V171H133V159Z" data-role="paper-ink" fill="#102D54" fill-rule="evenodd"/>
+    <path d="M112 151V143A16 16 0 0 1 144 143V151" fill="none" data-role="paper-ink" stroke="#102D54" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M106 148H150Q156 148 156 154V176Q156 182 150 182H106Q100 182 100 176V154Q100 148 106 148ZM128 155A7 7 0 0 0 124 168V175H132V168A7 7 0 0 0 128 155Z" data-role="paper-ink" fill="#102D54" fill-rule="evenodd"/>
   </g>
 </svg>

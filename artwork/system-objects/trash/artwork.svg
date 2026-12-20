@@ -38,42 +38,30 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <ellipse cx="128" cy="222" rx="56" ry="8" fill="#0B1321" fill-opacity="0.16"/>
-  <!-- Deep shadowed wastebasket interior cavity -->
   <g id="rim-back">
-    <ellipse cx="128" cy="54" rx="68" ry="16" fill="url(#tr-cavity)"/>
+    <ellipse cx="128" cy="62" rx="74" ry="21" fill="url(#tr-rim)" stroke="#8898B1" stroke-width="1"/>
+    <ellipse cx="128" cy="62" rx="68" ry="16" fill="url(#tr-cavity)"/>
   </g>
-  <!-- Distinct full-state sculpted creased paper sheets emerging organically -->
-  <g id="contents" stroke="#364A66" stroke-opacity="0.24" stroke-width="0.9" stroke-linejoin="round">
-    <polygon points="74,60 96,24 130,38 118,74" fill="url(#tr-paper-a)"/>
-    <polygon points="96,24 108,58 130,38" fill="#A9B7CC" fill-opacity="0.80"/>
-    <polygon points="118,62 144,16 178,36 164,74" fill="url(#tr-paper-b)"/>
-    <polygon points="144,16 148,54 178,36" fill="#4E7EB5" fill-opacity="0.72"/>
-    <polygon points="104,70 132,32 158,52 144,78" fill="#E6ECF5"/>
-    <polygon points="132,32 134,62 158,52" fill="#B6C4D8"/>
+  <g id="contents" stroke-linejoin="round">
+    <path d="M122 66L138 22L179 32L170 77L129 85Z" fill="url(#tr-paper-b)" stroke="#5481B7" stroke-width="1.4"/>
+    <path d="M138 22L156 50L179 32L170 77L136 81Z" fill="#2E65AC" opacity=".58"/>
+    <path d="M79 70L74 38L110 23L140 53L119 84Z" fill="url(#tr-paper-a)" stroke="#8F9EB4" stroke-width="1.5"/>
+    <path d="M74 38L105 52L110 23L140 53L119 84Z" fill="#A4B3CD"/>
+    <path d="M79 70L105 52L119 84L95 81Z" fill="#7188A8"/>
+    <path d="M100 80L120 45L150 37L169 66L157 84H107Z" fill="#F8FBFF" stroke="#99AAC2" stroke-width="1.5"/>
+    <path d="M120 45L147 64L169 66L157 84H107Z" fill="url(#tr-paper-a)"/>
+    <path d="M150 37L147 64L169 66Z" fill="#B4C5DF"/>
   </g>
-  <!-- Tapered brushed-aluminum fluted receptacle body -->
   <g id="body" filter="url(#tr-sh)">
-    <path d="M 60 54 L 196 54 L 180 208 C 179.2 215.5 162 222 128 222 C 94 222 76.8 215.5 76 208 Z" fill="url(#tr-cyl)"/>
-    <!-- Delicate cylindrical fluting ribs -->
-    <g stroke-linecap="round">
-      <line x1="83" y1="78" x2="94" y2="202" stroke="#6E7A8E" stroke-opacity="0.28" stroke-width="5"/>
-      <line x1="84.5" y1="78" x2="95.5" y2="202" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
-      <line x1="106" y1="80" x2="112" y2="206" stroke="#6E7A8E" stroke-opacity="0.22" stroke-width="5"/>
-      <line x1="107.5" y1="80" x2="113.5" y2="206" stroke="#FFFFFF" stroke-opacity="0.50" stroke-width="2"/>
-      <line x1="128" y1="82" x2="128" y2="208" stroke="#6E7A8E" stroke-opacity="0.24" stroke-width="5"/>
-      <line x1="129.5" y1="82" x2="129.5" y2="208" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="2"/>
-      <line x1="150" y1="80" x2="144" y2="206" stroke="#5A667A" stroke-opacity="0.26" stroke-width="5"/>
-      <line x1="151.5" y1="80" x2="145.5" y2="206" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.8"/>
-      <line x1="173" y1="78" x2="162" y2="202" stroke="#4F5A6D" stroke-opacity="0.34" stroke-width="5"/>
-      <line x1="174.5" y1="78" x2="163.5" y2="202" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1.6"/>
+    <path d="M55 62C55 72 88 78 128 78S201 72 201 62L184 207C182 227 74 227 72 207Z" fill="url(#tr-cyl)"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M81 94L92 199M105 98L111 203M128 99V204M151 98L145 203M175 94L164 199" stroke="#425374" stroke-opacity=".26" stroke-width="5"/>
+      <path d="M83 94L94 199M107 98L113 203M130 99V204M153 98L147 203M177 94L166 199" stroke="#FFFFFF" stroke-opacity=".44" stroke-width="2"/>
     </g>
-    <!-- Subtle top lip cast shadow -->
-    <path d="M 60 54 C 60 66 88 73 128 73 C 168 73 196 66 196 54 L 195 62 C 195 74 167 81 128 81 C 89 81 61 74 61 62 Z" fill="#4B5668" fill-opacity="0.24"/>
+    <path d="M56 66C56 91 200 91 200 66L199 76C199 101 57 101 57 76Z" fill="#334666" opacity=".26"/>
   </g>
-  <!-- Crisp machined top collar rim -->
   <g id="rim-front">
-    <path d="M 60 54 C 60 64 90 70 128 70 C 166 70 196 64 196 54" fill="none" stroke="url(#tr-rim)" stroke-width="7.5" stroke-linecap="round"/>
-    <path d="M 60 54 C 60 44 90 38 128 38 C 166 38 196 44 196 54" fill="none" stroke="url(#tr-rim)" stroke-width="4" stroke-linecap="round" opacity="0.86"/>
+    <path d="M54 62C54 72 87 78 128 78S202 72 202 62V69C202 93 54 93 54 69Z" fill="url(#tr-rim)"/>
+    <path d="M54 62C54 72 87 78 128 78S202 72 202 62" fill="none" stroke="#FAFDFF" stroke-width="2.5" stroke-linecap="round"/>
   </g>
 </svg>

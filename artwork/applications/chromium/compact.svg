@@ -5,28 +5,40 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient data-role="pane" id="steel" x1=".1" y1="0" x2=".76" y2="1">
-      <stop offset="0" stop-color="#D6FAFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#68B6F8" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#2071D2" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0C358D" stop-opacity="1"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient data-role="recess" id="top" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#428DF8" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#216BE1" stop-opacity="1"/>
+      <stop offset="1" stop-color="#1757C6" stop-opacity="1"/>
     </linearGradient>
-    <radialGradient data-role="face" id="lens" cx=".3" cy=".19" r=".92">
-      <stop offset="0" stop-color="#96EDFF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#389FED" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0C59C5" stop-opacity="1"/>
-    </radialGradient>
-    <linearGradient data-role="recess" id="well" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#3879BC" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#194187" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0C2267" stop-opacity="1"/>
+    <linearGradient data-role="face" id="right" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#C3DCFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#94BAFB" stop-opacity="1"/>
+      <stop offset="1" stop-color="#79A3E9" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="left" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#7EB2FF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#548EF4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#3676D8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="recess" id="lens" x1=".26" y1="0" x2=".78" y2="1">
+      <stop offset="0" stop-color="#5398FA" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2865D1" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <circle cx="128" cy="128" r="83" fill="url(#well)" stroke="url(#rim)" stroke-width="2"/>
-  <path d="M209 110A83 83 0 1 0 190 184L156 155A39 39 0 1 1 164 113Z" fill="url(#steel)" stroke="url(#rim)" stroke-width="2"/>
-  <circle cx="128" cy="128" r="28" fill="url(#lens)"/>
+  <g filter="url(#lift)">
+    <circle cx="128" cy="128" r="82" fill="url(#top)"/>
+    <path d="M128.58 211A83 83 0 0 1 55.83 87.01L91.63 149L165 148Z" fill="url(#left)"/>
+    <path d="M55.83 87.01A83 83 0 0 1 199.61 86H128L91.63 149Z" fill="url(#top)"/>
+    <path d="M128 86H199.61A83 83 0 0 1 128.58 211L164.37 149Z" fill="url(#right)"/>
+  </g>
+  <g filter="url(#touch)">
+    <circle cx="128" cy="128" r="45" fill="url(#opal)"/>
+    <circle cx="128" cy="128" r="33" fill="url(#lens)"/>
+  </g>
 </svg>

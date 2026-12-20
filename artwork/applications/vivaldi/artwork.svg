@@ -9,26 +9,25 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient data-role="field" id="rose" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#FF586F" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#E70E36" stop-opacity="1"/>
-      <stop offset="1" stop-color="#BC003E" stop-opacity="1"/>
+    <linearGradient data-role="field" id="red" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FF594D" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#ED363A" stop-opacity="1"/>
+      <stop offset="1" stop-color="#CE172F" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient data-role="face" id="frost" x1=".35" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#DEEFFF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#FFEEF6" stop-opacity="1"/>
-      <stop offset="1" stop-color="#A15C79" stop-opacity="1"/>
+    <linearGradient data-role="recess" id="mark-red" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FF5348" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#E72C34" stop-opacity="1"/>
+      <stop offset="1" stop-color="#BC132C" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#rose)"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#red)"/>
   <g filter="url(#lift)">
-    <path d="M128 189L193 74" fill="none" stroke="url(#frost)" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="128" cy="128" r="80" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
   </g>
   <g filter="url(#touch)">
-    <path d="M63 74L128 189" fill="none" stroke="url(#opal)" stroke-width="37" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="128" cy="90" r="20" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M82 110A14 14 0 0 1 106 96L122 124C134 145 153 137 145 116L141 109A19 19 0 1 1 174 109L141 166Q128 186 115 166Z" fill="url(#mark-red)"/>
   </g>
 </svg>

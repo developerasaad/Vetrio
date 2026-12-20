@@ -22,7 +22,7 @@ holder.
 - **Repository:** https://github.com/developerasaad/Vetrio
 - **License:** Vetrio Community License 1.0 (`LicenseRef-Vetrio-Community-1.0`) — see
   [LICENSE](LICENSE), [NOTICE](NOTICE) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)
-- **Status:** Design 1.8 candidate · Phase 2, Chunk 2 (browsers and internet).
+- **Status:** Design 1.8.1 candidate · Phase 2, Chunk 2 (browsers and internet).
 
 ## The collection
 
@@ -31,7 +31,8 @@ covers 37 applications, 37 settings, 19 folders, 3 system objects, 27
 documents, 29 devices, 13 categories, 121 actions, 33 status indicators
 and 16 emblems.
 
-Design 1.8 adds [16 optional browser and internet icons](docs/internet.md).
+Design 1.8.1 redraws the [16 optional browser and internet icons](docs/internet.md)
+and corrects the Music, Locked, Network and Public folders, Trash and Attach.
 Each application has its own drawing, palette and Clear treatment. The
 [stock mappings](docs/coverage.md) are unchanged. To use an alternative,
 match the exact application ID or icon name in

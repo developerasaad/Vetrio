@@ -3,7 +3,7 @@
   "id": "application/librewolf",
   "family": "application",
   "title": "LibreWolf",
-  "description": "An ice-white howling wolf in profile against a blue ridgeline.",
+  "description": "An upturned white wolf in a fine white ring on cyan glass.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -15,7 +15,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "cobalt",
+      "palette": "alabaster",
       "shadow": "ground"
     }
   },

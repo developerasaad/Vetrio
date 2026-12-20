@@ -9,34 +9,46 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-    <linearGradient data-role="recess" id="azure" x1=".08" y1=".17" x2=".6" y2=".8">
-      <stop offset="0" stop-color="#68ECFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#039FFD" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#1949B9" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0F208B" stop-opacity="1"/>
+    <linearGradient data-role="recess" id="feather" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#138EE9" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#1166C5" stop-opacity="1"/>
+      <stop offset="1" stop-color="#14369A" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient data-role="pane" id="wing" x1=".16" y1="0" x2=".3" y2="1">
-      <stop offset="0" stop-color="#C5FDFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#51C7FF" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#197AED" stop-opacity="1"/>
-      <stop offset="1" stop-color="#173CB1" stop-opacity="1"/>
+    <linearGradient data-role="pane" id="back" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#1F8BFB" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#226DE8" stop-opacity="1"/>
+      <stop offset="1" stop-color="#113FA2" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="tip" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#A857EB" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2664F2" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="wing" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#48DEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#1286ED" stop-opacity="1"/>
+      <stop offset="1" stop-color="#195AD2" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="mail" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#EAF6FF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#A2D3FF" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g filter="url(#lift)">
-    <path d="M52 165Q32 88 101 57C142 39 168 77 188 73L213 91L185 95C178 129 203 144 169 186Q106 223 52 165Z" fill="url(#azure)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M76 189Q43 149 76 91C95 53 165 30 205 68L192 70L205 82L186 82C248 167 160 248 76 189Z" fill="url(#back)"/>
+    <path d="M85 90C95 47 144 32 185 57Q134 49 111 78Z" fill="url(#tip)"/>
+    <path d="M73 111Q70 83 106 76Q129 65 152 83Q112 76 98 93Q78 98 73 111Z" fill="url(#feather)"/>
+    <path d="M121 69Q126 58 136 64Q134 73 121 69Z" fill="url(#opal)"/>
   </g>
   <g filter="url(#touch)">
-    <g transform="rotate(-9 128 128)">
-      <rect x="80" y="96" width="119" height="83" rx="13" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
-      <path d="M86 106L130 140Q140 147 150 139L192 106" fill="none" stroke="#468ED4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
+    <circle cx="124" cy="137" r="51" fill="url(#mail)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M80 117L113 148Q124 158 135 148L168 117" fill="none" stroke="#88C0F2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <g filter="url(#touch)">
-    <path d="M46 87Q75 174 179 170C134 219 65 207 48 156L73 167Q43 144 46 87Z" fill="url(#wing)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M70 65Q93 89 80 124Q78 174 147 180Q173 179 197 161C139 235 32 201 70 65Z" fill="url(#feather)"/>
+    <path d="M46 100C58 149 79 194 135 196Q115 192 107 179C148 192 192 163 203 136C197 226 21 251 46 100Z" fill="url(#wing)" stroke="url(#rim)" stroke-width="2"/>
   </g>
-  <path d="M62 121Q106 180 179 170Q105 207 62 121Z" fill="url(#shine)"/>
 </svg>

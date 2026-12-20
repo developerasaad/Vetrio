@@ -3,7 +3,7 @@
   "id": "application/transmission",
   "family": "application",
   "title": "Transmission",
-  "description": "A red lever poised above a download arrow in a recessed transmission gate.",
+  "description": "A horizontal red handle rests over a silver transfer gate and a down arrow.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -15,7 +15,7 @@
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "graphite",
+      "palette": "alabaster",
       "shadow": "ground"
     }
   },

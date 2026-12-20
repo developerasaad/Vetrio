@@ -18,11 +18,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
   </g>
   <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" opacity=".78" transform="translate(132 158) scale(1.1) translate(-128 -154)">
-    <g fill="#102859" stroke="none" data-role="paper-ink">
-      <path d="M 114 164 L 114 130 L 150 123 L 150 158 L 143 158 L 143 132 L 121 136 L 121 164 Z"/>
-      <ellipse cx="108" cy="168" rx="10" ry="7.5" transform="rotate(-14 108 168)"/>
-      <ellipse cx="138" cy="162" rx="10" ry="7.5" transform="rotate(-14 138 162)"/>
-    </g>
+  <g id="mark" opacity=".78" transform="translate(1 1)" fill="#102859" data-role="paper-ink">
+    <path d="M111 136Q111 132 115 131L151 124Q156 123 156 128V164C156 177 133 179 133 168C133 161 141 158 148 158V137L119 143V171C119 184 96 186 96 175C96 168 104 165 111 165Z"/>
   </g>
 </svg>
