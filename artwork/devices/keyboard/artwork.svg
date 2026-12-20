@@ -4,25 +4,30 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
   <g id="body">
-    <rect x="18" y="68" width="220" height="120" rx="20"/>
+    <rect x="17" y="67" width="222" height="122" rx="18" fill="none"/>
   </g>
-  <g fill="#2A3240">
-    <rect x="34" y="86" width="22" height="22" rx="5"/>
-    <rect x="62" y="86" width="22" height="22" rx="5"/>
-    <rect x="90" y="86" width="22" height="22" rx="5"/>
-    <rect x="118" y="86" width="22" height="22" rx="5"/>
-    <rect x="146" y="86" width="22" height="22" rx="5"/>
-    <rect x="174" y="86" width="22" height="22" rx="5"/>
-    <rect x="202" y="86" width="20" height="22" rx="5"/>
-    <rect x="34" y="116" width="32" height="22" rx="5"/>
-    <rect x="72" y="116" width="22" height="22" rx="5"/>
-    <rect x="100" y="116" width="22" height="22" rx="5"/>
-    <rect x="128" y="116" width="22" height="22" rx="5"/>
-    <rect x="156" y="116" width="22" height="22" rx="5"/>
-    <rect x="184" y="116" width="38" height="22" rx="5"/>
-    <rect x="34" y="146" width="32" height="22" rx="5"/>
-    <rect x="72" y="146" width="110" height="22" rx="5"/>
-    <rect x="188" y="146" width="34" height="22" rx="5"/>
-  </g>
+  <rect x="31" y="83" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="59" y="83" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="87" y="83" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="115" y="83" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="143" y="83" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="171" y="83" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="199" y="83" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="31" y="115" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="59" y="115" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="87" y="115" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="115" y="115" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="143" y="115" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="171" y="115" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="199" y="115" width="24" height="24" rx="5" fill="url(#well)"/>
+  <rect x="31" y="147" width="33" height="24" rx="5" fill="url(#well)"/>
+  <rect x="69" y="147" width="118" height="24" rx="5" fill="url(#well)"/>
+  <rect x="192" y="147" width="32" height="24" rx="5" fill="url(#well)"/>
 </svg>

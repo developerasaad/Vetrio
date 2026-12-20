@@ -7,7 +7,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient id="pages" x1=".5" y1="0" x2=".5" y2="1">
+    <linearGradient id="pages" data-role="field" x1=".5" y1="0" x2=".5" y2="1">
       <stop offset="0" stop-color="#FAF3EA" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#D7B389" stop-opacity="1"/>
       <stop offset="1" stop-color="#F7EBD4" stop-opacity="1"/>
@@ -28,21 +28,21 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
       <stop offset="0" stop-color="#FF745B" stop-opacity="1"/>
       <stop offset="1" stop-color="#E23635" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="under" x1=".5" y1="0" x2=".5" y2="1">
+    <linearGradient id="under" data-role="recess" x1=".5" y1="0" x2=".5" y2="1">
       <stop offset="0" stop-color="#B9AB92" stop-opacity="1"/>
       <stop offset="1" stop-color="#493421" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="book" x1=".12" y1=".03" x2=".82" y2="1">
+    <linearGradient id="book" data-role="pane" x1=".12" y1=".03" x2=".82" y2="1">
       <stop offset="0" stop-color="#FFF1DA" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#E8CEAA" stop-opacity="1"/>
       <stop offset="1" stop-color="#C7A076" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="bind" x1="0" y1=".5" x2="1" y2=".5">
+    <linearGradient id="bind" data-role="veil" x1="0" y1=".5" x2="1" y2=".5">
       <stop offset="0" stop-color="#A68566" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#F2DBBC" stop-opacity="1"/>
       <stop offset="1" stop-color="#E2C09C" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="stamp" x1=".5" y1="0" x2=".5" y2="1">
+    <linearGradient id="stamp" data-role="mark" x1=".5" y1="0" x2=".5" y2="1">
       <stop offset="0" stop-color="#65412C" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#916647" stop-opacity="1"/>
       <stop offset="1" stop-color="#A87F58" stop-opacity="1"/>
@@ -52,11 +52,11 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#pages)"/>
-  <rect x="175" y="46" width="52" height="40" rx="9" fill="url(#azur)" stroke="url(#rim)" stroke-width="1"/>
-  <rect x="175" y="87" width="52" height="40" rx="9" fill="url(#mint)" stroke="url(#rim)" stroke-width="1"/>
-  <rect x="175" y="128" width="52" height="40" rx="9" fill="url(#ochre)" stroke="url(#rim)" stroke-width="1"/>
-  <rect x="175" y="169" width="52" height="40" rx="9" fill="url(#vermilion)" stroke="url(#rim)" stroke-width="1"/>
-  <path d="M164 25C185 25 201 29 210 35V221Q196 231 164 231Z" fill="url(#under)"/>
+  <rect x="200" y="46" width="27" height="40" rx="9" fill="url(#azur)" stroke="url(#rim)" stroke-width="1"/>
+  <rect x="200" y="87" width="27" height="40" rx="9" fill="url(#mint)" stroke="url(#rim)" stroke-width="1"/>
+  <rect x="200" y="128" width="27" height="40" rx="9" fill="url(#ochre)" stroke="url(#rim)" stroke-width="1"/>
+  <rect x="200" y="169" width="27" height="40" rx="9" fill="url(#vermilion)" stroke="url(#rim)" stroke-width="1"/>
+  <path d="M199 29L210 35V221L199 227Z" fill="url(#under)"/>
   <g filter="url(#touch)">
     <path d="M24 128C24 76 24 54 39 39C54 24 76 24 128 24C160 24 182 24 196 28Q204 30 204 39V217Q204 226 196 228C182 232 160 232 128 232C76 232 54 232 39 217C24 202 24 180 24 128Z" fill="url(#book)"/>
   </g>

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Static SVG material recipes. Use a fine inner rim and a weaker return light on transmitting surfaces. Opaque planes rely on local contrast.",
   "materials": {
     "clear-glass": {
@@ -45,11 +45,8 @@
       "supportsAppearances": [
         "default",
         "dark",
-        "monochrome",
         "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "clear-dark"
       ],
       "innerBoundary": {
         "role": "rimLight",
@@ -111,11 +108,8 @@
       "supportsAppearances": [
         "default",
         "dark",
-        "monochrome",
         "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "clear-dark"
       ],
       "innerBoundary": {
         "role": "rimLight",
@@ -177,11 +171,8 @@
       "supportsAppearances": [
         "default",
         "dark",
-        "monochrome",
         "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "clear-dark"
       ],
       "innerBoundary": {
         "role": "rimLight",
@@ -243,11 +234,8 @@
       "supportsAppearances": [
         "default",
         "dark",
-        "monochrome",
         "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "clear-dark"
       ],
       "counterLight": {
         "role": "rimLight",
@@ -285,11 +273,8 @@
       "supportsAppearances": [
         "default",
         "dark",
-        "monochrome",
         "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "clear-dark"
       ]
     },
     "matte": {
@@ -329,11 +314,8 @@
       "supportsAppearances": [
         "default",
         "dark",
-        "monochrome",
         "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "clear-dark"
       ]
     },
     "flat": {
@@ -345,9 +327,7 @@
         "dark",
         "monochrome",
         "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "clear-dark"
       ]
     }
   }

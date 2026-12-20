@@ -7,25 +7,25 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <radialGradient id="lake" cx=".26" cy=".04" r="1.19">
+    <radialGradient id="lake" data-role="field" cx=".26" cy=".04" r="1.19">
       <stop offset="0" stop-color="#17D5FF" stop-opacity="1"/>
       <stop offset="0.3333" stop-color="#1488FF" stop-opacity="1"/>
       <stop offset="0.6667" stop-color="#0052E7" stop-opacity="1"/>
       <stop offset="1" stop-color="#13249B" stop-opacity="1"/>
     </radialGradient>
-    <linearGradient id="lower" x1=".5" y1="0" x2=".5" y2="1">
-      <stop offset="0" stop-color="#1CDDFF" stop-opacity=".4"/>
-      <stop offset="1" stop-color="#69FBFF" stop-opacity=".92"/>
+    <linearGradient id="lower" data-role="pane" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#0873F2" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#49E4FF" stop-opacity=".92"/>
     </linearGradient>
-    <linearGradient id="middle" x1=".5" y1="0" x2=".5" y2="1">
+    <linearGradient id="middle" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
       <stop offset="0" stop-color="#AEF7FF" stop-opacity=".22"/>
       <stop offset="1" stop-color="#E4FFFF" stop-opacity=".88"/>
     </linearGradient>
-    <linearGradient id="upper" x1=".5" y1="0" x2=".5" y2="1">
+    <linearGradient id="upper" data-role="face" x1=".5" y1="0" x2=".5" y2="1">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
       <stop offset="1" stop-color="#DBF7FF" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="cell" x1=".5" y1="0" x2=".5" y2="1">
+    <linearGradient id="cell" data-role="recess" x1=".5" y1="0" x2=".5" y2="1">
       <stop offset="0" stop-color="#0053DA" stop-opacity="1"/>
       <stop offset="1" stop-color="#00ADFD" stop-opacity="1"/>
     </linearGradient>

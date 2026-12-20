@@ -3,16 +3,13 @@
   "id": "settings/dock",
   "family": "settings",
   "title": "Dock",
-  "description": "A floating translucent dock centered across a blue desktop.",
+  "description": "An application shelf set against a blue desktop.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
       "palette": "teal",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

@@ -21,7 +21,6 @@ from .resolve import resolve_selection
 LIGHT_BG = (244, 246, 249, 255)
 DARK_BG = (27, 32, 40, 255)
 MID_BG = (116, 126, 142, 255)
-TINT_BG = (62, 86, 118, 255)
 INK_DARK = (31, 38, 48, 255)
 INK_LIGHT = (232, 237, 244, 255)
 RULE_LIGHT = (218, 224, 233, 255)
@@ -128,23 +127,35 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
 
     # 1. Applications (Light & Dark)
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Applications (Light)",
+        "Vetrio · Applications (Default)",
         f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'application')} original icons · 96px from standalone SVGs",
         collect(["application"]),
         icon_size=96, cols=6, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
         out_path=out_dir / "apps.png",
     ))
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Applications (Dark)",
+        "Vetrio · Applications (Dark)",
         f"Design v{design.version} · dark appearance · 96px from standalone SVGs",
         collect(["application"], appearance="dark"),
         icon_size=96, cols=6, bg=DARK_BG, ink=INK_LIGHT, rule=RULE_DARK,
         out_path=out_dir / "apps-dark.png",
     ))
 
+    for appearance, bg, ink, rule in (
+        ("clear-light", (195, 221, 242, 255), INK_DARK, RULE_LIGHT),
+        ("clear-dark", (54, 40, 73, 255), INK_LIGHT, RULE_DARK),
+    ):
+        written.append(_render_grid_sheet(
+            f"Vetrio · {appearance.replace('-', ' ').title()}",
+            "Applications and folders on a colored surface · 96 px",
+            collect(["application", "folder"], appearance=appearance),
+            icon_size=96, cols=8, bg=bg, ink=ink, rule=rule,
+            out_path=out_dir / f"{appearance}.png",
+        ))
+
     # 2. Settings (Light)
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Settings Categories",
+        "Vetrio · Settings Categories",
         f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'settings')} icons (30/30 Tilanux pages + Wi-Fi + Accessibility)",
         collect(["settings"]),
         icon_size=88, cols=8, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
@@ -153,7 +164,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
 
     # 3. Folders & System Objects
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Folders, Places & System Objects",
+        "Vetrio · Folders, Places & System Objects",
         f"Design v{design.version} · {sum(1 for i in icons.values() if i.family in ('folder', 'system-object'))} concepts (incl. trash empty/full)",
         collect(["folder", "system-object"]),
         icon_size=92, cols=6, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
@@ -162,7 +173,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
 
     # 4. Documents & MIME Types
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Documents & MIME Categories",
+        "Vetrio · Documents & MIME Categories",
         f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'document')} icons covering all 23 Shared MIME generic-icon classes",
         collect(["document"]),
         icon_size=92, cols=6, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
@@ -171,7 +182,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
 
     # 5. Devices
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Devices & Hardware",
+        "Vetrio · Devices & Hardware",
         f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'device')} sculpted hardware icons",
         collect(["device"]),
         icon_size=92, cols=6, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
@@ -180,7 +191,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
 
     # 6. Categories
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Application Categories",
+        "Vetrio · Application Categories",
         f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'category')} icons covering all Freedesktop applications-* categories",
         collect(["category"]),
         icon_size=92, cols=5, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
@@ -190,14 +201,14 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     # 7. Actions (48px inspection & 24px actual size)
     act_cells = collect(["action"], include_rtl=True)
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Functional Actions & RTL (48px Inspection)",
+        "Vetrio · Functional Actions & RTL (48px Inspection)",
         f"24×24 logical grid · {sum(1 for i in icons.values() if i.family == 'action')} canonical actions + RTL mirrored forms",
         act_cells,
         icon_size=48, cols=9, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
         out_path=out_dir / "actions-48px.png",
     ))
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Functional Actions (24px Actual Size)",
+        "Vetrio · Functional Actions (24px Actual Size)",
         "24×24 actual toolbar size · light background",
         collect(["action"]),
         icon_size=24, cols=10, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
@@ -207,14 +218,14 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     # 8. Status & Emblems (48px & 24px)
     se_cells = collect(["status", "emblem"])
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Status Indicators, States & Emblems (48px)",
+        "Vetrio · Status Indicators, States & Emblems (48px)",
         f"24×24 logical grid · {sum(1 for i in icons.values() if i.family == 'status')} status + {sum(1 for i in icons.values() if i.family == 'emblem')} emblems",
         se_cells,
         icon_size=48, cols=9, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
         out_path=out_dir / "status-emblems-48px.png",
     ))
     written.append(_render_grid_sheet(
-        "Vetrio Phase 2 — Status Indicators & Emblems (24px Actual Size)",
+        "Vetrio · Status Indicators & Emblems (24px Actual Size)",
         "24×24 actual desktop tray & badge size · light background",
         se_cells,
         icon_size=24, cols=9, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
@@ -231,7 +242,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
         "document/pdf",
         "document/spreadsheet",
     ]
-    all_apps = ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"]
+    all_apps = design.families["application"].default_appearances
     pad = 30
     header_h = 74
     col_w = 122
@@ -243,13 +254,13 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     f_title = _font(21)
     f_sub = _font(13)
     f_lbl = _font(11)
-    draw.text((pad, 20), "Vetrio Phase 2 — Appearance Matrix", fill=INK_DARK, font=f_title)
-    draw.text((pad, 48), "Default, dark, monochrome, clear light/dark, and tinted light/dark (static SVG)", fill=(90, 100, 115, 255), font=f_sub)
+    draw.text((pad, 20), "Vetrio · Appearance Matrix", fill=INK_DARK, font=f_title)
+    draw.text((pad, 48), "Default, Dark and Clear · blank cells indicate unsupported appearances", fill=(90, 100, 115, 255), font=f_sub)
     for ci, app in enumerate(all_apps):
         ax = pad + 190 + ci * col_w
-        bg_col = DARK_BG if "dark" in app else (TINT_BG if app == "tinted-light" else (238, 241, 246, 255))
+        bg_col = DARK_BG if "dark" in app else (222, 230, 241, 255)
         draw.rectangle((ax + 4, header_h, ax + col_w - 4, mh - pad // 2), fill=bg_col)
-        lbl_col = INK_LIGHT if ("dark" in app or app == "tinted-light") else INK_DARK
+        lbl_col = INK_LIGHT if "dark" in app else INK_DARK
         tb = draw.textbbox((0, 0), app, font=f_lbl)
         draw.text((ax + (col_w - (tb[2] - tb[0])) // 2, header_h + 6), app, fill=lbl_col, font=f_lbl)
     for ri, iid in enumerate(matrix_ids):
@@ -285,7 +296,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     lh = 74 + len(leg_ids) * 80 + 140
     leg = Image.new("RGBA", (lw, lh), LIGHT_BG)
     ld = ImageDraw.Draw(leg)
-    ld.text((28, 20), "Vetrio Phase 2 — Actual-Size Legibility & Emblem Composition", fill=INK_DARK, font=f_title)
+    ld.text((28, 20), "Vetrio · Actual-Size Legibility & Emblem Composition", fill=INK_DARK, font=f_title)
     ld.text((28, 48), "Rendered directly from vector source at 16, 24, 32, 48, and 64px (no raster downscaling)", fill=(90, 100, 115, 255), font=f_sub)
     for ri, iid in enumerate(leg_ids):
         if iid not in icons:
@@ -337,7 +348,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     bh = 76 + len(bgs) * 116
     bimg = Image.new("RGBA", (bw, bh), LIGHT_BG)
     bd = ImageDraw.Draw(bimg)
-    bd.text((24, 20), "Vetrio Phase 2 — Background & Alpha Verification", fill=INK_DARK, font=f_title)
+    bd.text((24, 20), "Vetrio · Background & Alpha Verification", fill=INK_DARK, font=f_title)
     bd.text((24, 48), "Identical standalone SVG (default appearance) composited on light, midtone, and dark surfaces", fill=(90, 100, 115, 255), font=f_sub)
     for ri, (blbl, bcol, inkc) in enumerate(bgs):
         by = 76 + ri * 116

@@ -5,30 +5,13 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    <linearGradient id="type" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#D884FF" stop-opacity=".96"/>
-      <stop offset="0.5" stop-color="#933FEF" stop-opacity=".93"/>
-      <stop offset="1" stop-color="#4830AB" stop-opacity="1"/>
-    </linearGradient>
+    <linearGradient id="opal" data-role="mark" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <g transform="rotate(13 128 128)">
-      <rect x="58" y="49" width="142" height="151" rx="19" fill="url(#opal)"/>
-    </g>
-    <g filter="url(#lift)">
-      <g transform="rotate(-9 128 128)">
-        <rect x="51" y="54" width="146" height="150" rx="19" fill="url(#type)" stroke="url(#rim)" stroke-width="2.6"/>
-      </g>
-      <path d="M167 169L111 105C84 74 143 65 143 94C143 117 90 123 90 150C90 181 149 186 164 125" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
+  <g filter="url(#touch)">
+    <path d="M191 193Q180 193 167 180L104 108C78 79 99 55 123 55C154 55 168 87 133 108L99 128C54 155 86 202 126 193C156 186 169 144 178 122M161 122H192" fill="none" stroke="url(#opal)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

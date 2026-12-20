@@ -6,47 +6,19 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <linearGradient id="opal" data-role="mark" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-role="mark" data-ref="geometry/optics.svg#ice"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <g transform="rotate(0 128 128)">
-      <path d="M87 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M114 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M142 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M169 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <g transform="rotate(90 128 128)">
-      <path d="M87 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M114 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M142 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M169 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <g transform="rotate(180 128 128)">
-      <path d="M87 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M114 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M142 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M169 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <g transform="rotate(270 128 128)">
-      <path d="M87 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M114 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M142 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M169 43V64" fill="none" stroke="#C8F4FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <g filter="url(#lift)">
-      <rect x="56" y="56" width="144" height="144" rx="31" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
-    </g>
-    <g filter="url(#touch)">
-      <circle cx="128" cy="94" r="12" fill="#FFFFFF"/>
-      <path d="M128 125V167" fill="none" stroke="#FFFFFF" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
+  <g filter="url(#touch)">
+    <circle cx="128" cy="128" r="78" fill="none" stroke="url(#ice)" stroke-width="12"/>
+    <circle cx="128" cy="128" r="84" fill="none" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <g filter="url(#touch)">
+    <circle cx="125" cy="89" r="13" fill="url(#opal)"/>
+    <path d="M112 121H127V171M110 171H146" fill="none" stroke="url(#opal)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

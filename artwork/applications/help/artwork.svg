@@ -6,7 +6,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <linearGradient id="ice" data-role="shade" data-ref="geometry/optics.svg#ice"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
     <clipPath id="field">

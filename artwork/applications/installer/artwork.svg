@@ -6,25 +6,24 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    <linearGradient id="slot" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#0E665D" stop-opacity="1"/>
-      <stop offset="1" stop-color="#174058" stop-opacity="1"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="well" data-role="recess" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <rect x="48" y="150" width="160" height="49" rx="19" fill="url(#slot)" stroke="url(#rim)" stroke-width="2.6"/>
-    <rect x="62" y="158" width="132" height="14" rx="7" fill="#111A2D"/>
-    <g filter="url(#lift)">
-      <path d="M111 56Q111 51 118 51H138Q145 51 145 56V108H173Q182 108 176 116L135 158Q128 166 121 158L80 116Q74 108 83 108H111Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
-    </g>
-    <circle cx="176" cy="185" r="4" fill="#59FFCF"/>
+  <g filter="url(#touch)">
+    <rect x="44" y="138" width="168" height="62" rx="18" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2"/>
+    <rect x="55" y="148" width="146" height="42" rx="11" fill="url(#well)"/>
+    <circle cx="176" cy="171" r="4" fill="#62FEC9"/>
+  </g>
+  <g filter="url(#lift)">
+    <path d="M128 53V152M85 110L128 153L171 110" fill="none" stroke="url(#opal)" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

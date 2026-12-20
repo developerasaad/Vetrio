@@ -3,12 +3,20 @@
   "id": "device/usb-drive",
   "family": "device",
   "title": "USB Flash Drive",
-  "description": "Anodized cobalt flash drive with machined metallic USB plug, recessed collar, and lanyard slot.",
+  "description": "A blue removable drive with a white branching USB mark.",
   "source": "artwork.svg",
   "layers": {
-    "plug": { "preserveGeometryPaint": true },
-    "body": { "material": "satin-metal", "palette": "cobalt", "shadow": "ground" }
+    "body": {
+      "material": "clear-glass",
+      "palette": "cobalt",
+      "shadow": "ground"
+    }
   },
   "provenance": "original",
-  "keywords": ["usb", "flash-drive", "removable", "storage"]
+  "keywords": [
+    "usb",
+    "flash-drive",
+    "removable",
+    "storage"
+  ]
 }

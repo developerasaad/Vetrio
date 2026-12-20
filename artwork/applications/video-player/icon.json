@@ -3,13 +3,13 @@
   "id": "application/video-player",
   "family": "application",
   "title": "Video Player",
-  "description": "A luminous playback prism refracting a sweep of rose and violet.",
+  "description": "A luminous triangular play key set against a violet ribbon.",
   "source": "artwork.svg",
   "layers": {
     "body": {
+      "material": "clear-glass",
       "palette": "indigo",
-      "shadow": "ground",
-      "material": "clear-glass"
+      "shadow": "ground"
     }
   },
   "provenance": "original",

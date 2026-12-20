@@ -3,16 +3,13 @@
   "id": "settings/fonts",
   "family": "settings",
   "title": "Fonts",
-  "description": "Alabaster-titanium tile presenting a crisp balanced typographic 'Aa' specimen.",
+  "description": "A pair of uppercase and lowercase letterforms.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
+      "material": "clear-glass",
+      "palette": "graphite",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

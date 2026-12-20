@@ -3,16 +3,13 @@
   "id": "settings/accounts",
   "family": "settings",
   "title": "Accounts",
-  "description": "Slate tile featuring a layered user portrait silhouette with ring highlight.",
+  "description": "A profile on a translucent account card.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
-      "palette": "slate",
+      "material": "clear-glass",
+      "palette": "cobalt",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

@@ -4,18 +4,24 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <path d="M 70 108 C 70 148 96 178 128 178 C 160 178 186 148 186 108" fill="none" stroke="#5A6678" stroke-width="12" stroke-linecap="round"/>
-  <line x1="128" y1="178" x2="128" y2="212" stroke="#5A6678" stroke-width="12" stroke-linecap="round"/>
-  <rect x="82" y="208" width="92" height="18" rx="9" fill="#465162"/>
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="steel" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FCFEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#E7EBF4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#95A0B4" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
   <g id="body">
-    <rect x="90" y="30" width="76" height="134" rx="38"/>
+    <rect x="89" y="25" width="78" height="132" rx="39" fill="none"/>
   </g>
-  <g stroke="#F0F5FC" stroke-width="4" stroke-linecap="round" opacity="0.55">
-    <line x1="102" y1="58" x2="154" y2="58"/>
-    <line x1="98" y1="74" x2="158" y2="74"/>
-    <line x1="98" y1="90" x2="158" y2="90"/>
-    <line x1="98" y1="106" x2="158" y2="106"/>
-    <line x1="102" y1="122" x2="154" y2="122"/>
-    <line x1="110" y1="138" x2="146" y2="138"/>
-  </g>
+  <path d="M64 113A64 64 0 0 0 192 113M128 178V217M92 221H164" fill="none" stroke="#647284" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="98" y="34" width="60" height="112" rx="30" fill="url(#well)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M111 73V107" fill="none" stroke="#C8DAFA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 56V124" fill="none" stroke="#C8DAFA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M145 73V107" fill="none" stroke="#C8DAFA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

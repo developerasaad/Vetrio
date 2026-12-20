@@ -3,7 +3,7 @@
   "id": "device/touchpad",
   "family": "device",
   "title": "Touchpad",
-  "description": "Minimalist anodized aluminum trackpad with recessed glass surface.",
+  "description": "A trackpad marked with an upward swipe.",
   "source": "artwork.svg",
   "layers": {
     "body": {

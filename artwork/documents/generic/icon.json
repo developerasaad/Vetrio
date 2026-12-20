@@ -3,7 +3,7 @@
   "id": "document/generic",
   "family": "document",
   "title": "Generic Document",
-  "description": "Generic paper document sheet reusing Vetrio shared sheet and fold geometry.",
+  "description": "A folded sheet with a heading and two short paragraphs.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

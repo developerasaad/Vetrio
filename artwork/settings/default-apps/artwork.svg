@@ -5,60 +5,17 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="def-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge>
-        <feMergeNode in="sh"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <linearGradient id="def-key" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.55" stop-color="#E8EDF4"/>
-      <stop offset="1" stop-color="#B9C3D2"/>
-    </linearGradient>
-    <radialGradient id="def-t1" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0" stop-color="#9ED2F8"/>
-      <stop offset="1" stop-color="#2C72B8"/>
-    </radialGradient>
-    <radialGradient id="def-t2" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0" stop-color="#F8DFA0"/>
-      <stop offset="1" stop-color="#C89A38"/>
-    </radialGradient>
-    <radialGradient id="def-t3" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0" stop-color="#A8E8B8"/>
-      <stop offset="1" stop-color="#3E9E5C"/>
-    </radialGradient>
-    <linearGradient id="def-base" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#4E5A6E"/>
-      <stop offset="1" stop-color="#2B3442"/>
-    </linearGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject" filter="url(#def-sh)" transform="translate(127 126) scale(0.95) translate(-128 -128)">
-    <!-- Base plate -->
-    <rect x="52" y="60" width="152" height="140" rx="18" fill="url(#def-base)" stroke="#0C1118" stroke-opacity="0.6" stroke-width="1.6"/>
-    <path d="M 58 66 L 198 66" stroke="#8FA0B5" stroke-opacity="0.35" stroke-width="1.6"/>
-    <!-- Raised tiles with thickness -->
-    <rect x="72" y="84" width="48" height="48" rx="12" fill="#39434F"/>
-    <rect x="68" y="78" width="48" height="48" rx="12" fill="url(#def-t1)"/>
-    <rect x="68" y="78" width="48" height="48" rx="12" fill="none" stroke="#1A4C86" stroke-width="1.2"/>
-    <rect x="140" y="84" width="48" height="48" rx="12" fill="#39434F"/>
-    <rect x="136" y="78" width="48" height="48" rx="12" fill="url(#def-t2)"/>
-    <rect x="136" y="78" width="48" height="48" rx="12" fill="none" stroke="#9A7018" stroke-width="1.2"/>
-    <rect x="72" y="148" width="48" height="48" rx="12" fill="#39434F"/>
-    <rect x="68" y="142" width="48" height="48" rx="12" fill="url(#def-t3)"/>
-    <rect x="68" y="142" width="48" height="48" rx="12" fill="none" stroke="#2E7A46" stroke-width="1.2"/>
-    <!-- Empty slot: recessed -->
-    <rect x="140" y="146" width="48" height="48" rx="12" fill="#1B2230"/>
-    <rect x="140" y="146" width="48" height="48" rx="12" fill="none" stroke="#0C1118" stroke-opacity="0.7" stroke-width="1.4"/>
-    <!-- Check badge on the chosen tile -->
-    <circle cx="192" cy="120" r="15" fill="#2D7F53" stroke="#FFFFFF" stroke-width="2.4"/>
-    <path d="M 185 120 L 190 125 L 199 115" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#touch)">
+    <rect x="54" y="53" width="113" height="131" rx="20" fill="url(#ice)" stroke="url(#rim)" stroke-width="2"/>
+    <rect x="86" y="80" width="112" height="124" rx="21" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
   </g>
+  <path d="M112 143L133 163L173 119" fill="none" stroke="#2A53C7" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

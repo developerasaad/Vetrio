@@ -7,7 +7,7 @@ ICON LIBRARY - DESIGN
 
 Owner: Asaad Khan
 Specification: Original iconography, construction language, materials, appearances and visual curation
-Architecture authority: Architecture.txt
+Architecture authority: architecture.md
 Target: Stock Linux desktop icon coverage; standalone, independently usable SVG assets
 First consumer: Tilanux
 Implementation model: Gemini 4 Neon
@@ -22,7 +22,7 @@ The intended appearance is mature, refined, optically precise and materially exp
 
 The product is a professionally curated library of finished SVG artwork and corresponding optional raster/native icon encodings. The source remains editable. It is not an icon theme installer, custom GPU renderer, physical optics simulation, dynamic desktop material, icon design editor or app framework. Design tokens and material treatments are applied during offline production. The user of a delivered SVG does not need the production toolchain or a particular UI toolkit. A static SVG can depict depth, material, selective translucency and internal optical interactions, but cannot provide dynamic refraction of the user's wallpaper or other live desktop content. The visual language must work without that capability.
 
-Architecture.txt defines module boundaries, the authoritative source model, data contracts, SVG constraints, coverage methodology, exporters, phase scope and technical acceptance conditions. This document defines how the assets look, how design decisions are established, how reusable visual definitions are selected and how the entire collection is judged. IMPLEMENTATION.txt will specify execution sequence and inspection evidence; RULES.md will specify engineering and research discipline; TASKS.txt records actual progress. Do not move per-icon artwork responsibilities into the pipeline merely to meet an aesthetic rule. Do not introduce a separate styling or rendering architecture. The intended result is one curated collection with human-approved visual authority.
+architecture.md defines module boundaries, the authoritative source model, data contracts, SVG constraints, coverage methodology, exporters, phase scope and technical acceptance conditions. This document defines how the assets look, how design decisions are established, how reusable visual definitions are selected and how the entire collection is judged. implementation.md will specify execution sequence and inspection evidence; rules.md will specify engineering and research discipline; tasks.md records actual progress. Do not move per-icon artwork responsibilities into the pipeline merely to meet an aesthetic rule. Do not introduce a separate styling or rendering architecture. The intended result is one curated collection with human-approved visual authority.
 
 This specification is normative about the visual objectives, family relationships, construction process, ownership and acceptance requirements. Exact original colours, path geometry, curvature, lighting values, shadow offsets, gradient stops, stroke weights and optical bounds must be determined in Phase 1 through actual original artwork and its rendered review. They are not an undiscovered Apple parameter table. Do not fill the document with false precision about a material or device scale that has not yet been tested. Candidate dimensions or ratios in examples are commissioning inputs, not approved production tokens. Record the approved decisions in this document and versioned machine-readable design definitions once demonstrated. The reference collection becomes the visual baseline only after owner approval.
 
@@ -61,7 +61,7 @@ A statement that Apple uses a precise geometry, numeric light angle, material fo
 
 2.1 Primary design study
 
-The preceding research identified Apple official machine-readable Markdown versions of JavaScript-dependent developer documentation. Use the directly published .md route where available, indexed official documentation or textual WWDC transcripts. No browser agent is required. Study the relevant official sources themselves, including the 2026 updates, and record retrieval/version and source-specific notes. Do not rely on a community HIG summary as primary evidence or infer a renderer from an attractive screenshot. The source register is maintained in Architecture.txt; the design-specific study requirements and source index are included here.
+The preceding research identified Apple official machine-readable Markdown versions of JavaScript-dependent developer documentation. Use the directly published .md route where available, indexed official documentation or textual WWDC transcripts. No browser agent is required. Study the relevant official sources themselves, including the 2026 updates, and record retrieval/version and source-specific notes. Do not rely on a community HIG summary as primary evidence or infer a renderer from an attractive screenshot. The source register is maintained in architecture.md; the design-specific study requirements and source index are included here.
 
 App icons HIG:
     - Recognition and app identity come from a strong core idea.
@@ -90,7 +90,7 @@ Icon Composer and WWDC25/26:
     - Background, foreground, layer groups, material properties, z-order and variants are separate authoring concerns.
     - The 2026 material refinement emphasizes higher legibility and sharper defined edges, selective refraction, controlled translucency, and specular placement according to visual composition.
     - Material treatment does not have to apply to every layer. Fine marks and pre-authored non-glass surfaces may remain flat/opaque.
-    - Test at actual presentation sizes and in varied backgrounds. Review clear/tinted and dark appearance cases intentionally; recognizability cannot rely on a full-colour background alone.
+    - Test at actual presentation sizes and in varied backgrounds. Review clear and dark appearance cases intentionally; recognizability cannot rely on a full-colour background alone.
     - These are authoring principles. Icon Composer's native dynamic lighting, adaptive masking, physical appearance processing and proprietary output format are not a requirement for this offline library.
 
 Supporting guidance:
@@ -107,7 +107,7 @@ The visual direction can be supported by studies of general optical materials an
 
 Linux icon packs (WhiteSur, Yaru, Adwaita, Breeze, Papirus) have absolutely no role in establishing this library's art style. Use non-visual inspection of names, contexts, link/alias relationships, variant conventions, packages, file-type metadata and consumer usage. Do not build a mood board of these packs, trace path data, study their proportions for new geometry, import icons as draft artwork, put their glyphs inside new containers or re-colour their shapes. Treat a Linux icon requirement in the same way as a design brief: a concept with defined semantics, usage sizes and possibly state variants. It does not prescribe appearance.
 
-Yaru and WhiteSur are primary functional references. Yaru matters for coherent desktop coverage across Ubuntu/Debian; WhiteSur matters for current Tilanux dependencies. Adwaita, Breeze and Papirus extend the coverage evidence, while Freedesktop and Shared MIME Info establish standard meanings and relationships. Do not infer a requirement from an application label or count alone. Phase 2 must perform the complete evidence-backed audit in Architecture.txt; design research is also revisited to address newly required families. Stock Linux gives us the subject matter, not the visual language.
+Yaru and WhiteSur are primary functional references. Yaru matters for coherent desktop coverage across Ubuntu/Debian; WhiteSur matters for current Tilanux dependencies. Adwaita, Breeze and Papirus extend the coverage evidence, while Freedesktop and Shared MIME Info establish standard meanings and relationships. Do not infer a requirement from an application label or count alone. Phase 2 must perform the complete evidence-backed audit in architecture.md; design research is also revisited to address newly required families. Stock Linux gives us the subject matter, not the visual language.
 
 2.3 Required design-study outputs
 
@@ -371,7 +371,7 @@ Authoring contract for a material recipe:
     Edge and highlight treatment, when needed.
     Layer/occlusion/contact-shadow relationship, when needed.
     Opacity/internal transmission and clipping policy, when needed.
-    Meaningful variant behavior (light/dark/clear/tinted or compact).
+    Meaningful variant behavior (light/dark/clear or compact).
     Portable SVG support and known restrictions, reviewed actual output.
     Representative icons and inspection conditions.
 
@@ -488,49 +488,20 @@ Do not add extra material families if the same meaningful treatment can be expre
 
 7.1 Appearance model
 
-For the collection, the standard full-colour appearance is primary. Alternate appearances follow a consistent semantic and material relationship, preserving the core design. Architecture.txt establishes supported mechanisms: default, dark, monochrome, clear light/clear dark, tinted light/tinted dark where appropriate. Not all forms need all combinations; the approved family policy describes the actual applicable variants. The same recognizable shape must persist across appearances.
+Design 1.6 uses Default as the visual reference. Preserve identity across appearances through shape, proportion and overlap. Choose one focal form, a supporting cue where useful and open space around the important edges. At 32 px, adjacent subjects must remain distinguishable without reading a label. Inspect actual outlines and visual weight before adding reflections.
 
-Default: Independently authored intrinsic colour and material. It should work as delivered in normal appropriate desktop contexts. The file's visual identity does not depend on a host adding a bevel, corner radius, background or dynamic highlight.
+The enclosure, light direction and material recipes are shared. Document folds, folder lips and device silhouettes belong to their families. A device should suggest its use through a single recognizable physical feature or graphic. Avoid unnecessary seams, lights, fasteners, perspective and miniature interface diagrams. Mail, Calendar, Music Player and Text Editor anchor the full-colour application review.
 
-Dark: A deliberate darker tonal balance of the same design when useful. Maintain recognizable silhouette and visual presence on dark surfaces; preserve essential foreground contrast and control highlight strength. Avoid automatic inversion or multiplying all pixels by a colour constant. Do not switch to an unrelated design simply to distinguish dark mode. Some icons naturally work unchanged on light and dark contexts; declare that equivalence instead of duplicating art.
+7.2 Supported appearances by family
 
-Monochrome: A clear geometry-based treatment for appropriate icons and functional forms. Use shape hierarchy, negative space and meaningful ink layering rather than just desaturating rich illustrative artwork until it becomes muddy. For symbols, a theme-recolorable single ink or hierarchical tone may be appropriate; offer a fixed colour export where actual consumer support is limited. A monochrome artwork should remain recognizable and preserve required state distinction.
+    Applications and folders             Default, Dark, Clear Light, Clear Dark
+    Settings, categories, devices,
+    documents and system objects         Default, Dark
+    Actions, status and emblems          Default, Dark, Monochrome
 
-Clear light/clear dark: A static alternate surface treatment that suggests reduced colour/clear material where it serves a useful presentation. Preserve definition under the intended background conditions. Light and dark clear profiles need distinct contrast/edge treatment where necessary. No promise of live refractive wallpaper. If the artwork cannot remain identifiable in clear form for a particular family, do not advertise support without a meaningful redesign.
+Dark keeps the subject distinct from its field. Clear uses translucent fields with local edge light, independently graded overlapping planes and stable foreground ink. Inspect both light and dark Clear sheets on coloured backgrounds. Never use a global opacity change to simulate glass. A static SVG transmits the background but cannot sample it.
 
-Tinted light/tinted dark: A shared curated tint policy applied to compatible artwork and surface/ink roles. Define how same intrinsic geometry and layer hierarchy respond to a selected hue/tonal family in each appearance. Maintain strong visual distinction of essential shapes, avoid washing out contrast at light or yellow/near-neutral tints, and preserve any required semantic mark that cannot depend on the tint. Use finite, documented supported profile values/roles. Do not generate an unbounded palette of unsupported outputs or arbitrary hues for every icon.
-
-An appearance is not a semantic state or interaction condition. A muted microphone, locked folder or critical warning is a semantic form that must still mean the same thing in each supported appearance. A pressed button, focus ring, hover overlay or UI-selected background is a consumer responsibility, not an alternate icon requirement by default. Appearance should be exposed as explicit selection metadata and complete assets, not a requirement for runtime theme token resolution.
-
-7.2 Family appearance applicability
-
-Commissioning guidance; finalize selections with actual reference review:
-    Applications:
-        Default and dark as applicable; meaningful monochrome/clear/tinted app
-        appearances evaluated for the representation and supported profiles.
-        Preserve app-specific core geometry and composition.
-    Folders and places:
-        Default material and intentional category colours; dark/neutral/
-        monochrome or clear/tinted when the actual family can support them.
-        Category, state and palette are distinct. Shared folder-body revisions
-        affect all approved related folder forms.
-    Documents:
-        Primary identifiable document type, compact form as needed; purposeful
-        dark/monochrome only where required and readable. Do not insist a paper
-        icon must turn into tinted glass to match application appearance.
-    Devices/system objects:
-        Primary full-colour restrained object illustration; symbolic form or
-        alternate tones when actual context requires one. A universal clear
-        version is not inherently meaningful for every hardware object.
-    Settings/categories:
-        Family-specific illustrative or symbolic treatment with purposeful dark/
-        light or ink alternatives as appropriate. Maintain uniform weight in lists.
-    Actions/status/emblems:
-        Monochrome/recolorable or fixed contrast ink where appropriate; meaningful
-        hierarchical/multicolour treatment and semantic states. No compulsory glass
-        clear/tinted illustration appearance for small symbols.
-
-The production mechanism can support appearances and controlled palette bindings centrally. Artistic applicability is declared per family and icon. An unsupported selection is not produced by applying arbitrary generic effects. Equivalent appearances share the valid asset through explicit catalogue information; no unnecessary duplicate outputs.
+The 1.6 family definitions supersede earlier tinted and illustrative monochrome experiments. Continue to use semantic colours and independent state cues on functional symbols. See docs/design.md for the source paint roles and migration notes.
 
 7.3 Functional symbol model
 
@@ -785,7 +756,7 @@ The baseline has 35 entries, including states of shared concepts, not 35 guarant
     Status (4)               Wi-Fi; Battery; Volume; Bluetooth.
     Emblems (3)              Lock; Synced; Warning.
 
-Add a few clearly justified settings/category examples to exercise required family construction if necessary, as permitted by Architecture.txt. Representative state, appearance, optical and export selections are additional to the base entries. These are not the complete stock icon inventory, and successful generation of all sample files is not visual acceptance. No unrelated broad library should be produced before the reference identity is established.
+Add a few clearly justified settings/category examples to exercise required family construction if necessary, as permitted by architecture.md. Representative state, appearance, optical and export selections are additional to the base entries. These are not the complete stock icon inventory, and successful generation of all sample files is not visual acceptance. No unrelated broad library should be produced before the reference identity is established.
 
 9.2 Commissioning process
 
@@ -795,7 +766,7 @@ First, work from semantic briefs and the official design study:
 - Choose an original visual grammar, shared palette and restrained material relationships. Use the core concepts to test enclosure, independent silhouette, plane/fold, hardware perspective and simple symbol systems.
 - Implement central reusable definitions only for actual proven design rules. Evaluate rich and flat cases; don't develop a generic shader system or excessive variants in advance.
 - Apply the same shared definitions to multiple representative shapes and concepts. Correct inconsistencies at their owner.
-- Establish meaningful compact, monochrome, dark, clear/tinted/appearance and semantic-state behaviors through actual applicable references.
+- Establish meaningful compact, monochrome, dark, clear and semantic-state behaviors through actual applicable references.
 - Render the actual standalone SVG outputs and compare in real contexts. If the output is poor, improve the geometry/recipe and review again.
 - Include all required output formats and renderer/profile validation; the pipeline mechanism must not remain a promise at the phase gate.
 
@@ -831,7 +802,7 @@ B. Palette
     neutral material colour roles and controlled tonal ranges;
     semantic and functional ink roles;
     foreground/background expectations and contrast corrections;
-    supported tint/clear/dark treatment selections.
+    supported clear/dark treatment selections.
 
 C. Surface and depth
     shared illumination convention;
@@ -981,11 +952,10 @@ E. State banks:
 
 F. Appearance sheet:
     Place the same icon side by side in every supported meaningful appearance.
-    Include default, dark, monochrome, clear light/dark and tinted light/dark
-    samples where applicable. Do not insert fabricated cases to complete a
-    rectangular grid. Include a representative light, mid and dark tint when
-    the approved profile supports them. Evaluate core silhouette persistence,
-    contrast and coherent treatment, not merely the fact the hue changes.
+    Inspect Default and Dark together. Compare Clear Light and Clear Dark on
+    coloured backgrounds for applications and folders. Inspect Monochrome
+    beside its functional symbol at the intended size. Keep the same subject
+    legible in each case.
 
 G. Background/alpha sheet:
     Render assets over neutral light and dark surfaces, a midtone surface,
@@ -1022,7 +992,7 @@ J. Encoded output and renderer comparison:
     Minor antialiasing differences may be acceptable; missing geometry, clipped
     material, lost gradients, severe contrast changes or changed semantic marks
     are not. Review the visual consequence of optimization as well as technical
-    parsing/format validation. Architecture.txt determines the mandatory
+    parsing/format validation. architecture.md determines the mandatory
     engineering validation details.
 
 These views can be grouped as practical contact sheets rather than ten separate large preview apps. Generate only useful actual cases. Their visual evidence should reveal defects quickly, be reproducible and remain easy to inspect when thousands of derived assets are eventually produced.
@@ -1207,7 +1177,7 @@ https://gitlab.freedesktop.org/xdg/shared-mime-info
 https://packages.debian.org/
 https://github.com/Tilanux/tilanux
 
-Yaru and WhiteSur are equally primary functional references; the complete audit also includes the other packs, official specifications, MIME relationships and actual Tilanux component requirements. Do not produce visual reference boards or copy shapes from these sources. Use metadata/semantics and actual pinned snapshot evidence to build the inventory described in Architecture.txt.
+Yaru and WhiteSur are equally primary functional references; the complete audit also includes the other packs, official specifications, MIME relationships and actual Tilanux component requirements. Do not produce visual reference boards or copy shapes from these sources. Use metadata/semantics and actual pinned snapshot evidence to build the inventory described in architecture.md.
 
 14.6 Standalone SVG implementation references
 

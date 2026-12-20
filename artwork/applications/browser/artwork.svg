@@ -6,29 +6,29 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <linearGradient id="ice" data-role="veil" data-ref="geometry/optics.svg#ice"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
     <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-    <linearGradient id="lip" x1=".5" y1="0" x2=".5" y2="1">
+    <linearGradient id="lip" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
       <stop offset="0.3333" stop-color="#EAF5FF" stop-opacity="1"/>
       <stop offset="0.6667" stop-color="#AFBCD0" stop-opacity="1"/>
       <stop offset="1" stop-color="#EAF6FF" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="pearl" x1=".5" y1="0" x2=".5" y2="1">
+    <linearGradient id="pearl" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#E0F5FF" stop-opacity="1"/>
       <stop offset="1" stop-color="#FAFFFF" stop-opacity="1"/>
     </linearGradient>
-    <radialGradient id="sea" cx=".38" cy=".22" r=".91">
+    <radialGradient id="sea" data-role="recess" cx=".38" cy=".22" r=".91">
       <stop offset="0" stop-color="#23CEFF" stop-opacity="1"/>
       <stop offset="0.25" stop-color="#04ACFC" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#0660DD" stop-opacity="1"/>
       <stop offset="0.75" stop-color="#0C329D" stop-opacity="1"/>
       <stop offset="1" stop-color="#061D6C" stop-opacity="1"/>
     </radialGradient>
-    <linearGradient id="verm" x1=".5" y1="0" x2=".5" y2="1">
+    <linearGradient id="verm" data-role="face" x1=".5" y1="0" x2=".5" y2="1">
       <stop offset="0" stop-color="#FF8238" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#FF482A" stop-opacity="1"/>
       <stop offset="1" stop-color="#E71B1A" stop-opacity="1"/>

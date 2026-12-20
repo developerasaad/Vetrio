@@ -275,8 +275,39 @@ def test_dark_appearance_ink_stays_light() -> None:
     for name, suffix, attribute in (("folder/home", "-mark", "fill"),
                                     ("folder/pictures", "-mark", "fill"),
                                     ("document/pdf", "-label-ink", "stop-color")):
-        for appearance in ("dark", "tinted-dark", "clear-dark"):
+        for appearance in (("dark", "clear-dark") if name.startswith("folder/") else ("dark",)):
             selected = resolve_selection(icons[name], design, appearance=appearance)
             root = etree.fromstring(compose_svg(selected, design))
             surface = next(e for e in root.iter() if e.get("id", "").endswith(suffix))
             assert all(luminance(e.get(attribute)) > 0.4 for e in surface)
+
+
+def test_family_appearance_contract() -> None:
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    for icon in icons.values():
+        expected = {"default", "dark"}
+        if icon.family in {"application", "folder"}:
+            expected.update(("clear-light", "clear-dark"))
+        elif design.families[icon.family].kind == "symbol":
+            expected.add("monochrome")
+        assert set(icon.appearances) == expected, icon.id
+    for name, removed in (("application/mail", "tinted-dark"), ("device/hdd", "clear-light"),
+                          ("folder/home", "monochrome")):
+        with pytest.raises(VetrioError, match="appearance"):
+            resolve_selection(icons[name], design, appearance=removed)
+
+
+def test_clear_transmits_the_background_without_erasing_the_subject() -> None:
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    for name in ("application/mail", "application/terminal", "application/activity-monitor"):
+        for appearance in ("clear-light", "clear-dark"):
+            svg = optimize_svg(compose_svg(resolve_selection(icons[name], design, appearance=appearance), design))
+            assert b"data-role" not in svg
+            with Image.open(io.BytesIO(render_png_bytes(svg, 96))) as image:
+                alpha = image.getchannel("A")
+                assert alpha.getpixel((0, 0)) == 0
+                field = alpha.getpixel((48, 18))
+                assert 70 < field < 205, (name, appearance, field)
+                assert alpha.crop((23, 23, 73, 73)).getextrema()[1] > field + 40

@@ -3,12 +3,12 @@
   "id": "device/printer",
   "family": "device",
   "title": "Printer",
-  "description": "Sculpted alabaster-titanium desktop printer with loaded paper tray and control bar.",
+  "description": "A printed page emerging from a single dark opening.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "paper",
-      "palette": "alabaster",
+      "material": "satin-metal",
+      "palette": "titanium",
       "shadow": "ground"
     }
   },

@@ -3,11 +3,11 @@
   "id": "device/speaker",
   "family": "device",
   "title": "Speaker",
-  "description": "Studio monitor cabinet housing dual precision acoustic drivers.",
+  "description": "One bass cone and a silver tweeter on a graphite cabinet.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "smoked-glass",
       "palette": "graphite",
       "shadow": "ground"
     }

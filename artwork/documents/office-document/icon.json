@@ -3,7 +3,7 @@
   "id": "document/office-document",
   "family": "document",
   "title": "Office Document",
-  "description": "Office Document with a printed format mark on folded paper.",
+  "description": "A blue heading, an illustration and a column of text above the DOC label.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

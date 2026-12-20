@@ -5,23 +5,15 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <g filter="url(#touch)">
-      <rect x="66" y="66" width="55" height="55" rx="15" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
-      <rect x="135" y="66" width="55" height="55" rx="15" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
-      <rect x="66" y="135" width="55" height="55" rx="15" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
-      <circle cx="163" cy="163" r="28" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
-    </g>
+  <g filter="url(#touch)">
+    <circle cx="72" cy="128" r="16" fill="url(#opal)"/>
+    <circle cx="128" cy="128" r="16" fill="url(#opal)"/>
+    <circle cx="184" cy="128" r="16" fill="url(#opal)"/>
   </g>
 </svg>

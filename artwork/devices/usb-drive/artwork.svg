@@ -5,47 +5,25 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="usb-metal" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#AAB4C4"/>
-      <stop offset="0.34" stop-color="#F2F5FA"/>
-      <stop offset="0.68" stop-color="#CFD7E4"/>
-      <stop offset="1" stop-color="#8B96A8"/>
-    </linearGradient>
-    <linearGradient id="usb-body-sheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0E2547" stop-opacity="0.30"/>
-      <stop offset="0.32" stop-color="#FFFFFF" stop-opacity="0.18"/>
-      <stop offset="0.65" stop-color="#FFFFFF" stop-opacity="0.0"/>
-      <stop offset="1" stop-color="#08162C" stop-opacity="0.38"/>
-    </linearGradient>
-    <linearGradient id="usb-collar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#3C4657"/>
-      <stop offset="1" stop-color="#1E242E"/>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
     </linearGradient>
   </defs>
-  <!-- Machined stainless USB-A connector plug -->
-  <g id="plug">
-    <path d="M 98 22 L 158 22 C 161.3 22 164 24.7 164 28 L 164 86 L 92 86 L 92 28 C 92 24.7 94.7 22 98 22 Z" fill="url(#usb-metal)"/>
-    <rect x="92" y="22" width="72" height="64" rx="6" fill="none" stroke="#4D5768" stroke-opacity="0.32" stroke-width="1"/>
-    <!-- Recessed locking cutouts -->
-    <rect x="104" y="38" width="16" height="14" rx="2.5" fill="#2A323F"/>
-    <rect x="136" y="38" width="16" height="14" rx="2.5" fill="#2A323F"/>
-    <!-- Crisp gold contact glint deep inside cutouts -->
-    <rect x="106" y="48" width="12" height="2.5" rx="1" fill="#C9A255" fill-opacity="0.72"/>
-    <rect x="138" y="48" width="12" height="2.5" rx="1" fill="#C9A255" fill-opacity="0.72"/>
-    <!-- Anodized collar ring -->
-    <rect x="86" y="78" width="84" height="12" rx="4" fill="url(#usb-collar)"/>
-  </g>
-  <!-- Sculpted cobalt-anodized body with tapered chamfered shoulders -->
   <g id="body">
-    <path d="M 90 88 L 166 88 C 176 88 184 96 184 106 L 184 196 C 184 218.1 166.1 236 144 236 L 112 236 C 89.9 236 72 218.1 72 196 L 72 106 C 72 96 80 88 90 88 Z"/>
+    <rect x="71" y="88" width="114" height="142" rx="27" fill="none"/>
   </g>
-  <!-- Cylindrical brushed sheen overlay -->
-  <path d="M 90 88 L 166 88 C 176 88 184 96 184 106 L 184 196 C 184 218.1 166.1 236 144 236 L 112 236 C 89.9 236 72 218.1 72 196 L 72 106 C 72 96 80 88 90 88 Z" fill="url(#usb-body-sheen)"/>
-  <!-- Precision engraved grip grooves & subtle emblem line -->
-  <rect x="96" y="114" width="64" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.18"/>
-  <rect x="108" y="128" width="40" height="4" rx="2" fill="#0B1E38" fill-opacity="0.32"/>
-  <rect x="108" y="140" width="40" height="4" rx="2" fill="#0B1E38" fill-opacity="0.24"/>
-  <!-- Tiny machined lanyard slot at base -->
-  <rect x="111" y="206" width="34" height="12" rx="6" fill="#0F203B" fill-opacity="0.72"/>
-  <rect x="111" y="206" width="34" height="12" rx="6" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="88" y="29" width="80" height="64" rx="7" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="100" y="48" width="19" height="16" rx="3" fill="url(#well)"/>
+  <rect x="137" y="48" width="19" height="16" rx="3" fill="url(#well)"/>
+  <g filter="url(#touch)">
+    <path d="M128 185V125M128 165L104 147V137M128 176L152 158V144" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M116 130L128 110L140 130Z" fill="#FFFFFF"/>
+    <circle cx="104" cy="136" r="7" fill="#FFFFFF"/>
+    <rect x="145" y="132" width="14" height="14" rx="2" fill="#FFFFFF"/>
+    <circle cx="128" cy="189" r="9" fill="#FFFFFF"/>
+  </g>
 </svg>

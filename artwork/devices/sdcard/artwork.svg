@@ -4,21 +4,32 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="blue" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#48DEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#188EFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#3245CA" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FFF6BC" stop-opacity="1"/>
+      <stop offset="1" stop-color="#E2A042" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
   <g id="body">
-    <path d="M 78 24 L 188 24 C 198 24 206 32 206 42 L 206 214 C 206 224 198 232 188 232 L 68 232 C 58 232 50 224 50 214 L 50 58 Z"/>
+    <path d="M54 77L102 23H187Q202 23 202 38V218Q202 233 187 233H69Q54 233 54 218Z" fill="none"/>
   </g>
-  <!-- Gold electrical contact fingers -->
-  <g fill="#E0B454">
-    <rect x="86" y="38" width="12" height="32" rx="3"/>
-    <rect x="106" y="38" width="12" height="32" rx="3"/>
-    <rect x="126" y="38" width="12" height="32" rx="3"/>
-    <rect x="146" y="38" width="12" height="32" rx="3"/>
-    <rect x="166" y="38" width="12" height="32" rx="3"/>
+  <rect x="105" y="36" width="13" height="37" rx="3" fill="url(#gold)"/>
+  <rect x="127" y="36" width="13" height="37" rx="3" fill="url(#gold)"/>
+  <rect x="149" y="36" width="13" height="37" rx="3" fill="url(#gold)"/>
+  <rect x="171" y="36" width="13" height="37" rx="3" fill="url(#gold)"/>
+  <rect x="67" y="88" width="122" height="129" rx="10" fill="url(#blue)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M88 184H168M88 200H137" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".74"/>
+  <g filter="url(#touch)">
+    <path d="M87 108H169V129L151 150H87Z" fill="url(#opal)"/>
+    <path d="M87 150L115 122L134 140L145 130L165 150Z" fill="#1852BD"/>
+    <circle cx="149" cy="118" r="6" fill="#1471CE"/>
   </g>
-  <!-- Tactile printed capacity label -->
-  <rect x="68" y="96" width="120" height="114" rx="10" fill="#2A6DB0"/>
-  <rect x="68" y="96" width="120" height="34" rx="10" fill="#FFFFFF" fill-opacity="0.16"/>
-  <rect x="84" y="150" width="58" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.9"/>
-  <rect x="84" y="168" width="38" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.5"/>
-  <rect x="84" y="182" width="76" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.3"/>
 </svg>

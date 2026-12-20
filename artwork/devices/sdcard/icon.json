@@ -3,11 +3,11 @@
   "id": "device/sdcard",
   "family": "device",
   "title": "SD Card",
-  "description": "Chamfered dark-graphite memory card with recessed brushed brass contact pins.",
+  "description": "A notched memory card with a blue photo label.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "smoked-glass",
       "palette": "graphite",
       "shadow": "ground"
     }

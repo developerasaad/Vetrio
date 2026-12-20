@@ -3,7 +3,7 @@
   "id": "device/desktop",
   "family": "device",
   "title": "Desktop Computer",
-  "description": "Sculpted aluminum desktop tower with minimalist airflow grille and glowing indicator.",
+  "description": "An upright tower with a recessed power switch.",
   "source": "artwork.svg",
   "layers": {
     "body": {

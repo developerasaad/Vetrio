@@ -3,7 +3,7 @@
   "id": "application/installer",
   "family": "application",
   "title": "Installer",
-  "description": "An inset delivery tray receives a clear downward arrow.",
+  "description": "A white arrow entering a brushed metal drive.",
   "source": "artwork.svg",
   "layers": {
     "body": {

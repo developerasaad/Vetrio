@@ -8,7 +8,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <radialGradient id="dial" cx=".47" cy=".46" r=".57">
+    <radialGradient id="dial" data-role="face" cx=".47" cy=".46" r=".57">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
       <stop offset="0.3333" stop-color="#F7F9FC" stop-opacity="1"/>
       <stop offset="0.6667" stop-color="#EBF1F8" stop-opacity="1"/>

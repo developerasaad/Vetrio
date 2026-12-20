@@ -5,26 +5,19 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="dt-front" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#353E4D"/>
-      <stop offset="1" stop-color="#1C222C"/>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
     </linearGradient>
   </defs>
-  <rect x="74" y="218" width="22" height="10" rx="4" fill="#5D697C"/>
-  <rect x="160" y="218" width="22" height="10" rx="4" fill="#5D697C"/>
   <g id="body">
-    <rect x="64" y="28" width="128" height="194" rx="22"/>
+    <rect x="55" y="24" width="146" height="208" rx="29" fill="none"/>
   </g>
-  <rect x="80" y="46" width="96" height="158" rx="12" fill="url(#dt-front)"/>
-  <circle cx="128" cy="70" r="8" fill="#E6ECF5"/>
-  <circle cx="128" cy="70" r="3.5" fill="#4FD69A"/>
-  <g fill="#121720" fill-opacity="0.72">
-    <rect x="94" y="96" width="68" height="5" rx="2.5"/>
-    <rect x="94" y="108" width="68" height="5" rx="2.5"/>
-    <rect x="94" y="120" width="68" height="5" rx="2.5"/>
-    <rect x="94" y="132" width="68" height="5" rx="2.5"/>
-    <rect x="94" y="144" width="68" height="5" rx="2.5"/>
-    <rect x="94" y="156" width="68" height="5" rx="2.5"/>
-  </g>
-  <rect x="104" y="182" width="48" height="7" rx="3.5" fill="#0B0F16"/>
+  <rect x="67" y="36" width="122" height="181" rx="21" fill="url(#well)" stroke="url(#rim)" stroke-width="2"/>
+  <circle cx="128" cy="94" r="32" fill="none" stroke="#90A2BD" stroke-width="5"/>
+  <rect x="115" y="55" width="26" height="14" rx="3" fill="#121C2C"/>
+  <path d="M128 59V90" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92 180H147" fill="none" stroke="#8496AC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="166" cy="180" r="4" fill="#5EECC7"/>
 </svg>

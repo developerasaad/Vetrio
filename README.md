@@ -22,8 +22,7 @@ holder.
 - **Repository:** https://github.com/developerasaad/Vetrio
 - **License:** Vetrio Community License 1.0 (`LicenseRef-Vetrio-Community-1.0`) — see
   [LICENSE](LICENSE), [NOTICE](NOTICE) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)
-- **Status:** Design 1.5 candidate collection, complete and verified, awaiting
-  final visual approval before any release.
+- **Status:** Design 1.6 candidate, awaiting visual approval.
 
 ## The collection
 
@@ -34,13 +33,20 @@ Each concept is authored as editable vector source
 (`artwork/<family>/<name>/artwork.svg`) with a machine-readable descriptor
 (`icon.json`).
 
-From those sources, the pipeline resolves 1,072 selections per full build —
-appearances (`default`, `dark`, `monochrome`, `clear-light`, `clear-dark`,
-`tinted-light`, `tinted-dark`), states such as the trash `empty`/`full` pair,
-optical size variants and RTL-mirrored directions — and composes each into a
-self-contained SVG built from the shared design system. A full build produces
-3,869 artifacts: standalone SVGs, deterministic PNGs from 16 to 512 px,
-multi-image ICO and ICNS containers, and lossless RGBA WebP.
+The full build resolves 708 selections across appearances, states, compact
+drawings and RTL directions. It adds three examples of combined emblems.
+The 3,141 assets include 711 standalone SVGs, 2,082 PNGs from 16 to 512 px,
+87 ICO files, 87 ICNS files and 174 lossless WebP images.
+
+| Family | Appearances |
+| --- | --- |
+| Applications and folders | Default, Dark, Clear Light, Clear Dark |
+| Settings, categories, system objects, documents and devices | Default, Dark |
+| Actions, status and emblems | Default, Dark, Monochrome |
+
+Use Default for the original full-colour artwork. Clear lets the background
+show through the glass surfaces. Choose Clear Light on light backgrounds and
+Clear Dark on dark backgrounds. Assets are static and self-contained.
 
 Three compatibility maps translate external naming systems into Vetrio
 canonical ids: `compatibility/linux-names.json` (304 keys),
@@ -49,11 +55,10 @@ canonical ids: `compatibility/linux-names.json` (304 keys),
 See `compatibility/inventory.json` for the pinned upstream reference sources
 and coverage dispositions behind these maps.
 
-The visual language is an original design system: precise geometry first,
-material second. Applications and other illustrative families use a shared
-208-unit enclosure and layered materials (glass, paper, titanium) bound
-through design tokens; actions, status and emblems are compact 24×24
-recolorable symbols. `docs/design.md` documents the system in depth.
+Applications, settings and categories share a 208-unit enclosure. Folders,
+documents and devices keep their own silhouettes. Actions, status indicators
+and emblems use a 24×24 grid. See [the design guide](docs/design.md) for
+the construction rules and the appearance changes in 1.6.
 
 ## Building and using Vetrio
 
@@ -81,7 +86,7 @@ vetrio preview --out dist/previews             # contact sheets only
 .venv/bin/pytest tests/test_pipeline.py -v    # test suite
 ```
 
-`vetrio new action/bookmark --family action` scaffolds an empty editable
+`vetrio new action/pin --family action` scaffolds an empty editable
 canvas and descriptor for authoring a new icon. Author the vector geometry in
 the artwork file, bind layers to approved materials from `design/tokens/`,
 then validate and build as above. Changing a shared token or geometry

@@ -5,19 +5,26 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <radialGradient id="spk-cone" cx="0.4" cy="0.35" r="0.65">
-      <stop offset="0" stop-color="#4B5566"/>
-      <stop offset="0.7" stop-color="#1E242E"/>
-      <stop offset="1" stop-color="#0C0F16"/>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="cone" cx=".48" cy=".4" r=".61">
+      <stop offset="0" stop-color="#050911" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#475873" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#0A0F1B" stop-opacity="1"/>
+      <stop offset="1" stop-color="#313F57" stop-opacity="1"/>
     </radialGradient>
   </defs>
   <g id="body">
-    <rect x="52" y="24" width="152" height="208" rx="24"/>
+    <rect x="54" y="24" width="148" height="208" rx="30" fill="none"/>
   </g>
-  <circle cx="128" cy="74" r="24" fill="#3B4554"/>
-  <circle cx="128" cy="74" r="14" fill="url(#spk-cone)"/>
-  <circle cx="128" cy="74" r="5" fill="#9AA6B8"/>
-  <circle cx="128" cy="156" r="52" fill="#3B4554"/>
-  <circle cx="128" cy="156" r="42" fill="url(#spk-cone)"/>
-  <circle cx="128" cy="156" r="16" fill="#2A3240" stroke="#768499" stroke-width="2"/>
+  <circle cx="128" cy="68" r="24" fill="url(#well)" stroke="url(#rim)" stroke-width="2"/>
+  <circle cx="128" cy="68" r="12" fill="url(#alloy)"/>
+  <circle cx="128" cy="156" r="60" fill="url(#alloy)"/>
+  <circle cx="128" cy="156" r="56" fill="url(#cone)"/>
+  <circle cx="128" cy="156" r="46" fill="none" stroke="#070C19" stroke-width="4"/>
+  <circle cx="128" cy="156" r="22" fill="url(#well)" stroke="url(#rim)" stroke-width="2"/>
 </svg>

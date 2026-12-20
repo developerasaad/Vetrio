@@ -5,33 +5,16 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="touchp-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="2.8" result="b"/>
-      <feOffset in="b" dx="0" dy="2.8" result="ob"/>
-      <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge>
-        <feMergeNode in="sh"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <clipPath id="touchp-clip">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject" transform="translate(0 2)">
-    <g filter="url(#touchp-sh)">
-      <rect x="58" y="70" width="140" height="112" rx="20" fill="#2A3240"/>
-      <rect x="58" y="70" width="140" height="112" rx="20" fill="none" stroke="#0D1219" stroke-opacity="0.5" stroke-width="2"/>
-      <line x1="62" y1="138" x2="194" y2="138" stroke="#171D28" stroke-width="4"/>
-      <line x1="128" y1="139" x2="128" y2="178" stroke="#171D28" stroke-width="4"/>
-      <rect x="70" y="82" width="50" height="46" rx="9" fill="#FFFFFF" fill-opacity="0.10"/>
-      <circle cx="103" cy="108" r="9" fill="#7FD4FF" fill-opacity="0.9"/>
-      <circle cx="153" cy="108" r="9" fill="#7FD4FF" fill-opacity="0.9"/>
-      <circle cx="128" cy="162" r="8" fill="#7FD4FF" fill-opacity="0.75"/>
-    </g>
+  <g filter="url(#touch)">
+    <rect x="48" y="68" width="160" height="120" rx="19" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
   </g>
+  <path d="M52 154H204M128 154V185" fill="none" stroke="#90A0BA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M101 134L128 109L155 134M101 110L128 85L155 110" fill="none" stroke="#3E526E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

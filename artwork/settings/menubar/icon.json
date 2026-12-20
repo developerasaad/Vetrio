@@ -3,16 +3,13 @@
   "id": "settings/menubar",
   "family": "settings",
   "title": "Menu Bar",
-  "description": "Cerulean-cobalt desktop tile highlighting the crisp top system bar strip.",
+  "description": "An open menu beneath a white menu bar.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "clear-glass",
       "palette": "cerulean",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

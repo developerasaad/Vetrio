@@ -4,16 +4,18 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+  </defs>
   <g id="body">
-    <rect x="28" y="54" width="200" height="148" rx="22"/>
+    <rect x="25" y="54" width="206" height="148" rx="20" fill="none"/>
   </g>
-  <!-- Recessed precision-glass surface with defined dark seam and click zones -->
-  <rect x="42" y="68" width="172" height="120" rx="14" fill="#232B38"/>
-  <rect x="42" y="68" width="172" height="120" rx="14" fill="none" stroke="#0C1118" stroke-opacity="0.7" stroke-width="2.5"/>
-  <line x1="42" y1="158" x2="214" y2="158" stroke="#3D4756" stroke-width="2.5"/>
-  <line x1="128" y1="161" x2="128" y2="188" stroke="#3D4756" stroke-width="2.5"/>
-  <!-- Soft upper sheen on the dark surface -->
-  <rect x="46" y="72" width="164" height="34" rx="10" fill="#FFFFFF" fill-opacity="0.07"/>
-  <!-- Accent touch indicator dot -->
-  <circle cx="128" cy="118" r="7" fill="#7FD4FF" fill-opacity="0.85"/>
+  <rect x="34" y="63" width="188" height="130" rx="14" fill="url(#ice)" stroke="url(#rim)" stroke-width="2"/>
+  <g filter="url(#touch)">
+    <path d="M93 144L128 109L163 144M93 115L128 80L163 115" fill="none" stroke="#40546F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M47 169H209" fill="none" stroke="#566780" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".68"/>
+  <path d="M128 170V192" fill="none" stroke="#566780" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".68"/>
 </svg>

@@ -5,24 +5,36 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <radialGradient id="hdd-plt" cx="0.38" cy="0.35" r="0.68">
-      <stop offset="0" stop-color="#F2F5F9"/>
-      <stop offset="0.5" stop-color="#B6C2D4"/>
-      <stop offset="1" stop-color="#6E7C91"/>
-    </radialGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="steel" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#FCFEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#E7EBF4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#95A0B4" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="blue" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#48DEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#188EFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#3245CA" stop-opacity="1"/>
+    </linearGradient>
   </defs>
   <g id="body">
-    <rect x="44" y="24" width="168" height="208" rx="24"/>
+    <rect x="29" y="59" width="198" height="142" rx="31" fill="none"/>
   </g>
-  <rect x="58" y="38" width="140" height="162" rx="16" fill="#2A3240"/>
-  <circle cx="128" cy="106" r="55" fill="url(#hdd-plt)"/>
-  <path d="M 128 106 L 100 66 A 52 52 0 0 1 136 55 Z" fill="#FFFFFF" fill-opacity="0.34"/>
-  <circle cx="128" cy="106" r="16" fill="#3B4454"/>
-  <circle cx="128" cy="106" r="7" fill="#CFD7E3"/>
-  <path d="M 80 176 L 118 134 L 125 140 L 92 184 Z" fill="url(#alloy)"/>
-  <circle cx="85" cy="178" r="9" fill="#9CA8BA"/>
-  <circle cx="186" cy="214" r="4.5" fill="#46CC88"/>
-  <rect x="64" y="210" width="60" height="8" rx="4" fill="#1E242E"/>
-  <circle cx="128" cy="106" r="44" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity=".37"/>
+  <g filter="url(#touch)">
+    <circle cx="128" cy="111" r="43" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="128" cy="111" r="38" fill="url(#steel)"/>
+    <path d="M128 111V73A38 38 0 0 1 161 130Z" fill="url(#blue)"/>
+    <circle cx="128" cy="111" r="28" fill="none" stroke="#556781" stroke-width="1" opacity=".42"/>
+    <circle cx="128" cy="111" r="13" fill="url(#well)"/>
+    <circle cx="128" cy="111" r="6" fill="url(#steel)"/>
+  </g>
+  <rect x="51" y="165" width="154" height="22" rx="11" fill="url(#well)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M67 176H154" fill="none" stroke="#68778E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="176" r="4" fill="#6DF3C5"/>
 </svg>

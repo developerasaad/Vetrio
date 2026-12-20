@@ -3,7 +3,7 @@
   "id": "device/hdd",
   "family": "device",
   "title": "Hard Drive",
-  "description": "Precision brushed-aluminum internal hard drive revealing spinning platter and actuator arm.",
+  "description": "A storage volume marked by a blue sector on a silver platter.",
   "source": "artwork.svg",
   "layers": {
     "body": {

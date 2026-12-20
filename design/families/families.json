@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Vetrio family construction grids, optical footprints, allowed appearances, and default export profiles. Tile families (application, settings, category) share one authoritative continuous-curvature enclosure geometry in design/geometry/app-enclosure.svg; their nominalBody values describe that same shape and must not drift from it.",
   "families": {
     "application": {
@@ -28,11 +28,8 @@
       "defaultAppearances": [
         "default",
         "dark",
-        "monochrome",
         "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "clear-dark"
       ],
       "defaultPngSizes": [
         16,
@@ -75,11 +72,8 @@
       "defaultAppearances": [
         "default",
         "dark",
-        "monochrome",
         "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "clear-dark"
       ],
       "defaultPngSizes": [
         16,
@@ -120,12 +114,7 @@
       "cornerStyle": "crisp-sheet-16",
       "defaultAppearances": [
         "default",
-        "dark",
-        "monochrome",
-        "clear-light",
-        "clear-dark",
-        "tinted-light",
-        "tinted-dark"
+        "dark"
       ],
       "defaultPngSizes": [
         16,
@@ -166,8 +155,7 @@
       "cornerStyle": "precision-industrial",
       "defaultAppearances": [
         "default",
-        "dark",
-        "monochrome"
+        "dark"
       ],
       "defaultPngSizes": [
         16,
@@ -208,8 +196,7 @@
       "cornerStyle": "sculpted-object",
       "defaultAppearances": [
         "default",
-        "dark",
-        "monochrome"
+        "dark"
       ],
       "defaultPngSizes": [
         16,
@@ -251,10 +238,7 @@
       "enclosureRef": "geometry/app-enclosure.svg#app-enclosure-shape",
       "defaultAppearances": [
         "default",
-        "dark",
-        "monochrome",
-        "tinted-light",
-        "tinted-dark"
+        "dark"
       ],
       "defaultPngSizes": [
         16,
@@ -296,8 +280,7 @@
       "enclosureRef": "geometry/app-enclosure.svg#app-enclosure-shape",
       "defaultAppearances": [
         "default",
-        "dark",
-        "monochrome"
+        "dark"
       ],
       "defaultPngSizes": [
         16,

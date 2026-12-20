@@ -11,7 +11,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
-    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="steel" data-role="mark" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#092444" stop-opacity="1"/>
       <stop offset="0.3333" stop-color="#237CE3" stop-opacity="1"/>
       <stop offset="0.6667" stop-color="#144479" stop-opacity="1"/>
@@ -22,11 +22,11 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g clip-path="url(#field)">
-    <path d="M50 73H148" fill="none" stroke="#9EBDD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M50 100H188" fill="none" stroke="#9EBDD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M50 127H145" fill="none" stroke="#9EBDD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M50 154H122" fill="none" stroke="#9EBDD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M50 181H91" fill="none" stroke="#9EBDD9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 73H148" fill="none" stroke="#9EBDD9" data-role="mark" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 100H188" fill="none" stroke="#9EBDD9" data-role="mark" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 127H145" fill="none" stroke="#9EBDD9" data-role="mark" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 154H122" fill="none" stroke="#9EBDD9" data-role="mark" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 181H91" fill="none" stroke="#9EBDD9" data-role="mark" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     <g filter="url(#lift)">
       <g transform="rotate(38 128 128)">
         <rect x="109" y="39" width="38" height="137" rx="10" fill="url(#steel)" stroke="url(#rim)" stroke-width="2.6"/>

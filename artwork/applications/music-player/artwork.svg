@@ -6,17 +6,17 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
-    <linearGradient id="pink" x1="0" y1="0" x2="0.25" y2="1">
+    <linearGradient id="pink" data-role="field" x1="0" y1="0" x2="0.25" y2="1">
       <stop offset="0" stop-color="#FFB46E" stop-opacity=".9"/>
       <stop offset="0.5" stop-color="#FF1642" stop-opacity="1"/>
       <stop offset="1" stop-color="#B1096F" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="rose" x1="0" y1="0" x2=".7" y2="1">
+    <linearGradient id="rose" data-role="shade" x1="0" y1="0" x2=".7" y2="1">
       <stop offset="0" stop-color="#FF367D" stop-opacity=".55"/>
       <stop offset="1" stop-color="#B20068" stop-opacity=".9"/>
     </linearGradient>

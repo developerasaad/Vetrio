@@ -24,6 +24,8 @@ The `pipeline` package is organized by responsibility:
 - `resolve.py` — resolves a canonical icon into a concrete selection:
   appearance, state, optical size and direction, applying state overrides
   and validating every binding against the design system.
+- `color.py` — resolves colour and opacity per surface. Clear paint multiplies
+  authored coverage so adjacent gradient stops keep their relative opacity.
 - `compose.py` — composes a standalone, self-contained SVG from the icon's
   authored source plus shared geometry fragments, materials and appearance
   transformations; also combines parent icons with emblems at the family
@@ -50,9 +52,10 @@ The `pipeline` package is organized by responsibility:
 ## Build flow
 
 `vetrio build` loads the design system and all descriptors, then resolves
-each icon's default selections: every declared state, every supported
-appearance, every declared optical variant, plus the RTL mirror for
-directional icons. For each selection it composes the SVG, validates it,
+each declared state in Default. The primary state receives the other
+supported appearances. Compact and RTL selections use the primary state in
+Default. Family definitions limit which profiles a descriptor can request.
+For each selection it composes the SVG, validates it,
 optimizes it, and validates the result again. Raster and container formats
 are then exported from the final SVG, with a per-selection PNG cache so
 repeated formats never re-rasterize the same drawing, and compact optical
@@ -97,6 +100,6 @@ Exports are deterministic by construction: no timestamps, no random ids, no
 environment-dependent values. Catalogue hashes let any consumer re-verify a
 downloaded artifact tree against the manifest. The same collection, on the
 same pinned dependency versions (`requirements.txt`), rebuilds to identical
-bytes; the renderer comparison matrix (resvg reference, librsvg,
-QtSvg spot-check) is recorded in the catalogue and the verification notes
+bytes. The catalogue records the optional librsvg comparison against resvg.
+QtSvg checks run separately. Historical reviews are archived
 under `plan/research/`.

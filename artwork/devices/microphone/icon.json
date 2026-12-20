@@ -3,7 +3,7 @@
   "id": "device/microphone",
   "family": "device",
   "title": "Microphone",
-  "description": "Studio condenser microphone capsule with machined grille and desk yoke stand.",
+  "description": "A suspended microphone with three silver sound bars.",
   "source": "artwork.svg",
   "layers": {
     "body": {

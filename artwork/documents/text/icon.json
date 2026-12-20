@@ -3,7 +3,7 @@
   "id": "document/text",
   "family": "document",
   "title": "Plain Text",
-  "description": "Plain Text with a printed format mark on folded paper.",
+  "description": "A typeset capital T, text lines and an outlined TXT label.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

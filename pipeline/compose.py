@@ -14,7 +14,7 @@ from typing import Any
 from lxml import etree
 
 from .catalogue import ensure_within, load_xml_file
-from .color import luminance, mix_hex, transform_artwork_color, transform_color, transform_palette
+from .color import artwork_paint, luminance, mix_hex, transform_color, transform_palette
 from .licenses import SVG_RIGHTS
 from .model import DesignSystem, LayerBinding, PaletteRamp, ResolvedSelection, VetrioError
 
@@ -381,13 +381,9 @@ def _apply_material_to_element(
             rs = mat.rim_stroke
             c_start = getattr(ramp, rs["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
             c_end = getattr(ramp, rs["endRole"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
-            hl_scale = float(app_cfg.get("highlightScale", 1.0)) if appearance == "dark" else 1.0
-            if appearance == "clear-light":
-                c_start = "#FFFFFF"
-                hl_scale = 1.15
-            elif appearance == "clear-dark":
-                c_start = "#DCE6F5"
-                hl_scale = 0.95
+            hl_scale = float(app_cfg.get("highlightScale", 1.0))
+            if appearance.startswith("clear-"):
+                c_start = app_cfg["edgeLight"]
             _add_gradient(
                 defs,
                 rim_grad_id,
@@ -412,8 +408,9 @@ def _apply_material_to_element(
             rim_clone.attrib.pop("filter", None)
             rim_clone.set("fill", "none")
             rim_clone.set("stroke", f"url(#{rim_grad_id})")
-            # Double width because inner clip keeps exactly the inward half — zero outward bleed.
-            rim_clone.set("stroke-width", f"{float(rs['width']) * 2.0:.2f}")
+            # The inward clip retains half of each stroke.
+            width = float(rs["width"]) * float(app_cfg.get("rimScale", 1.0))
+            rim_clone.set("stroke-width", f"{width * 2:.2f}")
             rim_clone.set("stroke-opacity", "1")
             rim_clone.set("stroke-linejoin", "round")
             rim_clone.set("clip-path", f"url(#{clip_id})")
@@ -572,21 +569,19 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
                         if sub.get("data-role") != "detail":
                             protected_nodes.add(sub)
         for el in out_root.iter():
-            if el in protected_nodes:
+            if not isinstance(el.tag, str) or el in protected_nodes:
                 continue
             is_stop = el.tag == f"{{{SVG_NS}}}stop"
             surface = el.getparent() if is_stop else el
-            paper_ink = surface.get("data-role") == "paper-ink"
+            role = surface.get("data-role", "")
             for attr in (("stop-color",) if is_stop else ("fill", "stroke")):
-                val = el.get(attr)
-                if val and val.startswith("#"):
-                    ink = transform_artwork_color(val, selection.appearance, app_cfg)
-                    if paper_ink:
-                        if selection.appearance in {"dark", "clear-dark", "tinted-dark"}:
-                            ink = mix_hex(ink, "#FFFFFF", 0.70 if selection.appearance == "dark" else 0.86)
-                        elif selection.appearance in {"clear-light", "tinted-light"}:
-                            ink = mix_hex(ink, "#101C32", 0.45)
+                val = el.get(attr, "")
+                if val.startswith("#") and len(val) == 7:
+                    ink, opacity = artwork_paint(val, role, selection.appearance, app_cfg)
                     el.set(attr, ink)
+                    if opacity < 1:
+                        key = "stop-opacity" if is_stop else f"{attr}-opacity"
+                        el.set(key, f"{float(el.get(key, '1')) * opacity:.4g}")
 
     # Apply declared layer material/palette/color bindings.
     for layer_id, binding in selection.effective_layers.items():

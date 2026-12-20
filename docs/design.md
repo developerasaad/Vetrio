@@ -57,14 +57,35 @@ during composition, so no runtime or per-file styling is needed.
 
 ## Appearances
 
-Seven appearances are defined in the palette tokens. Composers derive each
-one from the same authored source: `dark` adjusts surface luminance while
-preserving chromatic clarity; `monochrome` maps the drawing to a single-ink
-luminance hierarchy; `clear-light` and `clear-dark` are translucent glass
-profiles with darkened perimeters; `tinted-light` and `tinted-dark` apply a
-slate-cobalt tint while preserving layer separation. Mark and label inks are
-transformed so contrast holds across tinted and clear appearances — light ink
-on dark surfaces, dark ink on light surfaces.
+Default is the reference drawing. Start with the silhouette at 32 px, then
+add the smallest detail that distinguishes the subject from its neighbours.
+A drive uses a volume and a media mark. A router uses a signal over a base.
+A document needs a fold and enough information to distinguish its file type.
+Keep texture, fasteners, indicator arrays and fine labels out of the drawing
+unless they carry that distinction.
+
+- **Dark** keeps the colour identity and gives the surface and foreground
+  separate tonal ranges. Check the small marks against the new surface.
+- **Clear Light and Clear Dark** are available for applications and folders.
+  The surface transmits the background through real alpha. The foreground
+  keeps its edges, shadows and legible ink. Test each on a neutral surface
+  and a coloured wallpaper. Static files cannot sample or refract a live desktop.
+- **Monochrome** is reserved for actions, status and emblems. Where a colour
+  conveys a functional state, the symbol also needs a distinct shape.
+
+For an authored gradient, set `data-role` on the gradient. For a solid fill or
+stroke, set it on the shape. The palette describes the low and high colours
+and opacity for each glass role. Use `field` for the back plane, `pane` or
+`veil` for overlapping glass, `shade` or `recess` for depth, and `face` or
+`mark` for the subject. Keep ink on light paper distinct with `paper-ink`.
+The compositor removes these annotations from exported SVGs.
+
+### Migrating from 1.5
+
+Run a full build to clear stale files. Replace requests for tinted artwork or
+illustrative monochrome with Default or Dark. Clear is available only for the
+two families listed above. Check the catalogue for the exact file paths and
+available states. Names and compatibility maps are unchanged.
 
 ## Optical sizes
 

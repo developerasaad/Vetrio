@@ -6,17 +6,17 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
     <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient id="steel" x1=".37" y1="0" x2=".63" y2="1">
+    <linearGradient id="steel" data-role="face" x1=".37" y1="0" x2=".63" y2="1">
       <stop offset="0" stop-color="#FCFDFE" stop-opacity="1"/>
       <stop offset="0.3333" stop-color="#D2D9E2" stop-opacity="1"/>
       <stop offset="0.6667" stop-color="#A8B5C6" stop-opacity="1"/>
       <stop offset="1" stop-color="#F5FAFF" stop-opacity="1"/>
     </linearGradient>
-    <radialGradient id="well" cx=".48" cy=".12" r=".77">
+    <radialGradient id="well" data-role="recess" cx=".48" cy=".12" r=".77">
       <stop offset="0" stop-color="#0A101D" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#1B293C" stop-opacity="1"/>
       <stop offset="1" stop-color="#44556C" stop-opacity="1"/>
@@ -26,12 +26,12 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
       <stop offset="0.5" stop-color="#CFD9E4" stop-opacity="1"/>
       <stop offset="1" stop-color="#8B9BAE" stop-opacity="1"/>
     </radialGradient>
-    <linearGradient id="azure" x1="0" y1="0" x2="0.25" y2="1">
+    <linearGradient id="azure" data-role="pane" x1="0" y1="0" x2="0.25" y2="1">
       <stop offset="0" stop-color="#A8ECFF" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#299EFF" stop-opacity="1"/>
       <stop offset="1" stop-color="#2054DE" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="aqua" x1="0" y1="0" x2="0.25" y2="1">
+    <linearGradient id="aqua" data-role="shade" x1="0" y1="0" x2="0.25" y2="1">
       <stop offset="0" stop-color="#59FADC" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#17C7B6" stop-opacity="1"/>
       <stop offset="1" stop-color="#078C9F" stop-opacity="1"/>

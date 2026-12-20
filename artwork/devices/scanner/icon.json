@@ -3,7 +3,7 @@
   "id": "device/scanner",
   "family": "device",
   "title": "Scanner",
-  "description": "Flatbed document scanner with smoked glass bed and illuminated optical scan bar.",
+  "description": "A single cyan scan line crossing a sheet of paper.",
   "source": "artwork.svg",
   "layers": {
     "body": {

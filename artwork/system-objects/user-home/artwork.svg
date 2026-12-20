@@ -5,25 +5,24 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="uh-roof" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4A8BC7"/>
-      <stop offset="1" stop-color="#205285"/>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="blue" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#48DEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#188EFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#3245CA" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="uh-door" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#D48442"/>
-      <stop offset="1" stop-color="#9A531E"/>
+    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
-    <path d="M 48 116 L 128 50 L 208 116 L 208 206 C 208 214 202 220 194 220 L 62 220 C 54 220 48 214 48 206 Z"/>
+    <path d="M46 110L128 47L210 110V198Q210 215 193 215H63Q46 215 46 198Z" fill="none"/>
   </g>
-  <!-- Overhanging pitched architectural roof -->
-  <path d="M 28 118 L 128 34 L 228 118 L 214 134 L 128 60 L 42 134 Z" fill="url(#uh-roof)"/>
-  <!-- Recessed timber doorway & warm windows -->
-  <rect x="106" y="148" width="44" height="72" rx="10" fill="url(#uh-door)"/>
-  <circle cx="141" cy="186" r="4" fill="#FDE6B3"/>
-  <rect x="64" y="148" width="28" height="28" rx="6" fill="#C9DFF2"/>
-  <rect x="164" y="148" width="28" height="28" rx="6" fill="#C9DFF2"/>
-  <rect x="64" y="148" width="28" height="28" rx="6" fill="none" stroke="#8C9DB2" stroke-width="2"/>
-  <rect x="164" y="148" width="28" height="28" rx="6" fill="none" stroke="#8C9DB2" stroke-width="2"/>
+  <g filter="url(#touch)">
+    <path d="M21 113L115 33Q128 22 141 33L235 113Q242 119 235 127L228 135Q223 141 215 134L128 61L41 134Q33 141 28 135L21 127Q14 119 21 113Z" fill="url(#blue)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <path d="M101 215V158A27 27 0 0 1 155 158V215Z" fill="url(#well)"/>
+  <circle cx="128" cy="103" r="13" fill="url(#blue)" stroke="url(#rim)" stroke-width="2"/>
 </svg>

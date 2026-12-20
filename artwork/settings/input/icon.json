@@ -3,7 +3,7 @@
   "id": "settings/input",
   "family": "settings",
   "title": "Input Devices",
-  "description": "Three horizontal adjustment rails.",
+  "description": "Three sliding controls with offset handles.",
   "source": "artwork.svg",
   "layers": {
     "body": {

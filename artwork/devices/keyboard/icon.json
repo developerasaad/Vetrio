@@ -3,7 +3,7 @@
   "id": "device/keyboard",
   "family": "device",
   "title": "Keyboard",
-  "description": "Low-profile machined aluminum wireless keyboard with graphite scissor-switch keys.",
+  "description": "A low silver keyboard with dark keys and an extended space bar.",
   "source": "artwork.svg",
   "layers": {
     "body": {

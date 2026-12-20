@@ -3,7 +3,7 @@
   "id": "settings/network",
   "family": "settings",
   "title": "Network",
-  "description": "Three linked translucent nodes.",
+  "description": "Three connected network nodes.",
   "source": "artwork.svg",
   "layers": {
     "body": {

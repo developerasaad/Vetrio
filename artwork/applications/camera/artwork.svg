@@ -12,12 +12,12 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
-    <radialGradient id="lens" cx=".4" cy=".5" r=".67">
+    <radialGradient id="lens" data-role="pane" cx=".4" cy=".5" r=".67">
       <stop offset="0" stop-color="#020725" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#163E7A" stop-opacity="1"/>
       <stop offset="1" stop-color="#040B1F" stop-opacity="1"/>
     </radialGradient>
-    <linearGradient id="blade" x1="0" y1="0" x2="0.25" y2="1">
+    <linearGradient id="blade" data-role="pane" x1="0" y1="0" x2="0.25" y2="1">
       <stop offset="0" stop-color="#365989" stop-opacity="1"/>
       <stop offset="0.5" stop-color="#161F44" stop-opacity="1"/>
       <stop offset="1" stop-color="#386ED7" stop-opacity="1"/>
@@ -64,6 +64,6 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <circle cx="128" cy="128" r="80" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
     <path d="M68.620 101.562 A65 65 0 0 1 154.438 68.620" fill="none" stroke="#E3F9FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".62"/>
     <path d="M172.606 152.725 A51 51 0 0 1 135.978 178.372" fill="none" stroke="#42D8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
-    <circle cx="204" cy="53" r="5" fill="#52E9C2"/>
+    <circle cx="204" cy="53" r="5" fill="#52E9C2" data-role="mark"/>
   </g>
 </svg>

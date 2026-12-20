@@ -3,7 +3,7 @@
   "id": "document/email",
   "family": "document",
   "title": "Email Message",
-  "description": "Email Message with a printed format mark on folded paper.",
+  "description": "A blue envelope with a folded flap above the EML label.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

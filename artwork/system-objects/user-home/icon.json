@@ -3,7 +3,7 @@
   "id": "system-object/user-home",
   "family": "system-object",
   "title": "User Home",
-  "description": "Sculpted architectural house object representing the personal home root.",
+  "description": "An arched doorway below a cobalt roof and a circular window.",
   "source": "artwork.svg",
   "layers": {
     "body": {

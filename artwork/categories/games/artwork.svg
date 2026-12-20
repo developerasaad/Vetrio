@@ -5,44 +5,17 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="gam-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge>
-        <feMergeNode in="sh"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <linearGradient id="gam-shell" x1="0.15" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#4A4358"/>
-      <stop offset="0.5" stop-color="#37304A"/>
-      <stop offset="1" stop-color="#241E38"/>
-    </linearGradient>
-    <linearGradient id="gam-key" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#EFE6F5"/>
-      <stop offset="0.55" stop-color="#CFC4DB"/>
-      <stop offset="1" stop-color="#9F92B0"/>
-    </linearGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject" filter="url(#gam-sh)" transform="translate(128 113) scale(0.98) translate(-128 -128)">
-    <!-- Controller shell -->
-    <path d="M 78 102 L 178 102 C 202 102 216 122 218 152 C 219 170 210 184 196 184 C 184 184 178 172 166 162 L 90 162 C 78 172 72 184 60 184 C 46 184 37 170 38 152 C 40 122 54 102 78 102 Z" fill="url(#gam-shell)"/>
-    <path d="M 82 104 L 174 104" stroke="#B9A8CE" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
-    <!-- D-pad: raised cross key -->
-    <path d="M 94 128 L 106 128 L 106 116 L 122 116 L 122 128 L 134 128 L 134 144 L 122 144 L 122 156 L 106 156 L 106 144 L 94 144 Z" fill="url(#gam-key)"/>
-    <path d="M 94 128 L 106 128 L 106 116 L 122 116 L 122 128 L 134 128" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.4"/>
-    <!-- Action buttons: lit physical keys -->
-    <circle cx="164" cy="126" r="9" fill="#D8E6F4" stroke="#8C99AB" stroke-width="1.2"/>
-    <circle cx="182" cy="136" r="9" fill="#F4D8DC" stroke="#8C99AB" stroke-width="1.2"/>
-    <circle cx="164" cy="146" r="9" fill="#D8ECD8" stroke="#8C99AB" stroke-width="1.2"/>
-    <circle cx="146" cy="136" r="9" fill="#F0E4C8" stroke="#8C99AB" stroke-width="1.2"/>
-    <circle cx="161" cy="123" r="2.4" fill="#FFFFFF" fill-opacity="0.85"/>
-    <!-- Center gem -->
-    <path d="M 128 138 L 136 146 L 128 154 L 120 146 Z" fill="#8F7EB0"/>
+  <g filter="url(#touch)">
+    <path d="M57 102Q67 78 93 83Q128 94 163 83Q189 78 199 102C229 184 207 199 173 165H83C49 199 27 184 57 102Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
   </g>
+  <path d="M72 125H108M90 107V143" fill="none" stroke="#382359" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="157" cy="134" r="9" fill="#9956D1"/>
+  <circle cx="179" cy="114" r="9" fill="#4A3088"/>
 </svg>

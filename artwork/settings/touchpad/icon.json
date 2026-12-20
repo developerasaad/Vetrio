@@ -3,16 +3,13 @@
   "id": "settings/touchpad",
   "family": "settings",
   "title": "Touchpad",
-  "description": "Titanium tile showing a recessed precision glass trackpad with lower split bar.",
+  "description": "Two chevrons indicate gestures on the trackpad.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
+      "material": "clear-glass",
+      "palette": "slate",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

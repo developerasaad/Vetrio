@@ -7,22 +7,22 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient id="day" x1="0" y1="0" x2="0.25" y2="1">
+    <linearGradient id="day" data-role="field" x1="0" y1="0" x2="0.25" y2="1">
       <stop offset="0" stop-color="#5743D5" stop-opacity="1"/>
       <stop offset="0.3333" stop-color="#9984FA" stop-opacity="1"/>
       <stop offset="0.6667" stop-color="#FF9875" stop-opacity="1"/>
       <stop offset="1" stop-color="#FFD98A" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="sun" x1="0" y1="0" x2="0.25" y2="1">
+    <linearGradient id="sun" data-role="face" x1="0" y1="0" x2="0.25" y2="1">
       <stop offset="0" stop-color="#FFFFF4" stop-opacity="1"/>
       <stop offset="1" stop-color="#FFE088" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="peak" x1="0" y1="0" x2="0.25" y2="1">
+    <linearGradient id="peak" data-role="veil" x1="0" y1="0" x2="0.25" y2="1">
       <stop offset="0" stop-color="#75F4D8" stop-opacity=".92"/>
       <stop offset="0.5" stop-color="#00A8AF" stop-opacity="1"/>
       <stop offset="1" stop-color="#09439F" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="mid" x1="0" y1="0" x2="0.25" y2="1">
+    <linearGradient id="mid" data-role="pane" x1="0" y1="0" x2="0.25" y2="1">
       <stop offset="0" stop-color="#73DDFF" stop-opacity=".92"/>
       <stop offset="0.5" stop-color="#285EFF" stop-opacity="1"/>
       <stop offset="1" stop-color="#161591" stop-opacity="1"/>

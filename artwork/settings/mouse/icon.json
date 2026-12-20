@@ -3,16 +3,13 @@
   "id": "settings/mouse",
   "family": "settings",
   "title": "Mouse",
-  "description": "Titanium-slate tile housing a sculpted vertical wireless mouse silhouette.",
+  "description": "A porcelain mouse with a recessed scroll wheel.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
+      "material": "clear-glass",
+      "palette": "slate",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

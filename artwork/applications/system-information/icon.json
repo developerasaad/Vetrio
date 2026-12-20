@@ -3,7 +3,7 @@
   "id": "application/system-information",
   "family": "application",
   "title": "System Information",
-  "description": "An information glyph inside the translucent contours of a processor.",
+  "description": "A lowercase information mark inside a glass ring.",
   "source": "artwork.svg",
   "layers": {
     "body": {

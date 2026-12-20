@@ -17,15 +17,15 @@ These rules govern the entire project: research, original vector artwork, shared
 
 Read these files in full before beginning or resuming implementation:
 
-- `Architecture.txt` — product boundaries, subsystem responsibilities, source/output contracts, permitted technology and technical invariants.
-- `DESIGN.txt` — original visual language, design research, construction system, family policies, visual acceptance and approved design decisions.
-- `IMPLEMENTATION.txt` — required work sequence, research procedure, deliverables, verification and phase gates.
-- `RULES.md` — working discipline and engineering requirements.
-- `TASKS.txt` — actual execution status, current authorization, evidence and next action.
+- `architecture.md` — product boundaries, subsystem responsibilities, source/output contracts, permitted technology and technical invariants.
+- `design.md` — original visual language, design research, construction system, family policies, visual acceptance and approved design decisions.
+- `implementation.md` — required work sequence, research procedure, deliverables, verification and phase gates.
+- `rules.md` — working discipline and engineering requirements.
+- `tasks.md` — actual execution status, current authorization, evidence and next action.
 
 Read the relevant existing source, research records, design definitions, approved reference artwork and verification evidence. The documents complement one another; the tracker, a previous conversation, a shortened instruction, an agent summary, a third-party reference or a successful test cannot replace the governing contract. Do not silently resolve a genuine contradiction in favor of whichever requirement is easier. Identify the specific conflict, investigate and obtain a decision if necessary.
 
-The product is an independent library of original, finished vector assets and the reusable offline pipeline for creating, extending, composing, validating and exporting them. It serves stock Linux desktop icon requirements, including Tilanux, and may be consumed directly by any compatible project. Linux is the coverage target, not the design reference. The visual authority is the original design system established under DESIGN.txt, informed by public Apple Golden Gate design guidance.
+The product is an independent library of original, finished vector assets and the reusable offline pipeline for creating, extending, composing, validating and exporting them. It serves stock Linux desktop icon requirements, including Tilanux, and may be consumed directly by any compatible project. Linux is the coverage target, not the design reference. The visual authority is the original design system established under design.md, informed by public Apple Golden Gate design guidance.
 
 Do not convert the project into a desktop theme, OS integration, rendering engine, compositor, UI framework, shader runtime, icon editor, design website, online generator, font system, Apple Icon Composer substitute or third-party logo collection. Do not modify Tilanux or require its source or installed desktop at build or consumer runtime. The library must produce independently usable standalone SVGs. Existing rasterizers and encoders are permitted as offline production tools, not as project-owned runtime dependencies.
 
@@ -36,7 +36,7 @@ Implement the entire approved capability rather than the easiest subset, a demon
 1. **Phase 1:** Study the required design materials; establish original shared visual definitions; build the complete reusable production pipeline; create the prescribed 35-entry baseline (including concept states, with only the justified bounded additions allowed by the specifications); demonstrate all required formats, authoring/extension workflows and validation; present actual artifacts and evidence for owner review.
 2. **Phase 2:** After explicit Phase 1 approval, establish the evidence-backed deduplicated stock Linux inventory; create and curate the full original collection with the same approved design and pipeline; deliver all required actual files, mappings, catalogue and verification evidence.
 
-The steps within IMPLEMENTATION.txt are not additional phases. No preliminary engineering phase, separate experimental product or deferred workstream may replace part of either phase.
+The steps within implementation.md are not additional phases. No preliminary engineering phase, separate experimental product or deferred workstream may replace part of either phase.
 
 Phase 1 must stop at the defined approval gate. Do not start the full inventory audit or mass production of the complete icon collection because the CLI works, a preview exists, tests pass, available context remains, or the agent considers the art attractive. Continue improving Phase 1 within its scope if review or validation fails. Only explicit owner approval of the complete reference foundation, including any required corrections, authorizes Phase 2. Record the accepted revision and decision; do not invent approval, infer it from general encouragement or treat the owner's earlier permission to implement Phase 1 as approval of its result.
 
@@ -64,7 +64,7 @@ Read version-specific materials where behavior changes between revisions. Inspec
 
 ### 2.2 Apple: design principles, not asset acquisition
 
-Complete the applicable public Golden Gate/macOS 27 icon study specified in Architecture.txt, DESIGN.txt and IMPLEMENTATION.txt. Follow relevant official App Icons and Icons HIG guidance, Icon Composer documentation, symbol design and appearance guidance, accessible official design resources, WWDC sessions/transcripts, platform/version-specific updates and relevant public APIs. Study preceding Tahoe/macOS 26 material where it clarifies the evolution of the design. Use the reference register in the specifications rather than inventing a substitute. Confirm version and actual platform applicability.
+Complete the applicable public Golden Gate/macOS 27 icon study specified in architecture.md, design.md and implementation.md. Follow relevant official App Icons and Icons HIG guidance, Icon Composer documentation, symbol design and appearance guidance, accessible official design resources, WWDC sessions/transcripts, platform/version-specific updates and relevant public APIs. Study preceding Tahoe/macOS 26 material where it clarifies the evolution of the design. Use the reference register in the specifications rather than inventing a substitute. Confirm version and actual platform applicability.
 
 Apple developer pages can require JavaScript in the ordinary HTML shell. Obtain the actual readable content through official Markdown routes where available, publicly available machine-readable documentation, officially indexed text, documentation downloads and official session articles/transcripts. Do not use a browser agent for this study. Record the actual resource, not a JavaScript placeholder. If an official text route fails, try appropriate alternate public sources. Do not bypass access restrictions, seek private implementation details or claim access that did not occur.
 
@@ -114,7 +114,7 @@ No substantive third-party source or asset reuse absent clear authority and cons
 
 ## 4. Design execution and curation
 
-Follow DESIGN.txt and the approved design definitions as the sole visual authority. Design one coherent premium operating-system icon collection, not hundreds of unrelated individual styles. Originality, maturity and functional clarity matter more than resemblance to an existing platform or the number of files written.
+Follow design.md and the approved design definitions as the sole visual authority. Design one coherent premium operating-system icon collection, not hundreds of unrelated individual styles. Originality, maturity and functional clarity matter more than resemblance to an existing platform or the number of files written.
 
 ### 4.1 Geometry first
 
@@ -133,7 +133,7 @@ Respect actual optical sizes and the relationship between intrinsic shape, art b
 
 Shared grids, optical conventions, palette roles, ink/stroke roles, material recipes, enclosure/base geometry, common construction components, lighting, depth and appearance selections belong to the shared design model as specified. Source artwork owns its individual semantic concept, composition, editable path geometry and justified bespoke detail. The pipeline resolves and applies the declared design relationships; it does not decide the icon's artistic metaphor at runtime.
 
-During Phase 1, settle actual original values through authored candidates and real review. Use precise values only once they are chosen and supported; example measurements or external platform observations do not become approved tokens automatically. Record the resulting definitions in the proper editable machine-readable resources and the meaningful design decisions in DESIGN.txt. Do not keep two independently maintained numerical authorities.
+During Phase 1, settle actual original values through authored candidates and real review. Use precise values only once they are chosen and supported; example measurements or external platform observations do not become approved tokens automatically. Record the resulting definitions in the proper editable machine-readable resources and the meaningful design decisions in design.md. Do not keep two independently maintained numerical authorities.
 
 After Phase 1 approval, maintain the exact approved reference revision. An extension may add needed geometry, family treatments or material roles within the approved language. Use existing definitions first. A repeated legitimate need may justify a carefully designed shared addition. Do not add a new palette, material or independent family rule simply to avoid solving one icon correctly. Significant changes affecting the approved reference or visual identity require appropriate owner review. A build tool change must not silently alter finished art.
 
@@ -159,9 +159,9 @@ In Phase 2 distinguish:
 - semantically equivalent compatibility names, aliases, MIME associations and mappings;
 - physical exported files.
 
-Preserve relevant observations and the reason for normalization or exclusion. Do not create separate artwork simply because upstream names differ. Do not merge unrelated concepts just because names resemble one another, art in a reference theme shares geometry, or a generic substitute would reduce the count. Validate aliases against their actual semantic target and required profile. All necessary concepts and distinguishable required states must have an appropriate actual asset. Unsupported mandatory requirements remain open rather than being silently classified as optional. Handle scope and ambiguous cases according to the inventory procedure in IMPLEMENTATION.txt.
+Preserve relevant observations and the reason for normalization or exclusion. Do not create separate artwork simply because upstream names differ. Do not merge unrelated concepts just because names resemble one another, art in a reference theme shares geometry, or a generic substitute would reduce the count. Validate aliases against their actual semantic target and required profile. All necessary concepts and distinguishable required states must have an appropriate actual asset. Unsupported mandatory requirements remain open rather than being silently classified as optional. Handle scope and ambiguous cases according to the inventory procedure in implementation.md.
 
-Do not hardcode a claimed total based on theme file counts. Do not count planned descriptors, copied output sizes, aliases, appearance variants or raster frames as new independently designed icons. Report the distinct metrics from the actual catalogue/inventory. Missing art, placeholder marks, generic question marks or a host theme fallback are not coverage. The full inventory is machine-readable evidence and its own detailed production tracker; do not duplicate it in TASKS.txt.
+Do not hardcode a claimed total based on theme file counts. Do not count planned descriptors, copied output sizes, aliases, appearance variants or raster frames as new independently designed icons. Report the distinct metrics from the actual catalogue/inventory. Missing art, placeholder marks, generic question marks or a host theme fallback are not coverage. The full inventory is machine-readable evidence and its own detailed production tracker; do not duplicate it in tasks.md.
 
 Use the approved stable canonical naming policy: semantic lowercase kebab-case identifiers and role-specific IDs where applicable. Keep external lookup aliases separate and preserve their actual spelling when needed for compatibility. Use meaningful variant names, not model/version history or arbitrary suffixes. Ensure deterministic resolution, correct case behavior, path safety, uniqueness and reproducibility. Do not make the primary source naming architecture depend on one theme's filenames or one consumer's desktop framework.
 
@@ -169,7 +169,7 @@ When extending the library, follow the actual authoring workflow and update the 
 
 ## 6. Implementation quality and architecture discipline
 
-Implement the permitted Python-based offline pipeline and native SVG/data source organization established in Architecture.txt. Use existing supported composition tools, rasterizers and image/format encoders as specified, checking the actual APIs and file formats. Choose the single supported implementation path for each responsibility. Do not introduce a competing graphics language, engine, plugin framework or general-purpose configuration environment.
+Implement the permitted Python-based offline pipeline and native SVG/data source organization established in architecture.md. Use existing supported composition tools, rasterizers and image/format encoders as specified, checking the actual APIs and file formats. Choose the single supported implementation path for each responsibility. Do not introduce a competing graphics language, engine, plugin framework or general-purpose configuration environment.
 
 ### 6.1 Correct ownership, minimal engineering
 
@@ -195,7 +195,7 @@ The authoritative artwork is original editable native SVG source and its declare
 
 Maintain native vector geometry, safe local references, deterministic document assembly, explicit coordinate/viewBox handling, portable rendering features, correct bounds and declared source roles. Keep source suitable for editing; perform output optimization separately and preserve significant semantics. Use ordinary structured XML and the specified data contracts. Do not manipulate SVG by brittle unrestricted string replacements, concatenate untrusted XML fragments blindly, or build a second SVG syntax. The exact supported feature subset must be verified against real supported consumers.
 
-Deliver standalone final SVGs. Resolve required shared resource references at build time so consumers do not need adjacent design files, script, CSS bundle, hidden font, external image, installed icon theme, runtime network or particular custom engine. Meet all self-contained and safe SVG constraints in Architecture.txt. Validate unique deterministic IDs and reference closure, declared semantic/appearance/optical selection, finite valid geometry and well-formed output. Do not use scripts, animation, external resource resolution, backdrop capture, unsupported filters or a browser-only effect to bypass the intended portability and static-art contract.
+Deliver standalone final SVGs. Resolve required shared resource references at build time so consumers do not need adjacent design files, script, CSS bundle, hidden font, external image, installed icon theme, runtime network or particular custom engine. Meet all self-contained and safe SVG constraints in architecture.md. Validate unique deterministic IDs and reference closure, declared semantic/appearance/optical selection, finite valid geometry and well-formed output. Do not use scripts, animation, external resource resolution, backdrop capture, unsupported filters or a browser-only effect to bypass the intended portability and static-art contract.
 
 Static SVG can depict optical material effects and ordinary alpha transparency. It cannot dynamically refract arbitrary desktop wallpaper or windows. Treat simulated internal optical cues as authored static construction, not physical refraction or an implementation of Apple's private rendering. Do not promise genuine system Liquid Glass parity, undocumented properties or dynamic desktop light sampling.
 
@@ -235,7 +235,7 @@ Test the actual input/selection/validation contracts, catalogue and alias integr
 
 For decoded raster/visual invariants use appropriate checks for alpha, sizes, bounds, color and meaningful differences, tolerances and per-size selections where defined by the governing specifications. Avoid testing expected results computed by the identical code under test. Specify tolerances appropriate to actual format/renderer behavior; do not widen them simply to conceal a defect. Do not silently omit affected backgrounds, appearances, optical selections, renderers, bad entries or file frames to obtain a clean report.
 
-Verify the required consumer/toolkit paths and the actual available renderer versions according to Architecture.txt and IMPLEMENTATION.txt. Reference rasterizer success does not establish librsvg/Qt SVG or Tilanux behavior. Native/host verification is scope-specific: identify actual tested environment, files, tool versions and outcomes. A platform whose required check could not run remains unverified. Never describe hypothetical support, a mock or an unavailable target as actually verified.
+Verify the required consumer/toolkit paths and the actual available renderer versions according to architecture.md and implementation.md. Reference rasterizer success does not establish librsvg/Qt SVG or Tilanux behavior. Native/host verification is scope-specific: identify actual tested environment, files, tool versions and outcomes. A platform whose required check could not run remains unverified. Never describe hypothetical support, a mock or an unavailable target as actually verified.
 
 On a failure, inspect the real logs, intermediate structure and output where relevant. Correct the semantic owner, then re-run affected checks and the required phase gate. Add a focused regression test when it captures a real reproducible defect not already covered. Do not disable validators, alter expected meaning, catch errors into null/default returns or introduce layers of compatibility hacks merely to make a result pass. If intentional art changes invalidate a previous reference, review actual changes and update the baseline only through the relevant justified design decision.
 
@@ -253,7 +253,7 @@ Record actual command, source/design/inventory revision, applicable tool and env
 
 Never invent successful results, measured numbers, icon counts, provenance, commit/remote IDs, screenshots, decoded assets, benchmarks, checker logs, visual reviews, tool use, approvals or consumer integration. Do not present a guess as measurement, an output path as file existence, a planned descriptor as completed artwork, or a generated preview as target compatibility. Report scope precisely rather than using blanket phrases such as "everything works", "pixel-perfect", "fully functional" or "production-ready".
 
-Before reporting an authorized phase as ready for handoff, verify the actual requirements and evidence in IMPLEMENTATION.txt:
+Before reporting an authorized phase as ready for handoff, verify the actual requirements and evidence in implementation.md:
 
 1. The required functionality and original artwork are present; no fake paths, placeholder assets, incomplete exporters, unreviewed bulk output or unimplemented mandatory mechanism.
 2. Specs, approved design authority, actual source, generated assets, manifests and mappings agree, with no hidden change of scope.
@@ -268,7 +268,7 @@ Where a required check cannot be performed, do not lower the gate or move mandat
 
 Use English only for authored code identifiers, comments, documentation, scripts, test labels, design manifests' descriptive text, research notes, command messages, tracker, commit subjects, reports and development communication. Do not switch to Chinese or other languages in project work. Preserve required immutable protocol identifiers, external filenames and metadata, third-party license strings, source titles, user-supplied text and necessary genuine international test data; English-only authorship is not a reason to corrupt inputs.
 
-Follow the actual codebase conventions and Architecture.txt naming policy. Use snake_case for Python functions/modules, PascalCase for meaningful classes and stable semantic lowercase kebab-case project IDs. Prefer ordinary clear functions, precise nouns and explicit roles. Use the Python/data/XML conventions appropriate to the selected versions. No speculative architecture vocabulary, overloaded names or unneeded abstraction hidden behind a generic utilities module.
+Follow the actual codebase conventions and architecture.md naming policy. Use snake_case for Python functions/modules, PascalCase for meaningful classes and stable semantic lowercase kebab-case project IDs. Prefer ordinary clear functions, precise nouns and explicit roles. Use the Python/data/XML conventions appropriate to the selected versions. No speculative architecture vocabulary, overloaded names or unneeded abstraction hidden behind a generic utilities module.
 
 ### 9.1 Comments and docstrings
 
@@ -341,7 +341,7 @@ Do not use context compaction as an excuse for bloated trackers or duplicate spe
 
 ## 11. Task tracking and final working discipline
 
-Maintain the single compact `TASKS.txt` specified in the architecture and implementation plan. Use a small number of coherent high-level work items spanning the actual two phases. Do not create a tracker for every leaf function, source path, research page, individual icon, file size, alias or test. The canonical inventory and catalogue track detailed artwork coverage. Research notes track evidence. Neither belongs duplicated inside the task list.
+Maintain the single compact `tasks.md` specified in the architecture and implementation plan. Use a small number of coherent high-level work items spanning the actual two phases. Do not create a tracker for every leaf function, source path, research page, individual icon, file size, alias or test. The canonical inventory and catalogue track detailed artwork coverage. Research notes track evidence. Neither belongs duplicated inside the task list.
 
 Update the tracker at meaningful completion or handoff boundaries with current phase authorization, relevant finished/verified work, evidence/revision references, actual blockers and next concrete action. Use honest status distinctions, including pending, in progress, verified, blocked or awaiting owner approval as applicable. A task entry cannot grant scope, weaken acceptance, establish licensing, replace the design authority or manufacture an accomplished phase. No artificial metrics for task count or lines written. Do not append extensive raw logs, conversations, daily narratives or repeated descriptions of the implementation plan.
 
@@ -352,3 +352,7 @@ When a real blocker requires the owner, state the specific missing decision, sou
 Success is the original, mature and coherent icon collection, complete evidence-backed stock Linux coverage, straightforward maintainable source and shared visual authority, independently usable SVGs, real multiplatform exports and the proven ability to extend the collection without artistic or architectural drift. It is not the number of files generated, number of tests, complexity of the pipeline, degree of resemblance to Apple, quantity of researched URLs or amount of implementation narration.
 
 End of project rules.
+
+DESIGN 1.6 REVIEW
+
+Follow the family profiles in design.md section 7. Review Default at actual sizes first. Use just enough detail to distinguish nearby objects. Check the two Clear sheets on coloured surfaces and compare the functional symbols with their baseline. Preserve established IDs and mappings. A technical pass leaves visual approval with the owner.

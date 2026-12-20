@@ -4,16 +4,27 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <rect x="64" y="44" width="15" height="96" rx="7.5" fill="#4D596B"/>
-  <rect x="177" y="44" width="15" height="96" rx="7.5" fill="#4D596B"/>
-  <circle cx="71.5" cy="42" r="7" fill="#7D8A9E"/>
-  <circle cx="184.5" cy="42" r="7" fill="#7D8A9E"/>
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="blue" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#48DEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#188EFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#3245CA" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
+      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
   <g id="body">
-    <rect x="28" y="130" width="200" height="72" rx="20"/>
+    <rect x="25" y="141" width="206" height="64" rx="24" fill="none"/>
   </g>
-  <rect x="44" y="154" width="168" height="24" rx="10" fill="#232B38"/>
-  <circle cx="68" cy="166" r="5" fill="#46D996"/>
-  <circle cx="88" cy="166" r="5" fill="#46D996"/>
-  <circle cx="108" cy="166" r="5" fill="#5CA8F0"/>
-  <circle cx="128" cy="166" r="5" fill="#738094"/>
+  <rect x="38" y="153" width="180" height="38" rx="15" fill="url(#well)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M65 172H162" fill="none" stroke="#57647E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="192" cy="172" r="5" fill="#5BE7C1"/>
+  <g filter="url(#touch)">
+    <path d="M48 75Q128 5 208 75M75 100Q128 54 181 100" fill="none" stroke="url(#blue)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="128" cy="118" r="10" fill="#187DFF"/>
+  </g>
 </svg>

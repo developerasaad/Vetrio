@@ -34,15 +34,15 @@ The shipped library contains finished, self-contained assets. Build-time SVG com
 This file defines product boundaries, subsystem ownership, dependency direction, source and output contracts, the permitted technology stack, inventory methodology and acceptance invariants. It is an architecture specification, not an execution prompt and not a progress record.
 
 Companion documents, when prepared:
-    DESIGN.txt          Original visual language, reference study, construction systems,
+    design.md          Original visual language, reference study, construction systems,
                         material recipes, colours, size/appearance standards and approved
                         reference collection. Defines what the art should look like.
-    IMPLEMENTATION.txt  Research procedure, work sequence within the two authorized phases,
+    implementation.md  Research procedure, work sequence within the two authorized phases,
                         implementation and validation gates, evidence and delivery.
-    RULES.md            Engineering, authorship, design/research and repository discipline.
-    TASKS.txt           Concise implementation tracker; no independent product authority.
+    rules.md            Engineering, authorship, design/research and repository discipline.
+    tasks.md           Concise implementation tracker; no independent product authority.
 
-Do not invent content for those documents or treat a task tracker as a conflicting spec. The architecture provides their contracts. Exact radii, palette values, gradient stops, light positions, geometry, optical metrics and artistic parameters are to be established by original design exploration in Phase 1, then recorded in DESIGN.txt and the corresponding machine-readable definitions. No arbitrary Apple-derived numeric recipe or unverified inventory total is established by this file. Maintain consistency between the documents and the actual implementation. Changes to the product, especially expansion into a rendering engine or theme installer, require a separate owner decision; they are not permissible shortcuts.
+Do not invent content for those documents or treat a task tracker as a conflicting spec. The architecture provides their contracts. Exact radii, palette values, gradient stops, light positions, geometry, optical metrics and artistic parameters are to be established by original design exploration in Phase 1, then recorded in design.md and the corresponding machine-readable definitions. No arbitrary Apple-derived numeric recipe or unverified inventory total is established by this file. Maintain consistency between the documents and the actual implementation. Changes to the product, especially expansion into a rendering engine or theme installer, require a separate owner decision; they are not permissible shortcuts.
 
 This project is to be executed in exactly two phases using Gemini 4 Neon:
     Phase 1: Complete production pipeline, design system and representative reference artwork.
@@ -137,7 +137,7 @@ Distinguish:
     Family:         The construction and style system used to depict it.
     State:          A meaningful condition (connected, disconnected, locked, full).
     Variant:        A meaningful visual form (outline, solid, badged, compact).
-    Appearance:     A presentation treatment (standard, dark, monochrome, tinted).
+    Appearance:     A presentation treatment (default, dark, clear light, clear dark or functional monochrome).
     Optical size:   An authored construction correction for a usage range.
     Raster size:    Pixel dimensions of a particular output.
     Alias:          An external name or equivalent semantic lookup.
@@ -213,7 +213,7 @@ Establish an independently designed visual grammar:
 - Clear state distinction and directionality.
 - Cohesion when displayed beside other icons, not just quality at large scale in isolation.
 
-Design decisions live in original assets and versioned shared design definitions. DESIGN.txt establishes the exact approved construction and material parameters after evaluating representative designs. Do not assert mathematical precision merely by assigning fixed values everywhere; a visually balanced icon may require a small, measured deviation. Record controlled exceptions at the proper owner rather than leaving unexplained hardcoded variations.
+Design decisions live in original assets and versioned shared design definitions. design.md establishes the exact approved construction and material parameters after evaluating representative designs. Do not assert mathematical precision merely by assigning fixed values everywhere; a visually balanced icon may require a small, measured deviation. Record controlled exceptions at the proper owner rather than leaving unexplained hardcoded variations.
 
 No mandatory universal enclosure. An application's enclosure can be an intentional part of the application family design (including independently designed rounded geometry where visually appropriate), but it is not a container around every icon. Devices retain a meaningful physical silhouette, documents retain recognizable sheet/file construction, folders retain folder form, and toolbar symbols remain uncluttered. A multi-icon collection should share visual language even when each family has mechanically different geometry.
 
@@ -340,7 +340,7 @@ The exact original look is established by the reference collection, not by these
 
 4.5 Variants and accessibility
 
-Appearance policy belongs to a central resolver, with declared icon-specific adjustments only where required. Target the previously agreed appearance model: default, dark, monochrome, clear light/clear dark and tinted light/tinted dark where meaningful. A monochrome symbol may use a single recolorable construction across light/dark. Clear variants are static translucent-style assets, not live glass. Tint variants use curated supported tint parameters and preserve recognizability. Do not require all variants for objects that have no meaningful alternate rendering. For every family, DESIGN.txt specifies which appearance and size profiles are necessary; unsupported combinations are not generated or advertised.
+Appearance policy belongs to the family definitions. Each descriptor can narrow that list. Applications and folders support Default, Dark, Clear Light and Clear Dark. Settings, categories, documents, devices and system objects support Default and Dark. Functional symbols support Default, Dark and Monochrome. Clear uses static alpha and local edge lighting. Unsupported combinations fail validation.
 
 The same concept must retain recognizable core geometry across appearances. Provide alternate composition only when optics, contrast or platform mask requirements justify it. Granular state rules are separate from appearance rules. Battery levels and Wi-Fi signal states have explicit values/steps, charging/disabled indications are separately meaningful, and static output accurately represents the declared state. Do not model interactive progress as a dynamic SVG runtime.
 
@@ -645,11 +645,11 @@ Art direction and change review remain binding throughout extension. A team may 
 
 Recommended minimal repository structure (names may be refined coherently during Phase 1; responsibility boundaries are normative):
 
-    Architecture.txt
-    DESIGN.txt
-    IMPLEMENTATION.txt
-    RULES.md
-    TASKS.txt
+    architecture.md
+    design.md
+    implementation.md
+    rules.md
+    tasks.md
     README.md
     pyproject.toml
     [dependency lock or requirements file selected for the build]
@@ -775,7 +775,7 @@ Generate contact sheets and operating-system usage context previews showing:
 - Settings categories together, with any associated action/symbol form shown separately.
 - Toolbar and menu/navigation/operation symbols at real interface sizes next to each other and representative text.
 - Complete status sequences (Wi-Fi signal, battery levels/charging, audio, Bluetooth and other states) at actual tray/menu-bar dimensions.
-- Representative light, dark, neutral and busy background conditions; clear/tinted and monochrome variants wherever supported.
+- Representative light, dark, neutral and busy background conditions; clear and functional monochrome variants wherever supported.
 - Grayscale or comparable contrast/state checks when colour is insufficient; relevant RTL/localized samples.
 - Appropriate larger raster sizes for scrutinizing shape geometry, clipping and material construction, while ensuring small-size evaluation is not omitted.
 
@@ -798,7 +798,7 @@ Failures require a correct fix at the responsible layer. If repeated icons have 
 
 12. Implementation phases and acceptance boundaries
 
-Exactly two authorized phases. Additional detailed steps belong to IMPLEMENTATION.txt, not separate expanding project scopes.
+Exactly two authorized phases. Additional detailed steps belong to implementation.md, not separate expanding project scopes.
 
 12.1 Phase 1 - Complete pipeline and design foundation
 

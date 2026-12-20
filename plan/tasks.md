@@ -15,12 +15,12 @@ Status: PHASE 2 VISUAL CORRECTION APPLIED — AWAITING OWNER APPROVAL.
 
 AUTHORITATIVE DOCUMENTS
 
-Architecture.txt
-DESIGN.txt
-IMPLEMENTATION.txt
-RULES.md
+architecture.md
+design.md
+implementation.md
+rules.md
 
-Read all four in full before implementation or resumption. This tracker records actual progress and authorization. It does not replace or amend the specifications. Detailed requirements and acceptance criteria remain in IMPLEMENTATION.txt.
+Read all four in full before implementation or resumption. This tracker records actual progress and authorization. It does not replace or amend the specifications. Detailed requirements and acceptance criteria remain in implementation.md.
 
 PHASE 1 - COMPLETE PIPELINE AND ORIGINAL DESIGN FOUNDATION
 
@@ -58,11 +58,11 @@ The first Phase 2 visual candidate was not visually approved. A corrective desig
 
 CURRENT CHECKPOINT
 
-Phase 2 — Design 1.5 candidate, awaiting owner review.
-Base revision d55dad8. Preserved the application enclosure. Refined optical materials and alignment across the seven illustrative families. Replaced the Settings faders, separated the circular application identities and corrected both clock dials. Added 23 compact drawings and selected compact artwork for default raster frames through 32 px.
-Review included 231 canonical concepts and both Trash states. All 331 functional SVG selections match the 1.4 baseline byte for byte.
-Local checks cover 1,067 selections, 3 compatibility maps, 12 pipeline tests and 3,844 catalogued assets. The renderer check covers resvg, QtSvg 6.8.2 and librsvg. Tilanux desktop integration and release approval remain separate.
-Review the comparison and exported previews before publishing a release.
+Design 1.6 candidate. Base revision 34ef062. Awaiting owner visual approval.
+Reviewed all ten families. Redrew selected applications, devices, documents, settings and categories. Refined the shared folder profile. Added independent surface and ink handling for the two Clear appearances. Retired tinted and illustrative monochrome selections.
+The 331 functional SVGs and the default Mail, Calendar, Music Player and Text Editor SVGs match the base revision byte for byte.
+Local verification covered 231 concepts, 708 selections, 3 compatibility maps, 16 tests and 3,141 artifact hashes. All 711 SVGs rendered at 48 px with QtSvg and librsvg. The optimizer reported zero difference across 286 checks.
+Review the exported sheets and verify the desktop integration on Tilanux before release.
 
 TRACKER MAINTENANCE
 

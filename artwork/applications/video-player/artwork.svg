@@ -6,30 +6,21 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-    <linearGradient id="beam" x1="0" y1="0" x2=".55" y2="1">
-      <stop offset="0" stop-color="#FF719F" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#CE37DB" stop-opacity="1"/>
-      <stop offset="1" stop-color="#3368F3" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="film" x1=".4" y1="0" x2=".6" y2="1">
-      <stop offset="0" stop-color="#F5E4FF" stop-opacity=".73"/>
-      <stop offset="0.5" stop-color="#B7B5FF" stop-opacity=".25"/>
-      <stop offset="1" stop-color="#B6E9FF" stop-opacity=".52"/>
-    </linearGradient>
+    <linearGradient data-role="veil" id="facet" x1=".8" y1=".12" x2=".45" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".32"/><stop offset="0.5" stop-color="#ABCBFF" stop-opacity=".64"/><stop offset="1" stop-color="#C3A5FF" stop-opacity=".97"/></linearGradient>
+    <radialGradient data-role="pane" id="aura" cx=".1" cy=".12" r=".92">
+      <stop offset="0" stop-color="#FD5496" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#9B47F5" stop-opacity="1"/>
+      <stop offset="1" stop-color="#4871EF" stop-opacity=".2"/>
+    </radialGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <path d="M52 124C52 71 85 49 120 64L196 103Q220 118 196 151L122 194C85 210 52 182 52 124Z" fill="url(#beam)"/>
-  <g filter="url(#lift)">
-    <path d="M87 76C87 61 98 55 111 62L200 113C215 122 215 134 200 143L111 194C98 201 87 195 87 180Z" fill="url(#film)" stroke="url(#rim)" stroke-width="2.6"/>
-  </g>
-  <path d="M91 77Q91 62 107 67L197 117Q209 126 199 135C165 107 131 110 91 163Z" fill="url(#shine)"/>
-  <g filter="url(#touch)">
-    <path d="M110 96Q110 87 119 92L172 122Q182 128 172 134L119 164Q110 169 110 160Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+  <path d="M24 128C24 76 24 54 39 39C54 24 76 24 128 24C180 24 202 24 217 39C232 54 232 76 232 128C164 95 82 120 24.7 175Z" fill="url(#aura)"/>
+  <g transform="translate(-6 0)" filter="url(#lift)">
+    <path d="M77 66Q77 45 96 56L205 116Q225 128 205 140L96 200Q77 211 77 190Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M77 66Q77 45 96 56L205 116Q225 128 205 140L96 200Q77 211 77 190Q146 129 77 66Z" fill="url(#facet)"/>
   </g>
 </svg>

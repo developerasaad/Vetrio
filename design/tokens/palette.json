@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.5.0",
+  "version": "1.6.0",
   "colorSpace": "sRGB",
   "description": "Vetrio sRGB ramps. Clear fields move from a cooler highlight into a chromatic shadow.",
   "palettes": {
@@ -146,7 +146,7 @@
     },
     "dark": {
       "description": "Balanced dark-mode luminance with preserved chromatic clarity and crisp specular edge definition.",
-      "surfaceDarken": 0.28,
+      "surfaceDarken": 0.52,
       "highlightScale": 0.82,
       "edgeLightOpacity": 0.48,
       "edgeDarkOpacity": 0.62,
@@ -185,45 +185,111 @@
       }
     },
     "monochrome": {
-      "description": "Single-ink neutral luminance hierarchy preserving silhouette and state geometry.",
+      "description": "Single ink for functional symbols.",
       "inkLight": "#252C38",
-      "inkDark": "#E8EEF7",
-      "basePalette": {
-        "light": "#939CAA",
-        "mid": "#5F6878",
-        "dark": "#39404D",
-        "rimLight": "#D2D7E0",
-        "rimDark": "#1C2129",
-        "ink": "#FFFFFF"
-      }
+      "inkDark": "#E8EEF7"
     },
     "clear-light": {
       "description": "High-definition static translucent light glass with crisp darkened perimeter and clear subject contrast.",
-      "opacityMultiplier": 0.88,
-      "tintBase": "#C4D2E4",
+      "opacityMultiplier": 0.46,
       "edgeDark": "#33425C",
       "edgeLight": "#FFFFFF",
-      "subjectColor": "#1A2230"
+      "subjectColor": "#1A2230",
+      "surface": [
+        "#9BAFC3",
+        "#647896",
+        "#324968"
+      ],
+      "paints": {
+        "field": {
+          "high": "#A2B1C3",
+          "low": "#4A617E",
+          "opacity": 0.24
+        },
+        "pane": {
+          "high": "#ABC3D8",
+          "low": "#264260",
+          "opacity": 0.65
+        },
+        "veil": {
+          "high": "#F8FCFF",
+          "low": "#D9E5F2",
+          "opacity": 0.52
+        },
+        "recess": {
+          "high": "#41536A",
+          "low": "#102038",
+          "opacity": 0.83
+        },
+        "face": {
+          "high": "#FFFFFF",
+          "low": "#D4E2F3",
+          "opacity": 0.9
+        },
+        "mark": {
+          "high": "#334861",
+          "low": "#122039",
+          "opacity": 1.0
+        },
+        "shade": {
+          "high": "#516A86",
+          "low": "#102036",
+          "opacity": 0.73
+        }
+      },
+      "rimScale": 1.8,
+      "highlightScale": 1.5
     },
     "clear-dark": {
       "description": "High-definition static translucent dark glass with luminous upper specular rim.",
-      "opacityMultiplier": 0.78,
-      "tintBase": "#2B3444",
+      "opacityMultiplier": 0.49,
       "edgeDark": "#080B10",
-      "edgeLight": "#D2DCEB",
-      "subjectColor": "#F2F6FC"
-    },
-    "tinted-light": {
-      "description": "Curated slate-cobalt tint profile for light backgrounds with preserved layer separation.",
-      "tintColor": "#33699E",
-      "surfaceMix": 0.54,
-      "subjectColor": "#FFFFFF"
-    },
-    "tinted-dark": {
-      "description": "Curated slate-cobalt tint profile for dark backgrounds with crisp highlight separation.",
-      "tintColor": "#5E98CF",
-      "surfaceMix": 0.5,
-      "subjectColor": "#0D1927"
+      "edgeLight": "#FFFFFF",
+      "subjectColor": "#F2F6FC",
+      "surface": [
+        "#94A8BF",
+        "#334B68",
+        "#152033"
+      ],
+      "paints": {
+        "field": {
+          "high": "#6C809C",
+          "low": "#19273E",
+          "opacity": 0.24
+        },
+        "pane": {
+          "high": "#ABC3D8",
+          "low": "#264260",
+          "opacity": 0.65
+        },
+        "veil": {
+          "high": "#EBF7FF",
+          "low": "#A5BBD1",
+          "opacity": 0.52
+        },
+        "recess": {
+          "high": "#202E42",
+          "low": "#061325",
+          "opacity": 0.86
+        },
+        "face": {
+          "high": "#FFFFFF",
+          "low": "#C5D7ED",
+          "opacity": 0.9
+        },
+        "mark": {
+          "high": "#FDFEFF",
+          "low": "#C7D9F3",
+          "opacity": 1.0
+        },
+        "shade": {
+          "high": "#516A86",
+          "low": "#102036",
+          "opacity": 0.73
+        }
+      },
+      "rimScale": 1.8,
+      "highlightScale": 1.25
     }
   }
 }

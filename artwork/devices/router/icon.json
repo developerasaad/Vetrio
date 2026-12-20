@@ -3,12 +3,12 @@
   "id": "device/router",
   "family": "device",
   "title": "Network Router",
-  "description": "Sleek dual-antenna anodized desktop wireless router with subtle status array.",
+  "description": "A low base broadcasting two blue signal arcs.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "paper",
-      "palette": "alabaster",
+      "material": "satin-metal",
+      "palette": "titanium",
       "shadow": "ground"
     }
   },

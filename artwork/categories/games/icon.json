@@ -3,16 +3,13 @@
   "id": "category/games",
   "family": "category",
   "title": "Games",
-  "description": "Plum entertainment badge featuring precision sculpted controller mark.",
+  "description": "A game controller with a directional pad and two buttons.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
       "palette": "plum",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",
