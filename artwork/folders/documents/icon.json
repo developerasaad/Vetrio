@@ -18,10 +18,6 @@
     "front": {
       "material": "frosted-glass",
       "palette": "cerulean"
-    },
-    "mark": {
-      "color": "#102D54",
-      "opacity": 0.72
     }
   },
   "provenance": "original",

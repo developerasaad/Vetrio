@@ -56,7 +56,7 @@ CURRENT CHECKPOINT
 Phase 2 — Design 1.5 candidate, awaiting owner review.
 Base revision d55dad8. Preserved the application enclosure. Refined optical materials and alignment across the seven illustrative families. Replaced the Settings faders, separated the circular application identities and corrected both clock dials. Added 23 compact drawings and selected compact artwork for default raster frames through 32 px.
 Review included 231 canonical concepts and both Trash states. All 331 functional SVG selections match the 1.4 baseline byte for byte.
-Local checks cover 1,067 selections, 3 compatibility maps, 11 pipeline tests and 3,844 catalogued assets. The renderer check covers resvg, QtSvg 6.8.2 and librsvg. Tilanux desktop integration and release approval remain separate.
+Local checks cover 1,067 selections, 3 compatibility maps, 12 pipeline tests and 3,844 catalogued assets. The renderer check covers resvg, QtSvg 6.8.2 and librsvg. Tilanux desktop integration and release approval remain separate.
 Review the comparison and exported previews before publishing a release.
 
 TRACKER MAINTENANCE

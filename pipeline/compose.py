@@ -573,8 +573,11 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
                 val = el.get(attr)
                 if val and val.startswith("#"):
                     ink = transform_artwork_color(val, selection.appearance, app_cfg)
-                    if selection.appearance == "dark" and paper_ink:
-                        ink = mix_hex(ink, "#FFFFFF", 0.70)
+                    if paper_ink:
+                        if selection.appearance in {"dark", "clear-dark", "tinted-dark"}:
+                            ink = mix_hex(ink, "#FFFFFF", 0.70 if selection.appearance == "dark" else 0.86)
+                        elif selection.appearance in {"clear-light", "tinted-light"}:
+                            ink = mix_hex(ink, "#101C32", 0.45)
                     el.set(attr, ink)
 
     # Apply declared layer material/palette/color bindings.

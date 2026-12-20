@@ -220,3 +220,19 @@ def test_compact_master_reaches_png_and_native_frames(tmp_path: Path) -> None:
         assert ico.ico.getimage((size, size)).convert("RGBA").tobytes() == Image.open(png).convert("RGBA").tobytes()
         if size in (16, 32):
             assert expected in icns
+
+
+def test_dark_appearance_ink_stays_light() -> None:
+    from lxml import etree
+    from pipeline.color import luminance
+
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    for name, suffix, attribute in (("folder/home", "-mark", "fill"),
+                                    ("folder/pictures", "-mark", "fill"),
+                                    ("document/pdf", "-label-ink", "stop-color")):
+        for appearance in ("dark", "tinted-dark", "clear-dark"):
+            selected = resolve_selection(icons[name], design, appearance=appearance)
+            root = etree.fromstring(compose_svg(selected, design))
+            surface = next(e for e in root.iter() if e.get("id", "").endswith(suffix))
+            assert all(luminance(e.get(attribute)) > 0.4 for e in surface)

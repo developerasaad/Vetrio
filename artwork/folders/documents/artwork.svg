@@ -13,7 +13,7 @@
     <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
   </g>
   <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" transform="translate(129 154) scale(0.95) translate(-128 -154)" opacity=".78">
-    <path d="M 106 122 L 138 122 L 154 138 L 154 180 C 154 183.3 151.3 186 148 186 L 106 186 C 102.7 186 100 183.3 100 180 L 100 128 C 100 124.7 102.7 122 106 122 Z M 136 128 L 136 140 L 148 140 Z M 112 150 L 142 150 L 142 155 L 112 155 Z M 112 162 L 142 162 L 142 167 L 112 167 Z M 112 174 L 132 174 L 132 179 L 112 179 Z" fill="#0B3358" fill-rule="evenodd" data-role="paper-ink"/>
+  <g id="mark" transform="translate(129 154) scale(0.95) translate(-128 -154)" opacity="0.72">
+    <path d="M 106 122 L 138 122 L 154 138 L 154 180 C 154 183.3 151.3 186 148 186 L 106 186 C 102.7 186 100 183.3 100 180 L 100 128 C 100 124.7 102.7 122 106 122 Z M 136 128 L 136 140 L 148 140 Z M 112 150 L 142 150 L 142 155 L 112 155 Z M 112 162 L 142 162 L 142 167 L 112 167 Z M 112 174 L 132 174 L 132 179 L 112 179 Z" fill="#102D54" fill-rule="evenodd" data-role="paper-ink"/>
   </g>
 </svg>
