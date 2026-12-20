@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.8.1",
+  "version": "1.9.0",
   "colorSpace": "sRGB",
-  "description": "Vetrio sRGB ramps. Clear fields move from a cooler highlight into a chromatic shadow.",
+  "description": "Vetrio sRGB ramps. Default and Dark share the same base colours.",
   "palettes": {
     "cobalt": {
       "light": "#4EBFFF",
@@ -183,113 +183,6 @@
         "rimDark": "#241B0E",
         "ink": "#F4E8D4"
       }
-    },
-    "monochrome": {
-      "description": "Single ink for functional symbols.",
-      "inkLight": "#252C38",
-      "inkDark": "#E8EEF7"
-    },
-    "clear-light": {
-      "description": "High-definition static translucent light glass with crisp darkened perimeter and clear subject contrast.",
-      "opacityMultiplier": 0.46,
-      "edgeDark": "#33425C",
-      "edgeLight": "#FFFFFF",
-      "subjectColor": "#1A2230",
-      "surface": [
-        "#9BAFC3",
-        "#647896",
-        "#324968"
-      ],
-      "paints": {
-        "field": {
-          "high": "#A2B1C3",
-          "low": "#4A617E",
-          "opacity": 0.24
-        },
-        "pane": {
-          "high": "#ABC3D8",
-          "low": "#264260",
-          "opacity": 0.65
-        },
-        "veil": {
-          "high": "#F8FCFF",
-          "low": "#D9E5F2",
-          "opacity": 0.52
-        },
-        "recess": {
-          "high": "#41536A",
-          "low": "#102038",
-          "opacity": 0.83
-        },
-        "face": {
-          "high": "#FFFFFF",
-          "low": "#D4E2F3",
-          "opacity": 0.9
-        },
-        "mark": {
-          "high": "#334861",
-          "low": "#122039",
-          "opacity": 1.0
-        },
-        "shade": {
-          "high": "#516A86",
-          "low": "#102036",
-          "opacity": 0.73
-        }
-      },
-      "rimScale": 1.8,
-      "highlightScale": 1.5
-    },
-    "clear-dark": {
-      "description": "High-definition static translucent dark glass with luminous upper specular rim.",
-      "opacityMultiplier": 0.49,
-      "edgeDark": "#080B10",
-      "edgeLight": "#FFFFFF",
-      "subjectColor": "#F2F6FC",
-      "surface": [
-        "#94A8BF",
-        "#334B68",
-        "#152033"
-      ],
-      "paints": {
-        "field": {
-          "high": "#6C809C",
-          "low": "#19273E",
-          "opacity": 0.24
-        },
-        "pane": {
-          "high": "#ABC3D8",
-          "low": "#264260",
-          "opacity": 0.65
-        },
-        "veil": {
-          "high": "#EBF7FF",
-          "low": "#A5BBD1",
-          "opacity": 0.52
-        },
-        "recess": {
-          "high": "#202E42",
-          "low": "#061325",
-          "opacity": 0.86
-        },
-        "face": {
-          "high": "#FFFFFF",
-          "low": "#C5D7ED",
-          "opacity": 0.9
-        },
-        "mark": {
-          "high": "#FDFEFF",
-          "low": "#C7D9F3",
-          "opacity": 1.0
-        },
-        "shade": {
-          "high": "#516A86",
-          "low": "#102036",
-          "opacity": 0.73
-        }
-      },
-      "rimScale": 1.8,
-      "highlightScale": 1.25
     }
   }
 }

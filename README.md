@@ -22,7 +22,7 @@ holder.
 - **Repository:** https://github.com/developerasaad/Vetrio
 - **License:** Vetrio Community License 1.0 (`LicenseRef-Vetrio-Community-1.0`) — see
   [LICENSE](LICENSE), [NOTICE](NOTICE) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)
-- **Status:** Design 1.8.1 candidate · Phase 2, Chunk 2 (browsers and internet).
+- **Status:** Design 1.9.0 candidate · Phase 2, Chunk 2 (browsers and internet).
 
 ## The collection
 
@@ -31,28 +31,22 @@ covers 37 applications, 37 settings, 19 folders, 3 system objects, 27
 documents, 29 devices, 13 categories, 121 actions, 33 status indicators
 and 16 emblems.
 
-Design 1.8.1 redraws the [16 optional browser and internet icons](docs/internet.md)
-and corrects the Music, Locked, Network and Public folders, Trash and Attach.
-Each application has its own drawing, palette and Clear treatment. The
+Design 1.9 keeps Default and Dark for every family, including the
+[16 optional browser and internet icons](docs/internet.md). The
 [stock mappings](docs/coverage.md) are unchanged. To use an alternative,
 match the exact application ID or icon name in
 [`third-party.json`](compatibility/third-party.json). On a miss, keep the
 application’s own icon. These are independent designs with no vendor endorsement.
 
 Each icon has an editable SVG and a descriptor under `artwork/`. A full
-build produces 1,242 selections plus three emblem compositions. The 5,173
-assets include 1,245 standalone SVGs, 3,404 PNGs, 131 ICO files, 131 ICNS
+build produces 880 selections plus three emblem compositions. The 4,449
+assets include 883 standalone SVGs, 3,042 PNGs, 131 ICO files, 131 ICNS
 files and 262 lossless WebP images.
 
-| Family | Appearances |
-| --- | --- |
-| Applications and folders | Default, Dark, Clear Light, Clear Dark |
-| Settings, categories, system objects, documents and devices | Default, Dark |
-| Actions, status and emblems | Default, Dark, Monochrome |
-
-Use Default for the original full-colour artwork. Clear lets the background
-show through the glass surfaces. Choose Clear Light on light backgrounds and
-Clear Dark on dark backgrounds. Assets are static and self-contained.
+Use Default for the original artwork and Dark for dark surfaces. Both
+preserve the glass edges, shadows and translucency of Design 1.8.1.
+Functional symbols can still inherit the host’s ink through `currentColor`.
+See the [upgrade notes](docs/design.md#upgrading-to-19) before replacing an existing build.
 
 Three stock compatibility maps translate external naming systems into Vetrio
 canonical ids: `compatibility/linux-names.json` (577 keys),

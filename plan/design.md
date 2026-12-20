@@ -488,20 +488,13 @@ Do not add extra material families if the same meaningful treatment can be expre
 
 7.1 Appearance model
 
-Design 1.6 uses Default as the visual reference. Preserve identity across appearances through shape, proportion and overlap. Choose one focal form, a supporting cue where useful and open space around the important edges. At 32 px, adjacent subjects must remain distinguishable without reading a label. Inspect actual outlines and visual weight before adding reflections.
+Design 1.9 uses Default as the visual reference. Preserve identity across appearances through shape, proportion and overlap. Choose one focal form, a supporting cue where useful and open space around the important edges. At 32 px, adjacent subjects must remain distinguishable without reading a label. Inspect actual outlines and visual weight before adding reflections.
 
 The enclosure, light direction and material recipes are shared. Document folds, folder lips and device silhouettes belong to their families. A device should suggest its use through a single recognizable physical feature or graphic. Avoid unnecessary seams, lights, fasteners, perspective and miniature interface diagrams. Mail, Calendar, Music Player and Text Editor anchor the full-colour application review.
 
-7.2 Supported appearances by family
+7.2 Supported appearances
 
-    Applications and folders             Default, Dark, Clear Light, Clear Dark
-    Settings, categories, devices,
-    documents and system objects         Default, Dark
-    Actions, status and emblems          Default, Dark, Monochrome
-
-Dark keeps the subject distinct from its field. Clear uses translucent fields with local edge light, independently graded overlapping planes and stable foreground ink. Inspect both light and dark Clear sheets on coloured backgrounds. Never use a global opacity change to simulate glass. A static SVG transmits the background but cannot sample it.
-
-The 1.6 family definitions supersede earlier tinted and illustrative monochrome experiments. Continue to use semantic colours and independent state cues on functional symbols. See docs/design.md for the source paint roles and migration notes.
+Every family ships Default and Dark. Preserve authored translucency and the silhouette in both. Functional symbols retain semantic colours and independent state cues. See docs/design.md for source paint roles and migration notes.
 
 7.3 Functional symbol model
 
@@ -766,7 +759,7 @@ First, work from semantic briefs and the official design study:
 - Choose an original visual grammar, shared palette and restrained material relationships. Use the core concepts to test enclosure, independent silhouette, plane/fold, hardware perspective and simple symbol systems.
 - Implement central reusable definitions only for actual proven design rules. Evaluate rich and flat cases; don't develop a generic shader system or excessive variants in advance.
 - Apply the same shared definitions to multiple representative shapes and concepts. Correct inconsistencies at their owner.
-- Establish meaningful compact, monochrome, dark, clear and semantic-state behaviors through actual applicable references.
+- Establish meaningful compact, Dark, recolorable and semantic-state behaviors through actual applicable references.
 - Render the actual standalone SVG outputs and compare in real contexts. If the output is poor, improve the geometry/recipe and review again.
 - Include all required output formats and renderer/profile validation; the pipeline mechanism must not remain a promise at the phase gate.
 
@@ -952,10 +945,8 @@ E. State banks:
 
 F. Appearance sheet:
     Place the same icon side by side in every supported meaningful appearance.
-    Inspect Default and Dark together. Compare Clear Light and Clear Dark on
-    coloured backgrounds for applications and folders. Inspect Monochrome
-    beside its functional symbol at the intended size. Keep the same subject
-    legible in each case.
+    Inspect Default and Dark together at the intended size. Check foreground
+    contrast and host-controlled ink for functional symbols.
 
 G. Background/alpha sheet:
     Render assets over neutral light and dark surfaces, a midtone surface,

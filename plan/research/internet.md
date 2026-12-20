@@ -69,7 +69,7 @@ provided secondary visual references for the other applications. These
 comparisons concern the subjects and their proportions. Vetrio supplies
 the enclosure, materials, highlights and shadows.
 
-Inspect all four appearances and the small Default exports. Fifteen
+Inspect both appearances and the small Default exports. Fifteen
 applications have separate compact drawings. Vivaldi keeps a single
 master because the V inside the disc remains clear at 16 px.
 Review in a running Tilanux session is pending.

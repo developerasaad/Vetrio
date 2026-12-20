@@ -91,7 +91,7 @@ def resolve_selection(
         effective_layers=effective_layers,
         hidden_layers=frozenset(hidden_layers),
         element_attrs=element_attrs,
-        recolorable=icon.recolorable and appearance in ("default", "monochrome"),
+        recolorable=icon.recolorable and appearance == "default",
     )
 
 

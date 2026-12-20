@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.8.1",
+  "version": "1.9.0",
   "description": "Vetrio family construction grids, optical footprints, allowed appearances, and default export profiles. Tile families (application, settings, category) share one authoritative continuous-curvature enclosure geometry in design/geometry/app-enclosure.svg; their nominalBody values describe that same shape and must not drift from it.",
   "families": {
     "application": {
@@ -27,9 +27,7 @@
       "enclosureRef": "geometry/app-enclosure.svg#app-enclosure-shape",
       "defaultAppearances": [
         "default",
-        "dark",
-        "clear-light",
-        "clear-dark"
+        "dark"
       ],
       "defaultPngSizes": [
         16,
@@ -71,9 +69,7 @@
       "cornerStyle": "soft-tab-18",
       "defaultAppearances": [
         "default",
-        "dark",
-        "clear-light",
-        "clear-dark"
+        "dark"
       ],
       "defaultPngSizes": [
         16,
@@ -322,8 +318,7 @@
       "lineJoin": "round",
       "defaultAppearances": [
         "default",
-        "dark",
-        "monochrome"
+        "dark"
       ],
       "defaultPngSizes": [
         16,
@@ -360,8 +355,7 @@
       "lineJoin": "round",
       "defaultAppearances": [
         "default",
-        "dark",
-        "monochrome"
+        "dark"
       ],
       "defaultPngSizes": [
         16,
@@ -398,8 +392,7 @@
       "lineJoin": "round",
       "defaultAppearances": [
         "default",
-        "dark",
-        "monochrome"
+        "dark"
       ],
       "defaultPngSizes": [
         16,

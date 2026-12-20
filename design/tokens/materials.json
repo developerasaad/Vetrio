@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.8.1",
+  "version": "1.9.0",
   "description": "Static SVG material recipes. Use a fine inner rim and a weaker return light on transmitting surfaces. Opaque planes rely on local contrast.",
   "materials": {
     "clear-glass": {
@@ -44,9 +44,7 @@
       "fillOpacity": 0.99,
       "supportsAppearances": [
         "default",
-        "dark",
-        "clear-light",
-        "clear-dark"
+        "dark"
       ],
       "innerBoundary": {
         "role": "rimLight",
@@ -107,9 +105,7 @@
       "fillOpacity": 0.96,
       "supportsAppearances": [
         "default",
-        "dark",
-        "clear-light",
-        "clear-dark"
+        "dark"
       ],
       "innerBoundary": {
         "role": "rimLight",
@@ -170,9 +166,7 @@
       "fillOpacity": 1.0,
       "supportsAppearances": [
         "default",
-        "dark",
-        "clear-light",
-        "clear-dark"
+        "dark"
       ],
       "innerBoundary": {
         "role": "rimLight",
@@ -233,9 +227,7 @@
       "fillOpacity": 1.0,
       "supportsAppearances": [
         "default",
-        "dark",
-        "clear-light",
-        "clear-dark"
+        "dark"
       ],
       "counterLight": {
         "role": "rimLight",
@@ -272,9 +264,7 @@
       "fillOpacity": 1.0,
       "supportsAppearances": [
         "default",
-        "dark",
-        "clear-light",
-        "clear-dark"
+        "dark"
       ]
     },
     "matte": {
@@ -313,9 +303,7 @@
       "fillOpacity": 1.0,
       "supportsAppearances": [
         "default",
-        "dark",
-        "clear-light",
-        "clear-dark"
+        "dark"
       ]
     },
     "flat": {
@@ -324,10 +312,7 @@
       "fillOpacity": 1.0,
       "supportsAppearances": [
         "default",
-        "dark",
-        "monochrome",
-        "clear-light",
-        "clear-dark"
+        "dark"
       ]
     }
   }

@@ -137,7 +137,7 @@ Distinguish:
     Family:         The construction and style system used to depict it.
     State:          A meaningful condition (connected, disconnected, locked, full).
     Variant:        A meaningful visual form (outline, solid, badged, compact).
-    Appearance:     A presentation treatment (default, dark, clear light, clear dark or functional monochrome).
+    Appearance:     A presentation treatment (Default or Dark).
     Optical size:   An authored construction correction for a usage range.
     Raster size:    Pixel dimensions of a particular output.
     Alias:          An external name or equivalent semantic lookup.
@@ -340,7 +340,7 @@ The exact original look is established by the reference collection, not by these
 
 4.5 Variants and accessibility
 
-Appearance policy belongs to the family definitions. Each descriptor can narrow that list. Applications and folders support Default, Dark, Clear Light and Clear Dark. Settings, categories, documents, devices and system objects support Default and Dark. Functional symbols support Default, Dark and Monochrome. Clear uses static alpha and local edge lighting. Unsupported combinations fail validation.
+Every family provides Default and Dark. The palette, family definitions and descriptors must agree on these two appearances. Recolorable symbols use the Default SVG with host-controlled ink. Unsupported appearances fail validation.
 
 The same concept must retain recognizable core geometry across appearances. Provide alternate composition only when optics, contrast or platform mask requirements justify it. Granular state rules are separate from appearance rules. Battery levels and Wi-Fi signal states have explicit values/steps, charging/disabled indications are separately meaningful, and static output accurately represents the declared state. Do not model interactive progress as a dynamic SVG runtime.
 
@@ -775,7 +775,7 @@ Generate contact sheets and operating-system usage context previews showing:
 - Settings categories together, with any associated action/symbol form shown separately.
 - Toolbar and menu/navigation/operation symbols at real interface sizes next to each other and representative text.
 - Complete status sequences (Wi-Fi signal, battery levels/charging, audio, Bluetooth and other states) at actual tray/menu-bar dimensions.
-- Representative light, dark, neutral and busy background conditions; clear and functional monochrome variants wherever supported.
+- Representative light, dark, neutral and busy background conditions; check both appearances and host-controlled ink.
 - Grayscale or comparable contrast/state checks when colour is insufficient; relevant RTL/localized samples.
 - Appropriate larger raster sizes for scrutinizing shape geometry, clipping and material construction, while ensuring small-size evaluation is not omitted.
 

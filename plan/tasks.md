@@ -57,10 +57,10 @@ The first Phase 2 visual candidate was not visually approved. A corrective desig
 
 CURRENT CHECKPOINT
 
-Phase 2, Chunk 2. Design 1.8.1 candidate based on 435c611.
+Phase 2, Chunk 2. Design 1.9.0 candidate based on 1f8f8bf.
 The 335 stock concepts are joined by 16 optional browser and internet designs. Their 32 exact lookup keys are isolated from stock maps. See research/internet.md and docs/internet.md for scope, evidence and integration.
 
-The 1.8.1 pass redraws all 16 optional applications. It also corrects Music, Public, Network, Locked, Trash and Attach. Regression tests cover folder placement, connected noteheads, the Trash opening and the action grid. Review the candidate in Tilanux before release.
+Design 1.9 retains Default and Dark across all ten families. Compare the 4,449 retained exports byte for byte with 1.8.1. Keep state names, optical sizes, RTL variants and host-controlled ink intact. Review in Tilanux before release.
 
 Next batch: productivity. Verify names, platform availability and identity references before inclusion. Preserve the separation between independent alternatives and stock applications. Retain vendor icons for unreviewed names.
 

@@ -109,20 +109,8 @@ def load_design_system(root: Path) -> DesignSystem:
         colors[name] = value
 
     appearances = pal_data.get("appearances", {})
-    if "default" not in appearances:
-        raise VetrioError("palette.json must declare 'default' appearance")
-
-    for name in ("clear-light", "clear-dark"):
-        profile = appearances.get(name, {})
-        if len(profile.get("surface", [])) != 3 or not profile.get("paints"):
-            raise VetrioError(f"{name}: expected a three-stop surface and named glass paints")
-        for color in profile["surface"]:
-            parse_hex(color)
-        for role, paint in profile["paints"].items():
-            parse_hex(paint.get("high", ""))
-            parse_hex(paint.get("low", ""))
-            if not 0 <= paint.get("opacity", -1) <= 1:
-                raise VetrioError(f"{name}: invalid glass opacity for {role}")
+    if set(appearances) != {"default", "dark"}:
+        raise VetrioError("palette.json must declare exactly the default and dark appearances")
 
     materials: dict[str, MaterialRecipe] = {}
     for name, spec in mat_data.get("materials", {}).items():

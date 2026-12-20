@@ -5,7 +5,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Browsers and internet applications
 
-Design 1.8.1 includes 16 optional application drawings. Each works as a
+Design 1.9 includes 16 optional application drawings. Each works as a
 standalone SVG. The 32 keys below are case-sensitive. Names identify the
 intended application. These drawings are independent alternatives and
 carry no endorsement from the projects listed here.
@@ -23,12 +23,12 @@ and Transmission’s horizontal handle. Existing IDs and filenames still work.
    key or requested appearance is missing, keep the supplied app icon.
    Never trim a channel suffix or identify an app from its executable.
 3. For Default SVGs at 32 px and below, prefer the compact selection if
-   present. Default PNG, ICO and ICNS exports already select it. Dark and
-   Clear use their own artwork at every size.
+   present. Default PNG, ICO and ICNS exports already select it. Dark uses the primary
+   drawing at every size.
 
 For example, `org.mozilla.firefox` resolves to `application/firefox`.
-At 24 px use `svg/application/firefox--compact.svg`. For Clear Dark use
-`svg/application/firefox--clear-dark.svg`. Keep the normal lookup for
+At 24 px use `svg/application/firefox--compact.svg`. For Dark use
+`svg/application/firefox--dark.svg`. Keep the normal lookup for
 `firefox-nightly`. The generic `web-browser` key still uses Vetrio Browser.
 
 ## Lookup table

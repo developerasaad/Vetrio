@@ -64,28 +64,23 @@ A document needs a fold and enough information to distinguish its file type.
 Keep texture, fasteners, indicator arrays and fine labels out of the drawing
 unless they carry that distinction.
 
-- **Dark** keeps the colour identity and gives the surface and foreground
-  separate tonal ranges. Check the small marks against the new surface.
-- **Clear Light and Clear Dark** are available for applications and folders.
-  The surface transmits the background through real alpha. The foreground
-  keeps its edges, shadows and legible ink. Test each on a neutral surface
-  and a coloured wallpaper. Static files cannot sample or refract a live desktop.
-- **Monochrome** is reserved for actions, status and emblems. Where a colour
-  conveys a functional state, the symbol also needs a distinct shape.
+Dark keeps the subject distinct from its background. Compare the two
+appearances at the same size and check that small marks remain legible.
+Where colour conveys a state, the shape should communicate it too.
 
-For an authored gradient, set `data-role` on the gradient. For a solid fill or
-stroke, set it on the shape. The palette describes the low and high colours
-and opacity for each glass role. Use `field` for the back plane, `pane` or
-`veil` for overlapping glass, `shade` or `recess` for depth, and `face` or
-`mark` for the subject. Keep ink on light paper distinct with `paper-ink`.
+For an authored gradient, set `data-role` on the gradient. For a solid fill
+or stroke, set it on the shape. Dark adjusts the back plane (`field`),
+overlapping glass (`pane`) and lettering (`paper-ink`) separately. Other
+colours follow the general Dark adjustment. Authored opacity stays intact.
 The compositor removes these annotations from exported SVGs.
 
-### Migrating from 1.5
+### Upgrading to 1.9
 
-Run a full build to clear stale files. Replace requests for tinted artwork or
-illustrative monochrome with Default or Dark. Clear is available only for the
-two families listed above. Check the catalogue for the exact file paths and
-available states. See [coverage changes](coverage.md) for the updated name mappings.
+Run a full build and replace the old output directory as a unit. A subset
+build can leave obsolete files behind. Replace requests for Clear Light
+with Default and Clear Dark with Dark. For a recolorable symbol, use its
+Default SVG and set `currentColor` in the host. Requests for retired
+appearances fail validation. States such as `weather-clear-night` still work.
 
 ## Optical sizes
 
@@ -129,8 +124,8 @@ validator checks that every mapping target exists in the catalogue.
 The [browser and internet drawings](internet.md) share an enclosure,
 lighting and shadow. Preserve each subject’s silhouette, internal spacing
 and colour relationships. Chrome and Chromium both need three sectors
-around a white ring. In Clear, the tone of the hub and the order of
-the light and dark sectors distinguish the two.
+around a white ring. Chrome uses red, green and yellow sectors.
+Chromium uses three shades of blue. Check both palettes in Dark.
 
 Check the compact drawings at 16, 24 and 32 px. The stems of the q and b
 in qBittorrent must remain visible. The bird around Thunderbird’s letter

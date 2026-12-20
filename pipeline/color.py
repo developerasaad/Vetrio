@@ -76,20 +76,12 @@ def transform_palette(
             ink=mix_hex(ramp.ink, "#F4F7FC", 0.55) if luminance(ramp.ink) > 0.4 else "#EEF2F7",
         )
 
-    if appearance in ("clear-light", "clear-dark"):
-        return PaletteRamp(
-            *appearance_cfg["surface"],
-            rim_light=appearance_cfg["edgeLight"],
-            rim_dark=appearance_cfg["edgeDark"],
-            ink=appearance_cfg["subjectColor"],
-        )
     raise VetrioError(f"Unsupported surface appearance {appearance!r}")
 
 
 def transform_color(
     color_hex: str,
     appearance: str,
-    appearance_cfg: dict[str, Any],
 ) -> str:
     """Resolve an individual colour token for the selected appearance."""
     if not color_hex or color_hex in ("currentColor", "none") or not color_hex.startswith("#"):
@@ -105,47 +97,15 @@ def transform_color(
         if lum > 0.88:
             return mix_hex(color_hex, "#E4EAF3", 0.20)
         return color_hex
-    if appearance == "monochrome":
-        if lum >= 0.80:
-            return "#F2F5F9"
-        if lum <= 0.22:
-            return appearance_cfg["inkLight"]
-        gray = int(round((0.12 + lum * 0.78) * 255))
-        return format_hex((gray, gray, gray))
-    if appearance == "clear-light":
-        subj = appearance_cfg["subjectColor"]
-        if lum > 0.82:
-            return "#FFFFFF"
-        if lum < 0.30:
-            return subj
-        return mix_hex(color_hex, subj, 0.52)
-    if appearance == "clear-dark":
-        subj = appearance_cfg["subjectColor"]
-        if lum > 0.70:
-            return subj
-        if lum < 0.22:
-            return mix_hex("#0F141D", color_hex, 0.25)
-        return mix_hex(color_hex, subj, 0.55)
-    return color_hex
+    raise VetrioError(f"Unsupported colour appearance {appearance!r}")
 
 
-def artwork_paint(color: str, role: str, appearance: str, cfg: dict[str, Any]) -> tuple[str, float]:
-    """Resolve authored paint before material bindings. Keep existing opacity as coverage."""
-    lum = luminance(color)
+def dark_artwork_paint(color: str, role: str) -> str:
+    """Adjust illustrative paint without changing authored opacity."""
     if role == "paper-ink":
-        ink = "#172740" if appearance == "clear-light" else mix_hex(color, "#F3F8FF", 0.82)
-        return ink, 1.0
-    if appearance == "dark":
-        if role == "field":
-            return mix_hex(color, "#071123", 0.54), 1.0
-        if role == "pane":
-            return mix_hex(color, "#182238", 0.25), 1.0
-        return mix_hex(color, "#091329", 0.16 - 0.12 * lum), 1.0
-
-    if role in cfg["paints"]:
-        paint = cfg["paints"][role]
-        return mix_hex(paint["low"], paint["high"], lum), paint["opacity"]
-    if role and role != "detail":
-        raise VetrioError(f"Unknown glass paint {role!r}")
-    # Preserve fine ink, engraving and metallic highlights between the glass planes.
-    return mix_hex("#0B1729", "#F9FCFF", lum), 1.0
+        return mix_hex(color, "#F3F8FF", 0.82)
+    if role == "field":
+        return mix_hex(color, "#071123", 0.54)
+    if role == "pane":
+        return mix_hex(color, "#182238", 0.25)
+    return mix_hex(color, "#091329", 0.16 - 0.12 * luminance(color))

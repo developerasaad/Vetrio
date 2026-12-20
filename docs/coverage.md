@@ -36,7 +36,7 @@ artifact in `catalogue.json`. If no state is supplied, use the icon’s
 | `weather-clear-night` | `svg/status/weather--clear-night.svg` |
 | `user-trash-full`, Dark | `svg/system-object/trash--full--dark.svg` |
 | `image/svg+xml`, compact | `svg/document/svg--compact.svg` |
-| `system-recovery`, Clear Light | `svg/application/recovery--clear-light.svg` |
+| `system-recovery`, Dark | `svg/application/recovery--dark.svg` |
 
 ## Upgrading from Design 1.6
 
@@ -53,6 +53,7 @@ example, a PDA uses the phone drawing. The Linux map also contains
 desktop-specific names and symbolic aliases. The 577 keys therefore
 measure lookup coverage, not the number of drawings.
 
-Design 1.8.1 keeps the same 335 stock IDs and three lookup tables. The [internet collection](internet.md) adds 16 optional designs
+Design 1.9 keeps the same 335 stock IDs and three lookup tables.
+The [internet collection](internet.md) adds 16 optional designs
 through a separate table. A request for `web-browser` still resolves to
 `application/browser` even if the installed default browser is Firefox.

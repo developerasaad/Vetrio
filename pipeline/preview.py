@@ -151,18 +151,6 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
         out_path=out_dir / "apps-dark.png",
     ))
 
-    for appearance, bg, ink, rule in (
-        ("clear-light", (195, 221, 242, 255), INK_DARK, RULE_LIGHT),
-        ("clear-dark", (54, 40, 73, 255), INK_LIGHT, RULE_DARK),
-    ):
-        written.append(_render_grid_sheet(
-            f"Vetrio · {appearance.replace('-', ' ').title()}",
-            "Applications and folders on a colored surface · 96 px",
-            collect(["application", "folder"], appearance=appearance),
-            icon_size=96, cols=8, bg=bg, ink=ink, rule=rule,
-            out_path=out_dir / f"{appearance}.png",
-        ))
-
     # 2. Settings (Light)
     written.append(_render_grid_sheet(
         "Vetrio · Settings Categories",
@@ -274,12 +262,12 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     f_lbl = _font(11)
     f_sub = _font(13)
     draw.text((pad, 20), "Vetrio · Appearance Matrix", fill=INK_DARK, font=f_title)
-    draw.text((pad, 48), "Default, Dark and Clear · blank cells indicate unsupported appearances", fill=(90, 100, 115, 255), font=f_sub)
+    draw.text((pad, 48), "Default and Dark · same scale and placement", fill=(90, 100, 115, 255), font=f_sub)
     for ci, app in enumerate(all_apps):
         ax = pad + 190 + ci * col_w
-        bg_col = DARK_BG if "dark" in app else (222, 230, 241, 255)
+        bg_col = DARK_BG if app == "dark" else (222, 230, 241, 255)
         draw.rectangle((ax + 4, header_h, ax + col_w - 4, mh - pad // 2), fill=bg_col)
-        lbl_col = INK_LIGHT if "dark" in app else INK_DARK
+        lbl_col = INK_LIGHT if app == "dark" else INK_DARK
         tb = draw.textbbox((0, 0), app, font=f_lbl)
         draw.text((ax + (col_w - (tb[2] - tb[0])) // 2, header_h + 6), app, fill=lbl_col, font=f_lbl)
     for ri, iid in enumerate(matrix_ids):

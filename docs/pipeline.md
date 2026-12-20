@@ -24,8 +24,8 @@ The `pipeline` package is organized by responsibility:
 - `resolve.py` — resolves a canonical icon into a concrete selection:
   appearance, state, optical size and direction, applying state overrides
   and validating every binding against the design system.
-- `color.py` — resolves colour and opacity per surface. Clear paint multiplies
-  authored coverage so adjacent gradient stops keep their relative opacity.
+- `color.py` — resolves Default and Dark colours while preserving authored
+  opacity and gradient coverage.
 - `compose.py` — composes a standalone, self-contained SVG from the icon's
   authored source plus shared geometry fragments, materials and appearance
   transformations; also combines parent icons with emblems at the family

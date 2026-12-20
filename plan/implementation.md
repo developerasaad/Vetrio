@@ -414,7 +414,7 @@ Manifest:
 Preview:
 - Generate static contact sheets from actual final SVG renders, at verified target sizes and backgrounds. Include meaningful labels outside artwork for ID/profile/size/state; preserve exact pixel size where small icons require review.
 - Use simple neutral layout, no elaborate marketing collage, separate website, server, live UI or rendering engine. Actual preview sheet rendering can use ordinary existing image composition helpers.
-- Show relevant family comparisons, cross-family optical balance, light/dark/clear cases where applicable, actual state sequences, compact forms, monochrome/recolorable and encoded/renderer comparisons.
+- Show relevant family comparisons, cross-family optical balance, Default and Dark, actual state sequences, compact forms, monochrome/recolorable and encoded/renderer comparisons.
 - Use preview as a review tool rather than as a separate artistic representation. No hand-painted screenshot that hides actual output problems.
 
 Exercise the entire path with real representative artwork and actual formats. Prove clean rebuild/subset agreement and coherent manifest paths/checksums. Test adding a new icon through normal source + descriptor resources, mutating a shared design definition in a controlled test and rebuilding applicable outputs, invalid inputs, failed output and safe failure handling. Correct underlying code/definition issues. Do not introduce cache/service complexity just to address a hypothetical large catalogue before observing a real need.
@@ -518,9 +518,8 @@ Use the reference assets to prove the final pipeline, not a separate collection 
         Describe representative Phase 1 subset honestly, not full Linux state coverage.
 
     Appearance:
-        Exercise Default and Dark in each family, Clear Light and Clear Dark
-        for apps and folders, and Monochrome for the functional families.
-        Check transmitted background colour as well as foreground contrast.
+        Exercise Default and Dark in each family. Verify that the artwork
+        retains its intended contrast and transparency in both appearances.
         Reject requests outside the family profile.
         Verify correct source identity, colour/material assignments, contrast and
         static behavior. A family need not implement all combinations, but the

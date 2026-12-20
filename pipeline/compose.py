@@ -14,7 +14,7 @@ from typing import Any
 from lxml import etree
 
 from .catalogue import ensure_within, load_xml_file
-from .color import artwork_paint, luminance, mix_hex, transform_color, transform_palette
+from .color import dark_artwork_paint, luminance, mix_hex, transform_color, transform_palette
 from .licenses import SVG_RIGHTS
 from .model import DesignSystem, LayerBinding, PaletteRamp, ResolvedSelection, VetrioError
 
@@ -37,11 +37,10 @@ def _slug_prefix(selection: ResolvedSelection) -> str:
 
 
 def _resolve_color_token(token: str, design: DesignSystem, appearance: str) -> str:
-    app_cfg = design.appearances[appearance]
     if token == "currentColor":
         return "currentColor"
     raw = design.colors.get(token, token)
-    return transform_color(raw, appearance, app_cfg)
+    return transform_color(raw, appearance)
 
 
 def _resolve_palette(binding: LayerBinding, design: DesignSystem, appearance: str) -> PaletteRamp:
@@ -219,8 +218,6 @@ def _add_shadow_filter(defs: etree._Element, filter_id: str, shadow_cfg: dict[st
     opacity = float(shadow_cfg["opacity"])
     if appearance == "dark":
         opacity = min(0.55, opacity * 1.45)
-    elif appearance in ("clear-light", "clear-dark"):
-        opacity = opacity * 0.55
     flt = etree.SubElement(
         defs,
         f"{{{SVG_NS}}}filter",
@@ -249,8 +246,6 @@ def _add_contact_shadow_filter(defs: etree._Element, filter_id: str, shadow_cfg:
     opacity = float(shadow_cfg["opacity"])
     if appearance == "dark":
         opacity = min(0.5, opacity * 1.3)
-    elif appearance in ("clear-light", "clear-dark"):
-        opacity = opacity * 0.6
     flt = etree.SubElement(
         defs,
         f"{{{SVG_NS}}}filter",
@@ -335,12 +330,11 @@ def _apply_material_to_element(
         return
 
     # gradient-rim and layered-glass recipes: deterministic gradient + paired edge definition.
-    opacity_mult = float(app_cfg.get("opacityMultiplier", 1.0)) if appearance in ("clear-light", "clear-dark") else 1.0
     grad_id = f"fill-{layer_id}"
     stops: list[tuple[float, str, float]] = []
     for st in mat.gradient_stops:
         col = getattr(ramp, st["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
-        op = float(st.get("opacity", 1.0)) * mat.fill_opacity * opacity_mult
+        op = float(st.get("opacity", 1.0)) * mat.fill_opacity
         stops.append((float(st["offset"]), col, min(1.0, op)))
     _add_gradient(defs, grad_id, gx1, gy1, gx2, gy2, stops)
 
@@ -382,8 +376,6 @@ def _apply_material_to_element(
             c_start = getattr(ramp, rs["role"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
             c_end = getattr(ramp, rs["endRole"].replace("rimLight", "rim_light").replace("rimDark", "rim_dark"))
             hl_scale = float(app_cfg.get("highlightScale", 1.0))
-            if appearance.startswith("clear-"):
-                c_start = app_cfg["edgeLight"]
             _add_gradient(
                 defs,
                 rim_grad_id,
@@ -552,10 +544,9 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
 
     defs = _ensure_defs(out_root)
 
-    # Transform authored inline fills/strokes/gradient stops for non-default appearances
+    # Transform authored inline fills/strokes/gradient stops for Dark
     # BEFORE applying declared token bindings so bound layers resolve exactly once.
-    if selection.family.kind == "illustrative" and selection.appearance != "default":
-        app_cfg = design.appearances[selection.appearance]
+    if selection.family.kind == "illustrative" and selection.appearance == "dark":
         bound_ids = {
             lid for lid, b in selection.effective_layers.items()
             if lid not in selection.hidden_layers and not b.preserve_geometry_paint
@@ -577,11 +568,7 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
             for attr in (("stop-color",) if is_stop else ("fill", "stroke")):
                 val = el.get(attr, "")
                 if val.startswith("#") and len(val) == 7:
-                    ink, opacity = artwork_paint(val, role, selection.appearance, app_cfg)
-                    el.set(attr, ink)
-                    if opacity < 1:
-                        key = "stop-opacity" if is_stop else f"{attr}-opacity"
-                        el.set(key, f"{float(el.get(key, '1')) * opacity:.4g}")
+                    el.set(attr, dark_artwork_paint(val, role))
 
     # Apply declared layer material/palette/color bindings.
     for layer_id, binding in selection.effective_layers.items():
