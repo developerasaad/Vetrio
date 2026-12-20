@@ -27,5 +27,10 @@
     "markup",
     "xml",
     "xhtml"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

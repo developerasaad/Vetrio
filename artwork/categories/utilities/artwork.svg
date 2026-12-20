@@ -5,7 +5,10 @@
       <feOffset in="b" dx="0" dy="4" result="ob"/>
       <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
     <linearGradient id="uti-steel" x1="0.2" y1="0" x2="0.8" y2="1">
       <stop offset="0" stop-color="#F2F5F9"/>
@@ -20,7 +23,7 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="tools" filter="url(#uti-sh)">
+  <g id="tools" filter="url(#uti-sh)" transform="translate(143 133) scale(1.08) translate(-128 -128)">
     <!-- Wrench: diagonal, open jaw upper-left -->
     <g transform="rotate(-38 128 128)">
       <rect x="120" y="70" width="16" height="110" rx="7" fill="url(#uti-steel)"/>

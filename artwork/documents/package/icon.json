@@ -27,5 +27,10 @@
     "rpm",
     "flatpak",
     "pkg"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

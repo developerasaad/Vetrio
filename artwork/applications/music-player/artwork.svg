@@ -3,7 +3,6 @@
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
@@ -21,12 +20,10 @@
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g clip-path="url(#field)">
-    <path d="M8 159C104 188 136 37 248 64V254H8Z" fill="url(#pink)"/>
-    <path d="M10 174C103 80 150 195 247 100V245H10Z" fill="url(#rose)" stroke="url(#rim)" stroke-width="2.6"/>
+    <path d="M 24.249,162.316 C 102.655,170.36 137.934,54.97 228.565,60.978 C 232,75.6 232,96.185 232,128 C 232,180 232,202 217,217 C 202,232 180,232 128,232 C 76,232 54,232 39,217 C 27.826,205.826 24.976,190.767 24.249,162.316 Z" fill="url(#pink)"/>
+    <path d="M 24.215,160.917 C 103.36,95.329 149.695,179.536 231.985,113.397 C 232,117.985 232,122.845 232,128 C 232,180 232,202 217,217 C 202,232 180,232 128,232 C 76,232 54,232 39,217 C 27.644,205.644 24.885,190.276 24.215,160.917 Z" fill="url(#rose)" stroke="url(#rim)" stroke-width="2.6"/>
     <g filter="url(#lift)">
       <path d="M111 149V73Q111 58 127 62C153 69 190 78 181 121Q179 127 174 121Q157 103 135 102V160C135 193 77 204 74 174C72 154 94 145 111 149Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
     </g>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

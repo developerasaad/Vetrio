@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <g data-role="paper-ink">
+    <path d="M96 107L69 138L96 169M160 107L187 138L160 169M141 94L115 182" fill="none" stroke="#1758B5" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,33 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
     <linearGradient id="phosphor" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#03FF98" stop-opacity=".65"/>
-      <stop offset="0.5" stop-color="#05D9B1" stop-opacity=".31"/>
-      <stop offset="1" stop-color="#0BFECD" stop-opacity="0"/>
+      <stop offset="0" stop-color="#10EDB2" stop-opacity=".52"/>
+      <stop offset="0.5" stop-color="#07DFBE" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#00CBB0" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <path d="M24 32H232M32 24V232" fill="none" stroke="#8BEED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/>
-    <path d="M24 56H232M56 24V232" fill="none" stroke="#8BEED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/>
-    <path d="M24 80H232M80 24V232" fill="none" stroke="#8BEED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/>
-    <path d="M24 104H232M104 24V232" fill="none" stroke="#8BEED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/>
-    <path d="M24 128H232M128 24V232" fill="none" stroke="#8BEED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/>
-    <path d="M24 152H232M152 24V232" fill="none" stroke="#8BEED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/>
-    <path d="M24 176H232M176 24V232" fill="none" stroke="#8BEED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/>
-    <path d="M24 200H232M200 24V232" fill="none" stroke="#8BEED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/>
-    <path d="M24 224H232M224 24V232" fill="none" stroke="#8BEED8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16"/>
-    <path d="M16 145H60L77 114L97 173L122 63L151 196L174 110L189 145H240V240H16Z" fill="url(#phosphor)"/>
-    <path d="M16 145H60L77 114L97 173L122 63L151 196L174 110L189 145H240" fill="none" stroke="#00ED9F" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" opacity=".19"/>
-    <path d="M16 145H60L77 114L97 173L122 63L151 196L174 110L189 145H240" fill="none" stroke="#65FFCD" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
-  </g>
+  <path d="M48 49V207M49 48H207" fill="none" stroke="#96DCCE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".15"/>
+  <path d="M68 35V221M35 68H221" fill="none" stroke="#96DCCE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".15"/>
+  <path d="M88 31V225M31 88H225" fill="none" stroke="#96DCCE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".15"/>
+  <path d="M108 30V226M30 108H226" fill="none" stroke="#96DCCE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".15"/>
+  <path d="M128 30V226M30 128H226" fill="none" stroke="#96DCCE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".15"/>
+  <path d="M148 30V226M30 148H226" fill="none" stroke="#96DCCE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".15"/>
+  <path d="M168 31V225M31 168H225" fill="none" stroke="#96DCCE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".15"/>
+  <path d="M188 35V221M35 188H221" fill="none" stroke="#96DCCE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".15"/>
+  <path d="M208 49V207M49 208H207" fill="none" stroke="#96DCCE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".15"/>
+  <path d="M32 144H61L79 108L98 170L123 62L150 193L174 108L191 144H224V194Q128 238 32 194Z" fill="url(#phosphor)"/>
+  <path d="M32 144H61L79 108L98 170L123 62L150 193L174 108L191 144H224" fill="none" stroke="#08D695" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" opacity=".19"/>
+  <path d="M32 144H61L79 108L98 170L123 62L150 193L174 108L191 144H224" fill="none" stroke="#6EFCD0" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

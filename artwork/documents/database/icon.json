@@ -27,5 +27,10 @@
     "sqlite",
     "db",
     "data"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

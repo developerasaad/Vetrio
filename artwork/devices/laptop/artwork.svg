@@ -14,19 +14,19 @@
       <rect x="44" y="66" width="168" height="106" rx="5"/>
     </clipPath>
   </defs>
-  <ellipse cx="128" cy="197" rx="106" ry="6" fill="#0B1321" fill-opacity="0.16"/>
+  <ellipse cx="128" cy="197" rx="106" ry="6" fill="#0B1321" fill-opacity="0.16" transform="translate(0 3)"/>
   <!-- Slim dark anodized display lid -->
-  <g id="lid">
+  <g id="lid" transform="translate(0 3)">
     <path d="M 48 56 L 208 56 C 215.7 56 222 62.3 222 70 L 222 178 L 34 178 L 34 70 C 34 62.3 40.3 56 48 56 Z"/>
   </g>
   <!-- Calm layered horizon wallpaper inside bezel -->
-  <g id="screen" clip-path="url(#lap-scr-clip)">
+  <g id="screen" clip-path="url(#lap-scr-clip)" transform="translate(0 3)">
     <g data-ref="geometry/horizon.svg#landscape" transform="translate(44 66) scale(0.84 0.8833333333333333)"/>
   </g>
   <!-- Tiny centered camera lens dot -->
-  <circle cx="128" cy="61.5" r="1.8" fill="#5A677A" fill-opacity="0.8"/>
+  <circle cx="128" cy="61.5" r="1.8" fill="#5A677A" fill-opacity="0.8" transform="translate(0 3)"/>
   <!-- Machined aluminum unibody base deck & center thumb notch -->
-  <g id="base">
+  <g id="base" transform="translate(0 3)">
     <path d="M 16 178 L 240 178 L 240 185 C 240 190.5 235.5 195 230 195 L 26 195 C 20.5 195 16 190.5 16 185 Z" fill="url(#lap-deck)"/>
     <path d="M 16 186 L 240 186 C 240 191 235.5 195 230 195 L 26 195 C 20.5 195 16 191 16 186 Z" fill="url(#lap-lip)"/>
     <!-- Crisp dark hinge bar -->

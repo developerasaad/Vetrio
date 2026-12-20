@@ -1,13 +1,19 @@
 {
   "schema": 1,
-  "version": "1.1.0",
+  "version": "1.5.0",
   "description": "Vetrio static lighting and depth conventions with restrained ground shadows and razor-sharp dual-edge separation.",
   "keyLight": {
-    "description": "Predominantly upper-left key illumination used consistently across all illustrative families.",
-    "vectorX": -0.34,
-    "vectorY": -0.94,
-    "gradientStart": [0.22, 0.0],
-    "gradientEnd": [0.78, 1.0]
+    "description": "Overhead light with a slight left bias. Reflections follow local surface normals.",
+    "vectorX": -0.08,
+    "vectorY": -0.997,
+    "gradientStart": [
+      0.46,
+      0
+    ],
+    "gradientEnd": [
+      0.54,
+      1
+    ]
   },
   "edges": {
     "description": "Dual-edge separation: fine darkened outer keyline paired with strictly inside-clipped upper specular rim.",
@@ -24,15 +30,15 @@
       "color": "#0A101A"
     },
     "ground": {
-      "dy": 5.5,
-      "blur": 6.5,
-      "opacity": 0.18,
+      "dy": 4.5,
+      "blur": 5.5,
+      "opacity": 0.165,
       "color": "#0A101A"
     },
     "elevated": {
       "dy": 5.0,
       "blur": 5.0,
-      "opacity": 0.20,
+      "opacity": 0.2,
       "color": "#0A101A"
     }
   }

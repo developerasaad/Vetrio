@@ -26,28 +26,29 @@
       <feOffset in="b" dx="0" dy="5.5" result="ob"/>
       <feFlood flood-color="#0A101A" flood-opacity="0.18" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
   </defs>
   <!-- Split daylight/midnight architectural tile -->
   <g id="body" filter="url(#app-sh)">
     <g clip-path="url(#app-tile-clip)">
       <!-- Left luminous daylight hemisphere -->
-      <rect x="24" y="24" width="104" height="208" fill="url(#app-day)"/>
-      <path d="M 24 168 C 56 148 90 154 120 166 L 120 232 L 24 232 Z" fill="#89B6E0" fill-opacity="0.62"/>
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#app-day)"/>
+      <path d="M 24.358,166.011 C 63.227,149.352 93.209,155.284 120,166 L 231.224,174.827 C 229.917,195.425 226.41,207.59 217,217 C 202,232 180,232 128,232 C 76,232 54,232 39,217 C 28.32,206.32 25.244,192.091 24.358,166.011 Z" fill="#89B6E0" fill-opacity="0.62"/>
       <!-- Sculpted golden sun with crisp halo -->
       <circle cx="76" cy="106" r="30" fill="#FFD970" fill-opacity="0.34"/>
       <circle cx="76" cy="106" r="20" fill="url(#app-sun)"/>
-
       <!-- Right serene midnight hemisphere -->
-      <rect x="128" y="24" width="104" height="208" fill="url(#app-night)"/>
-      <path d="M 128 166 C 158 154 192 148 232 168 L 232 232 L 128 232 Z" fill="#0B1020" fill-opacity="0.65"/>
+      <path d="M128 24C180 24 202 24 217 39C232 54 232 76 232 128C232 180 232 202 217 217C202 232 180 232 128 232Z" fill="url(#app-night)"/>
+      <path d="M128 166C158 154 192 148 230.9 168C229.8 191 227 207 217 217C202 232 180 232 128 232Z" fill="#0B1020" fill-opacity="0.65"/>
       <!-- Crisp crescent moon & subtle pinpoint stars -->
       <path d="M 187 90 A 20 20 0 1 0 202 120 A 16 16 0 1 1 187 90 Z" fill="url(#app-moon)"/>
       <circle cx="162" cy="76" r="2.6" fill="#E8F0FF" fill-opacity="0.9"/>
       <circle cx="202" cy="70" r="2" fill="#E8F0FF" fill-opacity="0.68"/>
       <circle cx="156" cy="132" r="1.8" fill="#E8F0FF" fill-opacity="0.52"/>
-
       <!-- Crisp center split seam -->
       <line x1="128" y1="24" x2="128" y2="232" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5"/>
     </g>

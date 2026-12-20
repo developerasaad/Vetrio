@@ -53,12 +53,11 @@ The first Phase 2 visual candidate was not visually approved. A corrective desig
 
 CURRENT CHECKPOINT
 
-Phase 2 — Design 1.4 candidate, awaiting owner review.
-Base revision a1da43f. The previous visual pass did not satisfy owner review.
-Reworked artwork or descriptors for 100 concepts, including all 25 applications. Shared palette changes also affect other illustrative assets.
-The three clock hands now share a pivot. Screen geometry fits the tablet chassis. Document labels use printed ink. The optimizer preserves gradient precision.
-Local verification — 231 concepts, 1,044 selections, 3 compatibility maps and nine passing pipeline tests. Compared all 331 action, status and emblem selections with the base revision using SHA-256 of optimized SVGs. All matched.
-The full build and artifact verification run in .github/workflows/build.yml. Review the resulting sheets before publishing a release or integrating into Tilanux. QtSvg remains unverified.
+Phase 2 — Design 1.5 candidate, awaiting owner review.
+Base revision d55dad8. Preserved the application enclosure. Refined optical materials and alignment across the seven illustrative families. Replaced the Settings faders, separated the circular application identities and corrected both clock dials. Added 23 compact drawings and selected compact artwork for default raster frames through 32 px.
+Review included 231 canonical concepts and both Trash states. All 331 functional SVG selections match the 1.4 baseline byte for byte.
+Local checks cover 1,067 selections, 3 compatibility maps, 11 pipeline tests and 3,844 catalogued assets. The renderer check covers resvg, QtSvg 6.8.2 and librsvg. Tilanux desktop integration and release approval remain separate.
+Review the comparison and exported previews before publishing a release.
 
 TRACKER MAINTENANCE
 

@@ -18,7 +18,7 @@
   <path d="M 128 116 L 106 83 A 40 40 0 0 1 136 77 Z" fill="#FFFFFF" fill-opacity="0.46"/>
   <circle cx="128" cy="116" r="14" fill="#E6ECF5" stroke="#6E7C91" stroke-width="3"/>
   <circle cx="128" cy="116" r="6" fill="#525F73"/>
-  <g fill="none" stroke="url(#label-ink)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="url(#label-ink)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1)">
     <line x1="99" y1="180" x2="99" y2="200"/>
     <path d="M 124 183 C 120 179 113 180 113 185 C 113 190 126 190 126 195 C 126 201 116 201 112 197"/>
     <ellipse cx="146" cy="190" rx="9" ry="10"/>

@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
@@ -17,7 +15,5 @@
       <path d="M76 179Q96 158 96 121C96 79 159 79 159 122Q159 163 133 200" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M96 193Q118 165 117 122C117 108 138 108 138 122Q138 160 116 197" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

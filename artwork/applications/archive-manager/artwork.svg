@@ -3,7 +3,6 @@
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
@@ -22,31 +21,21 @@
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g clip-path="url(#field)">
-    <rect x="102" y="12" width="52" height="235" rx="6" fill="url(#zip)"/>
-    <rect x="123" y="22" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="102" y="24" width="52" height="208" rx="0" fill="url(#zip)"/>
+    <rect x="123" y="24" width="30" height="8" rx="4" fill="url(#alloy)"/>
     <rect x="103" y="34" width="30" height="10" rx="4" fill="url(#alloy)"/>
     <rect x="123" y="46" width="30" height="10" rx="4" fill="url(#alloy)"/>
     <rect x="103" y="58" width="30" height="10" rx="4" fill="url(#alloy)"/>
     <rect x="123" y="70" width="30" height="10" rx="4" fill="url(#alloy)"/>
-    <rect x="103" y="82" width="30" height="10" rx="4" fill="url(#alloy)"/>
-    <rect x="123" y="94" width="30" height="10" rx="4" fill="url(#alloy)"/>
-    <rect x="103" y="106" width="30" height="10" rx="4" fill="url(#alloy)"/>
-    <rect x="123" y="118" width="30" height="10" rx="4" fill="url(#alloy)"/>
-    <rect x="103" y="130" width="30" height="10" rx="4" fill="url(#alloy)"/>
-    <rect x="123" y="142" width="30" height="10" rx="4" fill="url(#alloy)"/>
-    <rect x="103" y="154" width="30" height="10" rx="4" fill="url(#alloy)"/>
-    <rect x="123" y="166" width="30" height="10" rx="4" fill="url(#alloy)"/>
     <rect x="103" y="178" width="30" height="10" rx="4" fill="url(#alloy)"/>
     <rect x="123" y="190" width="30" height="10" rx="4" fill="url(#alloy)"/>
     <rect x="103" y="202" width="30" height="10" rx="4" fill="url(#alloy)"/>
     <rect x="123" y="214" width="30" height="10" rx="4" fill="url(#alloy)"/>
-    <rect x="103" y="226" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="226" width="30" height="6" rx="4" fill="url(#alloy)"/>
     <g filter="url(#lift)">
       <rect x="91" y="76" width="74" height="59" rx="21" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2.6"/>
       <rect x="109" y="92" width="38" height="19" rx="8" fill="#65311D"/>
       <path d="M116 101H140L151 170Q152 180 142 180H114Q104 180 105 170Z M119 145L117 165H139L137 145Z" fill="url(#gold)" fill-rule="evenodd" stroke="url(#rim)" stroke-width="2.6"/>
     </g>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

@@ -19,5 +19,10 @@
     "partition",
     "storage",
     "utility"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

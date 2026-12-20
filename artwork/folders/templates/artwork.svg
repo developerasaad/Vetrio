@@ -12,9 +12,9 @@
   <g id="front">
     <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
   </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".86" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark">
-    <g fill="none" stroke="#453422" stroke-width="5.2" stroke-linejoin="round">
+  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
+  <g id="mark" transform="translate(128 154) scale(1.04) translate(-128 -154)" opacity=".78">
+    <g fill="none" stroke="#102859" stroke-width="5.2" stroke-linejoin="round" data-role="paper-ink">
       <path d="M 108 128 L 138 128 L 148 138 L 148 180 L 108 180 Z"/>
       <line x1="117" y1="149" x2="139" y2="149"/>
       <line x1="117" y1="160" x2="139" y2="160"/>

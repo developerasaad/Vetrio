@@ -6,10 +6,30 @@
   "description": "Generic paper document sheet reusing Vetrio shared sheet and fold geometry.",
   "source": "artwork.svg",
   "layers": {
-    "sheet": { "material": "paper", "palette": "paper", "shadow": "ground" },
-    "fold-shadow": { "color": "foreground-strong", "opacity": 0.08 },
-    "fold": { "material": "paper", "palette": "alabaster" }
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "foreground-strong",
+      "opacity": 0.08
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
   },
   "provenance": "original",
-  "keywords": ["document", "file", "generic", "text"]
+  "keywords": [
+    "document",
+    "file",
+    "generic",
+    "text"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

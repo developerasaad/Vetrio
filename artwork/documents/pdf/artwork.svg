@@ -24,9 +24,9 @@
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
   <!-- Lit fold face: key-lit paper plane over the crease -->
-  <path d="M 166 20 L 166 53 C 166 59.08 170.92 64 177 64 L 210 64 Z" fill="url(#pdf-fold-light)"/>
+  <path fill="url(#pdf-fold-light)" data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   <!-- Structured publication layout grid (original geometric composition) -->
-  <rect x="68" y="54" width="66" height="8.5" rx="4.25" fill="#BD323B" fill-opacity="0.85"/>
+  <rect x="68" y="54" width="66" height="8.5" rx="4.25" fill="#BD323B" fill-opacity="0.85" data-role="paper-ink"/>
   <rect x="68" y="74" width="52" height="44" rx="6" fill="#F0DDE0"/>
   <rect x="76" y="83" width="36" height="5" rx="2.5" fill="#C94B53" fill-opacity="0.72"/>
   <rect x="76" y="94" width="28" height="4" rx="2" fill="#C94B53" fill-opacity="0.45"/>
@@ -37,7 +37,7 @@
   <rect x="130" y="112" width="50" height="5" rx="2.5" fill="#B6C0D0"/>
   <rect x="68" y="132" width="118" height="5" rx="2.5" fill="#C2CBD9"/>
   <rect x="68" y="144" width="98" height="5" rx="2.5" fill="#C2CBD9"/>
-  <g fill="none" stroke="url(#label-ink)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="url(#label-ink)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1)">
     <!-- P -->
     <path d="M 94 200 L 94 178 L 103 178 C 107.5 178 110 180.5 110 184 C 110 187.5 107.5 190 103 190 L 94 190"/>
     <!-- D -->

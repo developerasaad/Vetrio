@@ -8,7 +8,7 @@
   "layers": {
     "back": {
       "material": "matte",
-      "palette": "cobalt",
+      "palette": "cerulean",
       "shadow": "ground"
     },
     "sheet": {
@@ -17,7 +17,7 @@
     },
     "front": {
       "material": "frosted-glass",
-      "palette": "cobalt"
+      "palette": "cerulean"
     },
     "mark": {
       "color": "#102D54",

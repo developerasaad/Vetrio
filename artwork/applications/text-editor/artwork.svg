@@ -3,7 +3,6 @@
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
@@ -32,7 +31,5 @@
         <rect x="109" y="60" width="38" height="6" rx="1" fill="url(#alloy)"/>
       </g>
     </g>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

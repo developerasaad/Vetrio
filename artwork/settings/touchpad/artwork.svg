@@ -5,17 +5,19 @@
       <feOffset in="b" dx="0" dy="2.8" result="ob"/>
       <feFlood flood-color="#0B1320" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
     <clipPath id="touchp-clip">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
-    
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject">
+  <g id="subject" transform="translate(0 2)">
     <g filter="url(#touchp-sh)">
       <rect x="58" y="70" width="140" height="112" rx="20" fill="#2A3240"/>
       <rect x="58" y="70" width="140" height="112" rx="20" fill="none" stroke="#0D1219" stroke-opacity="0.5" stroke-width="2"/>

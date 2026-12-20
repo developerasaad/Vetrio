@@ -2,35 +2,29 @@
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
     <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    <linearGradient id="frame" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#FF88AF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#AC39E1" stop-opacity="1"/>
-      <stop offset="1" stop-color="#164CFF" stop-opacity="1"/>
+    <linearGradient id="beam" x1="0" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FF719F" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#CE37DB" stop-opacity="1"/>
+      <stop offset="1" stop-color="#3368F3" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="film" x1=".4" y1="0" x2=".6" y2="1">
+      <stop offset="0" stop-color="#F5E4FF" stop-opacity=".73"/>
+      <stop offset="0.5" stop-color="#B7B5FF" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#B6E9FF" stop-opacity=".52"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <g transform="rotate(-15 128 128)">
-      <rect x="57" y="57" width="142" height="142" rx="32" fill="url(#frame)" stroke="url(#rim)" stroke-width="2.6"/>
-    </g>
-    <g filter="url(#lift)">
-      <g transform="rotate(9 128 128)">
-        <rect x="56" y="56" width="144" height="144" rx="32" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
-      </g>
-    </g>
-    <g filter="url(#touch)">
-      <path d="M103 86Q103 75 114 81L178 119Q192 128 178 137L114 175Q103 181 103 170Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
-    </g>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
+  <path d="M52 124C52 71 85 49 120 64L196 103Q220 118 196 151L122 194C85 210 52 182 52 124Z" fill="url(#beam)"/>
+  <g filter="url(#lift)">
+    <path d="M87 76C87 61 98 55 111 62L200 113C215 122 215 134 200 143L111 194C98 201 87 195 87 180Z" fill="url(#film)" stroke="url(#rim)" stroke-width="2.6"/>
+  </g>
+  <path d="M91 77Q91 62 107 67L197 117Q209 126 199 135C165 107 131 110 91 163Z" fill="url(#shine)"/>
+  <g filter="url(#touch)">
+    <path d="M110 96Q110 87 119 92L172 122Q182 128 172 134L119 164Q110 169 110 160Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
   </g>
 </svg>

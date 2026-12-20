@@ -31,10 +31,10 @@
     </filter>
   </defs>
   <!-- Rigid linen archive parcel: same paper-board family as the document sheet -->
-  <g id="box">
+  <g id="box" transform="translate(0 -4)">
     <path d="M 60 40 L 196 40 C 210 40 220 50 220 64 L 220 198 C 220 212 208.8 224 194 224 L 62 224 C 47.2 224 36 212 36 198 L 36 64 C 36 50 46 40 60 40 Z" fill="url(#arc-front)"/>
   </g>
-  <g>
+  <g transform="translate(0 -4)">
     <!-- Lid: raised with thickness and top-light -->
     <path d="M 60 40 L 196 40 C 210 40 220 50 220 64 L 220 96 C 220 103 214.5 108 208 108 L 48 108 C 41.5 108 36 103 36 96 L 36 64 C 36 50 46 40 60 40 Z" fill="url(#arc-top)"/>
     <path d="M 42 44 L 150 44" stroke="#FFF6E4" stroke-opacity="0.8" stroke-width="2.2" stroke-linecap="round"/>

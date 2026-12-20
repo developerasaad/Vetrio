@@ -5,16 +5,20 @@
       <feOffset in="b" dx="0" dy="3" result="ob"/>
       <feFlood flood-color="#0A121E" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject" filter="url(#catengin-sh)">
+  <g id="subject" filter="url(#catengin-sh)" transform="translate(127 127) scale(1.22) translate(-128 -128)">
     <!-- Cast shadow of the instrument -->
     <g fill="none" stroke="#1B2530" stroke-opacity="0.35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" transform="translate(3,4)">
-      <line x1="120" y1="95" x2="88" y2="178"/><line x1="136" y1="95" x2="168" y2="178"/>
+      <line x1="120" y1="95" x2="88" y2="178"/>
+      <line x1="136" y1="95" x2="168" y2="178"/>
     </g>
     <!-- Steel legs with directional split shading -->
     <defs>

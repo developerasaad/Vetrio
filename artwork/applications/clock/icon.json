@@ -19,5 +19,10 @@
     "alarm",
     "timer",
     "stopwatch"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

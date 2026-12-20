@@ -5,7 +5,6 @@
     <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
@@ -33,7 +32,5 @@
       <circle cx="126" cy="108" r="28" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
       <path d="M74 173Q76 140 126 140Q176 140 178 173Q178 181 169 181H83Q74 181 74 173Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
     </g>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

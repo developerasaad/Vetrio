@@ -26,5 +26,10 @@
     "vcf",
     "contact",
     "address-book"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

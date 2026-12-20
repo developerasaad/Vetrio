@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
@@ -13,7 +12,5 @@
     <circle cx="128" cy="94" r="49" fill="#FFCF38" stroke="url(#rim)" stroke-width="2.6" opacity=".83"/>
     <circle cx="91" cy="152" r="49" fill="#FF478B" stroke="url(#rim)" stroke-width="2.6" opacity=".83"/>
     <circle cx="165" cy="152" r="49" fill="#24E7FF" stroke="url(#rim)" stroke-width="2.6" opacity=".83"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

@@ -12,11 +12,11 @@
   <g id="front">
     <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
   </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".86" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" opacity="0.68">
-    <g fill="none" stroke="#341740" stroke-width="5.2" stroke-linejoin="round">
+  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
+  <g id="mark" opacity=".78">
+    <g fill="none" stroke="#102859" stroke-width="5.2" stroke-linejoin="round" data-role="paper-ink">
       <rect x="98" y="131" width="60" height="44" rx="8"/>
     </g>
-    <path d="M 122 143 L 140 153 L 122 163 Z" fill="#341740" stroke="none"/>
+    <path d="M 122 143 L 140 153 L 122 163 Z" fill="#102859" stroke="none" data-role="paper-ink"/>
   </g>
 </svg>

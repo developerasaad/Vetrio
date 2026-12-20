@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
@@ -19,13 +17,11 @@
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g clip-path="url(#field)">
-    <rect x="24" y="20" width="22" height="220" rx="0" fill="url(#binding)"/>
+    <path d="M 46,222.602 L 46,33.398 C 60.974,24 83.504,24 128,24 C 180,24 202,24 217,39 C 232,54 232,76 232,128 C 232,180 232,202 217,217 C 202,232 180,232 128,232 C 83.504,232 60.974,232 46,222.602 Z" fill="url(#binding)"/>
     <path d="M65 167L101 81L137 167M78 139H125" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M184 116V166M183 140C183 102 144 108 144 141C144 174 183 179 183 140" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
     <g filter="url(#touch)">
-      <path d="M158 24H187V87L172 75L158 87Z" fill="url(#ribbon)"/>
+      <path d="M158 24.3L187 26V83L172.5 72L158 83Z" fill="url(#ribbon)"/>
     </g>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

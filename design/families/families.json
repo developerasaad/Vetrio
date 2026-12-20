@@ -1,124 +1,429 @@
 {
   "schema": 1,
-  "version": "1.2.0",
+  "version": "1.5.0",
   "description": "Vetrio family construction grids, optical footprints, allowed appearances, and default export profiles. Tile families (application, settings, category) share one authoritative continuous-curvature enclosure geometry in design/geometry/app-enclosure.svg; their nominalBody values describe that same shape and must not drift from it.",
   "families": {
     "application": {
       "kind": "illustrative",
-      "viewBox": [0, 0, 256, 256],
-      "nominalBody": [24, 24, 208, 208],
-      "safeContent": [56, 56, 144, 144],
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "nominalBody": [
+        24,
+        24,
+        208,
+        208
+      ],
+      "safeContent": [
+        56,
+        56,
+        144,
+        144
+      ],
       "cornerStyle": "continuous-rounded-52",
       "enclosureRef": "geometry/app-enclosure.svg#app-enclosure-shape",
-      "defaultAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"],
-      "defaultPngSizes": [16, 24, 32, 48, 64, 128, 256, 512],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ],
+      "defaultPngSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256,
+        512
+      ],
       "supportsNativeContainers": true,
-      "emblemAnchor": { "x": 162, "y": 162, "size": 74 }
+      "emblemAnchor": {
+        "x": 162,
+        "y": 162,
+        "size": 74
+      }
     },
     "folder": {
       "kind": "illustrative",
-      "viewBox": [0, 0, 256, 256],
-      "nominalBody": [20, 46, 217, 172],
-      "safeContent": [44, 102, 168, 96],
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "nominalBody": [
+        20,
+        46,
+        216,
+        170
+      ],
+      "safeContent": [
+        44,
+        106,
+        168,
+        96
+      ],
       "cornerStyle": "soft-tab-18",
-      "defaultAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"],
-      "defaultPngSizes": [16, 24, 32, 48, 64, 128, 256],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ],
+      "defaultPngSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
       "supportsNativeContainers": true,
-      "emblemAnchor": { "x": 172, "y": 150, "size": 68 }
+      "emblemAnchor": {
+        "x": 172,
+        "y": 150,
+        "size": 68
+      }
     },
     "document": {
       "kind": "illustrative",
-      "viewBox": [0, 0, 256, 256],
-      "nominalBody": [44, 20, 168, 216],
-      "safeContent": [64, 82, 128, 128],
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "nominalBody": [
+        44,
+        20,
+        168,
+        216
+      ],
+      "safeContent": [
+        64,
+        82,
+        128,
+        128
+      ],
       "cornerStyle": "crisp-sheet-16",
-      "defaultAppearances": ["default", "dark", "monochrome", "clear-light", "clear-dark", "tinted-light", "tinted-dark"],
-      "defaultPngSizes": [16, 24, 32, 48, 64, 128, 256],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "clear-light",
+        "clear-dark",
+        "tinted-light",
+        "tinted-dark"
+      ],
+      "defaultPngSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
       "supportsNativeContainers": true,
-      "emblemAnchor": { "x": 146, "y": 158, "size": 76 }
+      "emblemAnchor": {
+        "x": 146,
+        "y": 158,
+        "size": 76
+      }
     },
     "device": {
       "kind": "illustrative",
-      "viewBox": [0, 0, 256, 256],
-      "nominalBody": [20, 24, 216, 208],
-      "safeContent": [36, 38, 184, 180],
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "nominalBody": [
+        20,
+        24,
+        216,
+        208
+      ],
+      "safeContent": [
+        36,
+        38,
+        184,
+        180
+      ],
       "cornerStyle": "precision-industrial",
-      "defaultAppearances": ["default", "dark", "monochrome"],
-      "defaultPngSizes": [16, 24, 32, 48, 64, 128, 256],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome"
+      ],
+      "defaultPngSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
       "supportsNativeContainers": true,
-      "emblemAnchor": { "x": 158, "y": 158, "size": 74 }
+      "emblemAnchor": {
+        "x": 158,
+        "y": 158,
+        "size": 74
+      }
     },
     "system-object": {
       "kind": "illustrative",
-      "viewBox": [0, 0, 256, 256],
-      "nominalBody": [38, 24, 180, 208],
-      "safeContent": [52, 44, 152, 168],
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "nominalBody": [
+        38,
+        24,
+        180,
+        208
+      ],
+      "safeContent": [
+        52,
+        44,
+        152,
+        168
+      ],
       "cornerStyle": "sculpted-object",
-      "defaultAppearances": ["default", "dark", "monochrome"],
-      "defaultPngSizes": [16, 24, 32, 48, 64, 128, 256],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome"
+      ],
+      "defaultPngSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
       "supportsNativeContainers": true,
-      "emblemAnchor": { "x": 156, "y": 156, "size": 74 }
+      "emblemAnchor": {
+        "x": 156,
+        "y": 156,
+        "size": 74
+      }
     },
     "settings": {
       "kind": "illustrative",
-      "viewBox": [0, 0, 256, 256],
-      "nominalBody": [24, 24, 208, 208],
-      "safeContent": [56, 56, 144, 144],
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "nominalBody": [
+        24,
+        24,
+        208,
+        208
+      ],
+      "safeContent": [
+        56,
+        56,
+        144,
+        144
+      ],
       "cornerStyle": "continuous-rounded-52",
       "enclosureRef": "geometry/app-enclosure.svg#app-enclosure-shape",
-      "defaultAppearances": ["default", "dark", "monochrome", "tinted-light", "tinted-dark"],
-      "defaultPngSizes": [16, 24, 32, 48, 64, 128, 256],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome",
+        "tinted-light",
+        "tinted-dark"
+      ],
+      "defaultPngSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
       "supportsNativeContainers": false,
-      "emblemAnchor": { "x": 160, "y": 160, "size": 70 }
+      "emblemAnchor": {
+        "x": 160,
+        "y": 160,
+        "size": 70
+      }
     },
     "category": {
       "kind": "illustrative",
-      "viewBox": [0, 0, 256, 256],
-      "nominalBody": [24, 24, 208, 208],
-      "safeContent": [56, 56, 144, 144],
+      "viewBox": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "nominalBody": [
+        24,
+        24,
+        208,
+        208
+      ],
+      "safeContent": [
+        56,
+        56,
+        144,
+        144
+      ],
       "cornerStyle": "continuous-rounded-52",
       "enclosureRef": "geometry/app-enclosure.svg#app-enclosure-shape",
-      "defaultAppearances": ["default", "dark", "monochrome"],
-      "defaultPngSizes": [16, 24, 32, 48, 64, 128],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome"
+      ],
+      "defaultPngSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128
+      ],
       "supportsNativeContainers": false,
-      "emblemAnchor": { "x": 160, "y": 160, "size": 70 }
+      "emblemAnchor": {
+        "x": 160,
+        "y": 160,
+        "size": 70
+      }
     },
     "action": {
       "kind": "symbol",
-      "viewBox": [0, 0, 24, 24],
-      "nominalBody": [3, 3, 18, 18],
-      "safeContent": [3, 3, 18, 18],
+      "viewBox": [
+        0,
+        0,
+        24,
+        24
+      ],
+      "nominalBody": [
+        3,
+        3,
+        18,
+        18
+      ],
+      "safeContent": [
+        3,
+        3,
+        18,
+        18
+      ],
       "strokeWidth": 1.9,
       "lineCap": "round",
       "lineJoin": "round",
-      "defaultAppearances": ["default", "dark", "monochrome"],
-      "defaultPngSizes": [16, 22, 24, 32, 48],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome"
+      ],
+      "defaultPngSizes": [
+        16,
+        22,
+        24,
+        32,
+        48
+      ],
       "supportsNativeContainers": false,
       "supportsRecolorable": true
     },
     "status": {
       "kind": "symbol",
-      "viewBox": [0, 0, 24, 24],
-      "nominalBody": [2, 2, 20, 20],
-      "safeContent": [2, 2, 20, 20],
+      "viewBox": [
+        0,
+        0,
+        24,
+        24
+      ],
+      "nominalBody": [
+        2,
+        2,
+        20,
+        20
+      ],
+      "safeContent": [
+        2,
+        2,
+        20,
+        20
+      ],
       "strokeWidth": 1.85,
       "lineCap": "round",
       "lineJoin": "round",
-      "defaultAppearances": ["default", "dark", "monochrome"],
-      "defaultPngSizes": [16, 22, 24, 32, 48],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome"
+      ],
+      "defaultPngSizes": [
+        16,
+        22,
+        24,
+        32,
+        48
+      ],
       "supportsNativeContainers": false,
       "supportsRecolorable": true
     },
     "emblem": {
       "kind": "symbol",
-      "viewBox": [0, 0, 24, 24],
-      "nominalBody": [2, 2, 20, 20],
-      "safeContent": [3, 3, 18, 18],
+      "viewBox": [
+        0,
+        0,
+        24,
+        24
+      ],
+      "nominalBody": [
+        2,
+        2,
+        20,
+        20
+      ],
+      "safeContent": [
+        3,
+        3,
+        18,
+        18
+      ],
       "strokeWidth": 1.8,
       "lineCap": "round",
       "lineJoin": "round",
-      "defaultAppearances": ["default", "dark", "monochrome"],
-      "defaultPngSizes": [16, 24, 32, 48],
+      "defaultAppearances": [
+        "default",
+        "dark",
+        "monochrome"
+      ],
+      "defaultPngSizes": [
+        16,
+        24,
+        32,
+        48
+      ],
       "supportsNativeContainers": false,
       "supportsRecolorable": false
     }

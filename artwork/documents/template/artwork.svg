@@ -18,7 +18,7 @@
   <line x1="88" y1="96" x2="168" y2="96" stroke="#7BA0C4" stroke-width="4" stroke-linecap="round"/>
   <line x1="88" y1="114" x2="152" y2="114" stroke="#9BB6D1" stroke-width="4" stroke-linecap="round"/>
   <line x1="88" y1="132" x2="136" y2="132" stroke="#9BB6D1" stroke-width="4" stroke-linecap="round"/>
-  <g fill="none" stroke="url(#label-ink)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="url(#label-ink)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1)">
     <path d="M 92 180 L 108 180 M 100 180 L 100 200"/>
     <path d="M 118 200 L 118 180 L 126 192 L 134 180 L 134 200"/>
     <path d="M 146 200 L 146 180 L 154 180 C 159 180 161 183 161 186 C 161 189 159 191 154 191 L 146 191"/>

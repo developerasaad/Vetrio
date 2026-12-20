@@ -3,46 +3,14 @@
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
     <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <g filter="url(#lift)">
-      <g transform="rotate(0 128 128)">
-        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
-      </g>
-      <g transform="rotate(45 128 128)">
-        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
-      </g>
-      <g transform="rotate(90 128 128)">
-        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
-      </g>
-      <g transform="rotate(135 128 128)">
-        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
-      </g>
-      <g transform="rotate(180 128 128)">
-        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
-      </g>
-      <g transform="rotate(225 128 128)">
-        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
-      </g>
-      <g transform="rotate(270 128 128)">
-        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
-      </g>
-      <g transform="rotate(315 128 128)">
-        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
-      </g>
-      <circle cx="128" cy="128" r="61" fill="url(#opal)"/>
-      <circle cx="128" cy="128" r="31" fill="#304465" stroke="url(#rim)" stroke-width="2.6"/>
-      <circle cx="128" cy="128" r="21" fill="url(#ice)"/>
-    </g>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
+  <g filter="url(#touch)">
+    <path d="M104.66 71.64 Q113.29 68.80 113.77 66.63 L116.70 52.84 Q118.22 50.62 121.27 50.29 L134.73 50.29 Q137.78 50.62 139.30 52.84 L142.23 66.63 Q142.71 68.80 151.34 71.64 Q159.46 75.74 161.34 74.54 L173.15 66.87 Q175.81 66.37 178.19 68.29 L187.71 77.81 Q189.63 80.19 189.13 82.85 L181.46 94.66 Q180.26 96.54 184.36 104.66 Q187.20 113.29 189.37 113.77 L203.16 116.70 Q205.38 118.22 205.71 121.27 L205.71 134.73 Q205.38 137.78 203.16 139.30 L189.37 142.23 Q187.20 142.71 184.36 151.34 Q180.26 159.46 181.46 161.34 L189.13 173.15 Q189.63 175.81 187.71 178.19 L178.19 187.71 Q175.81 189.63 173.15 189.13 L161.34 181.46 Q159.46 180.26 151.34 184.36 Q142.71 187.20 142.23 189.37 L139.30 203.16 Q137.78 205.38 134.73 205.71 L121.27 205.71 Q118.22 205.38 116.70 203.16 L113.77 189.37 Q113.29 187.20 104.66 184.36 Q96.54 180.26 94.66 181.46 L82.85 189.13 Q80.19 189.63 77.81 187.71 L68.29 178.19 Q66.37 175.81 66.87 173.15 L74.54 161.34 Q75.74 159.46 71.64 151.34 Q68.80 142.71 66.63 142.23 L52.84 139.30 Q50.62 137.78 50.29 134.73 L50.29 121.27 Q50.62 118.22 52.84 116.70 L66.63 113.77 Q68.80 113.29 71.64 104.66 Q75.74 96.54 74.54 94.66 L66.87 82.85 Q66.37 80.19 68.29 77.81 L77.81 68.29 Q80.19 66.37 82.85 66.87 L94.66 74.54 Q96.54 75.74 104.66 71.64Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+    <circle cx="128" cy="128" r="30" fill="#354663"/>
+    <circle cx="128" cy="128" r="22" fill="url(#ice)"/>
   </g>
 </svg>

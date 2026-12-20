@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <g id="body">
+  <g id="body" transform="translate(0 -8)">
     <path d="M 74 78 L 182 78 C 208 78 226 102 232 146 C 236 176 220 198 202 198 C 188 198 180 184 170 170 L 86 170 C 76 184 68 198 54 198 C 36 198 20 176 24 146 C 30 102 48 78 74 78 Z"/>
   </g>
   <!-- Cross D-pad -->
-  <path d="M 74 106 L 86 106 L 86 120 L 100 120 L 100 132 L 86 132 L 86 146 L 74 146 L 74 132 L 60 132 L 60 120 L 74 120 Z" fill="#C4CDD9"/>
+  <path d="M 74 106 L 86 106 L 86 120 L 100 120 L 100 132 L 86 132 L 86 146 L 74 146 L 74 132 L 60 132 L 60 120 L 74 120 Z" fill="#C4CDD9" transform="translate(0 -8)"/>
   <!-- Accent face buttons -->
-  <circle cx="176" cy="112" r="8" fill="#52B89A"/>
-  <circle cx="194" cy="126" r="8" fill="#E36468"/>
-  <circle cx="176" cy="140" r="8" fill="#589AD9"/>
-  <circle cx="158" cy="126" r="8" fill="#E6B24C"/>
+  <circle cx="176" cy="112" r="8" fill="#52B89A" transform="translate(0 -8)"/>
+  <circle cx="194" cy="126" r="8" fill="#E36468" transform="translate(0 -8)"/>
+  <circle cx="176" cy="140" r="8" fill="#589AD9" transform="translate(0 -8)"/>
+  <circle cx="158" cy="126" r="8" fill="#E6B24C" transform="translate(0 -8)"/>
   <!-- Center home bar -->
-  <rect x="116" y="102" width="24" height="6" rx="3" fill="#7D8A9E"/>
+  <rect x="116" y="102" width="24" height="6" rx="3" fill="#7D8A9E" transform="translate(0 -8)"/>
 </svg>

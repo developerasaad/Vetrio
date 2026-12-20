@@ -2,7 +2,6 @@
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
@@ -21,12 +20,10 @@
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g clip-path="url(#field)">
-    <path d="M10 12H245V83H10Z" fill="url(#header)"/>
+    <path d="M24 128C24 76 24 54 39 39C54 24 76 24 128 24C180 24 202 24 217 39C232 54 232 76 232 128L24 128Z" fill="url(#header)"/>
     <g filter="url(#touch)">
-      <path d="M15 77H245V246H15Z" fill="url(#leaf)" stroke="url(#rim)" stroke-width="2.6"/>
+      <path d="M 25.082,77 L 230.918,77 C 232,89.908 232,106.355 232,128 C 232,180 232,202 217,217 C 202,232 180,232 128,232 C 76,232 54,232 39,217 C 24,202 24,180 24,128 C 24,106.355 24,89.908 25.082,77 Z" fill="url(#leaf)" stroke="url(#rim)" stroke-width="2.6"/>
     </g>
-    <path d="M73 126L98 109V189M126 111H188L146 189" fill="none" stroke="#111A2D" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
+    <path d="M72 125L96 108V190M126 110H186L145 190" fill="none" stroke="#111A2D" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

@@ -16,7 +16,7 @@
   </g>
   <circle cx="128" cy="96" r="18" fill="#B58238" data-role="paper-ink"/>
   <path d="M 94 148 C 94 128 109 118 128 118 C 147 118 162 128 162 148 Z" fill="#B58238" data-role="paper-ink"/>
-  <g fill="none" stroke="url(#label-ink)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="url(#label-ink)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(1 1)">
     <path d="M 94 180 L 103 200 L 112 180"/>
     <path d="M 134 183 C 131 179 121 180 121 190 C 121 200 131 201 134 197"/>
     <path d="M 145 200 V 180 H 160 M 145 190 H 157"/>

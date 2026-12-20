@@ -14,7 +14,7 @@
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <rect x="68" y="64" width="76" height="10" rx="5" fill="#2C64A8" fill-opacity="0.88"/>
+  <rect x="68" y="64" width="76" height="10" rx="5" fill="#2C64A8" fill-opacity="0.88" data-role="paper-ink"/>
   <g fill="#B9C5D6">
     <rect x="68" y="88" width="118" height="6" rx="3"/>
     <rect x="68" y="104" width="118" height="6" rx="3"/>
@@ -22,7 +22,7 @@
     <rect x="68" y="136" width="112" height="6" rx="3"/>
     <rect x="68" y="152" width="74" height="6" rx="3"/>
   </g>
-  <g fill="none" stroke="url(#label-ink)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="url(#label-ink)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(3 1)">
     <path d="M 90 180 L 90 200 L 98 200 C 104 200 107 196 107 190 C 107 184 104 180 98 180 Z"/>
     <ellipse cx="126" cy="190" rx="8.5" ry="10"/>
     <path d="M 157 183 C 154 179 144 180 144 190 C 144 200 154 201 157 197"/>

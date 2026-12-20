@@ -27,5 +27,10 @@
     "ttf",
     "otf",
     "woff"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

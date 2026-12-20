@@ -292,7 +292,7 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
         ld.text((28, ry + 26), iid, fill=INK_DARK, font=f_lbl)
         x_cur = 250
         for sz in sizes:
-            opt = "compact" if (sz <= 24 and "compact" in icon.optical_sizes) else None
+            opt = "compact" if (sz <= 32 and "compact" in icon.optical_sizes) else None
             svg_b = _compose_opt(icon, design, optical_size=opt)
             _paste_svg(leg, svg_b, x_cur, ry + (64 - sz) // 2, sz)
             ld.text((x_cur, ry + 66), f"{sz}px" + ("*" if opt else ""), fill=(95, 105, 120, 255), font=_font(10))

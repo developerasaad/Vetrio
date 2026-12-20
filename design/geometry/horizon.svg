@@ -13,9 +13,9 @@
         <stop offset="1" stop-color="#2638CF" stop-opacity="1"/>
       </linearGradient>
     </defs>
-    <rect x="0" y="0" width="200" height="120" rx="0" fill="url(#horizon)"/>
-    <path d="M0 83Q35 24 100 50T200 1V120H0Z" fill="url(#surface)"/>
-    <path d="M0 113C72 30 126 127 200 36V120H0Z" fill="url(#surface)" stroke="#B3FCFF" stroke-width="1"/>
-    <path d="M0 118Q48 66 124 116L200 84V120H0Z" fill="#151DAA" opacity=".45"/>
+    <rect x="0" y="0" width="200" height="120" rx="7" fill="url(#horizon)"/>
+    <path d="M0 83Q35 24 100 50Q165 76 200 8V113Q200 120 193 120H7Q0 120 0 113Z" fill="url(#surface)"/>
+    <path d="M0 113C72 30 126 127 200 36V113Q200 120 193 120H7Q0 120 0 113Z" fill="url(#surface)" stroke="#B3FCFF" stroke-width="1"/>
+    <path d="M1 115Q48 66 124 116L200 84V113Q200 120 193 120H7Q0 120 0 113Z" fill="#151DAA" opacity=".45"/>
   </g>
 </svg>

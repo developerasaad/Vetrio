@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.4.0",
+  "version": "1.5.0",
   "colorSpace": "sRGB",
   "description": "Vetrio sRGB ramps. Clear fields move from a cooler highlight into a chromatic shadow.",
   "palettes": {
@@ -13,17 +13,17 @@
       "ink": "#FFFFFF"
     },
     "cerulean": {
-      "light": "#68E4FF",
-      "mid": "#129FFD",
-      "dark": "#0962E9",
+      "light": "#77DBFF",
+      "mid": "#2A9BFA",
+      "dark": "#095DDF",
       "rimLight": "#CBE8FC",
       "rimDark": "#113352",
       "ink": "#FFFFFF"
     },
     "teal": {
-      "light": "#5EE9D1",
-      "mid": "#00ABAA",
-      "dark": "#006785",
+      "light": "#63DFD1",
+      "mid": "#13AAA9",
+      "dark": "#006B86",
       "rimLight": "#B2E6DF",
       "rimDark": "#0B2E2C",
       "ink": "#FFFFFF"
@@ -37,9 +37,9 @@
       "ink": "#FFFFFF"
     },
     "amber": {
-      "light": "#FFDB68",
-      "mid": "#FFA129",
-      "dark": "#E25B16",
+      "light": "#FFDD85",
+      "mid": "#FBA83A",
+      "dark": "#D76A1F",
       "rimLight": "#FDE6B3",
       "rimDark": "#593306",
       "ink": "#2A1A06"
@@ -53,41 +53,41 @@
       "ink": "#FFFFFF"
     },
     "crimson": {
-      "light": "#FF8874",
-      "mid": "#FF365D",
-      "dark": "#C20E52",
+      "light": "#FF897F",
+      "mid": "#F73255",
+      "dark": "#B41548",
       "rimLight": "#F7B5B8",
       "rimDark": "#4A0D12",
       "ink": "#FFFFFF"
     },
     "indigo": {
-      "light": "#919BFF",
-      "mid": "#5653EE",
-      "dark": "#3021A7",
+      "light": "#8998F4",
+      "mid": "#545BE0",
+      "dark": "#3930A5",
       "rimLight": "#C5CCFA",
       "rimDark": "#14183B",
       "ink": "#FFFFFF"
     },
     "plum": {
-      "light": "#ECA0FC",
-      "mid": "#B64AE3",
-      "dark": "#6622AB",
+      "light": "#DD97F2",
+      "mid": "#A44CCD",
+      "dark": "#6836A7",
       "rimLight": "#DFC0EA",
       "rimDark": "#2A1433",
       "ink": "#FFFFFF"
     },
     "graphite": {
-      "light": "#3E495D",
-      "mid": "#182136",
-      "dark": "#080E1E",
+      "light": "#3C4658",
+      "mid": "#192232",
+      "dark": "#090F1B",
       "rimLight": "#8D97A8",
       "rimDark": "#06080C",
       "ink": "#F0F4FA"
     },
     "slate": {
-      "light": "#A9BDD6",
-      "mid": "#647CA0",
-      "dark": "#354563",
+      "light": "#A3B4CA",
+      "mid": "#617594",
+      "dark": "#354361",
       "rimLight": "#D0D8E5",
       "rimDark": "#1B212A",
       "ink": "#FFFFFF"

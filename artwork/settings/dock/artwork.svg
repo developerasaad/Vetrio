@@ -5,7 +5,10 @@
       <feOffset in="b" dx="0" dy="4" result="ob"/>
       <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
     <radialGradient id="dck-app" cx="0.35" cy="0.3" r="0.8">
       <stop offset="0" stop-color="#9ED2F8"/>
@@ -15,7 +18,7 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject" filter="url(#dck-sh)">
+  <g id="subject" filter="url(#dck-sh)" transform="translate(128 131) scale(0.94) translate(-128 -128)">
     <rect x="50" y="57" width="156" height="132" rx="22" fill="url(#dck-app)" stroke="#B7F6FF" stroke-width="3"/>
     <path d="M51 143 Q105 79 153 127 T205 110 V168 Q205 188 185 188 H70 Q51 188 51 168Z" fill="#214CAB"/>
     <rect x="40" y="140" width="176" height="54" rx="18" fill="#E2FFFF" fill-opacity=".68" stroke="#FFFFFF" stroke-width="2"/>

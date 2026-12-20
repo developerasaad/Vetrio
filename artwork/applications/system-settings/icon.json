@@ -3,7 +3,7 @@
   "id": "application/system-settings",
   "family": "application",
   "title": "System Settings",
-  "description": "Three independently set crystal faders in milled silver tracks.",
+  "description": "A satin adjustment wheel with six radial bridges, a recessed track and a glass bearing.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "preferences",
     "system",
     "controls"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

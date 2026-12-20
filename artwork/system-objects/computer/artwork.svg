@@ -9,13 +9,13 @@
       <rect x="34" y="42" width="188" height="122" rx="10"/>
     </clipPath>
   </defs>
-  <rect x="106" y="172" width="44" height="36" fill="url(#sys-stand)"/>
-  <path d="M 80 208 C 80 202 88 200 96 200 L 160 200 C 168 200 176 202 176 208 L 176 212 C 176 214 174 216 171 216 L 85 216 C 82 216 80 214 80 212 Z" fill="url(#sys-stand)"/>
-  <g id="body">
+  <rect x="106" y="172" width="44" height="36" fill="url(#sys-stand)" transform="translate(0 4)"/>
+  <path d="M 80 208 C 80 202 88 200 96 200 L 160 200 C 168 200 176 202 176 208 L 176 212 C 176 214 174 216 171 216 L 85 216 C 82 216 80 214 80 212 Z" fill="url(#sys-stand)" transform="translate(0 4)"/>
+  <g id="body" transform="translate(0 4)">
     <rect x="24" y="32" width="208" height="146" rx="18"/>
   </g>
-  <g clip-path="url(#sys-clip)">
+  <g clip-path="url(#sys-clip)" transform="translate(0 4)">
     <g data-ref="geometry/horizon.svg#landscape" transform="translate(34 42) scale(0.94 1.0166666666666666)"/>
   </g>
-  <rect x="34" y="42" width="188" height="122" rx="10" fill="none" stroke="#0C131E" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="34" y="42" width="188" height="122" rx="10" fill="none" stroke="#0C131E" stroke-opacity="0.5" stroke-width="1.5" transform="translate(0 4)"/>
 </svg>

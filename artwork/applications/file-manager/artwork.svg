@@ -2,47 +2,37 @@
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
     <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
     <linearGradient id="deep" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#004DBD" stop-opacity="1"/>
-      <stop offset="1" stop-color="#1D1CA0" stop-opacity="1"/>
+      <stop offset="0" stop-color="#0064D7" stop-opacity="1"/>
+      <stop offset="1" stop-color="#033598" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#AAFAFF" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0FA4F9" stop-opacity="1"/>
+      <stop offset="0" stop-color="#C5F9FF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#54D0FF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2580F0" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="cover" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#B6F7FF" stop-opacity=".85"/>
-      <stop offset="0.3333" stop-color="#52D9FF" stop-opacity=".83"/>
-      <stop offset="0.6667" stop-color="#108DFF" stop-opacity=".96"/>
-      <stop offset="1" stop-color="#0750DC" stop-opacity="1"/>
+      <stop offset="0" stop-color="#8FE8FF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#3AB8FB" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#1382F7" stop-opacity="1"/>
+      <stop offset="1" stop-color="#085AD9" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <path d="M16 93H72Q86 93 99 77L114 59Q122 49 137 49H246V242H16Z" fill="url(#deep)"/>
-    <g filter="url(#lift)">
-      <g transform="rotate(-10 128 128)">
-        <rect x="44" y="82" width="168" height="127" rx="15" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
-      </g>
-    </g>
-    <g filter="url(#touch)">
-      <g transform="rotate(6 128 128)">
-        <rect x="50" y="94" width="176" height="138" rx="16" fill="url(#sky)" stroke="url(#rim)" stroke-width="2.6"/>
-      </g>
-    </g>
-    <g filter="url(#touch)">
-      <path d="M14 104 H82 C106 104 111 128 139 128 H244 V249H14Z" fill="url(#cover)" stroke="url(#rim)" stroke-width="2.6"/>
-    </g>
-    <path d="M24 109H82 C106 109 111 133 139 133H232 V149 C146 151 84 126 24 192Z" fill="url(#shine)"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
+  <path d="M24.5 91H72C101 91 103 56 134 56H204Q227 56 230 72L232 128H25Z" fill="url(#deep)"/>
+  <g filter="url(#touch)">
+    <path d="M42 107Q41 93 56 90L185 67Q203 64 205 80L211 143H47Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
   </g>
+  <g filter="url(#touch)">
+    <path d="M48 113Q48 93 68 94L199 108Q215 110 214 127L211 187H48Z" fill="url(#sky)" stroke="url(#rim)" stroke-width="2.6"/>
+  </g>
+  <g filter="url(#touch)">
+    <path d="M24 126L24.2 106H79C105 106 112 129 141 129H232C232 180 232 202 217 217C202 232 180 232 128 232C76 232 54 232 39 217C24 202 24 180 24 128Z" fill="url(#cover)"/>
+  </g>
+  <path d="M25.5 107H79C105 107 112 130 141 130H230" fill="none" stroke="url(#rim)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 111H78C103 111 113 135 142 135H231V150C150 137 81 139 25 177Z" fill="url(#shine)"/>
 </svg>

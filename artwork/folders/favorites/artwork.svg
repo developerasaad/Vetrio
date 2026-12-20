@@ -12,8 +12,8 @@
   <g id="front">
     <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
   </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".86" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" opacity="0.68">
-    <path d="M 128 124 L 136.5 142.5 L 157 144.8 L 141.8 158.8 L 145.9 179 L 128 168.8 L 110.1 179 L 114.2 158.8 L 99 144.8 L 119.5 142.5 Z" fill="#543006" stroke="none"/>
+  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
+  <g id="mark" opacity=".78" transform="translate(128 156) scale(1.04) translate(-128 -154)">
+    <path d="M 128 124 L 136.5 142.5 L 157 144.8 L 141.8 158.8 L 145.9 179 L 128 168.8 L 110.1 179 L 114.2 158.8 L 99 144.8 L 119.5 142.5 Z" fill="#73251B" stroke="none" data-role="paper-ink"/>
   </g>
 </svg>

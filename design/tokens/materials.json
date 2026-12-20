@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.3.0",
-  "description": "Vetrio static SVG material recipes resolved at build time. Each recipe expresses the layer's optical role in the authored depth stack. v1.3 adds the inward-optical treatment envelope: directional specular reflections (upper-left key light with faint counter-light below), an inner material boundary hairline for translucent planes, interior luminosity control for recessed surfaces, and stronger contact-shadow separation between stacked layers. Edge placement is chosen from each surface's lightness relationship rather than applied uniformly.",
+  "version": "1.5.0",
+  "description": "Static SVG material recipes. Use a fine inner rim and a weaker return light on transmitting surfaces. Opaque planes rely on local contrast.",
   "materials": {
     "clear-glass": {
       "description": "Translucent optical plane above underlying content: top-retained colour, increased transmission below, paired inner specular rim plus fine outer darkened keyline.",
@@ -10,17 +10,17 @@
         {
           "offset": 0.0,
           "role": "light",
-          "opacity": 0.97
+          "opacity": 0.995
         },
         {
           "offset": 0.42,
           "role": "mid",
-          "opacity": 0.9
+          "opacity": 0.965
         },
         {
           "offset": 1.0,
           "role": "dark",
-          "opacity": 0.86
+          "opacity": 0.94
         }
       ],
       "rimStroke": {
@@ -41,7 +41,7 @@
         "blur": 2.6,
         "opacity": 0.18
       },
-      "fillOpacity": 0.95,
+      "fillOpacity": 0.99,
       "supportsAppearances": [
         "default",
         "dark",
@@ -54,12 +54,12 @@
       "innerBoundary": {
         "role": "rimLight",
         "width": 1.0,
-        "opacity": 0.34
+        "opacity": 0.23
       },
       "counterLight": {
         "role": "rimLight",
         "width": 1.0,
-        "opacity": 0.16
+        "opacity": 0.12
       },
       "innerLuminosity": {
         "cx": 0.5,
@@ -337,7 +337,7 @@
       ]
     },
     "flat": {
-      "description": "Pure solid fill or stroke with no gradient, bevel, or gloss \u2014 used for glyphs and functional symbols.",
+      "description": "Pure solid fill or stroke with no gradient, bevel, or gloss — used for glyphs and functional symbols.",
       "type": "flat",
       "fillOpacity": 1.0,
       "supportsAppearances": [

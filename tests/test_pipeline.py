@@ -186,3 +186,37 @@ def test_optimizer_keeps_gradient_stop_precision() -> None:
 
     svg = b'<svg xmlns="http://www.w3.org/2000/svg"><linearGradient id="g"><stop offset="0.3333"/></linearGradient></svg>'
     assert etree.fromstring(optimize_svg(svg)).find(".//{*}stop").get("offset") == "0.3333"
+
+
+def test_dial_index_spacing() -> None:
+    from lxml import etree
+
+    for source in ("applications/clock/artwork.svg", "applications/clock/compact.svg",
+                   "settings/datetime/artwork.svg"):
+        doc = etree.parse(str(REPO_ROOT / "artwork" / source))
+        hours = doc.xpath('//*[@id="hour-indices"]/*')
+        assert [e.get("transform") for e in hours] == [
+            f"rotate({angle} 128 128)" for angle in range(0, 360, 30)
+        ]
+        assert len({e[0].get("d") for e in hours}) == 1
+        minutes = doc.xpath('//*[@id="minute-indices"]/*')
+        assert len(minutes) == (48 if source == "applications/clock/artwork.svg" else 0)
+
+
+def test_compact_master_reaches_png_and_native_frames(tmp_path: Path) -> None:
+    from PIL import Image
+
+    build_all(REPO_ROOT, tmp_path / "icons", icon_ids=["application/clock"],
+              formats=("svg", "png", "ico", "icns"), with_previews=False)
+    out = tmp_path / "icons"
+    svg = out / "svg/application"
+    ico = Image.open(out / "ico/application/clock.ico")
+    icns = (out / "icns/application/clock.icns").read_bytes()
+    for size in (16, 24, 32, 48):
+        name = "clock--compact" if size <= 32 else "clock"
+        expected = render_png_bytes((svg / f"{name}.svg").read_bytes(), size)
+        png = out / f"png/{size}/application/clock.png"
+        assert png.read_bytes() == expected
+        assert ico.ico.getimage((size, size)).convert("RGBA").tobytes() == Image.open(png).convert("RGBA").tobytes()
+        if size in (16, 32):
+            assert expected in icns

@@ -150,6 +150,20 @@ def _process_icon(
                     **rsvg_metrics,
                 })
 
+        is_primary = (
+            resolved.appearance == "default"
+            and resolved.optical_size is None
+            and not resolved.rtl
+            and (resolved.state is None or resolved.state == icon.default_state)
+        )
+        # Prime the shared cache so PNG, ICO and ICNS use the same optical master.
+        if is_primary and "compact" in icon.optical_sizes and set(formats) & {"png", "ico", "icns"}:
+            compact = resolve_selection(icon, design, optical_size="compact", state=resolved.state)
+            compact_svg = optimize_svg(compose_svg(compact, design))
+            validate_svg_bytes(compact_svg, compact.selection_key)
+            for size in (16, 22, 24, 32):
+                png_cache[size] = render_png_bytes(compact_svg, size)
+
         if "png" in formats:
             png_sizes = icon.png_sizes or family.default_png_sizes
             # Emit all configured sizes for default base; 128/24 for alternate appearances to stay purposeful.
@@ -186,13 +200,6 @@ def _process_icon(
                     size_bytes=len(png_bytes),
                 ))
 
-        # Native containers and WebP on primary default non-RTL non-compact forms where applicable.
-        is_primary = (
-            resolved.appearance == "default"
-            and resolved.optical_size is None
-            and not resolved.rtl
-            and (resolved.state is None or resolved.state == icon.default_state)
-        )
         allow_native = (
             icon.export_native_containers
             if icon.export_native_containers is not None

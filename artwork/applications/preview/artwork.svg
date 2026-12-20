@@ -10,9 +10,6 @@
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
-    <clipPath id="reading">
-      <circle cx="139" cy="131" r="41" fill="#FFFFFF"/>
-    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
@@ -28,14 +25,10 @@
       <path d="M165 158L202 197" fill="none" stroke="#111A2D" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="139" cy="131" r="46" fill="url(#ice)" stroke="url(#alloy)" stroke-width="10"/>
     </g>
-    <g clip-path="url(#reading)">
-      <g transform="rotate(-8 128 128)">
-        <rect x="103" y="93" width="70" height="80" rx="0" fill="url(#opal)"/>
-        <path d="M94 101H176M94 125H164M94 149H170" fill="none" stroke="#48689C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-      </g>
+    <g transform="rotate(-8 139 131)">
+      <circle cx="139" cy="131" r="41" fill="url(#opal)"/>
+      <path d="M115 110H163M104 131H172M114 152H157" fill="none" stroke="#48689C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
     <circle cx="139" cy="131" r="41" fill="url(#shine)"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

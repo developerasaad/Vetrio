@@ -25,7 +25,7 @@
     <path d="M 90 114 A 38 12 0 0 0 166 114"/>
     <path d="M 90 136 A 38 12 0 0 0 166 136"/>
   </g>
-  <g fill="none" stroke="url(#label-ink)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="url(#label-ink)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1)">
     <path d="M 102 183 C 98 179 91 180 91 185 C 91 190 104 190 104 195 C 104 201 94 201 90 197"/>
     <ellipse cx="124" cy="190" rx="8.5" ry="10"/>
     <path d="M 127 195 L 134 202"/>

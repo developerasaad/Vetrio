@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <path d="M20 194V68Q20 46 43 46H86C109 46 106 65 130 65H214Q236 65 236 88V194Q236 216 213 216H43Q20 216 20 194Z" fill="none" id="folder-back-shape"/>
-  <path d="M28 100V91Q28 78 43 78L209 71Q228 70 228 86V172Q228 184 213 184H43Q28 184 28 171Z" fill="none" id="folder-sheet-shape"/>
-  <path d="M19 111Q18 89 41 89H98C114 89 118 99 136 99H216Q238 99 237 121L234 193Q233 216 210 216H46Q23 216 22 193Z" fill="none" id="folder-front-shape"/>
+  <path d="M28 100V92Q28 77 43 77L212 72Q228 72 228 87V172Q228 184 213 184H43Q28 184 28 171Z" fill="none" id="folder-sheet-shape"/>
+  <path d="M20 111Q20 89 42 89H94C114 89 118 99 138 99H214Q236 99 236 121V193Q236 216 213 216H43Q20 216 20 193Z" fill="none" id="folder-front-shape"/>
 </svg>

@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
     <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
@@ -21,12 +19,10 @@
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
   <g clip-path="url(#field)">
-    <path d="M10 170Q112 58 245 85V245H10Z" fill="url(#wash)"/>
+    <path d="M 24.113,155.314 Q 115.715,65.156 231.309,82.576 C 232,94.568 232,109.355 232,128 C 232,180 232,202 217,217 C 202,232 180,232 128,232 C 76,232 54,232 39,217 C 26.943,204.943 24.577,188.363 24.113,155.314 Z" fill="url(#wash)"/>
     <g filter="url(#lift)">
       <path d="M72 83L125 128L72 173" fill="none" stroke="url(#mint)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
       <rect x="132" y="161" width="62" height="19" rx="8" fill="url(#opal)"/>
     </g>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

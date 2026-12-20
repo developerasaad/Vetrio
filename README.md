@@ -5,24 +5,28 @@ Original curated vector icon library and offline asset production pipeline desig
 - **Owner & Author:** Asaad Khan
 - **Repository:** https://github.com/developerasaad/Vetrio.git
 - **License:** Vetrio Community License 1.0 (LicenseRef-Vetrio-Community-1.0) for first-party code, design definitions, and original artwork (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
-- **Status:** Phase 2 · Design 1.4 candidate awaiting visual review.
+- **Status:** Phase 2 · Design 1.5 candidate awaiting visual review.
 
 Vetrio delivers finished, self-contained SVG assets alongside deterministic PNG, ICO, ICNS, and WebP exports. It is not a desktop icon theme installer, runtime rendering engine, web application, or operating system integration layer.
 
 ## Phase 2 Collection Scope
 
 - **231 canonical original icon descriptors** across 10 families: 25 applications (covering all 14 Tilanux native apps/tools + core stock apps), 32 settings (30/30 Tilanux pages + Wi-Fi + Accessibility), 15 folders, 3 system objects (`computer`, `user-home`, `trash` with `empty`/`full`), 22 documents (covering all 23 Shared MIME Info `<generic-icon>` classes), 22 sculpted hardware devices, 13 categories (12/12 Freedesktop `applications-*` + `education`), 65 functional actions (`24×24`, recolorable, explicit RTL flags), 18 status indicators (with multi-state definitions), and 16 contrast-backed emblems.
-- **1,044 resolved selections** across states, appearances (`default`, `dark`, `monochrome`, `clear-light`, `clear-dark`, `tinted-light`, `tinted-dark`), optical variants, and RTL directions.
+- **1,067 resolved selections** across states, appearances (`default`, `dark`, `monochrome`, `clear-light`, `clear-dark`, `tinted-light`, `tinted-dark`), optical variants, and RTL directions.
 - **3 validated compatibility maps:** `compatibility/linux-names.json` (304 keys), `compatibility/mime-types.json` (612 keys; 23/23 Shared MIME Info `<generic-icon>` classes), and `compatibility/tilanux-names.json` (45 keys). See `research/coverage-audit.md` and `compatibility/inventory.json`.
 - **No dynamic glass runtime:** static SVG surfaces depict restrained directional edge separation and internal translucency without sampling live wallpaper or desktop content.
 
-## Design 1.4
+## Design 1.5
 
-Application icons use distinct silhouettes and a common lighting direction. Disk Utility shows a segmented volume around a spindle. The hardware drive keeps its exposed platter. File Manager and the place folders share a folded leading edge. The display, laptop, phone, tablet and computer use the same landscape.
+The 1.5 collection retains the 208-unit application enclosure. The overhead key light has a slight left bias. Local highlights follow the lenses, sheet edges, milled parts and translucent overlaps. System Settings uses a toothed adjustment wheel, Disk Utility divides a volume into three sectors, and Camera uses aperture blades. Clock and Date & Time share twelve equally spaced hour positions.
 
-Use `design/geometry/optics.svg` for the shared opal, translucent glass, metal, edge and shadow definitions. Import only the definitions an illustration needs, keeping the local ID on the referencing element. A gradient on a single horizontal or vertical line needs explicit user-space coordinates or a solid stroke.
+Folders have a 216 × 170 body. Place each mark around (128, 154) on the front panel and check its visual weight beside Downloads and Home. Documents use a 168 × 216 sheet with a 44-unit fold. The archive uses a parcel silhouette. A shared landscape connects the desktop display, laptop, tablet and phone.
 
-Review `previews/apps.png`, `previews/apps-dark.png` and the 32 and 48 px exports before accepting artwork. Preview effects are baked into the SVG layers.
+### Optical sizes and rendering
+
+When an icon defines `opticalSizes.compact`, the build uses that drawing in default PNG, ICO and ICNS frames up to 32 px. The default SVG remains the full drawing. SVG consumers can choose `--compact.svg` at small sizes. The 27 compact drawings include all documents, Clock, Calendar, System Settings, Disk Utility and Terminal.
+
+Use shared definitions from `design/geometry/optics.svg` selectively. Keep the local ID on each reference. Use a solid stroke or user-space gradient on a horizontal or vertical line. Shape full-bleed paths to their visible edges so the illustration stays inside its enclosure when a reader ignores clipping. For a new optical master, check the actual 16, 24 and 32 px exports against the 48 px version. Inspect the light and dark sheets together before accepting changes.
 
 ## Environment & Setup
 
@@ -102,5 +106,5 @@ When modifying a shared token in `design/tokens/` or geometry fragment in `desig
 
 ## Verified Limitations
 
-- Cross-renderer verification covers `resvg` (`resvg-py==0.5.0`) and `librsvg` (`rsvg-convert` 2.54.7). `QtSvg` (`libqt6svg6`) was not installed in this environment and remains unverified.
+- CI compares resvg with librsvg. A separate local check rendered the collection with QtSvg 6.8.2. Antialiasing, filters and clip support vary by renderer. Use the PNG exports when exact raster appearance matters.
 - Phase 2 artwork and collection remain a final candidate awaiting explicit owner visual approval prior to release or Tilanux integration.

@@ -27,5 +27,10 @@
     "mp4",
     "mkv",
     "webm"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

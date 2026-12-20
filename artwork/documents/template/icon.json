@@ -26,5 +26,10 @@
     "dotx",
     "ott",
     "draft"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

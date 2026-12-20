@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <g transform="translate(128 139) scale(1.23) translate(-128 -112)">
+    <g transform="translate(128,116)">
+      <polygon points="0,-38 36,-18 0,2 -36,-18" fill="#A06CB8"/>
+      <polygon points="-36,-18 0,2 0,42 -36,22" fill="#70448A"/>
+      <polygon points="36,-18 0,2 0,42 36,22" fill="#522F66"/>
+      <path d="M -18,-28 L 18,-8" stroke="#F0E2F8" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

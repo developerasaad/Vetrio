@@ -3,13 +3,13 @@
   "id": "application/app-store",
   "family": "application",
   "title": "App Store",
-  "description": "A download arrow entering an open glass carton.",
+  "description": "A pale glass shopping bag stamped with three software tiles and an add sign.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
+      "palette": "cobalt",
+      "shadow": "ground",
+      "material": "clear-glass"
     }
   },
   "provenance": "original",

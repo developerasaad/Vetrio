@@ -14,7 +14,12 @@
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <g fill="none" stroke="#252E3D" data-role="paper-ink" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M 76 148 L 102 72 L 128 148"/><line x1="84" y1="126" x2="120" y2="126"/><circle cx="158" cy="122" r="17"/><line x1="176" y1="105" x2="176" y2="139"/></g>
+  <g fill="none" stroke="#252E3D" data-role="paper-ink" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 76 148 L 102 72 L 128 148"/>
+    <line x1="84" y1="126" x2="120" y2="126"/>
+    <circle cx="158" cy="122" r="17"/>
+    <line x1="176" y1="105" x2="176" y2="139"/>
+  </g>
   <line x1="72" y1="162" x2="184" y2="162" stroke="#BFC8D6" stroke-width="2"/>
   <rect x="70" y="174" width="42" height="8" rx="4" fill="#BFC8D6"/>
   <rect x="70" y="190" width="30" height="8" rx="4" fill="#BFC8D6" fill-opacity="0.7"/>

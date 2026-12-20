@@ -6,10 +6,31 @@
   "description": "Document sheet with recessed syntax panel, indented token bars, and geometric code brackets.",
   "source": "artwork.svg",
   "layers": {
-    "sheet": { "material": "paper", "palette": "paper", "shadow": "ground" },
-    "fold-shadow": { "color": "#263245", "opacity": 0.14 },
-    "fold": { "material": "paper", "palette": "alabaster" }
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.14
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
   },
   "provenance": "original",
-  "keywords": ["code", "source", "script", "programming", "document"]
+  "keywords": [
+    "code",
+    "source",
+    "script",
+    "programming",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

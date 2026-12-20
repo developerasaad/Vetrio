@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <g transform="translate(128 139) scale(1.23) translate(-128 -112)">
+    <circle cx="128" cy="96" r="18" fill="#B58238" data-role="paper-ink"/>
+    <path d="M 94 148 C 94 128 109 118 128 118 C 147 118 162 128 162 148 Z" fill="#B58238" data-role="paper-ink"/>
+  </g>
+</svg>

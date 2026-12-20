@@ -3,13 +3,13 @@
   "id": "application/video-player",
   "family": "application",
   "title": "Video Player",
-  "description": "A luminous play prism against violet and blue cinema frames.",
+  "description": "A luminous playback prism refracting a sweep of rose and violet.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "clear-glass",
       "palette": "indigo",
-      "shadow": "ground"
+      "shadow": "ground",
+      "material": "clear-glass"
     }
   },
   "provenance": "original",

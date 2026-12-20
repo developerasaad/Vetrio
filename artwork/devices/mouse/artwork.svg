@@ -1,8 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <radialGradient id="shell" cx=".43" cy=".31" r=".72">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#E4EBF3" stop-opacity="1"/>
+      <stop offset="1" stop-color="#B4C1D4" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
   <g id="body">
     <rect x="68" y="28" width="120" height="200" rx="60"/>
   </g>
-  <line x1="128" y1="36" x2="128" y2="104" stroke="#D3DCEA" stroke-opacity="0.85" stroke-width="4"/>
-  <rect x="119" y="58" width="18" height="38" rx="9" fill="#DDE5F0"/>
-  <path d="M 86 128 C 86 176 100 206 128 212" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+  <rect x="69" y="29" width="118" height="198" rx="59" fill="url(#shell)" stroke="url(#rim)" stroke-width="2.6"/>
+  <path d="M128 30V108" fill="none" stroke="#96A6B9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="116" y="54" width="24" height="47" rx="12" fill="#2C374B"/>
+  <rect x="120" y="58" width="16" height="37" rx="8" fill="url(#alloy)"/>
 </svg>

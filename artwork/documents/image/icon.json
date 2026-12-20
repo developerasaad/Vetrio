@@ -6,10 +6,31 @@
   "description": "Document sheet framing a serene layered dusk landscape illustration with editorial caption bars.",
   "source": "artwork.svg",
   "layers": {
-    "sheet": { "material": "paper", "palette": "paper", "shadow": "ground" },
-    "fold-shadow": { "color": "#263245", "opacity": 0.14 },
-    "fold": { "material": "paper", "palette": "alabaster" }
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.14
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
   },
   "provenance": "original",
-  "keywords": ["image", "photo", "picture", "graphic", "document"]
+  "keywords": [
+    "image",
+    "photo",
+    "picture",
+    "graphic",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

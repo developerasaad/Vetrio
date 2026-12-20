@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <g data-role="paper-ink">
+    <rect x="66" y="92" width="124" height="92" rx="16" fill="#111A2D"/>
+    <path d="M112 108L158 138L112 168Z" fill="#FFFFFF"/>
+  </g>
+</svg>

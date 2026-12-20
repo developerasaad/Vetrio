@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="hp-band" x1="0" y1="0" x2="1" y2="0.4">
-      <stop offset="0" stop-color="#4B5566"/>
+      <stop offset="0" stop-color="#8695AF"/>
       <stop offset="0.35" stop-color="#2B323E"/>
-      <stop offset="0.7" stop-color="#3E4757"/>
+      <stop offset="0.7" stop-color="#687996"/>
       <stop offset="1" stop-color="#1E242E"/>
     </linearGradient>
     <linearGradient id="hp-metal" x1="0" y1="0" x2="1" y2="0">
@@ -12,7 +12,7 @@
       <stop offset="1" stop-color="#8A95A8"/>
     </linearGradient>
     <linearGradient id="hp-cup" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#535E70"/>
+      <stop offset="0" stop-color="#7D8DA8"/>
       <stop offset="0.5" stop-color="#2A313D"/>
       <stop offset="1" stop-color="#141820"/>
     </linearGradient>
@@ -26,17 +26,20 @@
       <feOffset in="b" dx="0" dy="5" result="ob"/>
       <feFlood flood-color="#090D14" flood-opacity="0.20" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
   </defs>
-  <g filter="url(#hp-sh)">
+  <g filter="url(#hp-sh)" transform="translate(0 3)">
     <!-- Sculpted curved padded leatherette headband -->
     <g id="band">
       <path d="M 46 138 C 46 66 78 30 128 30 C 178 30 210 66 210 138 L 194 138 C 194 78 168 48 128 48 C 88 48 62 78 62 138 Z" fill="url(#hp-band)"/>
       <!-- Inner soft cushion arch -->
       <path d="M 60 116 C 64 68 88 46 128 46 C 168 46 192 68 196 116" fill="none" stroke="#181D25" stroke-width="6" stroke-linecap="round"/>
       <!-- Delicate top specular highlight on headband -->
-      <path d="M 64 90 C 78 48 100 34 128 34 C 156 34 178 48 192 90" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 64 90 C 78 48 100 34 128 34 C 156 34 178 48 192 90" fill="none" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="2.5" stroke-linecap="round"/>
     </g>
     <!-- Brushed-titanium sliding adjustment stems & articulated yokes -->
     <g fill="url(#hp-metal)">

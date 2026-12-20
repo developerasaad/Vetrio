@@ -5,20 +5,27 @@
       <feOffset in="b" dx="0" dy="4" result="ob"/>
       <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
     <linearGradient id="tsc-glass" x1="0.15" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#BFE0F4"/><stop offset="1" stop-color="#5A9ECB"/>
+      <stop offset="0" stop-color="#BFE0F4"/>
+      <stop offset="1" stop-color="#5A9ECB"/>
     </linearGradient>
     <linearGradient id="tsc-finger" x1="0.3" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#F4C9A8"/><stop offset="1" stop-color="#D89A6E"/>
+      <stop offset="0" stop-color="#F4C9A8"/>
+      <stop offset="1" stop-color="#D89A6E"/>
     </linearGradient>
-    <clipPath id="tsc-scr"><rect x="46" y="60" width="164" height="136" rx="16"/></clipPath>
+    <clipPath id="tsc-scr">
+      <rect x="46" y="60" width="164" height="136" rx="16"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject" filter="url(#tsc-sh)">
+  <g id="subject" filter="url(#tsc-sh)" transform="translate(128 128) scale(0.91) translate(-128 -128)">
     <!-- Tablet glass -->
     <rect x="42" y="56" width="172" height="144" rx="18" fill="url(#tsc-glass)" stroke="#2C6478" stroke-width="1.8"/>
     <g clip-path="url(#tsc-scr)">

@@ -5,7 +5,10 @@
       <feOffset in="b" dx="0" dy="4" result="ob"/>
       <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
       <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
     <linearGradient id="def-key" x1="0.2" y1="0" x2="0.8" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
@@ -13,22 +16,26 @@
       <stop offset="1" stop-color="#B9C3D2"/>
     </linearGradient>
     <radialGradient id="def-t1" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0" stop-color="#9ED2F8"/><stop offset="1" stop-color="#2C72B8"/>
+      <stop offset="0" stop-color="#9ED2F8"/>
+      <stop offset="1" stop-color="#2C72B8"/>
     </radialGradient>
     <radialGradient id="def-t2" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0" stop-color="#F8DFA0"/><stop offset="1" stop-color="#C89A38"/>
+      <stop offset="0" stop-color="#F8DFA0"/>
+      <stop offset="1" stop-color="#C89A38"/>
     </radialGradient>
     <radialGradient id="def-t3" cx="0.35" cy="0.3" r="0.8">
-      <stop offset="0" stop-color="#A8E8B8"/><stop offset="1" stop-color="#3E9E5C"/>
+      <stop offset="0" stop-color="#A8E8B8"/>
+      <stop offset="1" stop-color="#3E9E5C"/>
     </radialGradient>
     <linearGradient id="def-base" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#4E5A6E"/><stop offset="1" stop-color="#2B3442"/>
+      <stop offset="0" stop-color="#4E5A6E"/>
+      <stop offset="1" stop-color="#2B3442"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g id="subject" filter="url(#def-sh)">
+  <g id="subject" filter="url(#def-sh)" transform="translate(127 126) scale(0.95) translate(-128 -128)">
     <!-- Base plate -->
     <rect x="52" y="60" width="152" height="140" rx="18" fill="url(#def-base)" stroke="#0C1118" stroke-opacity="0.6" stroke-width="1.6"/>
     <path d="M 58 66 L 198 66" stroke="#8FA0B5" stroke-opacity="0.35" stroke-width="1.6"/>

@@ -8,7 +8,7 @@
     <rect x="72" y="22" width="112" height="212" rx="24"/>
   </g>
   <g clip-path="url(#phn-clip)">
-    <g data-ref="geometry/horizon.svg#landscape" transform="translate(-6 32) scale(1.2 1.6)"/>
+    <g data-ref="geometry/horizon.svg#landscape" transform="translate(82 32) scale(.46 1.6)"/>
     <rect x="112" y="38" width="32" height="7" rx="4" fill="#111A2D"/>
     <rect x="108" y="209" width="40" height="4" rx="2" fill="#FFFFFF"/>
   </g>

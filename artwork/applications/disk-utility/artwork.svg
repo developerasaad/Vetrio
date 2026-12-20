@@ -2,54 +2,60 @@
   <defs>
     <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
     <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
     <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
     <filter id="lift" data-ref="geometry/optics.svg#lift"/>
     <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    <radialGradient id="disk" cx=".38" cy=".24" r=".8">
-      <stop offset="0" stop-color="#435978" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#101D36" stop-opacity="1"/>
-      <stop offset="1" stop-color="#273157" stop-opacity="1"/>
+    <linearGradient id="steel" x1=".37" y1="0" x2=".63" y2="1">
+      <stop offset="0" stop-color="#FCFDFE" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#D2D9E2" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#A8B5C6" stop-opacity="1"/>
+      <stop offset="1" stop-color="#F5FAFF" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="well" cx=".48" cy=".12" r=".77">
+      <stop offset="0" stop-color="#0A101D" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#1B293C" stop-opacity="1"/>
+      <stop offset="1" stop-color="#44556C" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="crown" cx=".35" cy=".18" r=".78">
+      <stop offset="0" stop-color="#FDFEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#CFD9E4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#8B9BAE" stop-opacity="1"/>
     </radialGradient>
     <linearGradient id="azure" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#85EAFF" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#1699FF" stop-opacity="1"/>
-      <stop offset="1" stop-color="#2546F6" stop-opacity="1"/>
+      <stop offset="0" stop-color="#A8ECFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#299EFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2054DE" stop-opacity="1"/>
     </linearGradient>
     <linearGradient id="aqua" x1="0" y1="0" x2="0.25" y2="1">
-      <stop offset="0" stop-color="#27E7CC" stop-opacity="1"/>
-      <stop offset="1" stop-color="#0C9AA9" stop-opacity="1"/>
+      <stop offset="0" stop-color="#59FADC" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#17C7B6" stop-opacity="1"/>
+      <stop offset="1" stop-color="#078C9F" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <g clip-path="url(#field)">
-    <g filter="url(#lift)">
-      <circle cx="128" cy="128" r="86" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2.6"/>
-      <circle cx="128" cy="128" r="80" fill="url(#disk)"/>
-      <circle cx="128" cy="128" r="70" fill="none" stroke="#536686" stroke-width="1.6"/>
-    </g>
-    <g filter="url(#touch)">
-      <path d="M128.925 75.008 A53 53 0 0 1 176.418 149.557" fill="none" stroke="url(#azure)" stroke-width="31" stroke-linecap="butt"/>
-      <path d="M129.187 60.010 A68 68 0 0 1 190.121 155.658" fill="none" stroke="url(#rim)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <g filter="url(#touch)">
-      <path d="M174.355 153.695 A53 53 0 0 1 93.932 168.600" fill="none" stroke="url(#aqua)" stroke-width="31" stroke-linecap="butt"/>
-      <path d="M187.474 160.967 A68 68 0 0 1 84.290 180.091" fill="none" stroke="url(#rim)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <g filter="url(#touch)">
-      <path d="M90.523 165.477 A53 53 0 0 1 124.303 75.129" fill="none" stroke="url(#opal)" stroke-width="31" stroke-linecap="butt"/>
-      <path d="M79.917 176.083 A68 68 0 0 1 123.257 60.166" fill="none" stroke="url(#rim)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <circle cx="128" cy="128" r="30" fill="url(#alloy)"/>
-    <circle cx="128" cy="128" r="22" fill="url(#disk)"/>
-    <circle cx="128" cy="128" r="10" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
+  <g filter="url(#lift)">
+    <circle cx="128" cy="128" r="89" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2.6"/>
+    <circle cx="128" cy="128" r="84" fill="url(#well)"/>
+    <circle cx="128" cy="128" r="78" fill="none" stroke="url(#rim)" stroke-width="1.6"/>
   </g>
+  <g filter="url(#touch)">
+    <path d="M129.62 97.04L131.93 53.10A75 75 0 0 1 193.60 164.36L155.11 143.03A31 31 0 0 0 129.62 97.04Z" fill="url(#azure)" stroke="url(#rim)" stroke-width="2.6"/>
+  </g>
+  <path d="M129.67 96.04L129.99 90.05A38 38 0 0 1 161.24 146.42L155.99 143.51A32 32 0 0 0 129.67 96.04Z" fill="#172B58" opacity=".16"/>
+  <path d="M131.61 59.09L131.87 54.10A74 74 0 0 1 192.72 163.88L188.35 161.45A69 69 0 0 0 131.61 59.09Z" fill="#FFFFFF" opacity=".24"/>
+  <g filter="url(#touch)">
+    <path d="M153.70 145.33L190.18 169.94A75 75 0 0 1 83.92 188.68L109.78 153.08A31 31 0 0 0 153.70 145.33Z" fill="url(#aqua)" stroke="url(#rim)" stroke-width="2.6"/>
+  </g>
+  <path d="M154.53 145.89L159.50 149.25A38 38 0 0 1 105.66 158.74L109.19 153.89A32 32 0 0 0 154.53 145.89Z" fill="#172B58" opacity=".16"/>
+  <path d="M185.20 166.58L189.35 169.38A74 74 0 0 1 84.50 187.87L87.44 183.82A69 69 0 0 0 185.20 166.58Z" fill="#FFFFFF" opacity=".24"/>
+  <g filter="url(#touch)">
+    <path d="M107.66 151.40L78.80 184.60A75 75 0 0 1 125.38 53.05L126.92 97.02A31 31 0 0 0 107.66 151.40Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+  </g>
+  <path d="M107.01 152.15L103.07 156.68A38 38 0 0 1 126.67 90.02L126.88 96.02A32 32 0 0 0 107.01 152.15Z" fill="#172B58" opacity=".16"/>
+  <path d="M82.73 180.07L79.45 183.85A74 74 0 0 1 125.42 54.05L125.59 59.04A69 69 0 0 0 82.73 180.07Z" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="128" cy="128" r="24" fill="url(#alloy)"/>
+  <circle cx="128" cy="128" r="18" fill="url(#well)"/>
+  <circle cx="128" cy="128" r="9" fill="url(#steel)"/>
 </svg>
