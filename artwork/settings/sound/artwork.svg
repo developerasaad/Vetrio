@@ -1,42 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="snd-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="snd-cab" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#4A4130"/>
-      <stop offset="0.5" stop-color="#3A3324"/>
-      <stop offset="1" stop-color="#26200F"/>
-    </linearGradient>
-    <radialGradient id="snd-cone" cx="0.42" cy="0.36" r="0.75">
-      <stop offset="0" stop-color="#5A5040"/>
-      <stop offset="0.55" stop-color="#332C1E"/>
-      <stop offset="1" stop-color="#1E190E"/>
-    </radialGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#snd-sh)">
-    <!-- Cabinet -->
-    <rect x="64" y="66" width="128" height="140" rx="16" fill="url(#snd-cab)" stroke="#1E190E" stroke-width="1.6"/>
-    <path d="M 68 70 L 188 70" stroke="#8C7E5E" stroke-opacity="0.45" stroke-width="1.8"/>
-    <!-- Cone: dark ring, lit inner -->
-    <circle cx="128" cy="118" r="38" fill="#141008" stroke="#0C0906" stroke-width="2"/>
-    <circle cx="128" cy="118" r="30" fill="url(#snd-cone)"/>
-    <circle cx="128" cy="118" r="12" fill="#0C0906" stroke="#4A4130" stroke-width="1.4"/>
-    <ellipse cx="116" cy="102" rx="12" ry="7" transform="rotate(-30 116 102)" fill="#FFFFFF" fill-opacity="0.14"/>
-    <!-- Grille slats -->
-    <g stroke="#8C7E5E" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round">
-      <line x1="84" y1="170" x2="172" y2="170"/>
-      <line x1="84" y1="180" x2="172" y2="180"/>
-      <line x1="84" y1="190" x2="172" y2="190"/>
+  <g clip-path="url(#field)">
+    <g filter="url(#touch)">
+      <rect x="53" y="112.0" width="16" height="32" rx="8" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <rect x="75" y="89.5" width="16" height="77" rx="8" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <rect x="97" y="68.5" width="16" height="119" rx="8" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <rect x="119" y="96.0" width="16" height="64" rx="8" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <rect x="141" y="53.0" width="16" height="150" rx="8" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <rect x="163" y="86.5" width="16" height="83" rx="8" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <rect x="185" y="110.0" width="16" height="36" rx="8" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
     </g>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

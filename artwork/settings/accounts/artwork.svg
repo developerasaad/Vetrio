@@ -20,8 +20,6 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
   <g id="subject" filter="url(#acct-sh)">
     <!-- Brushed ID plate with raised bevel -->
     <rect x="48" y="64" width="160" height="128" rx="20" fill="url(#acct-plate)" stroke="#0C1118" stroke-opacity="0.6" stroke-width="1.8"/>

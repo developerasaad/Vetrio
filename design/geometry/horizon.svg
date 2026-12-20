@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="landscape">
+    <defs>
+      <linearGradient id="horizon" x1="0" y1="0" x2=".72" y2=".98">
+        <stop offset="0" stop-color="#4027BD" stop-opacity="1"/>
+        <stop offset="0.5" stop-color="#2561F1" stop-opacity="1"/>
+        <stop offset="1" stop-color="#52F4FF" stop-opacity="1"/>
+      </linearGradient>
+      <linearGradient id="surface" x1="0" y1=".1" x2=".7" y2="1">
+        <stop offset="0" stop-color="#78FFF4" stop-opacity="1"/>
+        <stop offset="0.3333" stop-color="#12B8FF" stop-opacity="1"/>
+        <stop offset="0.6667" stop-color="#1263ED" stop-opacity="1"/>
+        <stop offset="1" stop-color="#2638CF" stop-opacity="1"/>
+      </linearGradient>
+    </defs>
+    <rect x="0" y="0" width="200" height="120" rx="0" fill="url(#horizon)"/>
+    <path d="M0 83Q35 24 100 50T200 1V120H0Z" fill="url(#surface)"/>
+    <path d="M0 113C72 30 126 127 200 36V120H0Z" fill="url(#surface)" stroke="#B3FCFF" stroke-width="1"/>
+    <path d="M0 118Q48 66 124 116L200 84V120H0Z" fill="#151DAA" opacity=".45"/>
+  </g>
+</svg>

@@ -3,7 +3,7 @@
   "id": "document/executable",
   "family": "document",
   "title": "Executable",
-  "description": "Dark-graphite binary document sheet featuring precision gear emblem.",
+  "description": "Executable with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

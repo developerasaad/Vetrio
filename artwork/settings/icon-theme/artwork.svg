@@ -23,8 +23,6 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
   <g id="subject" filter="url(#ico-sh)">
     <!-- Shelf -->
     <rect x="48" y="58" width="160" height="142" rx="18" fill="url(#ico-shelf)" stroke="#0C1118" stroke-opacity="0.6" stroke-width="1.6"/>

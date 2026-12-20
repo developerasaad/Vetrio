@@ -3,11 +3,11 @@
   "id": "application/mail",
   "family": "application",
   "title": "Mail",
-  "description": "Sky-cobalt glass tile framing a layered folded cotton correspondence envelope with subtle flap crease.",
+  "description": "An opal envelope with a soft folded flap and blue transmitted light.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "clear-glass",
       "palette": "cerulean",
       "shadow": "ground"
     }

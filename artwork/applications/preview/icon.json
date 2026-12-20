@@ -3,12 +3,12 @@
   "id": "application/preview",
   "family": "application",
   "title": "Preview",
-  "description": "Layered photographic proof frame inspected by a precision optical loupe.",
+  "description": "A magnifier enlarges lines on a tilted sheet.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "paper",
-      "palette": "alabaster",
+      "material": "clear-glass",
+      "palette": "cerulean",
       "shadow": "ground"
     }
   },

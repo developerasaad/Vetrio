@@ -6,11 +6,29 @@
   "description": "Indigo folder with debossed tonal landscape frame emblem on the front leaf.",
   "source": "artwork.svg",
   "layers": {
-    "back": { "material": "matte", "palette": "indigo", "shadow": "ground" },
-    "sheet": { "material": "paper", "palette": "paper" },
-    "front": { "material": "frosted-glass", "palette": "indigo" },
-    "mark": { "color": "#191F52", "opacity": 0.44 }
+    "back": {
+      "material": "matte",
+      "palette": "indigo",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "indigo"
+    },
+    "mark": {
+      "color": "#191F52",
+      "opacity": 0.72
+    }
   },
   "provenance": "original",
-  "keywords": ["pictures", "photos", "images", "folder"]
+  "keywords": [
+    "pictures",
+    "photos",
+    "images",
+    "folder"
+  ]
 }

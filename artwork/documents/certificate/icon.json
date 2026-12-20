@@ -3,7 +3,7 @@
   "id": "document/certificate",
   "family": "document",
   "title": "Certificate",
-  "description": "Sage-gold verified security certificate sheet with ribbon seal.",
+  "description": "Certificate with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

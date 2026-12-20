@@ -21,8 +21,6 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
   <g id="subject" filter="url(#gam-sh)">
     <!-- Controller shell -->
     <path d="M 78 102 L 178 102 C 202 102 216 122 218 152 C 219 170 210 184 196 184 C 184 184 178 172 166 162 L 90 162 C 78 172 72 184 60 184 C 46 184 37 170 38 152 C 40 122 54 102 78 102 Z" fill="url(#gam-shell)"/>

@@ -17,8 +17,6 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
   <g id="subject" filter="url(#mbar-sh)">
     <!-- Window -->
     <rect x="52" y="66" width="152" height="130" rx="16" fill="url(#mbar-win)" stroke="#AAB8C8" stroke-width="1.4"/>

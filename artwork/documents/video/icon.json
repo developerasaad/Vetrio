@@ -3,7 +3,7 @@
   "id": "document/video",
   "family": "document",
   "title": "Video File",
-  "description": "Cinema media document sheet with slate-indigo preview frame and play prism.",
+  "description": "Video File with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

@@ -3,16 +3,13 @@
   "id": "category/multimedia",
   "family": "category",
   "title": "Multimedia",
-  "description": "Crimson media badge featuring balanced sculpted play triangle inside aperture ring.",
+  "description": "Clear playback disc with a floating play triangle.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
       "palette": "crimson",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

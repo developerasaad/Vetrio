@@ -6,11 +6,29 @@
   "description": "Cobalt folder with debossed tonal page imprint indicating text and document storage.",
   "source": "artwork.svg",
   "layers": {
-    "back": { "material": "matte", "palette": "cobalt", "shadow": "ground" },
-    "sheet": { "material": "paper", "palette": "paper" },
-    "front": { "material": "frosted-glass", "palette": "cobalt" },
-    "mark": { "color": "#102D54", "opacity": 0.44 }
+    "back": {
+      "material": "matte",
+      "palette": "cobalt",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "cobalt"
+    },
+    "mark": {
+      "color": "#102D54",
+      "opacity": 0.72
+    }
   },
   "provenance": "original",
-  "keywords": ["documents", "folder", "files", "papers"]
+  "keywords": [
+    "documents",
+    "folder",
+    "files",
+    "papers"
+  ]
 }

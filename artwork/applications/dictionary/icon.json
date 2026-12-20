@@ -3,11 +3,11 @@
   "id": "application/dictionary",
   "family": "application",
   "title": "Dictionary",
-  "description": "Bound deep-terracotta cloth reference volume with cream page block, bookmark ribbon, and crisp serif glyph.",
+  "description": "An ivory letter pair under a folded ribbon bookmark.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "clear-glass",
       "palette": "terracotta",
       "shadow": "ground"
     }

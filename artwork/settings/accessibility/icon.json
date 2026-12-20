@@ -3,16 +3,13 @@
   "id": "settings/accessibility",
   "family": "settings",
   "title": "Accessibility",
-  "description": "Cobalt accessibility tile with balanced precision figure inside optical ring.",
+  "description": "A figure with open arms inside a fine accessibility ring.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
       "palette": "cerulean",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

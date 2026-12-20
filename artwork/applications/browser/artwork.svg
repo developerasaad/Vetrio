@@ -1,51 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="brw-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <radialGradient id="brw-case" cx="0.38" cy="0.3" r="0.85">
-      <stop offset="0" stop-color="#F4F7FA"/><stop offset="0.5" stop-color="#C4CEDA"/><stop offset="1" stop-color="#7E8B9E"/>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <radialGradient id="ocean" cx=".24" cy=".16" r=".92">
+      <stop offset="0" stop-color="#71FAFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#008BFF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#1256D9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#3928B8" stop-opacity="1"/>
     </radialGradient>
-    <radialGradient id="brw-face" cx="0.42" cy="0.36" r="0.7">
-      <stop offset="0" stop-color="#1E3A5C"/><stop offset="0.6" stop-color="#14304E"/><stop offset="1" stop-color="#0C2238"/>
-    </radialGradient>
-    <linearGradient id="brw-north" x1="0.3" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#F2806A"/><stop offset="1" stop-color="#C24034"/>
-    </linearGradient>
-    <clipPath id="brw-dome"><circle cx="128" cy="122" r="62"/></clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g filter="url(#brw-sh)">
-    <!-- Steel case with thickness -->
-    <circle cx="128" cy="122" r="72" fill="url(#brw-case)" stroke="#5E6B7E" stroke-width="2"/>
-    <circle cx="128" cy="126" r="72" fill="#5E6B7E" fill-opacity="0.5"/>
-    <circle cx="128" cy="122" r="72" fill="url(#brw-case)"/>
-    <circle cx="128" cy="122" r="66" fill="url(#brw-face)"/>
-    <g clip-path="url(#brw-dome)">
-      <!-- Rose ticks -->
-      <g stroke="#DCEEFC" stroke-opacity="0.65" stroke-width="2.4">
-        <line x1="128" y1="64" x2="128" y2="74"/><line x1="128" y1="170" x2="128" y2="180"/>
-        <line x1="70" y1="122" x2="80" y2="122"/><line x1="176" y1="122" x2="186" y2="122"/>
-      </g>
-      <circle cx="128" cy="122" r="46" fill="none" stroke="#DCEEFC" stroke-opacity="0.28" stroke-width="1.6"/>
-      <!-- Needle: red north + steel south, pivoted -->
-      <path d="M 128 82 L 140 122 L 116 122 Z" fill="url(#brw-north)"/>
-      <path d="M 128 162 L 140 122 L 116 122 Z" fill="#C4CEDA"/>
-      <path d="M 121 88 L 128 100" stroke="#F8B4A0" stroke-width="2" stroke-linecap="round"/>
-      <!-- Pivot cap -->
-      <circle cx="128" cy="122" r="8" fill="#F4F7FA" stroke="#5E6B7E" stroke-width="1.6"/>
-      <circle cx="126" cy="120" r="2.4" fill="#FFFFFF"/>
+  <g clip-path="url(#field)">
+    <circle cx="128" cy="128" r="85" fill="url(#ocean)" stroke="url(#rim)" stroke-width="2.6"/>
+    <g transform="rotate(22 128 128)">
+      <ellipse cx="128" cy="128" rx="36" ry="84" fill="none" stroke="#CBF9FF" stroke-width="2.5" opacity=".54"/>
+      <ellipse cx="128" cy="128" rx="66" ry="84" fill="none" stroke="#CBF9FF" stroke-width="2.5" opacity=".54"/>
+      <path d="M45 128H211M59 81Q128 101 197 81M59 175Q128 155 197 175" fill="none" stroke="#CEF8FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
     </g>
-    <!-- Glass dome specular -->
-    <ellipse cx="104" cy="88" rx="22" ry="12" transform="rotate(-32 104 88)" fill="#FFFFFF" fill-opacity="0.42"/>
-    <circle cx="128" cy="122" r="66" fill="none" stroke="#0C2238" stroke-opacity="0.7" stroke-width="2"/>
+    <g filter="url(#lift)">
+      <path d="M70 122L189 65L133 187L120 137Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <path d="M189 65L133 187L120 137Z" fill="#CAFEFF" opacity=".78"/>
+    </g>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

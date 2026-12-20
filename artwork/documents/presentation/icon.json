@@ -3,7 +3,7 @@
   "id": "document/presentation",
   "family": "document",
   "title": "Presentation",
-  "description": "Terracotta-amber slide deck sheet featuring crisp presentation bar chart frame.",
+  "description": "Presentation with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

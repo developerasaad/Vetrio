@@ -1,39 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="gen-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <radialGradient id="gen-metal" cx="0.38" cy="0.32" r="0.8">
-      <stop offset="0" stop-color="#F4F7FA"/>
-      <stop offset="0.4" stop-color="#C4CEDA"/>
-      <stop offset="0.75" stop-color="#8C99AB"/>
-      <stop offset="1" stop-color="#5E6B7E"/>
-    </radialGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#gen-sh)">
-    <g fill="url(#gen-metal)" stroke="#5E6B7E" stroke-width="1.4">
-      <path d="M 128 54 L 139 54 L 136 72 L 121 72 Z"/>
-      <path d="M 128 202 L 139 202 L 136 184 L 121 184 Z"/>
-      <path d="M 54 128 L 54 139 L 72 136 L 72 121 Z"/>
-      <path d="M 202 128 L 202 139 L 184 136 L 184 121 Z"/>
-      <path d="M 75 66 L 83 72 L 74 88 L 63 80 Z"/>
-      <path d="M 181 66 L 173 72 L 182 88 L 193 80 Z"/>
-      <path d="M 75 190 L 83 184 L 74 168 L 63 176 Z"/>
-      <path d="M 181 190 L 173 184 L 182 168 L 193 176 Z"/>
+  <g clip-path="url(#field)">
+    <g filter="url(#lift)">
+      <g transform="rotate(0 128 128)">
+        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
+      </g>
+      <g transform="rotate(45 128 128)">
+        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
+      </g>
+      <g transform="rotate(90 128 128)">
+        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
+      </g>
+      <g transform="rotate(135 128 128)">
+        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
+      </g>
+      <g transform="rotate(180 128 128)">
+        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
+      </g>
+      <g transform="rotate(225 128 128)">
+        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
+      </g>
+      <g transform="rotate(270 128 128)">
+        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
+      </g>
+      <g transform="rotate(315 128 128)">
+        <rect x="114" y="50" width="28" height="36" rx="6" fill="url(#opal)"/>
+      </g>
+      <circle cx="128" cy="128" r="61" fill="url(#opal)"/>
+      <circle cx="128" cy="128" r="31" fill="#304465" stroke="url(#rim)" stroke-width="2.6"/>
+      <circle cx="128" cy="128" r="21" fill="url(#ice)"/>
     </g>
-    <circle cx="128" cy="128" r="56" fill="url(#gen-metal)" stroke="#5E6B7E" stroke-width="2"/>
-    <circle cx="128" cy="128" r="56" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.6"/>
-    <circle cx="128" cy="128" r="28" fill="#C4CEDA" stroke="#5E6B7E" stroke-width="1.6"/>
-    <circle cx="128" cy="128" r="15" fill="#39434F"/>
-    <ellipse cx="105" cy="100" rx="15" ry="8" transform="rotate(-33 105 100)" fill="#FFFFFF" fill-opacity="0.55"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

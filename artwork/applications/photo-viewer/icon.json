@@ -3,12 +3,12 @@
   "id": "application/photo-viewer",
   "family": "application",
   "title": "Photos",
-  "description": "Alabaster gallery tile holding an overlapping translucent prism rosette inspired by optical colour wheels.",
+  "description": "A warm sun sets behind overlapping folds of turquoise and ultramarine glass.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "smoked-glass",
-      "palette": "cobalt",
+      "material": "clear-glass",
+      "palette": "indigo",
       "shadow": "ground"
     }
   },

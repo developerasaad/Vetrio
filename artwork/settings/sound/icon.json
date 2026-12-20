@@ -3,16 +3,13 @@
   "id": "settings/sound",
   "family": "settings",
   "title": "Sound",
-  "description": "Crimson-terracotta acoustic tile with sculpted speaker cone and curved wave arcs.",
+  "description": "A luminous audio waveform of rounded glass bars.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "terracotta",
+      "palette": "crimson",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

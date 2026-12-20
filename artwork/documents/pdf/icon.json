@@ -3,7 +3,7 @@
   "id": "document/pdf",
   "family": "document",
   "title": "PDF Document",
-  "description": "Publication document sheet with vertical crimson spine, structured grid, and crisp vector PDF badge.",
+  "description": "PDF Document with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

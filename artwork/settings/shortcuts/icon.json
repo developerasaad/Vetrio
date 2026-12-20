@@ -3,16 +3,13 @@
   "id": "settings/shortcuts",
   "family": "settings",
   "title": "Keyboard Shortcuts",
-  "description": "Indigo tile featuring a geometric command loop symbol.",
+  "description": "Two linked rows of rounded keyboard loops.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "clear-glass",
       "palette": "indigo",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

@@ -15,24 +15,13 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
   <g id="subject" filter="url(#dck-sh)">
-    <!-- Recessed tray -->
-    <path d="M 46 150 L 210 150 C 216 150 220 154 220 160 L 220 178 C 220 192 208 204 192 204 L 64 204 C 48 204 36 192 36 178 L 36 160 C 36 154 40 150 46 150 Z" fill="#2B3442"/>
-    <path d="M 46 150 L 210 150" stroke="#8FA0B5" stroke-opacity="0.35" stroke-width="1.8"/>
-    <path d="M 36 178 C 36 192 48 204 64 204 L 192 204 C 208 204 220 192 220 178" fill="none" stroke="#0C1118" stroke-opacity="0.5" stroke-width="1.6"/>
-    <!-- App tiles seated in the tray -->
-    <rect x="56" y="158" width="34" height="34" rx="9" fill="url(#dck-app)"/>
-    <rect x="100" y="158" width="34" height="34" rx="9" fill="#E8B45A"/>
-    <rect x="144" y="158" width="34" height="34" rx="9" fill="#7FBF8E"/>
-    <rect x="188" y="158" width="34" height="34" rx="9" fill="#D8A0A8"/>
-    <!-- Separator -->
-    <line x1="128" y1="160" x2="128" y2="190" stroke="#0C1118" stroke-opacity="0.4" stroke-width="2.4"/>
-    <!-- Tile top lights -->
-    <path d="M 60 161 L 86 161" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.6"/>
-    <path d="M 104 161 L 130 161" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.6"/>
-    <path d="M 148 161 L 174 161" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.6"/>
-    <path d="M 192 161 L 218 161" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="50" y="57" width="156" height="132" rx="22" fill="url(#dck-app)" stroke="#B7F6FF" stroke-width="3"/>
+    <path d="M51 143 Q105 79 153 127 T205 110 V168 Q205 188 185 188 H70 Q51 188 51 168Z" fill="#214CAB"/>
+    <rect x="40" y="140" width="176" height="54" rx="18" fill="#E2FFFF" fill-opacity=".68" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="52" y="151" width="32" height="32" rx="9" fill="#0979EA"/>
+    <rect x="92" y="151" width="32" height="32" rx="9" fill="#FF9830"/>
+    <rect x="132" y="151" width="32" height="32" rx="9" fill="#0BBE92"/>
+    <rect x="172" y="151" width="32" height="32" rx="9" fill="#FF4267"/>
   </g>
 </svg>

@@ -1,35 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="abt-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <radialGradient id="abt-plate" cx="0.38" cy="0.3" r="0.85">
-      <stop offset="0" stop-color="#F4F7FA"/>
-      <stop offset="0.5" stop-color="#C4CEDA"/>
-      <stop offset="1" stop-color="#8C99AB"/>
-    </radialGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#abt-sh)">
-    <!-- Machined round plaque with side thickness -->
-    <circle cx="128" cy="128" r="64" fill="url(#abt-plate)" stroke="#5E6B7E" stroke-width="2"/>
-    <circle cx="128" cy="136" r="64" fill="#5E6B7E" fill-opacity="0.45"/>
-    <circle cx="128" cy="128" r="64" fill="url(#abt-plate)"/>
-    <circle cx="128" cy="128" r="58" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.6"/>
-    <!-- Engraved i: carved grooves -->
-    <circle cx="128" cy="94" r="11" fill="#39434F"/>
-    <circle cx="126" cy="92" r="3.4" fill="#FFFFFF" fill-opacity="0.35"/>
-    <rect x="117" y="116" width="22" height="58" rx="11" fill="#39434F"/>
-    <rect x="121" y="118" width="6" height="52" rx="3" fill="#FFFFFF" fill-opacity="0.18"/>
-    <!-- Specular -->
-    <ellipse cx="100" cy="94" rx="14" ry="8" transform="rotate(-32 100 94)" fill="#FFFFFF" fill-opacity="0.5"/>
+  <g clip-path="url(#field)">
+    <circle cx="128" cy="128" r="77" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
+    <g filter="url(#touch)">
+      <circle cx="128" cy="91" r="12" fill="#FFFFFF"/>
+      <path d="M128 123V169" fill="none" stroke="#FFFFFF" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

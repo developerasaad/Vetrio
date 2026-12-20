@@ -3,16 +3,13 @@
   "id": "settings/bluetooth",
   "family": "settings",
   "title": "Bluetooth",
-  "description": "Deep indigo glass tile displaying a geometric rune emitter mark.",
+  "description": "A folded Bluetooth rune with a translucent blue return.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "cerulean",
+      "palette": "cobalt",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

@@ -3,16 +3,13 @@
   "id": "category/system",
   "family": "category",
   "title": "System",
-  "description": "Titanium-slate system badge framing precision interlocking gears.",
+  "description": "A calibrated wheel with a cyan index.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "slate",
+      "material": "smoked-glass",
+      "palette": "graphite",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

@@ -3,12 +3,12 @@
   "id": "application/archive-manager",
   "family": "application",
   "title": "Archive Manager",
-  "description": "Kraft-sand architectural parcel enclosure sealed with a vertical brushed-steel zipper track.",
+  "description": "A staggered metal zip with a cutout brass pull.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
-      "palette": "sand",
+      "material": "clear-glass",
+      "palette": "amber",
       "shadow": "ground"
     }
   },

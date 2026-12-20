@@ -3,16 +3,13 @@
   "id": "category/other",
   "family": "category",
   "title": "Other",
-  "description": "Calm sand-slate miscellaneous badge showing a balanced four-node matrix.",
+  "description": "Three opal cells and a circular fourth.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
-      "palette": "sand",
+      "material": "clear-glass",
+      "palette": "slate",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

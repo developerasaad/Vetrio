@@ -1,36 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="gra-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="gra-nib" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#F8FAFD"/>
-      <stop offset="0.45" stop-color="#C9D2DE"/>
-      <stop offset="1" stop-color="#8A96A6"/>
-    </linearGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#gra-sh)">
-    <!-- Swatch cards fanned beneath -->
-    <rect x="62" y="128" width="98" height="64" rx="8" fill="#7FBF8E" transform="rotate(-8 111 160)"/>
-    <rect x="70" y="120" width="98" height="64" rx="8" fill="#E8B45A" transform="rotate(-4 119 152)"/>
-    <rect x="76" y="114" width="98" height="64" rx="8" fill="#D8DEE8" transform="rotate(2 125 146)"/>
-    <!-- Pen nib: physical steel -->
-    <path d="M 128 40 L 158 108 C 166 128 156 148 128 160 C 100 148 90 128 98 108 Z" fill="url(#gra-nib)"/>
-    <path d="M 128 46 L 152 106" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2.6" stroke-linecap="round"/>
-    <!-- Slit and vent -->
-    <line x1="128" y1="160" x2="128" y2="116" stroke="#54606F" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="128" cy="110" r="6" fill="#54606F"/>
-    <circle cx="126" cy="108" r="2" fill="#FFFFFF" fill-opacity="0.8"/>
-    <!-- Nib tip shadow onto card -->
-    <ellipse cx="128" cy="176" rx="34" ry="6" fill="#3A2F1E" fill-opacity="0.28"/>
+  <g clip-path="url(#field)">
+    <circle cx="128" cy="94" r="49" fill="#FFCF38" stroke="url(#rim)" stroke-width="2.6" opacity=".83"/>
+    <circle cx="91" cy="152" r="49" fill="#FF478B" stroke="url(#rim)" stroke-width="2.6" opacity=".83"/>
+    <circle cx="165" cy="152" r="49" fill="#24E7FF" stroke="url(#rim)" stroke-width="2.6" opacity=".83"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

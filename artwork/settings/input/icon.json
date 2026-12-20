@@ -3,16 +3,13 @@
   "id": "settings/input",
   "family": "settings",
   "title": "Input Devices",
-  "description": "Slate tile combining precision horizontal adjustment sliders and tactile detent knobs.",
+  "description": "Three horizontal adjustment rails.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "clear-glass",
       "palette": "cobalt",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

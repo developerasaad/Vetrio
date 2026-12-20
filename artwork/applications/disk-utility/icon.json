@@ -3,12 +3,12 @@
   "id": "application/disk-utility",
   "family": "application",
   "title": "Disk Utility",
-  "description": "Anodized storage drive bay with precision platter, optical actuator arm, and diagnostic gauge bars.",
+  "description": "A three-part storage map floats above a single machined spindle.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
+      "material": "smoked-glass",
+      "palette": "graphite",
       "shadow": "ground"
     }
   },

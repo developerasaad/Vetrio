@@ -9,10 +9,6 @@
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <rect x="44" y="42" width="7" height="172" rx="0" fill="#C63940"/>
-  <rect x="68" y="60" width="120" height="90" rx="10" fill="none" stroke="#E4CBD0" stroke-width="8"/>
-  <rect x="82" y="86" width="92" height="8" rx="4" fill="#E4CBD0"/>
-  <rect x="82" y="108" width="64" height="8" rx="4" fill="#E4CBD0"/>
-  <rect x="68" y="172" width="120" height="44" rx="10" fill="#C63940"/>
-  <path d="M 100 182 L 100 206 M 100 182 L 118 182 C 125 182 129 187 129 194 C 129 201 125 206 118 206 L 100 206" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 79H178M78 106H153" fill="none" stroke="#98ABCA" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M69 196V145H84C110 145 110 172 84 172H69M117 145V196H127C156 196 156 145 127 145ZM191 145H164V196M164 170H186" fill="none" stroke="#C12743" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

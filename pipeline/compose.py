@@ -566,15 +566,16 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
         for el in out_root.iter():
             if el in protected_nodes:
                 continue
-            if el.tag == f"{{{SVG_NS}}}stop":
-                sc = el.get("stop-color")
-                if sc and sc.startswith("#"):
-                    el.set("stop-color", transform_artwork_color(sc, selection.appearance, app_cfg))
-            else:
-                for attr in ("fill", "stroke"):
-                    val = el.get(attr)
-                    if val and val.startswith("#"):
-                        el.set(attr, transform_artwork_color(val, selection.appearance, app_cfg))
+            is_stop = el.tag == f"{{{SVG_NS}}}stop"
+            surface = el.getparent() if is_stop else el
+            paper_ink = surface.get("data-role") == "paper-ink"
+            for attr in (("stop-color",) if is_stop else ("fill", "stroke")):
+                val = el.get(attr)
+                if val and val.startswith("#"):
+                    ink = transform_artwork_color(val, selection.appearance, app_cfg)
+                    if selection.appearance == "dark" and paper_ink:
+                        ink = mix_hex(ink, "#FFFFFF", 0.70)
+                    el.set(attr, ink)
 
     # Apply declared layer material/palette/color bindings.
     for layer_id, binding in selection.effective_layers.items():

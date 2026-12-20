@@ -165,3 +165,24 @@ def test_failed_full_build_preserves_previous_output() -> None:
         with pytest.raises(VetrioError, match="unknown family"):
             build_all(ws, out, with_previews=False)
         assert json.loads((out / "catalogue.json").read_text())["marker"] == "good"
+
+
+def test_clock_has_three_hands_on_one_pivot() -> None:
+    from lxml import etree
+
+    design = load_design_system(REPO_ROOT)
+    clock = discover_icons(REPO_ROOT, design)["application/clock"]
+    for appearance in clock.appearances:
+        selection = resolve_selection(clock, design, appearance=appearance)
+        root = etree.fromstring(optimize_svg(compose_svg(selection, design)))
+        hands = root.findall(".//{*}line")
+        assert len(hands) == 3
+        assert {h.get("id").rsplit("-", 1)[-1] for h in hands} == {"hours", "minutes", "seconds"}
+        assert all((h.get("x1"), h.get("y1")) == ("128", "128") for h in hands)
+
+
+def test_optimizer_keeps_gradient_stop_precision() -> None:
+    from lxml import etree
+
+    svg = b'<svg xmlns="http://www.w3.org/2000/svg"><linearGradient id="g"><stop offset="0.3333"/></linearGradient></svg>'
+    assert etree.fromstring(optimize_svg(svg)).find(".//{*}stop").get("offset") == "0.3333"

@@ -6,11 +6,29 @@
   "description": "Botanical teal folder with debossed circular download emblem on the front leaf.",
   "source": "artwork.svg",
   "layers": {
-    "back": { "material": "matte", "palette": "teal", "shadow": "ground" },
-    "sheet": { "material": "paper", "palette": "paper" },
-    "front": { "material": "frosted-glass", "palette": "teal" },
-    "mark": { "color": "#0A3835", "opacity": 0.44 }
+    "back": {
+      "material": "matte",
+      "palette": "teal",
+      "shadow": "ground"
+    },
+    "sheet": {
+      "material": "paper",
+      "palette": "paper"
+    },
+    "front": {
+      "material": "frosted-glass",
+      "palette": "teal"
+    },
+    "mark": {
+      "color": "#0A3835",
+      "opacity": 0.72
+    }
   },
   "provenance": "original",
-  "keywords": ["downloads", "folder", "receive", "arrow"]
+  "keywords": [
+    "downloads",
+    "folder",
+    "receive",
+    "arrow"
+  ]
 }

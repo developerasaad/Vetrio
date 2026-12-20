@@ -3,12 +3,20 @@
   "id": "settings/wifi",
   "family": "settings",
   "title": "Wi-Fi Settings",
-  "description": "Cerulean settings tile featuring stepped translucent signal arcs above a luminous emitter core.",
+  "description": "Three translucent wireless arcs and a bright central emitter.",
   "source": "artwork.svg",
   "layers": {
-    "body": { "material": "clear-glass", "palette": "cerulean", "shadow": "ground" },
-    "waves": { "preserveGeometryPaint": true }
+    "body": {
+      "material": "clear-glass",
+      "palette": "cerulean",
+      "shadow": "ground"
+    }
   },
   "provenance": "original",
-  "keywords": ["wifi", "network", "wireless", "settings"]
+  "keywords": [
+    "wifi",
+    "network",
+    "wireless",
+    "settings"
+  ]
 }

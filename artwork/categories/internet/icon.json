@@ -3,16 +3,13 @@
   "id": "category/internet",
   "family": "category",
   "title": "Internet",
-  "description": "Cerulean global connectivity badge with precision latitude/longitude globe.",
+  "description": "An illuminated ocean globe with tilted meridians.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "cerulean",
+      "palette": "cobalt",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

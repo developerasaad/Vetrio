@@ -1,35 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="upd-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="upd-arrow" x1="0.25" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#F4F7FA"/><stop offset="0.5" stop-color="#C4CEDA"/><stop offset="1" stop-color="#8C99AB"/>
-    </linearGradient>
-    <radialGradient id="upd-core" cx="0.5" cy="0.45" r="0.55">
-      <stop offset="0" stop-color="#4A8EC8"/><stop offset="1" stop-color="#1F5FA8"/>
-    </radialGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#upd-sh)">
-    <!-- Ring arrows: thick machined arcs -->
-    <path d="M 78 128 A 50 50 0 0 1 158 92" fill="none" stroke="url(#upd-arrow)" stroke-width="17" stroke-linecap="round"/>
-    <path d="M 178 128 A 50 50 0 0 1 98 164" fill="none" stroke="url(#upd-arrow)" stroke-width="17" stroke-linecap="round"/>
-    <!-- Arrow heads: solid steel -->
-    <path d="M 150 74 L 172 84 L 156 102 Z" fill="#8C99AB"/>
-    <path d="M 106 182 L 84 172 L 100 154 Z" fill="#8C99AB"/>
-    <!-- Core emblem: update dot -->
-    <circle cx="128" cy="128" r="26" fill="url(#upd-core)" stroke="#143A66" stroke-width="1.6"/>
-    <path d="M 128 114 L 128 142 M 116 130 L 128 142 L 140 130" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Arrow top lights -->
-    <path d="M 80 122 A 50 50 0 0 1 120 88" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2.6" stroke-linecap="round"/>
+  <g clip-path="url(#field)">
+    <g filter="url(#touch)">
+      <g transform="rotate(0 128 128)">
+        <path d="M71.849 104.165 A61 61 0 0 1 184.948 106.140" fill="none" stroke="url(#opal)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M157 105H188V73" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(180 128 128)">
+        <path d="M71.849 104.165 A61 61 0 0 1 184.948 106.140" fill="none" stroke="url(#opal)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M157 105H188V73" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

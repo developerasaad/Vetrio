@@ -1,26 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="tab-scr" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3E82C4"/>
-      <stop offset="0.55" stop-color="#22497A"/>
-      <stop offset="1" stop-color="#14294A"/>
-    </linearGradient>
-    <clipPath id="tab-clip"><rect x="60" y="40" width="136" height="176" rx="12"/></clipPath>
-      <linearGradient id="tab-glare" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
+    <clipPath id="aperture">
+      <rect x="43" y="61" width="170" height="134" rx="14" fill="#FFFFFF"/>
+    </clipPath>
   </defs>
-  <!-- Landscape tablet: wide stance, front camera dot, blank canvas screen -->
   <g id="body">
-    <rect x="34" y="52" width="188" height="152" rx="22"/>
-  <path d="M 42 60 L 120 60" stroke="#9FB0C6" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+    <rect x="34" y="52" width="188" height="152" rx="22" fill="#111A2D"/>
   </g>
-  <g clip-path="url(#tab-clip)">
-    <rect x="60" y="40" width="136" height="176" fill="url(#tab-scr)"/>
-    <rect x="60" y="40" width="136" height="176" rx="12" fill="url(#tab-glare)"/>
-    <circle cx="152" cy="62" r="26" fill="#8CD2FA" fill-opacity="0.22"/>
-    <path d="M 60 168 Q 128 128 196 164 L 196 216 L 60 216 Z" fill="#183A63" fill-opacity="0.72"/>
+  <g clip-path="url(#aperture)">
+    <g data-ref="geometry/horizon.svg#landscape" transform="translate(43 61) scale(0.85 1.1166666666666667)"/>
   </g>
-  <circle cx="70" cy="66" r="3.5" fill="#2A3648"/>
+  <circle cx="128" cy="56" r="2" fill="#111A2D"/>
 </svg>

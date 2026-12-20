@@ -1,44 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="prv-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="prv-page" x1="0.15" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#F4F7FA"/><stop offset="0.6" stop-color="#E4EBF2"/><stop offset="1" stop-color="#C0CCD9"/>
-    </linearGradient>
-    <linearGradient id="prv-lens" x1="0.25" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#BFE0F4" stop-opacity="0.75"/><stop offset="0.5" stop-color="#8FC4E4" stop-opacity="0.45"/><stop offset="1" stop-color="#5A9ECB" stop-opacity="0.6"/>
-    </linearGradient>
-    <linearGradient id="prv-rim" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#F4F7FA"/><stop offset="0.5" stop-color="#C4CEDA"/><stop offset="1" stop-color="#7E8B9E"/>
-    </linearGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <clipPath id="reading">
+      <circle cx="139" cy="131" r="41" fill="#FFFFFF"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g filter="url(#prv-sh)">
-    <!-- Document page with fold -->
-    <path d="M 76 48 L 156 48 L 196 88 L 196 208 C 196 214 191 218 185 218 L 82 218 C 76 218 71 214 71 208 L 71 58 C 71 52 71 48 76 48 Z" fill="url(#prv-page)" stroke="#AAB8C8" stroke-width="1.6"/>
-    <path d="M 156 48 L 156 88 L 196 88 Z" fill="#C8D4E0"/>
-    <!-- Text content -->
-    <rect x="90" y="112" width="52" height="9" rx="4.5" fill="#C0392B" fill-opacity="0.7"/>
-    <rect x="90" y="132" width="88" height="6" rx="3" fill="#9AA8BA"/>
-    <rect x="90" y="146" width="88" height="6" rx="3" fill="#9AA8BA"/>
-    <rect x="90" y="160" width="64" height="6" rx="3" fill="#9AA8BA"/>
-    <!-- Loupe: metal rim + glass + handle -->
-    <g>
-      <line x1="164" y1="164" x2="196" y2="196" stroke="#5E6B7E" stroke-width="16" stroke-linecap="round"/>
-      <line x1="166" y1="166" x2="194" y2="194" stroke="#8FA0B5" stroke-width="5" stroke-linecap="round" stroke-opacity="0.7"/>
-      <circle cx="142" cy="142" r="42" fill="url(#prv-lens)" stroke="url(#prv-rim)" stroke-width="10"/>
-      <circle cx="142" cy="142" r="47" fill="none" stroke="#7E8B9E" stroke-width="2" stroke-opacity="0.6"/>
-      <!-- Glass specular -->
-      <path d="M 116 122 C 126 112 140 108 152 110" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="5" stroke-linecap="round"/>
+  <g clip-path="url(#field)">
+    <g filter="url(#lift)">
+      <g transform="rotate(-8 128 128)">
+        <rect x="57" y="44" width="123" height="159" rx="13" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+        <path d="M76 76H156M76 94H146M76 112H150M76 130H140" fill="none" stroke="#839ABA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
     </g>
+    <g filter="url(#touch)">
+      <path d="M165 158L202 197" fill="none" stroke="#111A2D" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="139" cy="131" r="46" fill="url(#ice)" stroke="url(#alloy)" stroke-width="10"/>
+    </g>
+    <g clip-path="url(#reading)">
+      <g transform="rotate(-8 128 128)">
+        <rect x="103" y="93" width="70" height="80" rx="0" fill="url(#opal)"/>
+        <path d="M94 101H176M94 125H164M94 149H170" fill="none" stroke="#48689C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <circle cx="139" cy="131" r="41" fill="url(#shine)"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

@@ -3,12 +3,12 @@
   "id": "application/contacts",
   "family": "application",
   "title": "Contacts",
-  "description": "Warm parchment index-card book with color-coded side tabs and refined sculpted portrait emblem.",
+  "description": "Translucent overlapping address cards with a porcelain profile.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
-      "palette": "sand",
+      "material": "clear-glass",
+      "palette": "terracotta",
       "shadow": "ground"
     }
   },

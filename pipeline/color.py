@@ -219,14 +219,9 @@ def transform_artwork_color(
         return color_hex
     lum = luminance(color_hex)
     if appearance == "dark":
-        if lum > 0.82:
-            # Large bright surfaces (document pages, white UI) become dark-mode
-            # paper; keep enough lift for internal contrast marks to read.
-            return mix_hex(color_hex, "#4A5568", 0.66)
-        if lum > 0.55:
-            # Mid tones keep a whisper of their hue (deliberate re-key, not dim).
-            return mix_hex(color_hex, "#222936", 0.30)
-        return mix_hex(color_hex, "#090D14", 0.18)
+        # Authored details include light emitters and white ink. Large surfaces
+        # are separately re-keyed by transform_palette through layer bindings.
+        return mix_hex(color_hex, "#091329", 0.22 - 0.14 * lum)
     if appearance == "monochrome":
         gray = int(round((0.10 + lum * 0.84) * 255))
         return format_hex((gray, gray, gray))

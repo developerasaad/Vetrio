@@ -20,8 +20,6 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
   <g id="subject" filter="url(#sci-sh)">
     <!-- Flask glass -->
     <path d="M 106 64 L 106 108 L 66 178 C 60 190 68 204 82 204 L 174 204 C 188 204 196 190 190 178 L 150 108 L 150 64 Z" fill="url(#sci-glass)" stroke="#C9DBE4" stroke-width="2.4"/>

@@ -3,11 +3,21 @@
   "id": "application/activity-monitor",
   "family": "application",
   "title": "Activity Monitor",
-  "description": "Precision dark oscilloscope display with calibrated grid, gradient telemetry wave, and pulse indicator.",
+  "description": "A luminous mint pulse crosses a fine oscilloscope grid.",
   "source": "artwork.svg",
   "layers": {
-    "body": { "material": "satin-metal", "palette": "slate", "shadow": "ground" }
+    "body": {
+      "material": "smoked-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
   },
   "provenance": "original",
-  "keywords": ["activity", "monitor", "performance", "cpu", "system"]
+  "keywords": [
+    "activity",
+    "monitor",
+    "performance",
+    "cpu",
+    "system"
+  ]
 }

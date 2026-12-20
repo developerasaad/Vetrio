@@ -3,11 +3,20 @@
   "id": "application/system-settings",
   "family": "application",
   "title": "System Settings",
-  "description": "Precision titanium control console with recessed anodized bay and dual calibrated slider controls.",
+  "description": "Three independently set crystal faders in milled silver tracks.",
   "source": "artwork.svg",
   "layers": {
-    "body": { "material": "satin-metal", "palette": "titanium", "shadow": "ground" }
+    "body": {
+      "material": "clear-glass",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
   },
   "provenance": "original",
-  "keywords": ["settings", "preferences", "system", "controls"]
+  "keywords": [
+    "settings",
+    "preferences",
+    "system",
+    "controls"
+  ]
 }

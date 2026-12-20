@@ -21,8 +21,6 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
   <g id="subject" filter="url(#acc-sh)">
     <!-- Ring handles: dark polymer tori -->
     <circle cx="88" cy="178" r="26" fill="none" stroke="url(#acc-ring)" stroke-width="13"/>

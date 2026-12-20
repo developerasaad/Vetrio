@@ -1,10 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="lap-wall" x1="0.1" y1="0" x2="0.9" y2="1">
-      <stop offset="0" stop-color="#1E2D52"/>
-      <stop offset="0.52" stop-color="#355F96"/>
-      <stop offset="1" stop-color="#69A7C9"/>
-    </linearGradient>
     <linearGradient id="lap-deck" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#BFC8D6"/>
       <stop offset="0.22" stop-color="#EFF3F8"/>
@@ -26,10 +21,7 @@
   </g>
   <!-- Calm layered horizon wallpaper inside bezel -->
   <g id="screen" clip-path="url(#lap-scr-clip)">
-    <rect x="44" y="66" width="168" height="106" fill="url(#lap-wall)"/>
-    <path d="M 40 138 C 86 104 146 122 216 92 L 216 176 L 40 176 Z" fill="#6BB8DB" fill-opacity="0.42"/>
-    <path d="M 40 154 C 98 128 158 148 216 126 L 216 176 L 40 176 Z" fill="#172A4A" fill-opacity="0.68"/>
-    <polygon points="44,66 138,66 94,172 44,172" fill="#FFFFFF" fill-opacity="0.06"/>
+    <g data-ref="geometry/horizon.svg#landscape" transform="translate(44 66) scale(0.84 0.8833333333333333)"/>
   </g>
   <!-- Tiny centered camera lens dot -->
   <circle cx="128" cy="61.5" r="1.8" fill="#5A677A" fill-opacity="0.8"/>

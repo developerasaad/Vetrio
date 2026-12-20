@@ -1,83 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="ss-well" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#191F29"/>
-      <stop offset="1" stop-color="#272F3D"/>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <linearGradient id="groove" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#121D32" stop-opacity="1"/>
+      <stop offset="1" stop-color="#425B79" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="ss-track-off" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0E1219"/>
-      <stop offset="1" stop-color="#1C222D"/>
-    </linearGradient>
-    <linearGradient id="ss-track-on" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2C72B8"/>
-      <stop offset="1" stop-color="#61AEF2"/>
-    </linearGradient>
-    <linearGradient id="ss-knob" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.55" stop-color="#E7ECF4"/>
-      <stop offset="1" stop-color="#BFC9D9"/>
-    </linearGradient>
-    <filter id="ss-knob-sh" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#05080D" flood-opacity="0.45" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="ss-groove" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.10"/>
-      <stop offset="0.22" stop-color="#000000" stop-opacity="0.38"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.05"/>
-    </linearGradient>
-    <linearGradient id="ss-panel-rim" x1="0.1" y1="0" x2="0.9" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
-      <stop offset="0.4" stop-color="#FFFFFF" stop-opacity="0.05"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    <linearGradient id="f" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#39F2FE" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#1378FB" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2348EB" stop-opacity="1"/>
     </linearGradient>
   </defs>
-  <!-- Machined satin-titanium instrument housing -->
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Recessed dark anodized control bay with hairline chamfer -->
-  <rect x="36" y="36" width="184" height="184" rx="34" fill="url(#ss-well)"/>
-  <rect x="36" y="36" width="184" height="184" rx="34" fill="none" stroke="#0B0E14" stroke-opacity="0.72" stroke-width="1.8"/>
-  <rect x="37.5" y="37.5" width="181" height="181" rx="32.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-  <rect x="35.2" y="35.2" width="185.6" height="185.6" rx="34.8" fill="none" stroke="#05070B" stroke-opacity="0.55" stroke-width="1.2"/>
-  <path d="M 40 40 L 216 40" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M 40 40 L 40 150" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.6" stroke-linecap="round"/>
-  <!-- Subtle calibrated detent tick marks across instrument bay -->
-  <g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round">
-    <line x1="72" y1="60" x2="72" y2="67"/>
-    <line x1="100" y1="62" x2="100" y2="67"/>
-    <line x1="128" y1="60" x2="128" y2="67"/>
-    <line x1="156" y1="62" x2="156" y2="67"/>
-    <line x1="184" y1="60" x2="184" y2="67"/>
-    <line x1="72" y1="189" x2="72" y2="196"/>
-    <line x1="100" y1="189" x2="100" y2="194"/>
-    <line x1="128" y1="189" x2="128" y2="196"/>
-    <line x1="156" y1="189" x2="156" y2="194"/>
-    <line x1="184" y1="189" x2="184" y2="196"/>
-  </g>
-  <!-- Top horizontal fader channel (active high setting) -->
-  <rect x="64" y="90" width="128" height="22" rx="11" fill="url(#ss-groove)"/>
-  <rect x="64" y="90" width="94" height="22" rx="11" fill="url(#ss-track-on)"/>
-  <rect x="64" y="90" width="128" height="22" rx="11" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-  <!-- Bottom horizontal fader channel (neutral low setting) -->
-  <rect x="64" y="144" width="128" height="22" rx="11" fill="url(#ss-groove)"/>
-  <rect x="64" y="144" width="44" height="22" rx="11" fill="#5D6B80"/>
-  <rect x="64" y="144" width="128" height="22" rx="11" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-  <!-- Sculpted ceramic/titanium tactile knobs with inner detent dimple -->
-  <g filter="url(#ss-knob-sh)">
-    <circle cx="156" cy="101" r="21" fill="url(#ss-knob)"/>
-    <circle cx="156" cy="101" r="20.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.90" stroke-width="1"/>
-    <circle cx="156" cy="101" r="6.5" fill="#3B82C4" fill-opacity="0.22"/>
-    <circle cx="156" cy="101" r="4.2" fill="#2B6BB5"/>
-  </g>
-  <g filter="url(#ss-knob-sh)">
-    <circle cx="100" cy="155" r="21" fill="url(#ss-knob)"/>
-    <circle cx="100" cy="155" r="20.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.90" stroke-width="1"/>
-    <circle cx="100" cy="155" r="6.5" fill="#3A4454" fill-opacity="0.16"/>
-    <circle cx="100" cy="155" r="4.2" fill="#5E6A7D"/>
+  <g clip-path="url(#field)">
+    <rect x="57" y="52" width="34" height="152" rx="17" fill="url(#groove)" stroke="url(#rim)" stroke-width="2.6"/>
+    <rect x="60" y="139" width="28" height="62" rx="14" fill="url(#f)"/>
+    <g filter="url(#lift)">
+      <circle cx="74" cy="139" r="22" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <circle cx="74" cy="139" r="15" fill="url(#ice)"/>
+      <path d="M66 139h16" fill="none" stroke="#6982A2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="111" y="52" width="34" height="152" rx="17" fill="url(#groove)" stroke="url(#rim)" stroke-width="2.6"/>
+    <rect x="114" y="86" width="28" height="115" rx="14" fill="url(#f)"/>
+    <g filter="url(#lift)">
+      <circle cx="128" cy="86" r="22" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <circle cx="128" cy="86" r="15" fill="url(#ice)"/>
+      <path d="M120 86h16" fill="none" stroke="#6982A2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect x="165" y="52" width="34" height="152" rx="17" fill="url(#groove)" stroke="url(#rim)" stroke-width="2.6"/>
+    <rect x="168" y="153" width="28" height="48" rx="14" fill="url(#f)"/>
+    <g filter="url(#lift)">
+      <circle cx="182" cy="153" r="22" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <circle cx="182" cy="153" r="15" fill="url(#ice)"/>
+      <path d="M174 153h16" fill="none" stroke="#6982A2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

@@ -3,7 +3,7 @@
   "id": "document/calendar",
   "family": "document",
   "title": "Calendar File",
-  "description": "Crimson ICS schedule event sheet with mini calendar grid motif.",
+  "description": "Calendar File with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

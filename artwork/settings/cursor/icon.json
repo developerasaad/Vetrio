@@ -3,16 +3,13 @@
   "id": "settings/cursor",
   "family": "settings",
   "title": "Cursor Theme",
-  "description": "Graphite tile framing a sharp dual-bevel pointer arrow.",
+  "description": "A sharply cut pointer with a cyan reflection.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "smoked-glass",
       "palette": "graphite",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

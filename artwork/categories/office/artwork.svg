@@ -20,8 +20,6 @@
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
   <g id="subject" filter="url(#off-sh)">
     <!-- Stack: back sheets -->
     <rect x="82" y="102" width="100" height="112" rx="9" fill="url(#off-sheet2)" transform="rotate(-5 132 158)"/>

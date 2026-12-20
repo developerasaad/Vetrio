@@ -3,7 +3,7 @@
   "id": "document/email",
   "family": "document",
   "title": "Email Message",
-  "description": "Cerulean correspondence sheet displaying a crisp folded envelope emblem.",
+  "description": "Email Message with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

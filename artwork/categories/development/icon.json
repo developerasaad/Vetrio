@@ -3,16 +3,13 @@
   "id": "category/development",
   "family": "category",
   "title": "Development",
-  "description": "Graphite software engineering badge showing crisp angle brackets and slash.",
+  "description": "Mint and opal code brackets.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "smoked-glass",
       "palette": "graphite",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

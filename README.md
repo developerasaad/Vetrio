@@ -5,16 +5,24 @@ Original curated vector icon library and offline asset production pipeline desig
 - **Owner & Author:** Asaad Khan
 - **Repository:** https://github.com/developerasaad/Vetrio.git
 - **License:** Vetrio Community License 1.0 (LicenseRef-Vetrio-Community-1.0) for first-party code, design definitions, and original artwork (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
-- **Status:** Phase 2 final candidate complete — awaiting owner review and approval.
+- **Status:** Phase 2 · Design 1.4 candidate awaiting visual review.
 
 Vetrio delivers finished, self-contained SVG assets alongside deterministic PNG, ICO, ICNS, and WebP exports. It is not a desktop icon theme installer, runtime rendering engine, web application, or operating system integration layer.
 
 ## Phase 2 Collection Scope
 
 - **231 canonical original icon descriptors** across 10 families: 25 applications (covering all 14 Tilanux native apps/tools + core stock apps), 32 settings (30/30 Tilanux pages + Wi-Fi + Accessibility), 15 folders, 3 system objects (`computer`, `user-home`, `trash` with `empty`/`full`), 22 documents (covering all 23 Shared MIME Info `<generic-icon>` classes), 22 sculpted hardware devices, 13 categories (12/12 Freedesktop `applications-*` + `education`), 65 functional actions (`24×24`, recolorable, explicit RTL flags), 18 status indicators (with multi-state definitions), and 16 contrast-backed emblems.
-- **998 resolved selections** across states, appearances (`default`, `dark`, `monochrome`, `clear-light`, `clear-dark`, `tinted-light`, `tinted-dark`), optical variants, and RTL directions.
+- **1,044 resolved selections** across states, appearances (`default`, `dark`, `monochrome`, `clear-light`, `clear-dark`, `tinted-light`, `tinted-dark`), optical variants, and RTL directions.
 - **3 validated compatibility maps:** `compatibility/linux-names.json` (304 keys), `compatibility/mime-types.json` (612 keys; 23/23 Shared MIME Info `<generic-icon>` classes), and `compatibility/tilanux-names.json` (45 keys). See `research/coverage-audit.md` and `compatibility/inventory.json`.
 - **No dynamic glass runtime:** static SVG surfaces depict restrained directional edge separation and internal translucency without sampling live wallpaper or desktop content.
+
+## Design 1.4
+
+Application icons use distinct silhouettes and a common lighting direction. Disk Utility shows a segmented volume around a spindle. The hardware drive keeps its exposed platter. File Manager and the place folders share a folded leading edge. The display, laptop, phone, tablet and computer use the same landscape.
+
+Use `design/geometry/optics.svg` for the shared opal, translucent glass, metal, edge and shadow definitions. Import only the definitions an illustration needs, keeping the local ID on the referencing element. A gradient on a single horizontal or vertical line needs explicit user-space coordinates or a solid stroke.
+
+Review `previews/apps.png`, `previews/apps-dark.png` and the 32 and 48 px exports before accepting artwork. Preview effects are baked into the SVG layers.
 
 ## Environment & Setup
 

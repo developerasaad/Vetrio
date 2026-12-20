@@ -1,64 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <clipPath id="phv-clip">
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
-    <linearGradient id="phv-sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2A5CA8"/>
-      <stop offset="1" stop-color="#123871"/>
+    <linearGradient id="day" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#4B35C5" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#967BFA" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#FF9072" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFD271" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="phv-sun" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F8D77E"/>
-      <stop offset="1" stop-color="#E2A135"/>
+    <linearGradient id="peak" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#7FFFD9" stop-opacity=".86"/>
+      <stop offset="0.5" stop-color="#00A8AF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#09439F" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="phv-back-print" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F4F7FB"/>
-      <stop offset="1" stop-color="#D8E0EB"/>
+    <linearGradient id="mid" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#73DDFF" stop-opacity=".8"/>
+      <stop offset="0.5" stop-color="#275CFF" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#161591" stop-opacity="1"/>
     </linearGradient>
-    <filter id="phv-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
-      <feOffset in="b" dx="0" dy="5" result="ob"/>
-      <feFlood flood-color="#06101F" flood-opacity="0.34" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="phv-sh-back" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#06101F" flood-opacity="0.28" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <linearGradient id="sun" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#FFFFF4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFE088" stop-opacity="1"/>
+    </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Dusk studio backdrop fills the tile -->
-  <g clip-path="url(#phv-clip)">
-    <rect x="24" y="24" width="208" height="208" fill="url(#phv-sky)"/>
-    <circle cx="128" cy="104" r="30" fill="url(#phv-sun)" fill-opacity="0.9"/>
-    <path d="M 24 170 L 76 122 L 122 160 L 158 130 L 232 178 L 232 232 L 24 232 Z" fill="#1B2C4E"/>
-  </g>
-  <!-- Photo-print stack: two prints beneath, one lifting off -->
-  <g filter="url(#phv-sh-back)">
-    <rect x="82" y="118" width="112" height="94" rx="7" fill="url(#phv-back-print)" transform="rotate(-7 138 165)"/>
-  </g>
-  <g filter="url(#phv-sh-back)">
-    <rect x="74" y="112" width="112" height="94" rx="7" fill="url(#phv-back-print)" transform="rotate(-3.5 130 159)"/>
-  </g>
-  <!-- Top print: glossy photo with its own landscape image and white border -->
-  <g filter="url(#phv-sh)">
-    <g transform="rotate(2 124 152)">
-      <rect x="64" y="104" width="114" height="96" rx="7" fill="#FFFFFF"/>
-      <g>
-        <rect x="71" y="111" width="100" height="74" fill="#9DC8EE"/>
-        <circle cx="146" cy="130" r="12" fill="#FFE9A8"/>
-        <path d="M 71 166 L 97 144 L 117 160 L 133 148 L 171 168 L 171 185 L 71 185 Z" fill="#3E6A50"/>
-        <path d="M 71 178 L 88 164 L 112 185 L 71 185 Z" fill="#2C4C38"/>
-      </g>
-      <!-- Glossy sheen on the photo face, upper-left per key light -->
-      <path d="M 71 111 L 171 111 L 148 130 L 94 130 Z" fill="#FFFFFF" fill-opacity="0.16"/>
-      <rect x="64" y="104" width="114" height="96" rx="7" fill="none" stroke="#C7D2DF" stroke-width="1.2"/>
-    </g>
+  <g clip-path="url(#field)">
+    <rect x="12" y="12" width="232" height="232" rx="0" fill="url(#day)"/>
+    <circle cx="164" cy="96" r="39" fill="url(#sun)"/>
+    <path d="M10 87C74 86 140 181 252 162V247H10Z" fill="url(#peak)" stroke="url(#rim)" stroke-width="2.6"/>
+    <path d="M10 204C98 189 121 117 249 109V246H10Z" fill="url(#mid)" stroke="url(#rim)" stroke-width="2.6"/>
+    <path d="M12 145C99 140 143 225 242 185V248H12Z" fill="url(#peak)" stroke="url(#rim)" stroke-width="2.6"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

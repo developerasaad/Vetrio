@@ -3,7 +3,7 @@
   "id": "application/clock",
   "family": "application",
   "title": "Clock",
-  "description": "Precision dark-instrument horology dial with brushed titanium bezel, cardinal baton indices, and amber sweep hand.",
+  "description": "Porcelain dial with three hands on one vermilion pivot.",
   "source": "artwork.svg",
   "layers": {
     "body": {

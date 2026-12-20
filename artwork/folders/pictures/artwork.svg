@@ -1,14 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="fldp-lip-sh" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#14183B" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#14183B" stop-opacity="0.0"/>
-    </linearGradient>
-    <linearGradient id="fldp-band" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
-      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.0"/>
-    </linearGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
   </defs>
   <g id="back">
     <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
@@ -16,17 +9,10 @@
   <g id="sheet">
     <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
   </g>
-  <rect x="29" y="84" width="198" height="10" fill="url(#fldp-lip-sh)"/>
   <g id="front">
     <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
   </g>
-  <path d="M 36 91 L 220 91 C 228 91 235 97.5 236 107 L 236 122 L 20 122 L 20 107 C 21 97.5 28 91 36 91 Z" fill="url(#fldp-band)"/>
-  <line x1="36" y1="91.4" x2="220" y2="91.4" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1"/>
-  <line x1="28" y1="204" x2="228" y2="204" stroke="#181C42" stroke-opacity="0.14" stroke-width="1.1"/>
-  <!-- Debossed highlight under-edge + sculpted mountain-frame cutout imprint -->
-  <g transform="translate(0,1.5)" opacity="0.24" fill="#FFFFFF">
-    <rect x="96" y="128" width="64" height="52" rx="9"/>
-  </g>
+  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".86" stroke="url(#rim)" stroke-width="2.6"/>
   <g id="mark">
     <path d="M 105 128 L 151 128 C 155.97 128 160 132.03 160 137 L 160 171 C 160 175.97 155.97 180 151 180 L 105 180 C 100.03 180 96 175.97 96 171 L 96 137 C 96 132.03 100.03 128 105 128 Z M 106 136 L 106 168 L 122 151 L 135 163 L 142 156 L 150 165 L 150 136 Z M 114 140 A 5.5 5.5 0 1 1 113.99 140 Z" fill="#181E4F" fill-rule="evenodd"/>
   </g>

@@ -3,7 +3,7 @@
   "id": "document/disk-image",
   "family": "document",
   "title": "Disk Image",
-  "description": "Slate-titanium volume image sheet displaying a brushed optical disc.",
+  "description": "Disk Image with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

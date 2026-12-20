@@ -3,16 +3,13 @@
   "id": "settings/about",
   "family": "settings",
   "title": "About Settings",
-  "description": "Slate-cobalt tile presenting a luminous system identity disc.",
+  "description": "Information in a slim glass roundel.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
       "palette": "cobalt",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

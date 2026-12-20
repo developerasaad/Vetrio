@@ -3,12 +3,12 @@
   "id": "application/character-map",
   "family": "application",
   "title": "Character Map",
-  "description": "Tactile aluminum keycap matrix highlighting typographic symbols and Unicode glyphs.",
+  "description": "An ampersand on translucent stacked type specimens.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
+      "material": "clear-glass",
+      "palette": "plum",
       "shadow": "ground"
     }
   },

@@ -3,12 +3,21 @@
   "id": "application/app-store",
   "family": "application",
   "title": "App Store",
-  "description": "Indigo-cobalt tile featuring a floating sculpted isometric package with warm satin seal band.",
+  "description": "A download arrow entering an open glass carton.",
   "source": "artwork.svg",
   "layers": {
-    "body": { "material": "clear-glass", "palette": "indigo", "shadow": "ground" },
-    "prism": { "preserveGeometryPaint": true }
+    "body": {
+      "material": "clear-glass",
+      "palette": "indigo",
+      "shadow": "ground"
+    }
   },
   "provenance": "original",
-  "keywords": ["store", "apps", "software", "package", "catalog"]
+  "keywords": [
+    "store",
+    "apps",
+    "software",
+    "package",
+    "catalog"
+  ]
 }

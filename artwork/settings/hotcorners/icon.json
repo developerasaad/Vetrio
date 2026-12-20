@@ -3,16 +3,13 @@
   "id": "settings/hotcorners",
   "family": "settings",
   "title": "Hot Corners",
-  "description": "Teal-slate tile with glowing corner trigger quadrants inside a workspace frame.",
+  "description": "A window with two active corner targets.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "clear-glass",
       "palette": "indigo",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

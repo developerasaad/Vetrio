@@ -1,45 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <clipPath id="arm-clip">
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
       <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
     </clipPath>
-    <linearGradient id="arm-zip" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#E7EBF2"/>
-      <stop offset="1" stop-color="#AEB9C8"/>
+    <linearGradient id="zip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#672A18" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#9D4A14" stop-opacity="1"/>
+      <stop offset="1" stop-color="#722711" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="arm-slide" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F4C96B"/>
-      <stop offset="1" stop-color="#D08A22"/>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#FFFBD2" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FFC859" stop-opacity="1"/>
+      <stop offset="1" stop-color="#C26B12" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Bold central zipper track: two clean interlocking halves with a decisive seam. -->
-  <g clip-path="url(#arm-clip)">
-    <rect x="103" y="24" width="21" height="208" fill="#5A4632" fill-opacity="0.85"/>
-    <rect x="132" y="24" width="21" height="208" fill="#5A4632" fill-opacity="0.85"/>
-    <rect x="124" y="24" width="8" height="208" fill="#17110A" fill-opacity="0.55"/>
-    <!-- Zipper teeth: chunky, readable at 16px, alternating left/right rows -->
-    <linearGradient id="arm-teeth-light" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.05"/>
-    </linearGradient>
-    <g fill="#D8DEE9" fill-opacity="0.95" stroke="url(#arm-teeth-light)" stroke-width="1.4">
-      <rect x="100" y="36" width="27" height="9" rx="4.5"/>
-      <rect x="129" y="52" width="27" height="9" rx="4.5"/>
-      <rect x="100" y="68" width="27" height="9" rx="4.5"/>
-      <rect x="129" y="84" width="27" height="9" rx="4.5"/>
-      <rect x="100" y="100" width="27" height="9" rx="4.5"/>
-      <rect x="129" y="116" width="27" height="9" rx="4.5"/>
+  <g clip-path="url(#field)">
+    <rect x="102" y="12" width="52" height="235" rx="6" fill="url(#zip)"/>
+    <rect x="123" y="22" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="34" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="123" y="46" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="58" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="123" y="70" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="82" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="123" y="94" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="106" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="123" y="118" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="130" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="123" y="142" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="154" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="123" y="166" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="178" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="123" y="190" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="202" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="123" y="214" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <rect x="103" y="226" width="30" height="10" rx="4" fill="url(#alloy)"/>
+    <g filter="url(#lift)">
+      <rect x="91" y="76" width="74" height="59" rx="21" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2.6"/>
+      <rect x="109" y="92" width="38" height="19" rx="8" fill="#65311D"/>
+      <path d="M116 101H140L151 170Q152 180 142 180H114Q104 180 105 170Z M119 145L117 165H139L137 145Z" fill="url(#gold)" fill-rule="evenodd" stroke="url(#rim)" stroke-width="2.6"/>
     </g>
-    <rect x="24" y="24" width="208" height="208" fill="#5E4C38" fill-opacity="0.05"/>
-  </g>
-  <!-- Amber slider pull: strong figure-ground contrast on the kraft body -->
-  <g id="detail" data-role="detail">
-    <rect x="92" y="128" width="72" height="62" rx="15" fill="url(#arm-slide)"/>
-    <rect x="92" y="128" width="72" height="62" rx="15" fill="none" stroke="#8A5610" stroke-opacity="0.5" stroke-width="1.6"/>
-    <rect x="112" y="145" width="32" height="11" rx="5.5" fill="#17110A" fill-opacity="0.42"/>
-    <rect x="115" y="164" width="26" height="16" rx="5" fill="#17110A" fill-opacity="0.30"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

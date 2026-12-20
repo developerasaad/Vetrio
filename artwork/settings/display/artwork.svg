@@ -1,43 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="dset-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="dset-frame" x1="0.15" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#3A4556"/>
-      <stop offset="1" stop-color="#1B2230"/>
-    </linearGradient>
-    <linearGradient id="dset-sky" x1="0.15" y1="0" x2="0.75" y2="1">
-      <stop offset="0" stop-color="#3E82C4"/>
-      <stop offset="0.5" stop-color="#22497A"/>
-      <stop offset="1" stop-color="#14294A"/>
-    </linearGradient>
-    <clipPath id="dset-scr"><rect x="52" y="64" width="152" height="94" rx="9"/></clipPath>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <clipPath id="screen">
+      <rect x="48" y="67" width="160" height="102" rx="8" fill="#FFFFFF"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#dset-sh)">
-    <!-- Stand -->
-    <path d="M 112 158 L 144 158 L 150 186 L 106 186 Z" fill="url(#dset-frame)"/>
-    <rect x="88" y="186" width="80" height="10" rx="5" fill="url(#dset-frame)"/>
-    <!-- Frame -->
-    <rect x="46" y="56" width="164" height="110" rx="13" fill="url(#dset-frame)"/>
-    <!-- Screen -->
-    <g clip-path="url(#dset-scr)">
-      <rect x="52" y="64" width="152" height="94" fill="url(#dset-sky)"/>
-      <circle cx="150" cy="92" r="20" fill="#F2DE9E" fill-opacity="0.9"/>
-      <path d="M 52 140 L 100 108 L 140 134 L 172 116 L 204 142 L 204 158 L 52 158 Z" fill="#1B3A5E"/>
-      <!-- Glass reflection -->
-      <path d="M 52 64 L 130 64 L 76 158 L 52 158 Z" fill="#FFFFFF" fill-opacity="0.07"/>
+  <g clip-path="url(#field)">
+    <rect x="115" y="160" width="26" height="30" rx="3" fill="url(#alloy)"/>
+    <rect x="83" y="186" width="90" height="9" rx="4" fill="url(#opal)"/>
+    <g filter="url(#touch)">
+      <rect x="42" y="61" width="172" height="115" rx="13" fill="#111A2D"/>
     </g>
-    <rect x="52" y="64" width="152" height="94" rx="9" fill="none" stroke="#0C1118" stroke-opacity="0.7" stroke-width="2"/>
-    <path d="M 49 59 L 100 59" stroke="#8FA0B5" stroke-opacity="0.4" stroke-width="1.6"/>
+    <g clip-path="url(#screen)">
+      <g data-ref="geometry/horizon.svg#landscape" transform="translate(48 67) scale(.8 .85)"/>
+    </g>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

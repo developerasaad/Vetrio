@@ -1,10 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <clipPath id="calc-clip"><path d="M 128 24 C 180 24 202 24 217 39 C 232 54 232 76 232 128 C 232 180 232 202 217 217 C 202 232 180 232 128 232 C 76 232 54 232 39 217 C 24 202 24 180 24 128 C 24 76 24 54 39 39 C 54 24 76 24 128 24 Z"/></clipPath>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <linearGradient id="header" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#FF826A" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FF2542" stop-opacity="1"/>
+      <stop offset="1" stop-color="#DE0B3E" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#F9FCFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#DCE7FA" stop-opacity="1"/>
+    </linearGradient>
   </defs>
-  <g id="body"><path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/></g>
-  <g clip-path="url(#calc-clip)"><rect x="24" y="24" width="208" height="68" fill="#C83841"/></g>
-  <circle cx="90" cy="142" r="18" fill="#C83841"/>
-  <rect x="132" y="124" width="60" height="18" rx="9" fill="#9AA5B7"/>
-  <rect x="72" y="176" width="120" height="18" rx="9" fill="#B8C2D1"/>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g clip-path="url(#field)">
+    <path d="M10 12H245V83H10Z" fill="url(#header)"/>
+    <g filter="url(#touch)">
+      <path d="M15 77H245V246H15Z" fill="url(#leaf)" stroke="url(#rim)" stroke-width="2.6"/>
+    </g>
+    <path d="M73 126L98 109V189M126 111H188L146 189" fill="none" stroke="#111A2D" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
+  </g>
 </svg>

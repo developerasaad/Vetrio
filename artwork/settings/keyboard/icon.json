@@ -3,16 +3,13 @@
   "id": "settings/keyboard",
   "family": "settings",
   "title": "Keyboard",
-  "description": "Brushed titanium tile with sculpted anodized dark key matrix.",
+  "description": "A compact keyboard with luminous staggered keys.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
+      "material": "clear-glass",
+      "palette": "slate",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

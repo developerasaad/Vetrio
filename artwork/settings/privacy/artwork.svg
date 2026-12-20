@@ -1,35 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="prv-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="prv-shield" x1="0.25" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#F4F7FA"/><stop offset="0.5" stop-color="#D5DEE8"/><stop offset="1" stop-color="#AAB8C8"/>
-    </linearGradient>
-    <radialGradient id="prv-inner" cx="0.5" cy="0.42" r="0.62">
-      <stop offset="0" stop-color="#4A8EC8"/><stop offset="1" stop-color="#1F5FA8"/>
-    </radialGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#prv-sh)">
-    <!-- Shield: extruded with thickness -->
-    <path d="M 128 46 L 128 54 L 76 74 L 76 128 C 76 168 100 198 128 212 C 156 198 180 168 180 128 L 180 74 Z" fill="#8C99AB" fill-opacity="0.8"/>
-    <path d="M 128 46 L 76 66 L 76 120 C 76 160 100 190 128 204 C 156 190 180 160 180 120 L 180 66 Z" fill="url(#prv-shield)" stroke="#8C99AB" stroke-width="1.6"/>
-    <!-- Inner field -->
-    <path d="M 128 60 L 88 76 L 88 120 C 88 152 106 176 128 188 C 150 176 168 152 168 120 L 168 76 Z" fill="url(#prv-inner)"/>
-    <!-- Keyhole: carved -->
-    <circle cx="128" cy="112" r="13" fill="#0F2E52" fill-opacity="0.85"/>
-    <rect x="122" y="122" width="12" height="26" rx="6" fill="#0F2E52" fill-opacity="0.85"/>
-    <circle cx="124" cy="109" r="4" fill="#DCEEFC" fill-opacity="0.5"/>
-    <!-- Shield light -->
-    <path d="M 92 74 L 128 60" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2.4" stroke-linecap="round"/>
+  <g clip-path="url(#field)">
+    <g filter="url(#lift)">
+      <path d="M128 49Q155 65 189 68V123Q188 174 128 207Q68 174 67 123V68Q101 65 128 49Z" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
+    </g>
+    <circle cx="128" cy="111" r="20" fill="url(#opal)"/>
+    <path d="M128 124V153" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

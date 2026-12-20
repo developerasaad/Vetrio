@@ -3,16 +3,13 @@
   "id": "settings/notifications",
   "family": "settings",
   "title": "Notifications",
-  "description": "Crimson-coral alert tile showing a sculpted bell with luminous badge dot.",
+  "description": "A porcelain bell with a gold indicator.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
       "palette": "crimson",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

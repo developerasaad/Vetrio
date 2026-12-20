@@ -1,48 +1,126 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="sys-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <radialGradient id="sys-metal" cx="0.38" cy="0.32" r="0.8">
-      <stop offset="0" stop-color="#F4F7FA"/>
-      <stop offset="0.4" stop-color="#C4CEDA"/>
-      <stop offset="0.75" stop-color="#8C99AB"/>
-      <stop offset="1" stop-color="#5E6B7E"/>
-    </radialGradient>
-    <radialGradient id="sys-hub" cx="0.4" cy="0.35" r="0.75">
-      <stop offset="0" stop-color="#E9EEF4"/>
-      <stop offset="1" stop-color="#7E8B9E"/>
-    </radialGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <linearGradient id="dark" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#0D1427" stop-opacity="1"/>
+      <stop offset="1" stop-color="#39445B" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#CEDDF2" stop-opacity="1"/>
+      <stop offset="1" stop-color="#95A7C2" stop-opacity="1"/>
+    </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#sys-sh)">
-    <!-- Teeth as extruded blocks around the rim -->
-    <g fill="url(#sys-metal)" stroke="#5E6B7E" stroke-width="1.4">
-      <path d="M 128 52 L 140 52 L 137 72 L 119 72 Z"/>
-      <path d="M 128 204 L 140 204 L 137 184 L 119 184 Z" transform="translate(0 0)"/>
-      <path d="M 52 128 L 52 140 L 72 137 L 72 119 Z"/>
-      <path d="M 204 128 L 204 140 L 184 137 L 184 119 Z"/>
-      <path d="M 74 65 L 83 71 L 73 89 L 61 81 Z"/>
-      <path d="M 182 65 L 173 71 L 183 89 L 195 81 Z"/>
-      <path d="M 74 191 L 83 185 L 73 167 L 61 175 Z"/>
-      <path d="M 182 191 L 173 185 L 183 167 L 195 175 Z"/>
+  <g clip-path="url(#field)">
+    <g transform="rotate(-135 128 128)">
+      <path d="M128 38V49" fill="none" stroke="#4AF0FE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <!-- Gear body -->
-    <circle cx="128" cy="128" r="60" fill="url(#sys-metal)" stroke="#5E6B7E" stroke-width="2"/>
-    <circle cx="128" cy="128" r="60" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.6"/>
-    <!-- Hub with machining -->
-    <circle cx="128" cy="128" r="30" fill="url(#sys-hub)" stroke="#4A5568" stroke-width="2.4"/>
-    <circle cx="128" cy="128" r="16" fill="#39434F"/>
-    <circle cx="128" cy="128" r="16" fill="none" stroke="#0C1118" stroke-opacity="0.7" stroke-width="2"/>
-    <!-- Specular -->
-    <ellipse cx="103" cy="98" rx="16" ry="9" transform="rotate(-35 103 98)" fill="#FFFFFF" fill-opacity="0.55"/>
+    <g transform="rotate(-126 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-117 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-108 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-99 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-90 128 128)">
+      <path d="M128 38V49" fill="none" stroke="#4AF0FE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-81 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-72 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-63 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-54 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-45 128 128)">
+      <path d="M128 38V49" fill="none" stroke="#4AF0FE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-36 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-27 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-18 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(-9 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(0 128 128)">
+      <path d="M128 38V49" fill="none" stroke="#4AF0FE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(9 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(18 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(27 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(36 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#4AF0FE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(45 128 128)">
+      <path d="M128 38V49" fill="none" stroke="#4AF0FE" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(54 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#8097BA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(63 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#8097BA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(72 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#8097BA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(81 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#8097BA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(90 128 128)">
+      <path d="M128 38V49" fill="none" stroke="#8097BA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(99 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#8097BA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(108 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#8097BA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(117 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#8097BA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(126 128 128)">
+      <path d="M128 38V44" fill="none" stroke="#8097BA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(135 128 128)">
+      <path d="M128 38V49" fill="none" stroke="#8097BA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g filter="url(#lift)">
+      <circle cx="128" cy="128" r="73" fill="url(#alloy)"/>
+      <circle cx="128" cy="128" r="67" fill="url(#dark)"/>
+      <circle cx="128" cy="128" r="55" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2.6"/>
+      <circle cx="128" cy="128" r="49" fill="url(#silver)" stroke="url(#rim)" stroke-width="2.6"/>
+    </g>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

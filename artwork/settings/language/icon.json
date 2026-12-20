@@ -3,16 +3,13 @@
   "id": "settings/language",
   "family": "settings",
   "title": "Language & Region",
-  "description": "Cobalt globe tile with refined longitude-latitude wireframe arcs.",
+  "description": "A globe of translucent latitude and longitude lines.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
       "palette": "cobalt",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

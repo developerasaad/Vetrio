@@ -3,16 +3,13 @@
   "id": "settings/display",
   "family": "settings",
   "title": "Displays",
-  "description": "Cerulean glass tile showing a wide-aspect monitor silhouette with sky horizon.",
+  "description": "A thin silver stand supports a full spectrum display.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
-      "palette": "cerulean",
+      "palette": "slate",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

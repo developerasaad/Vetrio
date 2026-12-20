@@ -3,7 +3,7 @@
   "id": "application/installer",
   "family": "application",
   "title": "Installer",
-  "description": "Architectural anodized package enclosure with downward install indicator arrow.",
+  "description": "An inset delivery tray receives a clear downward arrow.",
   "source": "artwork.svg",
   "layers": {
     "body": {

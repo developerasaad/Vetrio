@@ -53,14 +53,12 @@ The first Phase 2 visual candidate was not visually approved. A corrective desig
 
 CURRENT CHECKPOINT
 
-Authorized work: Local repository integration, reproducible production build optimization, and GitHub Actions workflow (.github/workflows/build.yml) completed locally; Phase 2 final candidate remains awaiting owner visual approval.
-Source/specification revision: Approved Phase 1 baseline Design v1.1.0 (commit c25a33d), Vetrio pipeline v0.1.0, CI workflow added in .github/workflows/build.yml.
-Research evidence: research/apple-design-study.md, research/coverage-audit.md, research/phase2-verification.md.
-Implementation/artwork: design/ (v1.1.0), artwork/ (231 canonical descriptors, 998 resolved selections), compatibility/ (304 linux-names, 612 mime-types, 45 tilanux-names, inventory.json), pipeline/ (per-selection PNG cache, C histogram alpha check, deterministic multi-worker export), .github/workflows/build.yml.
-Verification results and artifacts: vetrio validate PASS (231/998/3); pytest 7/7 PASS (8.34s); full vetrio build --out dist PASS in 124.45s (3,631 artifacts: 1,001 SVG, 2,282 PNG, 87 ICO, 87 ICNS, 174 WebP, 3 compatibility maps, 14 contact sheets, 42 MB); 3,631/3,631 SHA-256 verified; 174/174 webpinfo PASS; optimization maxDiff 0.00 (256 checked); librsvg 2.54.7 checked 254 (illustrative worst application/character-map 1.41/255, symbolic worst action/view-grid 13.88/255).
-Approved visual baseline: Design v1.1.0 (commit c25a33d, approved 2026-12-19).
-Outstanding decisions or blockers: QtSvg (libqt6svg6) not installed in container and remains unverified.
-Next action: Verify the GitHub Actions build run and vetrio-build-artifacts archive after pushing main, and await explicit owner visual approval of Phase 2 before any release or Tilanux integration.
+Phase 2 — Design 1.4 candidate, awaiting owner review.
+Base revision a1da43f. The previous visual pass did not satisfy owner review.
+Reworked artwork or descriptors for 100 concepts, including all 25 applications. Shared palette changes also affect other illustrative assets.
+The three clock hands now share a pivot. Screen geometry fits the tablet chassis. Document labels use printed ink. The optimizer preserves gradient precision.
+Local verification — 231 concepts, 1,044 selections, 3 compatibility maps and nine passing pipeline tests. Compared all 331 action, status and emblem selections with the base revision using SHA-256 of optimized SVGs. All matched.
+The full build and artifact verification run in .github/workflows/build.yml. Review the resulting sheets before publishing a release or integrating into Tilanux. QtSvg remains unverified.
 
 TRACKER MAINTENANCE
 

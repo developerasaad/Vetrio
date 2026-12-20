@@ -1,41 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="scr-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="scr-frame" x1="0.15" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#4E5A6E"/><stop offset="1" stop-color="#232B38"/>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <linearGradient id="day" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#4B35C5" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#967BFA" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#FF9072" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFD271" stop-opacity="1"/>
     </linearGradient>
-    <radialGradient id="scr-lens" cx="0.4" cy="0.32" r="0.75">
-      <stop offset="0" stop-color="#5AA5DF"/><stop offset="0.4" stop-color="#1F3E68"/><stop offset="1" stop-color="#06090F"/>
-    </radialGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#7FFFD9" stop-opacity=".86"/>
+      <stop offset="0.5" stop-color="#00A8AF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#09439F" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#73DDFF" stop-opacity=".8"/>
+      <stop offset="0.5" stop-color="#275CFF" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#161591" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#FFFFF4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFE088" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="capture">
+      <rect x="72" y="72" width="112" height="112" rx="22" fill="#FFFFFF"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g filter="url(#scr-sh)">
-    <!-- Corner brackets: extruded hardware, not strokes -->
-    <g fill="url(#scr-frame)" stroke="#0C1118" stroke-opacity="0.5" stroke-width="1.2">
-      <path d="M 44 88 L 44 56 C 44 50 50 44 56 44 L 88 44 L 88 58 L 58 58 C 54 58 52 60 52 64 L 52 88 Z"/>
-      <path d="M 212 88 L 212 56 C 212 50 206 44 200 44 L 168 44 L 168 58 L 198 58 C 202 58 204 60 204 64 L 204 88 Z"/>
-      <path d="M 44 168 L 44 200 C 44 206 50 212 56 212 L 88 212 L 88 198 L 58 198 C 54 198 52 196 52 192 L 52 168 Z"/>
-      <path d="M 212 168 L 212 200 C 212 206 206 212 200 212 L 168 212 L 168 198 L 198 198 C 202 198 204 196 204 192 L 204 168 Z"/>
+  <g clip-path="url(#field)">
+    <g clip-path="url(#capture)">
+      <rect x="12" y="12" width="232" height="232" rx="0" fill="url(#day)"/>
+      <circle cx="164" cy="96" r="39" fill="url(#sun)"/>
+      <path d="M10 87C74 86 140 181 252 162V247H10Z" fill="url(#peak)" stroke="url(#rim)" stroke-width="2.6"/>
+      <path d="M10 204C98 189 121 117 249 109V246H10Z" fill="url(#mid)" stroke="url(#rim)" stroke-width="2.6"/>
+      <path d="M12 145C99 140 143 225 242 185V248H12Z" fill="url(#peak)" stroke="url(#rim)" stroke-width="2.6"/>
     </g>
-    <!-- Bracket top lights -->
-    <path d="M 54 50 L 86 50" stroke="#8FA0B5" stroke-opacity="0.6" stroke-width="2"/>
-    <path d="M 50 54 L 50 86" stroke="#8FA0B5" stroke-opacity="0.45" stroke-width="2"/>
-    <!-- Center lens: raised ring + glass -->
-    <circle cx="128" cy="128" r="46" fill="#39434F"/>
-    <circle cx="128" cy="124" r="46" fill="url(#scr-frame)" stroke="#0C1118" stroke-opacity="0.6" stroke-width="1.6"/>
-    <circle cx="128" cy="124" r="34" fill="#0C1118"/>
-    <circle cx="128" cy="124" r="30" fill="url(#scr-lens)"/>
-    <ellipse cx="116" cy="110" rx="9" ry="5.5" transform="rotate(-35 116 110)" fill="#FFFFFF" fill-opacity="0.45"/>
-    <circle cx="128" cy="124" r="46" fill="none" stroke="#8FA0B5" stroke-opacity="0.4" stroke-width="1.4"/>
+    <g filter="url(#touch)">
+      <g transform="rotate(0 128 128)">
+        <path d="M57 98V69Q57 57 69 57H98" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(90 128 128)">
+        <path d="M57 98V69Q57 57 69 57H98" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(180 128 128)">
+        <path d="M57 98V69Q57 57 69 57H98" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g transform="rotate(270 128 128)">
+        <path d="M57 98V69Q57 57 69 57H98" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

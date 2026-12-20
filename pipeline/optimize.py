@@ -49,7 +49,7 @@ def optimize_svg(svg_bytes: bytes) -> bytes:
                 if num == 1.0 and attr != "offset":
                     del node.attrib[attr]
                 else:
-                    formatted = f"{num:.3f}".rstrip("0").rstrip(".")
+                    formatted = str(num).removesuffix(".0")
                     node.set(attr, formatted if formatted else "0")
 
     return etree.tostring(root, xml_declaration=True, encoding="utf-8", pretty_print=False)

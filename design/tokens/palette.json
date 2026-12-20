@@ -1,93 +1,93 @@
 {
   "schema": 1,
-  "version": "1.2.0",
+  "version": "1.4.0",
   "colorSpace": "sRGB",
-  "description": "Refined Vetrio palette roles and semantic colour definitions with sharper dark, clear, and tinted contrast.",
+  "description": "Vetrio sRGB ramps. Clear fields move from a cooler highlight into a chromatic shadow.",
   "palettes": {
     "cobalt": {
-      "light": "#4F8CD6",
-      "mid": "#275CA6",
-      "dark": "#16386B",
+      "light": "#4EBFFF",
+      "mid": "#116FFF",
+      "dark": "#253BC8",
       "rimLight": "#B8D8FA",
       "rimDark": "#0C2142",
       "ink": "#FFFFFF"
     },
     "cerulean": {
-      "light": "#6FB7EB",
-      "mid": "#3484C2",
-      "dark": "#1E5382",
+      "light": "#68E4FF",
+      "mid": "#129FFD",
+      "dark": "#0962E9",
       "rimLight": "#CBE8FC",
       "rimDark": "#113352",
       "ink": "#FFFFFF"
     },
     "teal": {
-      "light": "#56B8AC",
-      "mid": "#25807A",
-      "dark": "#15524F",
+      "light": "#5EE9D1",
+      "mid": "#00ABAA",
+      "dark": "#006785",
       "rimLight": "#B2E6DF",
       "rimDark": "#0B2E2C",
       "ink": "#FFFFFF"
     },
     "sage": {
-      "light": "#6DBE88",
-      "mid": "#358756",
-      "dark": "#1E5434",
+      "light": "#84EDAC",
+      "mid": "#18BA7C",
+      "dark": "#047962",
       "rimLight": "#BCE8C9",
       "rimDark": "#11331F",
       "ink": "#FFFFFF"
     },
     "amber": {
-      "light": "#F2BF5C",
-      "mid": "#D48824",
-      "dark": "#985810",
+      "light": "#FFDB68",
+      "mid": "#FFA129",
+      "dark": "#E25B16",
       "rimLight": "#FDE6B3",
       "rimDark": "#593306",
       "ink": "#2A1A06"
     },
     "terracotta": {
-      "light": "#E68D6E",
-      "mid": "#C25638",
-      "dark": "#84321E",
+      "light": "#FFAB69",
+      "mid": "#FA653D",
+      "dark": "#D63149",
       "rimLight": "#F8C8B7",
       "rimDark": "#4F1B0F",
       "ink": "#FFFFFF"
     },
     "crimson": {
-      "light": "#E56569",
-      "mid": "#BD323B",
-      "dark": "#801B23",
+      "light": "#FF8874",
+      "mid": "#FF365D",
+      "dark": "#C20E52",
       "rimLight": "#F7B5B8",
       "rimDark": "#4A0D12",
       "ink": "#FFFFFF"
     },
     "indigo": {
-      "light": "#7682D4",
-      "mid": "#454FA3",
-      "dark": "#272E69",
+      "light": "#919BFF",
+      "mid": "#5653EE",
+      "dark": "#3021A7",
       "rimLight": "#C5CCFA",
       "rimDark": "#14183B",
       "ink": "#FFFFFF"
     },
     "plum": {
-      "light": "#B17EC2",
-      "mid": "#79488C",
-      "dark": "#4B2859",
+      "light": "#ECA0FC",
+      "mid": "#B64AE3",
+      "dark": "#6622AB",
       "rimLight": "#DFC0EA",
       "rimDark": "#2A1433",
       "ink": "#FFFFFF"
     },
     "graphite": {
-      "light": "#424B5B",
-      "mid": "#212631",
-      "dark": "#11151C",
+      "light": "#3E495D",
+      "mid": "#182136",
+      "dark": "#080E1E",
       "rimLight": "#8D97A8",
       "rimDark": "#06080C",
       "ink": "#F0F4FA"
     },
     "slate": {
-      "light": "#93A0B5",
-      "mid": "#5D6B80",
-      "dark": "#36404F",
+      "light": "#A9BDD6",
+      "mid": "#647CA0",
+      "dark": "#354563",
       "rimLight": "#D0D8E5",
       "rimDark": "#1B212A",
       "ink": "#FFFFFF"

@@ -3,7 +3,7 @@
   "id": "document/office-document",
   "family": "document",
   "title": "Office Document",
-  "description": "Cobalt word-processing document sheet with editorial column header and ruled lines.",
+  "description": "Office Document with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

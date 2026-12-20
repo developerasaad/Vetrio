@@ -1,47 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="hlp-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="hlp-ring" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#F4F7FA"/><stop offset="0.55" stop-color="#D5DEE8"/><stop offset="1" stop-color="#9AA6B6"/>
-    </linearGradient>
-    <linearGradient id="hlp-red" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#E86A70"/><stop offset="1" stop-color="#B03038"/>
-    </linearGradient>
-    <clipPath id="hlp-in"><circle cx="128" cy="128" r="44"/></clipPath>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g filter="url(#hlp-sh)">
-    <!-- Ring with thickness -->
-    <circle cx="128" cy="128" r="66" fill="url(#hlp-ring)" stroke="#8C99AB" stroke-width="1.8"/>
-    <circle cx="128" cy="134" r="66" fill="#6E7A8C" fill-opacity="0.45"/>
-    <circle cx="128" cy="128" r="66" fill="url(#hlp-ring)" stroke="#8C99AB" stroke-width="1.8"/>
-    <!-- Red segments -->
-    <path d="M 128 62 A 66 66 0 0 1 194 128 L 166 128 A 38 38 0 0 0 128 90 Z" fill="url(#hlp-red)"/>
-    <path d="M 128 194 A 66 66 0 0 1 62 128 L 90 128 A 38 38 0 0 0 128 166 Z" fill="url(#hlp-red)"/>
-    <!-- Inner hole: dark water -->
-    <circle cx="128" cy="128" r="44" fill="#1E4A6E"/>
-    <g clip-path="url(#hlp-in)">
-      <path d="M 88 120 C 104 112 124 124 142 114 C 152 110 164 116 168 122" fill="none" stroke="#7FB8CE" stroke-opacity="0.6" stroke-width="5"/>
-      <path d="M 92 144 C 108 136 128 148 148 138 C 156 134 164 138 168 144" fill="none" stroke="#7FB8CE" stroke-opacity="0.4" stroke-width="5"/>
+  <g clip-path="url(#field)">
+    <g filter="url(#lift)">
+      <path d="M128 48C234 48 235 190 131 190Q113 190 103 187L70 203L74 173C21 134 49 48 128 48Z" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
     </g>
-    <!-- Rope wraps: four ties -->
-    <g fill="#E8D9B8" stroke="#B8A374" stroke-width="1">
-      <rect x="72" y="118" width="14" height="20" rx="6" transform="rotate(-45 79 128)"/>
-      <rect x="170" y="118" width="14" height="20" rx="6" transform="rotate(135 177 128)"/>
-      <rect x="118" y="70" width="14" height="20" rx="6" transform="rotate(45 125 80)"/>
-      <rect x="118" y="168" width="14" height="20" rx="6" transform="rotate(-135 125 178)"/>
+    <g filter="url(#touch)">
+      <path d="M95 101C95 61 165 59 165 99C165 128 128 122 128 148" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="128" cy="170" r="9" fill="#FFFFFF"/>
     </g>
-    <!-- Specular -->
-    <ellipse cx="102" cy="92" rx="18" ry="10" transform="rotate(-32 102 92)" fill="#FFFFFF" fill-opacity="0.4"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

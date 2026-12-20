@@ -3,7 +3,7 @@
   "id": "application/system-information",
   "family": "application",
   "title": "System Information",
-  "description": "Deep cobalt glass specification plate featuring a recessed illuminated information emblem and micro spec lines.",
+  "description": "An information glyph inside the translucent contours of a processor.",
   "source": "artwork.svg",
   "layers": {
     "body": {

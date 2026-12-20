@@ -1,41 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="int-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <radialGradient id="int-sphere" cx="0.36" cy="0.3" r="0.85">
-      <stop offset="0" stop-color="#9ED2F8"/>
-      <stop offset="0.45" stop-color="#4A8EC8"/>
-      <stop offset="0.8" stop-color="#20578F"/>
-      <stop offset="1" stop-color="#143A66"/>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <radialGradient id="ocean" cx=".24" cy=".16" r=".92">
+      <stop offset="0" stop-color="#71FAFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#008BFF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#1256D9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#3928B8" stop-opacity="1"/>
     </radialGradient>
-    <clipPath id="int-globe-clip"><circle cx="128" cy="128" r="72"/></clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="208" rx="66" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#int-sh)">
-    <!-- Sphere -->
-    <circle cx="128" cy="128" r="72" fill="url(#int-sphere)"/>
-    <g clip-path="url(#int-globe-clip)">
-      <!-- Meridian bands as shaded ribbons, not hairlines -->
-      <ellipse cx="128" cy="128" rx="26" ry="72" fill="none" stroke="#DCEEFC" stroke-opacity="0.5" stroke-width="5"/>
-      <ellipse cx="128" cy="128" rx="52" ry="72" fill="none" stroke="#DCEEFC" stroke-opacity="0.3" stroke-width="5"/>
-      <line x1="56" y1="128" x2="200" y2="128" stroke="#DCEEFC" stroke-opacity="0.4" stroke-width="5"/>
-      <path d="M 62 92 C 92 104 164 104 194 92" fill="none" stroke="#DCEEFC" stroke-opacity="0.32" stroke-width="5"/>
-      <path d="M 62 164 C 92 152 164 152 194 164" fill="none" stroke="#DCEEFC" stroke-opacity="0.32" stroke-width="5"/>
-      <!-- Landmasses -->
-      <path d="M 84 84 C 100 74 124 78 134 92 C 142 104 128 116 112 112 C 96 112 78 96 84 84 Z" fill="#3F7E5C" fill-opacity="0.75"/>
-      <path d="M 128 140 C 148 134 172 142 176 156 C 178 168 158 176 142 170 C 128 165 120 148 128 140 Z" fill="#3F7E5C" fill-opacity="0.65"/>
+  <g clip-path="url(#field)">
+    <circle cx="128" cy="128" r="85" fill="url(#ocean)" stroke="url(#rim)" stroke-width="2.6"/>
+    <g transform="rotate(22 128 128)">
+      <ellipse cx="128" cy="128" rx="36" ry="84" fill="none" stroke="#CBF9FF" stroke-width="2.5" opacity=".54"/>
+      <ellipse cx="128" cy="128" rx="66" ry="84" fill="none" stroke="#CBF9FF" stroke-width="2.5" opacity=".54"/>
+      <path d="M45 128H211M59 81Q128 101 197 81M59 175Q128 155 197 175" fill="none" stroke="#CEF8FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
     </g>
-    <!-- Specular -->
-    <ellipse cx="102" cy="92" rx="20" ry="12" transform="rotate(-32 102 92)" fill="#FFFFFF" fill-opacity="0.5"/>
-    <circle cx="128" cy="128" r="72" fill="none" stroke="#0F2E52" stroke-opacity="0.4" stroke-width="2"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

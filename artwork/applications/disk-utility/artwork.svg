@@ -1,51 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <radialGradient id="du-platter" cx="0.4" cy="0.32" r="0.7">
-      <stop offset="0" stop-color="#F6F9FD"/>
-      <stop offset="0.36" stop-color="#B9C5D6"/>
-      <stop offset="0.72" stop-color="#768499"/>
-      <stop offset="1" stop-color="#4B5668"/>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <radialGradient id="disk" cx=".38" cy=".24" r=".8">
+      <stop offset="0" stop-color="#435978" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#101D36" stop-opacity="1"/>
+      <stop offset="1" stop-color="#273157" stop-opacity="1"/>
     </radialGradient>
-    <linearGradient id="du-arm" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#EEF2F8"/>
-      <stop offset="1" stop-color="#7F8CA0"/>
+    <linearGradient id="azure" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#85EAFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#1699FF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2546F6" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="du-well" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#222A36"/>
-      <stop offset="1" stop-color="#313B4A"/>
+    <linearGradient id="aqua" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#27E7CC" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0C9AA9" stop-opacity="1"/>
     </linearGradient>
-    <filter id="du-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
-      <feOffset in="b" dx="0" dy="3" result="ob"/>
-      <feFlood flood-color="#09111E" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Recessed dark anodized chassis cavity -->
-  <rect x="44" y="42" width="168" height="172" rx="22" fill="url(#du-well)"/>
-  <rect x="44" y="42" width="168" height="172" rx="22" fill="none" stroke="#0C1118" stroke-opacity="0.5" stroke-width="2"/>
-  <!-- Corner hex chassis screws -->
-  <g fill="#7C8799">
-    <circle cx="58" cy="56" r="4"/>
-    <circle cx="198" cy="56" r="4"/>
-    <circle cx="58" cy="200" r="4"/>
-    <circle cx="198" cy="200" r="4"/>
+  <g clip-path="url(#field)">
+    <g filter="url(#lift)">
+      <circle cx="128" cy="128" r="86" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2.6"/>
+      <circle cx="128" cy="128" r="80" fill="url(#disk)"/>
+      <circle cx="128" cy="128" r="70" fill="none" stroke="#536686" stroke-width="1.6"/>
+    </g>
+    <g filter="url(#touch)">
+      <path d="M128.925 75.008 A53 53 0 0 1 176.418 149.557" fill="none" stroke="url(#azure)" stroke-width="31" stroke-linecap="butt"/>
+      <path d="M129.187 60.010 A68 68 0 0 1 190.121 155.658" fill="none" stroke="url(#rim)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g filter="url(#touch)">
+      <path d="M174.355 153.695 A53 53 0 0 1 93.932 168.600" fill="none" stroke="url(#aqua)" stroke-width="31" stroke-linecap="butt"/>
+      <path d="M187.474 160.967 A68 68 0 0 1 84.290 180.091" fill="none" stroke="url(#rim)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g filter="url(#touch)">
+      <path d="M90.523 165.477 A53 53 0 0 1 124.303 75.129" fill="none" stroke="url(#opal)" stroke-width="31" stroke-linecap="butt"/>
+      <path d="M79.917 176.083 A68 68 0 0 1 123.257 60.166" fill="none" stroke="url(#rim)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="128" cy="128" r="30" fill="url(#alloy)"/>
+    <circle cx="128" cy="128" r="22" fill="url(#disk)"/>
+    <circle cx="128" cy="128" r="10" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
-  <!-- Precision brushed platter + specular sweep wedges -->
-  <circle cx="128" cy="120" r="60" fill="url(#du-platter)" filter="url(#du-sh)"/>
-  <path d="M 128 120 L 92 74 A 60 60 0 0 1 138 61 Z" fill="#FFFFFF" fill-opacity="0.30"/>
-  <path d="M 128 120 L 166 162 A 60 60 0 0 1 118 176 Z" fill="#FFFFFF" fill-opacity="0.16"/>
-  <circle cx="128" cy="120" r="20" fill="#3D4655"/>
-  <circle cx="128" cy="120" r="13" fill="#C4CDD9"/>
-  <circle cx="128" cy="120" r="5.5" fill="#2A3240"/>
-  <!-- Sculpted actuator arm -->
-  <path d="M 74 196 L 112 148 L 122 154 L 90 202 Z" fill="url(#du-arm)" filter="url(#du-sh)"/>
-  <circle cx="82" cy="196" r="11" fill="#A0ACC0"/>
-  <circle cx="82" cy="196" r="5" fill="#2B3442"/>
-  <!-- Segmented capacity / health LED bar along bottom -->
-  <rect x="150" y="192" width="44" height="10" rx="5" fill="#3F9F72"/>
 </svg>

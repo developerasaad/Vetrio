@@ -3,7 +3,7 @@
   "id": "settings/dock",
   "family": "settings",
   "title": "Dock",
-  "description": "Teal glass tile showing a desktop workspace with floating bottom application dock.",
+  "description": "A floating translucent dock centered across a blue desktop.",
   "source": "artwork.svg",
   "layers": {
     "body": {

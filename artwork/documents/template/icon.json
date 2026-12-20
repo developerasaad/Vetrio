@@ -3,7 +3,7 @@
   "id": "document/template",
   "family": "document",
   "title": "Document Template",
-  "description": "Drafting blueprint template sheet with subtle dashed layout guide grid.",
+  "description": "Document Template with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

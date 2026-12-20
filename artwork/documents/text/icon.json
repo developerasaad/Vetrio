@@ -3,7 +3,7 @@
   "id": "document/text",
   "family": "document",
   "title": "Plain Text",
-  "description": "Clean slate-neutral text file sheet with calm typographic lines.",
+  "description": "Plain Text with a printed format mark on folded paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

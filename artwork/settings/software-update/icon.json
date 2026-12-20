@@ -3,16 +3,13 @@
   "id": "settings/software-update",
   "family": "settings",
   "title": "Software Update",
-  "description": "Sage-teal tile displaying balanced circular refresh arrows.",
+  "description": "Two curved arrows in continuous rotation.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
       "palette": "teal",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

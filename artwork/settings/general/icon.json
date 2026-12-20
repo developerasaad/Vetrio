@@ -3,16 +3,13 @@
   "id": "settings/general",
   "family": "settings",
   "title": "General",
-  "description": "Machined slate-titanium settings gear tile with precision recessed hub.",
+  "description": "A single beveled adjustment gear.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
+      "material": "clear-glass",
       "palette": "slate",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

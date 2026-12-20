@@ -3,16 +3,13 @@
   "id": "category/education",
   "family": "category",
   "title": "Education",
-  "description": "Indigo academic badge with sculpted mortarboard silhouette.",
+  "description": "An ivory mortarboard and gold tassel.",
   "source": "artwork.svg",
   "layers": {
     "body": {
       "material": "clear-glass",
       "palette": "indigo",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

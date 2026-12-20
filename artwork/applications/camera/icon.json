@@ -3,12 +3,12 @@
   "id": "application/camera",
   "family": "application",
   "title": "Camera",
-  "description": "Machined titanium camera body with dark leatherette grip band, multi-element glass lens, and amber indicator.",
+  "description": "Six iris blades and a violet coated optical lens.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
+      "material": "smoked-glass",
+      "palette": "graphite",
       "shadow": "ground"
     }
   },

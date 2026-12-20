@@ -1,40 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="not-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <linearGradient id="not-bell" x1="0.25" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#F2F5F9"/>
-      <stop offset="0.45" stop-color="#D3DBE5"/>
-      <stop offset="1" stop-color="#9AA6B6"/>
-    </linearGradient>
-    <linearGradient id="not-dot" x1="0.3" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#E86A70"/>
-      <stop offset="1" stop-color="#B03038"/>
-    </linearGradient>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <clipPath id="field">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <!-- Ground shadow -->
-  <ellipse cx="128" cy="206" rx="64" ry="9" fill="#08131F" fill-opacity="0.22"/>
-  <g id="subject" filter="url(#not-sh)">
-    <!-- Bell crown -->
-    <path d="M 128 60 C 152 60 166 78 168 102 L 172 148 C 173 156 178 160 184 164 L 72 164 C 78 160 83 156 84 148 L 88 102 C 90 78 104 60 128 60 Z" fill="url(#not-bell)" stroke="#8C99AB" stroke-width="1.6"/>
-    <!-- Bell rim -->
-    <path d="M 66 164 L 190 164 C 194 164 196 167 196 171 L 196 176 L 60 176 L 60 171 C 60 167 62 164 66 164 Z" fill="#C4CEDA" stroke="#8C99AB" stroke-width="1.4"/>
-    <!-- Clapper -->
-    <circle cx="128" cy="188" r="11" fill="#AAB6C6" stroke="#7E8B9E" stroke-width="1.4"/>
-    <!-- Handle -->
-    <path d="M 116 60 C 116 48 140 48 140 60 L 140 64 L 116 64 Z" fill="#C4CEDA" stroke="#8C99AB" stroke-width="1.2"/>
-    <!-- Directional light on crown -->
-    <path d="M 122 66 C 108 68 98 80 96 96" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="3" stroke-linecap="round"/>
-    <!-- Badge dot with weight -->
-    <circle cx="182" cy="70" r="17" fill="url(#not-dot)"/>
-    <circle cx="176" cy="64" r="5" fill="#FFFFFF" fill-opacity="0.55"/>
+  <g clip-path="url(#field)">
+    <g filter="url(#touch)">
+      <path d="M67 163Q83 144 83 110A45 45 0 0 1 173 110Q173 144 189 163Q193 170 183 170H73Q63 170 67 163Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
+      <path d="M111 181H145A17 17 0 0 1 111 181" fill="#FFFFFF"/>
+    </g>
+    <circle cx="179" cy="74" r="19" fill="#FFCB35" stroke="url(#rim)" stroke-width="2.6"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#shine)" opacity=".48"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" stroke="url(#rim)" stroke-width="4" stroke-opacity=".72"/>
   </g>
 </svg>

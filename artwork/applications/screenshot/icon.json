@@ -3,12 +3,12 @@
   "id": "application/screenshot",
   "family": "application",
   "title": "Screenshot",
-  "description": "Precision viewfinder frame with optical corner brackets, crosshairs, and recessed capture aperture.",
+  "description": "Four white framing marks isolate a cropped spectral landscape.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "slate",
+      "material": "smoked-glass",
+      "palette": "graphite",
       "shadow": "ground"
     }
   },

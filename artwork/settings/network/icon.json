@@ -3,16 +3,13 @@
   "id": "settings/network",
   "family": "settings",
   "title": "Network",
-  "description": "Teal-cobalt tile depicting structured interconnected routing nodes.",
+  "description": "Three linked translucent nodes.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
+      "material": "clear-glass",
       "palette": "cobalt",
       "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

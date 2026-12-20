@@ -3,11 +3,11 @@
   "id": "application/video-player",
   "family": "application",
   "title": "Video Player",
-  "description": "Smoked cinema slate enclosure with widescreen play prism and subtle transport timeline.",
+  "description": "A luminous play prism against violet and blue cinema frames.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "smoked-glass",
+      "material": "clear-glass",
       "palette": "indigo",
       "shadow": "ground"
     }

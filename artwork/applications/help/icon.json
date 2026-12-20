@@ -3,7 +3,7 @@
   "id": "application/help",
   "family": "application",
   "title": "Help",
-  "description": "Luminous teal-cobalt glass tile presenting a crisp geometric question disc for documentation and guidance.",
+  "description": "A question mark within a single glass speech bubble.",
   "source": "artwork.svg",
   "layers": {
     "body": {
