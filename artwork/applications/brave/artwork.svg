@@ -1,0 +1,46 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <linearGradient data-role="field" id="coal" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FF843A" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#F4490C" stop-opacity="1"/>
+      <stop offset="1" stop-color="#C72305" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="mane" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FFCB55" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FF8626" stop-opacity="1"/>
+      <stop offset="1" stop-color="#F63504" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="mask" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FFFFFB" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FFF2D8" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFCA7E" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="recess" id="ink" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#C33D12" stop-opacity="1"/>
+      <stop offset="1" stop-color="#9E2107" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#coal)"/>
+  <g filter="url(#touch)">
+    <path d="M128 41L183 55L208 100L196 162L128 217L60 162L48 100L73 55Z" fill="url(#mane)" stroke="url(#rim)" stroke-width="2.6"/>
+  </g>
+  <g filter="url(#lift)">
+    <path d="M128 76L163 67L187 74L173 106L177 132L155 168L128 194L101 168L79 132L83 106L69 74L93 67Z" fill="url(#mask)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M88 101L118 111L111 143L105 119Z M168 101L138 111L145 143L151 119Z" fill="url(#ink)"/>
+    <path d="M110 142H146L128 159Z" fill="url(#ink)"/>
+    <path d="M128 76V136L104 118L88 101Z M128 76L163 67L187 74L142 94Z" fill="url(#shine)"/>
+    <path d="M128 156V166L116 172M128 166L140 172" fill="none" stroke="url(#ink)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

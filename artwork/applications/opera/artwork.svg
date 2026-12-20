@@ -1,0 +1,31 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <linearGradient data-role="recess" id="back" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FF6062" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#DB0035" stop-opacity="1"/>
+      <stop offset="1" stop-color="#86052D" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="red" x1=".3" y1=".06" x2=".63" y2="1">
+      <stop offset="0" stop-color="#FF8687" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#FF263D" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#F20630" stop-opacity="1"/>
+      <stop offset="1" stop-color="#AD0037" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g filter="url(#touch)">
+    <path d="M128 42C176 42 204 77 204 128S176 214 128 214S52 179 52 128S80 42 128 42ZM128 73C104 73 94 98 94 128S104 183 128 183S162 158 162 128S152 73 128 73Z" fill="url(#back)" fill-rule="evenodd"/>
+    <path d="M128 42C156 42 176 59 185 88Q145 63 124 82C91 109 103 169 133 179Q155 187 185 168C176 197 156 214 128 214C80 214 52 179 52 128S80 42 128 42Z" fill="url(#red)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <path d="M59 123Q61 63 116 50" fill="none" stroke="url(#shine)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

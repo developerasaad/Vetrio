@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/filezilla",
+  "family": "application",
+  "title": "FileZilla",
+  "description": "A stepped F and z on a scarlet field, with two opposing horizontal terminals.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "filezilla",
+    "internet",
+    "transfer",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "crimson",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

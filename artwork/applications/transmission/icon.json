@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/transmission",
+  "family": "application",
+  "title": "Transmission",
+  "description": "A red lever poised above a download arrow in a recessed transmission gate.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "transmission",
+    "internet",
+    "transfer",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

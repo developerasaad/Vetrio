@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "application/google-chrome",
+  "family": "application",
+  "title": "Google Chrome",
+  "description": "Three curling blades in red, gold and green turn around a porcelain-set blue lens.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "google",
+    "chrome",
+    "internet",
+    "browser",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

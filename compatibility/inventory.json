@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "phase": 2,
-  "designVersion": "1.7.0",
-  "canonicalIconCount": 335,
+  "designVersion": "1.8.0",
+  "canonicalIconCount": 351,
   "familyCounts": {
     "action": 121,
-    "application": 37,
+    "application": 53,
     "category": 13,
     "device": 29,
     "document": 27,
@@ -361,6 +361,11 @@
         "face-worried",
         "flag-aa"
       ]
+    },
+    "internet": {
+      "checked": "2026-12-20",
+      "evidence": "plan/research/internet.md",
+      "tilanuxScalableAppsTree": "611e625e960a1149af349e68703302bd169c178e"
     }
   },
   "provenanceRule": "Non-visual functional metadata only. Zero Linux theme SVG/PNG artwork or Apple proprietary assets inspected, copied, or traced.",
@@ -377,7 +382,7 @@
       "fdoFlags": "flag-aa placeholder flag excluded"
     },
     "DEFERRED": {
-      "thirdPartyBrands": "Separate application batches after the stock collection."
+      "thirdPartyBrands": "Applications outside the reviewed list in third-party.json retain their upstream icons."
     }
   },
   "canonicalIds": [
@@ -506,11 +511,13 @@
     "application/app-store",
     "application/archive-manager",
     "application/backups",
+    "application/brave",
     "application/browser",
     "application/calculator",
     "application/calendar",
     "application/camera",
     "application/character-map",
+    "application/chromium",
     "application/clock",
     "application/color-picker",
     "application/contacts",
@@ -519,17 +526,28 @@
     "application/disk-utility",
     "application/document-scanner",
     "application/downloads",
+    "application/falkon",
     "application/file-manager",
+    "application/filezilla",
+    "application/firefox",
+    "application/geary",
+    "application/gnome-web",
+    "application/google-chrome",
     "application/help",
     "application/installer",
+    "application/librewolf",
     "application/mail",
     "application/maps",
+    "application/microsoft-edge",
     "application/music-player",
     "application/notes",
+    "application/opera",
     "application/passwords",
     "application/photo-viewer",
     "application/preview",
+    "application/qbittorrent",
     "application/recovery",
+    "application/remmina",
     "application/screenshot",
     "application/sound-recorder",
     "application/system-information",
@@ -537,7 +555,10 @@
     "application/system-settings",
     "application/terminal",
     "application/text-editor",
+    "application/thunderbird",
+    "application/transmission",
     "application/video-player",
+    "application/vivaldi",
     "application/weather",
     "category/accessories",
     "category/development",

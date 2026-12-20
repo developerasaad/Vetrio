@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "application/microsoft-edge",
+  "family": "application",
+  "title": "Microsoft Edge",
+  "description": "A crest of sea glass above an inward curl of deep blue water.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "microsoft",
+    "edge",
+    "internet",
+    "browser",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cobalt",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/firefox",
+  "family": "application",
+  "title": "Firefox",
+  "description": "A forked amber flame sweeps up around a violet glass planet.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "firefox",
+    "internet",
+    "browser",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "graphite",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

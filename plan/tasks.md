@@ -10,7 +10,7 @@ Project name: Vetrio (package/CLI: vetrio)
 Repository: https://github.com/developerasaad/Vetrio.git (branch: main)
 First-party license: Vetrio Community License 1.0 (Copyright (c) 2026 Asaad Khan; SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0)
 Current authorization: Phase 1 v1.1.0 approved (commit c25a33d); Phase 2 continues in reviewed batches.
-Status: PHASE 2 — STOCK EXTENSION COMPLETE. RELEASE PENDING OWNER REVIEW.
+Status: PHASE 2 — BROWSERS AND INTERNET CANDIDATE. RELEASE PENDING OWNER REVIEW.
 
 AUTHORITATIVE DOCUMENTS
 
@@ -57,11 +57,10 @@ The first Phase 2 visual candidate was not visually approved. A corrective desig
 
 CURRENT CHECKPOINT
 
-Phase 2, Chunk 1. Design 1.7 candidate based on c074750.
-Added 104 concepts. All 266 in-scope Freedesktop names resolve, including static process-working. The stock collection has 335 canonical IDs, 1,163 selections and three emblem combinations. See docs/coverage.md and compatibility/inventory.json for the current scope. The earlier correction log describes historical builds.
-Every named state now ships in every supported appearance. The tests check 24 px state differences and serial/parallel export parity. Review the new stock sheets in Tilanux before a public release.
+Phase 2, Chunk 2. Design 1.8 candidate based on a3cbe3a.
+The 335 stock concepts are joined by 16 optional browser and internet designs. Their 32 exact lookup keys are isolated from stock maps. See research/internet.md and docs/internet.md for scope, evidence and integration. Review the candidate in Tilanux before release.
 
-Next batch: browsers and internet applications. Verify desktop identifiers and brand usage terms per application before inclusion. Preserve the original design and attribution boundary. See research/stock-extension.md for the batch sequence.
+Next batch: productivity. Verify names, platform availability and identity references before inclusion. Preserve the separation between independent alternatives and stock applications. Retain vendor icons for unreviewed names.
 
 TRACKER MAINTENANCE
 

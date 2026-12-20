@@ -22,24 +22,26 @@ holder.
 - **Repository:** https://github.com/developerasaad/Vetrio
 - **License:** Vetrio Community License 1.0 (`LicenseRef-Vetrio-Community-1.0`) — see
   [LICENSE](LICENSE), [NOTICE](NOTICE) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)
-- **Status:** Design 1.7 candidate · Phase 2, Chunk 1 (stock Linux).
+- **Status:** Design 1.8 candidate · Phase 2, Chunk 2 (browsers and internet).
 
 ## The collection
 
-Vetrio includes **335 icons** across ten families. The stock collection
+Vetrio includes **351 icons** across ten families. The 335-icon stock collection
 covers 37 applications, 37 settings, 19 folders, 3 system objects, 27
 documents, 29 devices, 13 categories, 121 actions, 33 status indicators
 and 16 emblems.
 
-Design 1.7 adds 104 concepts, including Recovery, Backups, Passwords,
-document scanning, removable storage, text formatting and media controls.
-Every named state now ships in every appearance supported by its icon.
-See the [coverage notes](docs/coverage.md) for compatibility changes.
+Design 1.8 adds [16 optional browser and internet icons](docs/internet.md).
+Each application has its own drawing, palette and Clear treatment. The
+[stock mappings](docs/coverage.md) are unchanged. To use an alternative,
+match the exact application ID or icon name in
+[`third-party.json`](compatibility/third-party.json). On a miss, keep the
+application’s own icon. These are independent designs with no vendor endorsement.
 
 Each icon has an editable SVG and a descriptor under `artwork/`. A full
-build produces 1,163 selections plus three emblem compositions. The 4,794
-assets include 1,166 standalone SVGs, 3,168 PNGs, 115 ICO files, 115 ICNS
-files and 230 lossless WebP images.
+build produces 1,242 selections plus three emblem compositions. The 5,173
+assets include 1,245 standalone SVGs, 3,404 PNGs, 131 ICO files, 131 ICNS
+files and 262 lossless WebP images.
 
 | Family | Appearances |
 | --- | --- |
@@ -51,7 +53,7 @@ Use Default for the original full-colour artwork. Clear lets the background
 show through the glass surfaces. Choose Clear Light on light backgrounds and
 Clear Dark on dark backgrounds. Assets are static and self-contained.
 
-Three compatibility maps translate external naming systems into Vetrio
+Three stock compatibility maps translate external naming systems into Vetrio
 canonical ids: `compatibility/linux-names.json` (577 keys),
 `compatibility/mime-types.json` (614 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (45 keys).
@@ -109,7 +111,7 @@ byte sizes for every artifact.
 
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — editable original SVG artwork and descriptors (335 concepts).
+- `artwork/` — editable original SVG artwork and descriptors (351 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,
@@ -123,6 +125,7 @@ byte sizes for every artifact.
 
 ## Documentation
 
+- [docs/internet.md](docs/internet.md) — optional applications, identifiers and fallback behavior.
 - [docs/coverage.md](docs/coverage.md) — stock icon coverage and lookup examples.
 - [docs/design.md](docs/design.md) — the visual language, families, materials
   and appearance system.

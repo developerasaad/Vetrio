@@ -1,0 +1,46 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient data-role="pane" id="cherry" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FF8269" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FF4936" stop-opacity="1"/>
+      <stop offset="1" stop-color="#DE1734" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="lemon" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FFEB7F" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FFBE14" stop-opacity="1"/>
+      <stop offset="1" stop-color="#F89007" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="recess" id="leaf" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#65EFAA" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#16BA66" stop-opacity="1"/>
+      <stop offset="1" stop-color="#00875B" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient data-role="pane" id="sky" cx=".37" cy=".18" r=".81">
+      <stop offset="0" stop-color="#75D9FF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#258AFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#124FCD" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g filter="url(#touch)">
+    <circle cx="128" cy="128" r="82" fill="url(#cherry)"/>
+    <path d="M48 108A83 83 0 0 1 195 79Q155 63 100 119L75 167Z" fill="url(#cherry)"/>
+    <path d="M195 79A83 83 0 0 1 141 210Q175 179 136 105L122 97Q159 69 195 79Z" fill="url(#lemon)"/>
+    <path d="M141 210A83 83 0 0 1 48 108Q58 149 129 145L153 143Q166 187 141 210Z" fill="url(#leaf)"/>
+  </g>
+  <path d="M50 108Q62 147 93 144M194 79Q164 70 135 90M141 209Q163 184 154 159" fill="none" stroke="url(#rim)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#touch)">
+    <circle cx="128" cy="128" r="42" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="128" cy="128" r="33" fill="url(#sky)"/>
+  </g>
+</svg>

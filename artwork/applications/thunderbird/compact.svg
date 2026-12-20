@@ -1,0 +1,32 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient data-role="recess" id="azure" x1=".08" y1=".17" x2=".6" y2=".8">
+      <stop offset="0" stop-color="#68ECFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#039FFD" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#1949B9" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0F208B" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="wing" x1=".16" y1="0" x2=".3" y2="1">
+      <stop offset="0" stop-color="#C5FDFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#51C7FF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#197AED" stop-opacity="1"/>
+      <stop offset="1" stop-color="#173CB1" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path d="M52 165Q32 88 101 57C142 39 168 77 188 73L213 91L185 95C178 129 203 144 169 186Q106 223 52 165Z" fill="url(#azure)" stroke="url(#rim)" stroke-width="2"/>
+  <g transform="rotate(-9 128 128)">
+    <rect x="80" y="96" width="119" height="83" rx="13" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M86 106L130 140Q140 147 150 139L192 106" fill="none" stroke="#468ED4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M46 87Q75 174 179 170C134 219 65 207 48 156L73 167Q43 144 46 87Z" fill="url(#wing)" stroke="url(#rim)" stroke-width="2"/>
+</svg>

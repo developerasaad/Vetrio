@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "application/gnome-web",
+  "family": "application",
+  "title": "GNOME Web",
+  "description": "A tilted meridian crosses a green equatorial ribbon on a glass globe.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "gnome",
+    "web",
+    "internet",
+    "browser",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

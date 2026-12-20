@@ -1,0 +1,36 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <linearGradient data-role="pane" id="ridge" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#BDECFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#59C9F2" stop-opacity="1"/>
+      <stop offset="1" stop-color="#1B65C8" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="field" id="sky" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#267EDA" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#1644A8" stop-opacity="1"/>
+      <stop offset="1" stop-color="#181764" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="icecap" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FAFEFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#E4F9FF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#A1DDFF" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#sky)"/>
+  <path d="M47 175L72 131L87 141L123 97L207 188Q145 229 47 175Z" fill="url(#ridge)"/>
+  <g filter="url(#lift)">
+    <path d="M70 184L93 129L67 143L103 104L91 60L125 83L145 78L192 51L180 85L151 109L144 139L166 178L128 156L104 190L101 165Z" fill="url(#icecap)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <path d="M103 104L91 60L125 83L119 120L101 165Z" fill="url(#ridge)"/>
+  <path d="M145 86L130 99L129 89Z" fill="#16448F"/>
+</svg>

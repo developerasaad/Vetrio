@@ -1,0 +1,29 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient data-role="field" id="sea" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#52C2FF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#2678C8" stop-opacity="1"/>
+      <stop offset="1" stop-color="#103F89" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="q" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#B9F5FF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#72DFFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#56C8FF" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#sea)"/>
+  <g filter="url(#touch)">
+    <path d="M111 95V198M111 130C111 83 53 83 53 130S111 177 111 130Z" fill="none" stroke="url(#q)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M144 59V165H176C215 165 215 109 175 109H144H171C208 109 208 59 171 59Z" fill="none" stroke="url(#opal)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

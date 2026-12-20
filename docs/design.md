@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 335 canonical concepts. Each family is defined in
+Ten families cover the 351 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -93,7 +93,7 @@ Icons that need legibility at small sizes declare `opticalSizes.compact` in
 their descriptor, pointing at a dedicated compact drawing (`compact.svg`).
 The build uses the compact drawing for default PNG, ICO and ICNS frames up
 to 32 px, while the default SVG remains the full drawing; SVG consumers can
-choose the `--compact` variant at small sizes. Forty-three icons currently
+choose the `--compact` variant at small sizes. Fifty-eight icons currently
 declare compact masters — all document icons plus a set of applications
 including Clock, Calendar, System Settings, Disk Utility and Terminal. When
 authoring a new optical master, check the actual 16, 24 and 32 px exports
@@ -123,6 +123,19 @@ records the pinned snapshots, dispositions and canonical ids;
 `compatibility/linux-names.json`, `mime-types.json` and
 `tilanux-names.json` map external names to Vetrio canonical ids, and the
 validator checks that every mapping target exists in the catalogue.
+
+## Application identity
+
+The [browser and internet drawings](internet.md) share the application
+enclosure, lighting, shadow and optical sizes. The subject carries the
+identity. In Clear, Chrome has three interlocking blades around a pale
+ring. Chromium has an open collar around a recessed hub. Keep the
+break in that collar visible when simplifying the compact drawing.
+
+Check both Clear backgrounds before adjusting the palette. Changing a
+colour alone cannot separate two silhouettes in glass. For example,
+Thunderbird wraps a folded letter in a wing. Geary seats it vertically
+in an open tray. Both must also remain distinct from stock Mail.
 
 ## Provenance
 

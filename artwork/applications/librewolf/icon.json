@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/librewolf",
+  "family": "application",
+  "title": "LibreWolf",
+  "description": "An ice-white howling wolf in profile against a blue ridgeline.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "librewolf",
+    "internet",
+    "browser",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cobalt",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -21,6 +21,11 @@ Delivered SVG, PNG, ICO, ICNS, and WebP icon files produced from Vetrio's
 original sources contain no third-party icon artwork, Apple design-kit
 assets, SF Symbols paths, or Linux theme artwork.
 
+The optional third-party.json map refers to applications by name. These
+independent drawings are unofficial. Product names and trademarks belong
+to their respective owners. No endorsement or trademark license is implied.
+The Vetrio license covers only the original work contributed to Vetrio.
+
 Public design documentation from Apple Inc. and public specifications from
 freedesktop.org are consulted solely as educational or functional-inventory
 references under their respective terms; no copyrighted documentation or

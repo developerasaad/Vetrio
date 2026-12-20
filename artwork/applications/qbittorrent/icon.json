@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/qbittorrent",
+  "family": "application",
+  "title": "qBittorrent",
+  "description": "A cyan descending q and a high pearl B share a narrow channel of blue.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "qbittorrent",
+    "internet",
+    "transfer",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "cobalt",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/falkon",
+  "family": "application",
+  "title": "Falkon",
+  "description": "A white swept falcon profile with a single amber hook on violet.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "falkon",
+    "internet",
+    "browser",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "plum",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

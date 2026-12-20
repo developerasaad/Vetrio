@@ -1,0 +1,32 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient data-role="pane" id="steel" x1=".1" y1="0" x2=".76" y2="1">
+      <stop offset="0" stop-color="#D6FAFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#68B6F8" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#2071D2" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0C358D" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient data-role="face" id="lens" cx=".3" cy=".19" r=".92">
+      <stop offset="0" stop-color="#96EDFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#389FED" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0C59C5" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient data-role="recess" id="well" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#3879BC" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#194187" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0C2267" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <circle cx="128" cy="128" r="83" fill="url(#well)" stroke="url(#rim)" stroke-width="2"/>
+  <path d="M209 110A83 83 0 1 0 190 184L156 155A39 39 0 1 1 164 113Z" fill="url(#steel)" stroke="url(#rim)" stroke-width="2"/>
+  <circle cx="128" cy="128" r="28" fill="url(#lens)"/>
+</svg>

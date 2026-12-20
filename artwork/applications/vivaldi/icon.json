@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "application/vivaldi",
+  "family": "application",
+  "title": "Vivaldi",
+  "description": "Two crossed satin strokes form a V below a suspended pearl.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "vivaldi",
+    "internet",
+    "browser",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "crimson",
+      "shadow": "ground"
+    }
+  }
+}

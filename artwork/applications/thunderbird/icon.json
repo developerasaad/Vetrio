@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/thunderbird",
+  "family": "application",
+  "title": "Thunderbird",
+  "description": "A folded white letter nestled in the sweep of a blue wing.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "thunderbird",
+    "internet",
+    "mail",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

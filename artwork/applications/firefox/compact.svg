@@ -1,0 +1,31 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient data-role="recess" id="planet" cx=".37" cy=".26" r=".68">
+      <stop offset="0" stop-color="#99F6FF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#448BFF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#6F34F4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#31138F" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient data-role="face" id="flame" x1=".74" y1=".1" x2=".42" y2="1">
+      <stop offset="0" stop-color="#FFF886" stop-opacity="1"/>
+      <stop offset="0.25" stop-color="#FFA11C" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#FF422D" stop-opacity="1"/>
+      <stop offset="0.75" stop-color="#EE0967" stop-opacity="1"/>
+      <stop offset="1" stop-color="#900DBC" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <circle cx="123" cy="121" r="57" fill="url(#planet)" stroke="url(#rim)" stroke-width="2"/>
+  <g filter="url(#touch)">
+    <path d="M73 62Q81 81 98 90L112 98L90 110C71 127 86 162 121 162C161 162 171 128 148 99Q128 74 150 40C158 67 192 69 206 108C225 164 181 212 124 212C52 212 18 138 64 91L65 109Q62 84 73 62Z" fill="url(#flame)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+</svg>

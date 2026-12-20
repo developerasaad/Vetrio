@@ -1,0 +1,39 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient data-role="field" id="sky" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#B185F7" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#6554DE" stop-opacity="1"/>
+      <stop offset="1" stop-color="#263793" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="face" id="beak" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#FFEB7A" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFA714" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient data-role="pane" id="neck" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#A0E9FF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#718AFB" stop-opacity="1"/>
+      <stop offset="1" stop-color="#264DB2" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#sky)"/>
+  <g filter="url(#touch)">
+    <path d="M49 98C108 31 171 52 181 95L198 107L167 125Q133 132 116 202L53 182L93 130L57 140L90 102Z" fill="url(#neck)"/>
+  </g>
+  <g filter="url(#lift)">
+    <path d="M53 83Q111 68 141 73Q175 76 184 102L177 120C131 120 154 174 71 199Q114 159 110 130L72 145L100 113Q72 105 53 83Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M170 99Q217 103 201 147Q187 125 161 130L165 111Z" fill="url(#beak)"/>
+    <path d="M125 92L162 104Q144 121 125 92Z" fill="#132747"/>
+  </g>
+</svg>

@@ -371,3 +371,54 @@ def test_parallel_and_serial_exports_match(tmp_path: Path) -> None:
                          jobs=jobs, with_previews=False, check_librsvg=False)["artifacts"]
 
     assert build(1) == build(2)
+
+
+def test_optional_application_map_is_exact_and_separate(tmp_path: Path) -> None:
+    icons = discover_icons(REPO_ROOT, load_design_system(REPO_ROOT))
+    folder = tmp_path / "compatibility"
+    shutil.copytree(REPO_ROOT / "compatibility", folder)
+    path = folder / "third-party.json"
+    data = load_compatibility_maps(tmp_path, icons)[path.name]
+    keys = data["mappings"]
+    assert keys["com.google.Chrome"] == "application/google-chrome"
+    assert keys["org.chromium.Chromium"] == "application/chromium"
+    assert keys["org.mozilla.thunderbird"] == keys["org.mozilla.thunderbird_esr"]
+    assert "firefox-nightly" not in keys
+    for alias, value, error in (
+        ("web-browser", "application/firefox", "conflicts with a stock name"),
+        ("firefox", "application/mail", "third-party application"),
+    ):
+        path.write_text(json.dumps(dict(data, mappings={**keys, alias: value})))
+        with pytest.raises(VetrioError, match=error):
+            load_compatibility_maps(tmp_path, icons)
+    path.unlink()
+    with pytest.raises(VetrioError, match="Missing third-party"):
+        load_compatibility_maps(tmp_path, icons)
+
+
+def test_internet_icons_remain_distinct_in_small_and_clear_exports() -> None:
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    targets = load_compatibility_maps(REPO_ROOT, icons)["third-party.json"]["mappings"]
+    for appearance in design.families["application"].default_appearances:
+        seen = set()
+        for uid in sorted(set(targets.values())):
+            icon = icons[uid]
+            opt = "compact" if appearance == "default" and "compact" in icon.optical_sizes else None
+            selection = resolve_selection(icon, design, appearance=appearance, optical_size=opt)
+            svg = optimize_svg(compose_svg(selection, design))
+            with Image.open(io.BytesIO(render_png_bytes(svg, 24))) as image:
+                pixels = image.convert("RGBA").tobytes()
+                assert pixels not in seen, (uid, appearance)
+                seen.add(pixels)
+
+
+def test_qbittorrent_descender_survives_gradient_resolution() -> None:
+    # A gradient on a zero-width path leaves a ring where the q should be.
+    design = load_design_system(REPO_ROOT)
+    icon = discover_icons(REPO_ROOT, design)["application/qbittorrent"]
+    for args in default_selections(icon):
+        svg = optimize_svg(compose_svg(resolve_selection(icon, design, **args), design))
+        with Image.open(io.BytesIO(render_png_bytes(svg, 128))) as image:
+            gray = image.convert("L")
+            assert gray.getpixel((55, 94)) > gray.getpixel((46, 94)) + 60, args

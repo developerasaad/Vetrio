@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "application/remmina",
+  "family": "application",
+  "title": "Remmina",
+  "description": "Green and blue return arrows surround a single remote display.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "remmina",
+    "internet",
+    "remote",
+    "third-party"
+  ],
+  "layers": {
+    "body": {
+      "material": "clear-glass",
+      "palette": "alabaster",
+      "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

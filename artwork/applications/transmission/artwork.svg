@@ -1,0 +1,43 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
+    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
+    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
+    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
+    <linearGradient data-role="recess" id="slot" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#0C1322" stop-opacity="1"/>
+      <stop offset="1" stop-color="#263249" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient data-role="face" id="knob" cx=".32" cy=".14" r=".93">
+      <stop offset="0" stop-color="#FFAD87" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#FF4239" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#DA071B" stop-opacity="1"/>
+      <stop offset="1" stop-color="#8E092F" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient data-role="pane" id="case" x1=".35" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#F7FBFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#B6C1D3" stop-opacity="1"/>
+      <stop offset="1" stop-color="#72859E" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <g filter="url(#touch)">
+    <rect x="56" y="67" width="144" height="142" rx="28" fill="url(#case)" stroke="url(#rim)" stroke-width="2"/>
+    <rect x="76" y="83" width="104" height="108" rx="17" fill="url(#slot)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <path d="M128 145V173M109 154L128 173L147 154" fill="none" stroke="url(#opal)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#lift)">
+    <path d="M113 79H143L139 124Q128 132 117 124Z" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="128" cy="76" r="36" fill="url(#knob)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <path d="M107 64Q114 51 131 51" fill="none" stroke="url(#shine)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

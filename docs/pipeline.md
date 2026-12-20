@@ -86,6 +86,19 @@ receives copies of the validated compatibility maps, the preview contact
 sheets, and — for distribution — copies of `LICENSE` and `NOTICE`, so
 generated archives carry complete licensing information.
 
+## Optional applications
+
+The `third-party` keyword in an application descriptor marks an independent
+alternative. Include its exact lookup names in `compatibility/third-party.json`.
+Validation requires a mapping for every marked icon, rejects keys shared
+with a stock table and prevents either table from targeting the other set.
+The full build copies this map and generates `previews/third-party.png`.
+The source package and artwork work offline. No vendor logo is fetched.
+
+For a single icon, run `vetrio build application/firefox --out dist`.
+For the complete lookup table use a full build. A subset build leaves
+existing compatibility files untouched. See [integration examples](internet.md).
+
 ## Checking an extension
 
 The tests compare the canonical IDs, family counts and design version with

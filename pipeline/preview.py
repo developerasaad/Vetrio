@@ -126,6 +126,15 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
                     cells.append((f"{short} (RTL)", _compose_opt(icon, design, appearance=appearance, rtl=True)))
         return cells
 
+    optional = [icon for icon in icons.values() if "third-party" in icon.keywords]
+    if optional:
+        written.append(_render_grid_sheet(
+            "Vetrio · Third-party applications",
+            "Independent alternatives · Default at 96 px · use third-party.json for exact matches",
+            [(icon.title, _compose_opt(icon, design)) for icon in optional],
+            cols=4, out_path=out_dir / "third-party.png",
+        ))
+
     # 1. Applications (Light & Dark)
     written.append(_render_grid_sheet(
         "Vetrio · Applications (Default)",
