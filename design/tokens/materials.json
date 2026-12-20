@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.9.0",
+  "version": "2.0.0",
   "description": "Static SVG material recipes. Use a fine inner rim and a weaker return light on transmitting surfaces. Opaque planes rely on local contrast.",
   "materials": {
     "clear-glass": {

@@ -10,7 +10,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from ..licenses import WEBP_XMP
+from ..licenses import webp_metadata
 from .png import render_png_bytes
 
 
@@ -29,4 +29,4 @@ def write_webp(
     with Image.open(io.BytesIO(raw)) as img:
         rgba = img.convert("RGBA")
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        rgba.save(out_path, format="WEBP", lossless=True, quality=100, method=6, xmp=WEBP_XMP)
+        rgba.save(out_path, format="WEBP", lossless=True, quality=100, method=6, xmp=webp_metadata(svg_bytes))

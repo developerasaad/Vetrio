@@ -6,7 +6,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 # Vetrio Commercial Licensing
 
 Vetrio is a source-available icon design system and asset library by Asaad
-Khan. The repository is distributed under the Vetrio Community License 1.0
+Khan. Original Vetrio material is distributed under the Vetrio Community License 1.0
 (`LicenseRef-Vetrio-Community-1.0`), which permits personal, non-commercial
 use, study, modification and non-commercial redistribution of the collection
 and pipeline. Commercial rights are not granted by that license.
@@ -16,6 +16,7 @@ and pipeline. Commercial rights are not granted by that license.
 A prior written authorization from the copyright holder is required before
 any of the following:
 
+- Using the Vetrio pipeline in support of commercial activity.
 - Using Vetrio icons, artwork, design definitions or generated assets in a
   commercial product, service or offering.
 - Integrating Vetrio assets into software, hardware, documentation or media
@@ -25,9 +26,8 @@ any of the following:
 - Selling original or derivative Vetrio assets, or licensing them to third
   parties for a fee.
 
-Internal evaluation, personal study, teaching and research use remain within
-the permissions of the community license and do not require a commercial
-agreement.
+Study, evaluation, teaching and research must meet the non-commercial
+conditions in [LICENSE](LICENSE). Internal use can still be commercial.
 
 ## Scope of commercial terms
 
@@ -46,8 +46,12 @@ between the licensee and the copyright holder.
 
 ## Not covered
 
-A commercial license to Vetrio covers material authored by Asaad Khan for
-this project. It does not cover:
+Asaad Khan can license only the Vetrio rights he holds or can sublicense.
+The following remain outside that grant.
+
+- Upstream artwork, trademarks and endorsements. Check the
+  [asset notices](THIRD_PARTY_NOTICES.md) and [licensing guide](docs/licensing.md)
+  separately, including when the mark appears inside a Vetrio enclosure.
 
 - Independently created artwork produced with the Vetrio pipeline. Such work
   belongs to its author, and using the pipeline commercially is the only

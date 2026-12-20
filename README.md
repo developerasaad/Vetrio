@@ -5,46 +5,35 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a source-available icon design system and asset library: an original
-collection of curated vector icons and the offline production pipeline that
-builds, validates and exports them. The collection targets stock Linux
-desktop icon coverage — including the needs of Tilanux, its first consumer —
-while remaining directly consumable by any project that can use a standalone
-SVG, PNG, ICO, ICNS or WebP file.
+Vetrio is a source-available icon library and offline production pipeline
+for Linux desktops. The stock artwork is original. Optional applications
+use verified upstream vectors with separately credited Vetrio layers.
+Use the standalone SVG, PNG, ICO, ICNS or WebP files directly in your project.
 
-Vetrio is not a desktop icon theme installer, a runtime rendering engine, a
-web application or an OS integration layer. It is not open-source software:
-personal and non-commercial use is free under the Vetrio Community License
-1.0, and commercial use requires written authorization from the copyright
-holder.
-
-- **Author and copyright holder:** Asaad Khan
+- **First-party author and copyright holder:** Asaad Khan
 - **Repository:** https://github.com/developerasaad/Vetrio
 - **License:** Vetrio Community License 1.0 (`LicenseRef-Vetrio-Community-1.0`) — see
   [LICENSE](LICENSE), [NOTICE](NOTICE) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)
-- **Status:** Design 1.9.0 candidate · Phase 2, Chunk 2 (browsers and internet).
+- **Status:** Design 2.0.0 candidate · Phase 2, Chunk 2 (browsers and internet).
 
 ## The collection
 
-Vetrio includes **351 icons** across ten families. The 335-icon stock collection
+Vetrio includes **336 icons** across ten families. The 335-icon stock collection
 covers 37 applications, 37 settings, 19 folders, 3 system objects, 27
 documents, 29 devices, 13 categories, 121 actions, 33 status indicators
 and 16 emblems.
 
-Design 1.9 keeps Default and Dark for every family, including the
-[16 optional browser and internet icons](docs/internet.md). The
-[stock mappings](docs/coverage.md) are unchanged. To use an alternative,
-match the exact application ID or icon name in
-[`third-party.json`](compatibility/third-party.json). On a miss, keep the
-application’s own icon. These are independent designs with no vendor endorsement.
+Every family supports Default and Dark. The [optional Chromium integration](docs/internet.md)
+uses the upstream mark in both appearances. Replace the old output directory
+when upgrading. The other 15 applications use their native icons.
 
 Each icon has an editable SVG and a descriptor under `artwork/`. A full
-build produces 880 selections plus three emblem compositions. The 4,449
-assets include 883 standalone SVGs, 3,042 PNGs, 131 ICO files, 131 ICNS
-files and 262 lossless WebP images.
+build produces 835 selections plus three emblem compositions. The 4,149
+assets include 838 standalone SVGs, 2,847 PNGs, 116 ICO files, 116 ICNS
+files and 232 lossless WebP images.
 
 Use Default for the original artwork and Dark for dark surfaces. Both
-preserve the glass edges, shadows and translucency of Design 1.8.1.
+retain the stock designs from 1.9.0.
 Functional symbols can still inherit the host’s ink through `currentColor`.
 See the [upgrade notes](docs/design.md#upgrading-to-19) before replacing an existing build.
 
@@ -81,7 +70,7 @@ Day-to-day commands:
 vetrio list                                   # canonical icons and their states/variants
 vetrio validate                               # design tokens, descriptors, maps, composed SVGs
 vetrio build --out dist                        # full collection into dist/
-vetrio build application/terminal --out dist  # single icon subset
+vetrio build application/terminal --out dist-terminal  # single icon subset
 vetrio preview --out dist/previews             # contact sheets only
 .venv/bin/pytest tests/test_pipeline.py -v    # test suite
 ```
@@ -106,7 +95,7 @@ byte sizes for every artifact.
 
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — editable original SVG artwork and descriptors (351 concepts).
+- `artwork/` — SVG sources and descriptors (336 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,
@@ -119,6 +108,10 @@ byte sizes for every artifact.
 `vetrio build --out dist` or take it from the CI artifacts.
 
 ## Documentation
+
+- [AGENTS.md](AGENTS.md) — working instructions for coding agents.
+- [docs/licensing.md](docs/licensing.md) — ownership and redistribution.
+- [docs/third-party.md](docs/third-party.md) — upstream artwork workflow.
 
 - [docs/internet.md](docs/internet.md) — optional applications, identifiers and fallback behavior.
 - [docs/coverage.md](docs/coverage.md) — stock icon coverage and lookup examples.
@@ -141,10 +134,12 @@ raster appearance matters, use the PNG exports.
 
 ## License and contribution
 
-Vetrio is source-available, not open-source. The community license permits
-personal study, building, modification and non-commercial redistribution
-with notices preserved; commercial use, redistribution and integration
-require prior written authorization from Asaad Khan. Contributions are
+The [community license](LICENSE) permits non-commercial use of covered
+material subject to its terms. Commercial use requires written authorization
+from Asaad Khan. Upstream artwork retains its own terms. Keep the
+[third-party notices](THIRD_PARTY_NOTICES.md) and applicable licenses
+with distributions. Names and marks belong to their respective owners.
+No endorsement or trademark license is implied. Contributions are
 accepted under the terms in [CONTRIBUTING.md](CONTRIBUTING.md), which grant
 the project rights to distribute and commercially license accepted work
 without taking contributors' copyright. The pipeline's build-time

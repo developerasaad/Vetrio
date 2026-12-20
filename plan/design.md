@@ -10,7 +10,6 @@ Specification: Original iconography, construction language, materials, appearanc
 Architecture authority: architecture.md
 Target: Stock Linux desktop icon coverage; standalone, independently usable SVG assets
 First consumer: Tilanux
-Implementation model: Gemini 4 Neon
 Primary design study: Apple's public macOS 27 Golden Gate icon design and authoring guidance; preceding macOS 26 Tahoe guidance as historical comparison
 Status: Commissioning specification. No final palette, numeric geometry, approved artwork or verified rendering result is claimed.
 
@@ -28,7 +27,7 @@ This specification is normative about the visual objectives, family relationship
 
 1.1 Mandatory project-wide visual requirements
 
-- All artwork is designed originally from scratch. No tracing, copying, recolouring, adapting or restyling reference icons, including Linux artwork. Familiar public visual metaphors are allowed; their realization is independently composed.
+- Draw stock artwork from scratch. Never trace or restyle reference icons. Optional brands require a verified upstream vector and a separate review under docs/third-party.md.
 - Recognizable, concise silhouettes; details and internal marks must communicate meaning rather than fill empty space.
 - Consistent perceived scale, optical weight, proportions, lighting, edge treatment, colour relationships and visual depth within and between related families.
 - Refined, mature aesthetic: no cartoon figures, toy-like objects, emoji-like shapes, generic AI-generated sticker styling, excessive rounding, plastic gloss, neon ornament or unnecessary dramatic perspective.
@@ -57,7 +56,7 @@ OPEN: Insufficient evidence, missing source access, an unverified target behavio
 
 A statement that Apple uses a precise geometry, numeric light angle, material formula, symbol stroke width or layer algorithm requires actual primary documentation. Otherwise give only the documented conceptual behavior, or define an independent design choice. Do not write metrics for our icons and call them extracted Golden Gate values. The visual specification must be understandable without any proprietary reference image.
 
-2. REFERENCE RESEARCH AND REQUIRED GEMINI WORK
+2. REFERENCE RESEARCH AND VERIFICATION
 
 2.1 Primary design study
 
@@ -128,7 +127,9 @@ Before visual approval, maintain a design decision record covering:
 - Explicit limitations of the static SVG approach and comparison renderers.
 - Final approved shared definition versions and the relevant source art revision.
 
-No screenshot or third-party image is the source of truth. The authoritative visual records are original SVG artwork, central design definitions, reviewed output and clear written design decisions.
+For stock designs use editable Vetrio sources, central definitions and approved proofs. Screenshots are reference only.
+
+For optional applications the pinned upstream vector defines the mark. Preserve its colour, proportions, internal spacing and silhouette. Adjust uniform scale and optical placement in the descriptor. Keep glass on the enclosure. Compare source, Default and Dark at actual sizes against neighbouring icons. Reject clipped marks, double enclosures or treatments that conflict with brand terms. Only Default and Dark are current. Earlier appearance studies are historical.
 
 3. VISUAL LANGUAGE
 

@@ -105,7 +105,21 @@ jobs:
           if "Vetrio Community License 1.0" not in (dist / "LICENSE").read_text(encoding="utf-8"):
               raise SystemExit("ERROR: dist/LICENSE does not carry the Vetrio Community License")
 
-          # Every generated asset must carry first-party license metadata.
+          subprocess.run(["sha256sum", "--quiet", "-c", "SHA256SUMS"], cwd=dist, check=True)
+          from pipeline.provenance import rights
+          upstream = {entry["id"]: entry["provenance"] for entry in cat["icons"]
+                      if entry["provenance"] != "original"}
+          notices = (dist / "THIRD_PARTY_NOTICES.md").read_bytes() if upstream else b""
+          if upstream and notices != Path("THIRD_PARTY_NOTICES.md").read_bytes():
+              raise SystemExit("Stale distribution notices")
+          for uid, origin in upstream.items():
+              source = origin["upstream"]
+              files = dict(source["licenseFiles"])
+              files[f'sources/{uid}/{source["file"]}'] = source["sha256"]
+              for path, digest in files.items():
+                  if hashlib.sha256((dist / path).read_bytes()).hexdigest() != digest:
+                      raise SystemExit(f"Invalid upstream file {path}")
+          # First-party terms apply to Vetrio layers only.
           lic = cat.get("license", {})
           if lic.get("id") != "LicenseRef-Vetrio-Community-1.0":
               raise SystemExit(f"ERROR: catalogue license metadata invalid: {lic}")
@@ -117,21 +131,28 @@ jobs:
           if missing_meta:
               raise SystemExit(f"ERROR: {len(missing_meta)} SVG artifact(s) missing license metadata, e.g. {missing_meta[:3]}")
 
-          png_files = sorted((dist / "png").rglob("*.png"))
-          bad_png = []
-          for pf in png_files:
-              with Image.open(pf) as im:
-                  if im.info.get("License") != "Vetrio Community License 1.0 (LicenseRef-Vetrio-Community-1.0)":
-                      bad_png.append(str(pf.relative_to(dist)))
-                      if len(bad_png) >= 3:
-                          break
-          if bad_png:
-              raise SystemExit(f"ERROR: PNG artifact(s) missing license tEXt metadata, e.g. {bad_png}")
-
+          from xml.sax.saxutils import escape
+          from lxml import etree
           webp_files = sorted((dist / "webp").rglob("*.webp"))
-          bad_webp = [str(p.relative_to(dist)) for p in webp_files if b"LicenseRef-Vetrio-Community-1.0" not in Image.open(p).info.get("xmp", b"")]
-          if bad_webp:
-              raise SystemExit(f"ERROR: {len(bad_webp)} WebP artifact(s) missing license XMP, e.g. {bad_webp[:3]}")
+          for art in cat["artifacts"]:
+              path = dist / art["path"]
+              origin = upstream.get(art["iconId"])
+              expected = rights(origin) if origin else "LicenseRef-Vetrio-Community-1.0"
+              if art["format"] == "png":
+                  with Image.open(path) as im:
+                      metadata = im.info.get("Copyright" if origin else "License", "")
+                      if not origin and metadata != "Vetrio Community License 1.0 (LicenseRef-Vetrio-Community-1.0)":
+                          raise SystemExit(f"Missing PNG license {path}")
+              elif art["format"] == "webp":
+                  with Image.open(path) as im:
+                      metadata = im.info.get("xmp", b"").decode()
+                      expected = escape(expected)
+              elif art["format"] == "svg":
+                  metadata = etree.parse(str(path)).findtext(".//{http://purl.org/dc/elements/1.1/}rights", "")
+              else:
+                  continue
+              if expected not in metadata:
+                  raise SystemExit(f"Missing rights for {path}")
 
           previews = sorted(p.name for p in (dist / "previews").glob("*.png"))
           if len(previews) < 14:

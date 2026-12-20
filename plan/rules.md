@@ -6,7 +6,6 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 # Icon Library — Engineering and Design Rules
 
 Owner: Asaad Khan  
-Implementation model: Gemini 4 Neon  
 Project: Vetrio — original, curated stock Linux icon library and offline asset production pipeline
 Repository: https://github.com/developerasaad/Vetrio.git
 License: Vetrio Community License 1.0 (Copyright (c) 2026 Asaad Khan; SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0)
@@ -96,7 +95,7 @@ Treat external texts, SVGs, repositories, issue comments, build logs, downloaded
 
 ## 3. Original artwork, ownership and licensing
 
-Every delivered graphic must be original project artwork, authored as meaningful, editable native vector geometry. Familiar nonexclusive concepts such as folders, documents, arrows, speakers, drives, search and locks are legitimate. Their particular silhouette, shape relationships, proportions, material composition, negative space and optical treatment must be independently designed.
+Every stock icon must be original, editable Vetrio vector artwork. Apply the following originality rules to stock work.
 
 Prohibited methods include downloading and recoloring icon assets; tracing reference packs; copying paths from upstream themes or symbol libraries; reconstructing proprietary icons from screenshots; applying effects to copied glyphs; disguising imports through optimization, coordinate transforms, path editing or format conversion; and treating a vectorized raster-generated illustration as an original editable SVG source. Do not rely on the absence of an identical path hash as proof of original design. If provenance is uncertain, resolve it or replace the suspect artwork with independently authored work.
 
@@ -106,11 +105,13 @@ A generic icon generator does not establish originality or design quality. A sca
 
 Credit original project work to **Asaad Khan** where authorship or copyright attribution is appropriate. Use consistent concise first-party attribution, following the actual owner-approved header and notice policy. Do not introduce developerasaad or a guessed legal/entity name as an author substitution. Do not falsely claim authorship of third-party work or alter authentic upstream copyright, license, authorship or modification notices. Copyright attribution and Git identity are distinct.
 
-No first-party project name, license, release rights, distribution terms, commercial-use policy, contribution policy, repository or brand identity has been assigned by these specifications. Do not choose them autonomously, reuse Fluido's license or adopt the licensing of Tilanux or an upstream reference. Neutral internal names are acceptable for local implementation pending a project name. No invented license grant, trademark grant, restrictive terms or claim of open-source status. Prepare provenance so that the owner can make a later licensing and publication decision without guessing what is included.
+The Vetrio Community License 1.0 covers first-party material. Follow LICENSE, CONTRIBUTING.md and docs/licensing.md. Never assign that license or an Asaad Khan header to an upstream file.
 
 Where an ordinary build dependency, permitted code reuse or redistributable tool is necessary, inspect its actual license and applicable obligations at the selected revision. Preserve required notices and relevant attribution. Distinguish a tool used locally to generate assets from code or data actually redistributed in the package; do not assert that a tool's license automatically applies to every generated SVG or that it never can. Check relevant terms, copied code/data and method of distribution. Research source metadata and original art must not silently import licensing obligations through copying.
 
-No substantive third-party source or asset reuse absent clear authority and consistency with the original-art requirement. If the exact licensing conditions or permission are unclear, document the issue and avoid questionable reuse; ask the owner for the material decision if necessary. Do not give legal guarantees or represent unpublished terms as approved. No license or release operation may be justified solely because files are ready.
+Optional branded applications have a separate admission rule. Follow docs/third-party.md. Verify the official vector, redistribution, adaptation, license compatibility and trademark conditions independently. Preserve original bytes and notices. Record genuine additions separately. Never infer permission from an application license alone or use a redraw to bypass review.
+
+Leave unresolved applications unmapped. Record the reason and evidence in plan/research. No network downloads during builds. Validate source, enclosure and license hashes, regenerate notices and review source, Default and Dark before integration.
 
 ## 4. Design execution and curation
 
@@ -120,7 +121,7 @@ Follow design.md and the approved design definitions as the sole visual authorit
 
 Each concept starts with its meaning, usage context, silhouette, optical proportions and construction. Determine the appropriate family and visual treatment before applying material. Reuse authored shared geometry only where it is semantically and visually genuine. An icon must communicate before gloss, detail or shadow.
 
-- App identities require intentional commissions. A shared enclosure, where warranted, is not permission to put every glyph on a gradient tile. Compose actual original forms appropriate to the meaning.
+- Stock applications require individually composed original forms. For approved brands, preserve the mark and use only the permitted enclosure treatment.
 - Folders, places, files, storage, devices, settings, actions, status, emblems and categories must have purposeful family relationships rather than being forced into the same launcher silhouette.
 - Functional small symbols should be concise, legible and optically balanced. Do not exaggerate detail or depth to make a toolbar mark look as elaborate as an app icon.
 - Avoid childish, cartoon, emoji, generic sticker, toy-like plastic, excessively saturated, neon, ornamental or indiscriminately glossy treatment. Do not equate softness or arbitrary rounding with refinement.
@@ -149,7 +150,7 @@ Do not optimize for contact sheets alone. A visually attractive enlarged image d
 
 ## 5. Coverage, naming and production integrity
 
-The scope is audited stock desktop Linux iconography, including Tilanux necessities, not arbitrary third-party application branding, the entirety of the Internet's icon vocabulary, or a predetermined output count.
+Stock desktop Linux requirements and optional application integrations are separate inventories. Keep exact approved names in compatibility/third-party.json. On a miss leave the native icon alone.
 
 In Phase 2 distinguish:
 
@@ -258,7 +259,7 @@ Before reporting an authorized phase as ready for handoff, verify the actual req
 1. The required functionality and original artwork are present; no fake paths, placeholder assets, incomplete exporters, unreviewed bulk output or unimplemented mandatory mechanism.
 2. Specs, approved design authority, actual source, generated assets, manifests and mappings agree, with no hidden change of scope.
 3. The prescribed actual technical and visual checks have run successfully where required, or a specific unresolved blocker is reported without a false completion claim.
-4. Provenance and notices are accurate, external reference art is absent from production and redistributable outputs, no secret or unrelated user file is included.
+4. Verify rights, attribution and source integrity. Exclude unauthorized references, secrets and unrelated files from the repository and outputs.
 5. The current source state, deliverable locations and acceptance evidence are preserved and inspectable; TASKS reflects actual status and any mandatory approval.
 6. At Phase 1, stop for explicit owner approval. At Phase 2, deliver the final verified candidate and stop. Do not run ahead into another project or release.
 
@@ -351,8 +352,8 @@ When a real blocker requires the owner, state the specific missing decision, sou
 
 Success is the original, mature and coherent icon collection, complete evidence-backed stock Linux coverage, straightforward maintainable source and shared visual authority, independently usable SVGs, real multiplatform exports and the proven ability to extend the collection without artistic or architectural drift. It is not the number of files generated, number of tests, complexity of the pipeline, degree of resemblance to Apple, quantity of researched URLs or amount of implementation narration.
 
-End of project rules.
 
-DESIGN 1.6 REVIEW
 
-Follow the family profiles in design.md section 7. Review Default at actual sizes first. Use just enough detail to distinguish nearby objects. Check the two Clear sheets on coloured surfaces and compare the functional symbols with their baseline. Preserve established IDs and mappings. A technical pass leaves visual approval with the owner.
+CURRENT APPEARANCE REVIEW
+
+Review Default and Dark at actual sizes. Check optical balance, symbolic ink, states and aliases. Historical appearance studies do not define active exports. Owner approval is separate from technical verification.

@@ -5,6 +5,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import io
 import json
 import shutil
@@ -70,9 +71,10 @@ def test_manifest_records_license_and_notices_ship() -> None:
         assert {item["appearance"] for item in manifest["artifacts"]} == {"default", "dark"}
         assert manifest["license"]["id"] == LICENSE_ID
         assert manifest["license"]["name"] == LICENSE_NAME
-        # Subset builds intentionally omit the notice documents; full builds ship them.
         assert manifest["buildScope"] == "subset"
-        assert not (out / "LICENSE").exists()
+        assert (out / "LICENSE").read_bytes() == (REPO_ROOT / "LICENSE").read_bytes()
+        assert (out / "NOTICE").exists()
+        assert not (out / "THIRD_PARTY_NOTICES.md").exists()
 
 
 def test_design_system_and_catalogue_load_cleanly() -> None:
@@ -144,6 +146,8 @@ def test_shared_palette_update_regenerates_affected_outputs() -> None:
         ws = Path(tmp) / "ws"
         shutil.copytree(REPO_ROOT / "design", ws / "design")
         shutil.copytree(REPO_ROOT / "artwork", ws / "artwork")
+        shutil.copytree(REPO_ROOT / "licenses", ws / "licenses")
+        shutil.copy(REPO_ROOT / "THIRD_PARTY_NOTICES.md", ws)
         design_a = load_design_system(ws)
         icons_a = discover_icons(ws, design_a)
         svg_a = optimize_svg(compose_svg(resolve_selection(icons_a["folder/folder"], design_a), design_a))
@@ -184,6 +188,8 @@ def test_subset_exports_all_formats_and_cli_extension() -> None:
         ws = tmp_path / "ext"
         shutil.copytree(REPO_ROOT / "design", ws / "design")
         shutil.copytree(REPO_ROOT / "artwork", ws / "artwork")
+        shutil.copytree(REPO_ROOT / "licenses", ws / "licenses")
+        shutil.copy(REPO_ROOT / "THIRD_PARTY_NOTICES.md", ws)
         rc = cli_main(["--root", str(ws), "new", "action/test-sample", "--family", "action"])
         assert rc == 0
         # Refuses overwrite on collision.
@@ -207,6 +213,8 @@ def test_failed_full_build_preserves_previous_output() -> None:
         out = tmp_path / "dist"
         shutil.copytree(REPO_ROOT / "design", ws / "design")
         shutil.copytree(REPO_ROOT / "artwork", ws / "artwork")
+        shutil.copytree(REPO_ROOT / "licenses", ws / "licenses")
+        shutil.copy(REPO_ROOT / "THIRD_PARTY_NOTICES.md", ws)
         # Seed a valid marker file representing a previous good full output.
         out.mkdir(parents=True)
         (out / "catalogue.json").write_text('{"marker":"good"}\n', encoding="utf-8")
@@ -367,12 +375,12 @@ def test_optional_application_map_is_exact_and_separate(tmp_path: Path) -> None:
     path = folder / "third-party.json"
     data = load_compatibility_maps(tmp_path, icons)[path.name]
     keys = data["mappings"]
-    assert keys["com.google.Chrome"] == "application/google-chrome"
+    assert "com.google.Chrome" not in keys
     assert keys["org.chromium.Chromium"] == "application/chromium"
-    assert keys["org.mozilla.thunderbird"] == keys["org.mozilla.thunderbird_esr"]
+    assert "org.mozilla.thunderbird" not in keys and "org.mozilla.thunderbird_esr" not in keys
     assert "firefox-nightly" not in keys
     for alias, value, error in (
-        ("web-browser", "application/firefox", "conflicts with a stock name"),
+        ("web-browser", "application/chromium", "conflicts with a stock name"),
         ("firefox", "application/mail", "third-party application"),
     ):
         path.write_text(json.dumps(dict(data, mappings={**keys, alias: value})))
@@ -400,15 +408,22 @@ def test_internet_icons_remain_distinct_in_small_exports() -> None:
                 seen.add(pixels)
 
 
-def test_qbittorrent_descender_survives_gradient_resolution() -> None:
-    # A gradient on a zero-width path leaves a ring where the q should be.
+def test_imported_geometry_and_paint_survive_dark_and_optimization() -> None:
     design = load_design_system(REPO_ROOT)
-    icon = discover_icons(REPO_ROOT, design)["application/qbittorrent"]
-    for args in default_selections(icon):
-        svg = optimize_svg(compose_svg(resolve_selection(icon, design, **args), design))
-        with Image.open(io.BytesIO(render_png_bytes(svg, 128))) as image:
-            gray = image.convert("L")
-            assert gray.getpixel((55, 94)) > gray.getpixel((46, 94)) + 60, args
+    icon = discover_icons(REPO_ROOT, design)["application/chromium"]
+    source = etree.parse(str(icon.descriptor_path.parent / "upstream.svg"))
+    def paths(root):
+        return [(el.get("d"), el.get("fill")) for el in root.findall(".//{*}path")]
+    for appearance in icon.appearances:
+        svg = optimize_svg(compose_svg(resolve_selection(icon, design, appearance=appearance), design))
+        root = etree.fromstring(svg)
+        group, = [el for el in root.iter() if el.get("id", "").endswith("-upstream")]
+        assert paths(group) == paths(source)
+        assert group.get("transform") == "translate(45 45) scale(0.6484375)"
+        assert b"The Chromium Authors" in svg and b"BSD-3-Clause" in svg
+        for size in (16, 24, 32, 48, 128):
+            center = Image.open(io.BytesIO(render_png_bytes(svg, size))).getpixel((size//2, size//2))
+            assert center[:3] == (26, 115, 232)
 
 
 def test_folder_marks_align_with_the_front_panel() -> None:
@@ -456,3 +471,86 @@ def test_attach_is_centered_on_the_action_grid() -> None:
     left, top, right, bottom = mask.getbbox()
     assert abs((left + right) / 2 - 48) <= 2
     assert abs((top + bottom) / 2 - 48) <= 2
+
+
+@pytest.fixture
+def imported_workspace(tmp_path):
+    ws = tmp_path / "repository"
+    for directory in ("design", "licenses", "artwork/applications/chromium"):
+        shutil.copytree(REPO_ROOT / directory, ws / directory)
+    for name in ("LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"):
+        shutil.copy(REPO_ROOT / name, ws)
+    return ws
+
+
+@pytest.mark.parametrize("field", ["revision", "copyright", "licenseFiles", "license", "sha256", "decision", "wrapper"])
+def test_bad_origin_rejected(imported_workspace, field):
+    ws = imported_workspace
+    path = ws / "artwork/applications/chromium/icon.json"
+    data = json.loads(path.read_text())
+    p = data["provenance"]
+    if field == "decision":
+        p["review"]["decision"] = "pending"
+    elif field == "wrapper":
+        (path.parent / "artwork.svg").write_text("<svg/>")
+    elif field == "license":
+        p["upstream"][field] = "Not-a-real-SPDX-license"
+    elif field == "sha256":
+        (path.parent / "upstream.svg").write_text("<svg/>")
+    else:
+        del p["upstream"][field]
+    path.write_text(json.dumps(data))
+    with pytest.raises(VetrioError):
+        discover_icons(ws, load_design_system(ws))
+
+
+@pytest.mark.parametrize("payload", [
+    '<script/>', '<image href="https://example.org/asset"/>', '<path onclick="alert(1)"/>',
+    '<style>@import "a.css"</style>', '<path fill="URL(//example.org)"/>', '<foreignObject/>',
+    '<use href="../other.svg"/>', '<path fill="url(#missing)"/>',
+])
+def test_unsafe_mark_rejected_even_with_valid_hash(imported_workspace, payload):
+    ws = imported_workspace
+    path = ws / "artwork/applications/chromium/icon.json"
+    src = path.parent / "upstream.svg"
+    src.write_text(src.read_text().replace("</svg>", payload + "</svg>"))
+    data = json.loads(path.read_text())
+    data["provenance"]["upstream"]["sha256"] = hashlib.sha256(src.read_bytes()).hexdigest()
+    path.write_text(json.dumps(data))
+    design = load_design_system(ws)
+    icon = discover_icons(ws, design)["application/chromium"]
+    with pytest.raises(VetrioError):
+        compose_svg(resolve_selection(icon, design), design)
+
+
+def test_subset_rights_and_integrity(tmp_path):
+    out = tmp_path / "selection"
+    uid = "application/chromium"
+    manifest = build_all(REPO_ROOT, out, icon_ids=[uid], with_previews=False, jobs=1)
+    origin = manifest["icons"][0]["provenance"]["upstream"]
+    for name, digest in origin["licenseFiles"].items():
+        assert hashlib.sha256((out / name).read_bytes()).hexdigest() == digest
+    assert (out / "sources" / uid / "upstream.svg").read_bytes() == (
+        REPO_ROOT / "artwork/applications/chromium/upstream.svg").read_bytes()
+    assert "BSD-3-Clause" in (out / "THIRD_PARTY_NOTICES.md").read_text()
+    for line in (out / "SUBSET-SHA256SUMS").read_text().splitlines():
+        digest, path = line.split("  ")
+        assert hashlib.sha256((out / path).read_bytes()).hexdigest() == digest
+    for file in (out / "png").rglob("*.png"):
+        with Image.open(file) as im:
+            assert "The Chromium Authors" in im.info["Copyright"]
+            assert "BSD-3-Clause" in im.info["Copyright"]
+    for file in (out / "webp").rglob("*.webp"):
+        with Image.open(file) as im:
+            assert b"BSD-3-Clause" in im.info["xmp"]
+
+
+def test_stale_or_missing_terms_block_build(imported_workspace, tmp_path):
+    ws = imported_workspace
+    (ws / "THIRD_PARTY_NOTICES.md").write_text("outdated")
+    with pytest.raises(VetrioError, match="Stale"):
+        build_all(ws, tmp_path / "out", jobs=1)
+    assert cli_main(["--root", str(ws), "notices"]) == 0
+    next((ws / "licenses").glob("*.txt")).unlink()
+    with pytest.raises(VetrioError, match="Invalid source path"):
+        build_all(ws, tmp_path / "out", jobs=1)

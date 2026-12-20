@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 351 canonical concepts. Each family is defined in
+Ten families cover the 336 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -121,15 +121,9 @@ validator checks that every mapping target exists in the catalogue.
 
 ## Application identity
 
-The [browser and internet drawings](internet.md) share an enclosure,
-lighting and shadow. Preserve each subject’s silhouette, internal spacing
-and colour relationships. Chrome and Chromium both need three sectors
-around a white ring. Chrome uses red, green and yellow sectors.
-Chromium uses three shades of blue. Check both palettes in Dark.
-
-Check the compact drawings at 16, 24 and 32 px. The stems of the q and b
-in qBittorrent must remain visible. The bird around Thunderbird’s letter
-and the open tray around Geary’s envelope distinguish both from stock Mail.
+Keep the original foreground, including negative space and colour. Use one
+uniform placement on the shared canvas. Dark changes the enclosure only.
+Inspect both appearances at small sizes. See [integration](third-party.md).
 
 ## Alignment
 
@@ -143,8 +137,5 @@ should change only the contents of the opening and the space above it.
 
 ## Provenance
 
-Vetrio uses original vector drawings. For third-party applications, the
-team compares the rendered icons with public product artwork to check
-recognition. The source files contain no imported vendor paths or font
-outlines. Each descriptor records `provenance: original` for the drawing.
-Product names and marks belong to their respective owners.
+Stock drawings declare `original`. Imported application artwork requires
+[verified provenance and separate licensing](licensing.md).

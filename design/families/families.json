@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.9.0",
+  "version": "2.0.0",
   "description": "Vetrio family construction grids, optical footprints, allowed appearances, and default export profiles. Tile families (application, settings, category) share one authoritative continuous-curvature enclosure geometry in design/geometry/app-enclosure.svg; their nominalBody values describe that same shape and must not drift from it.",
   "families": {
     "application": {

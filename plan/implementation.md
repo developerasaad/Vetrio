@@ -7,7 +7,6 @@ ICON LIBRARY - IMPLEMENTATION
 
 Owner: Asaad Khan
 Specification: End-to-end execution plan for the original icon library and its offline production pipeline
-Implementation model: Gemini 4 Neon
 Primary target: Stock Linux desktop coverage, including Tilanux; portable standalone SVG and multiplatform exports
 Architecture authority: architecture.md
 Design authority: design.md
@@ -50,7 +49,7 @@ Execution principles:
 
 Inspect the actual working directory, available repository, existing documents, toolchain/runtime, installed renderers, available Git/network access, current branch and worktree status. Identify whether this is a new project or an existing partial implementation. Do not overwrite the authoritative documents, uncommitted changes or owner-provided files. If an existing implementation already provides a valid responsibility, verify and retain it where consistent with the agreed architecture; no gratuitous rewrite or directory churn. If it contradicts the architecture, correct the underlying responsibility deliberately.
 
-The initial repository may have no name, remote, license or branch preference. These are not blockers to the local design and pipeline work. Do not fabricate or assign them by adopting Fluido's repository metadata or Tilanux's license. Use neutral project names in internal paths/CLI sketches until the owner chooses a name. If the owner supplies a working repository and authorizes commits, preserve its history and work on the authorized branch. Do not merge, force-push, tag, release, or reconfigure remotes without authorization.
+Work on the authorized Vetrio branch. Preserve history, first-party licensing and contributor rights. Releases and OS integration require separate authorization.
 
 Initialize the project structure only for actual responsibilities needed in Phase 1. Follow the dependency and ownership boundaries in architecture.md section 2 and the recommended repository layout in section 9. Do not create empty directories/files for imagined final features. Separate design definitions, original artwork, metadata/mappings, pipeline, verification code, research notes and generated output. External references reside outside production build inputs. No external icon pack is a project asset or default fallback.
 
@@ -90,7 +89,7 @@ The project has two independent research tasks.
 
 Never use Linux asset images as visual inspiration, shape references, construction templates, base glyphs, palette sources or material targets. Do not copy their XML path data, convert their raster images to vectors or examine their geometry to create a visually derivative form. It is acceptable to inspect source filenames/directory structures and metadata that express names, sizes, contexts, symlinks, variants, inherited themes or semantic usage. Preserve only the functional information needed for inventory. Apple public guides are references to general design principles, not permission to export original Apple shapes, textures, SF Symbols or proprietary design-kit components. Design new assets independently.
 
-The initial planning discussion studied official Apple text/transcripts and identified relevant materials. This is not evidence that every current Apple source, Linux package, theme variant or Tilanux repository was already audited. Gemini must perform the required research in the actual execution environment and record what it accessed and verified. Do not claim access to a private implementation or invent a numeric optical recipe based on a screenshot.
+The initial planning discussion studied official Apple text/transcripts and identified relevant materials. This is not evidence that every current Apple source, Linux package, theme variant or Tilanux repository was already audited. Contributors must perform the required research in the actual execution environment and record what it accessed and verified. Do not claim access to a private implementation or invent a numeric optical recipe based on a screenshot.
 
 3.2 Apple design study
 
@@ -1118,7 +1117,7 @@ Provide concise real usage instructions for the independent asset library and bu
 - How to change a shared material, palette or geometry definition safely, regenerate affected art and review the whole collection.
 - Which exporters and consumer/render targets were actually verified, scope and known limitations. Explicitly distinguish static glass-inspired artwork from dynamic system optics.
 - Coverage/source audit provenance and actual counts; required exclusions and supported scope.
-- License/attribution and third-party dependency notices as actually authorized and applicable; if final project license is still undecided, state that it requires owner decision rather than assigning an unauthorized license.
+- Ship LICENSE and NOTICE. Derive selected third-party notices, source files, license texts and checksums from validated descriptors.
 
 README.md documents the actual project and commands with direct professional language. Do not include development agent narrative, invented marketing claims, unsupported feature promises, excessive unnecessary prose or analysis of private Apple internals. Maintain authoritative architecture.md, design.md (actual values/approved family rules) and implementation/discipline records consistent with the actual source. Do not duplicate the entire technical spec into a README or task file. Provide compact integration examples selecting a finished file/path and optional mapping; no patching or installing a Tilanux theme. A contributor can access original editable SVG artwork, shared definitions and production instructions. No consumer runtime SDK or graphical editor necessary.
 
@@ -1219,6 +1218,15 @@ Defer everything explicitly excluded by architecture.md section 14 and design.md
 
 Real implementation can require small details inherently implied by the architecture and actual supported outputs; implement them directly at their owner. Do not omit necessary verification or shared responsibilities by using "minimal" as an excuse. Minimal means no unnecessary duplicate or workaround logic, not leaving an incomplete system. Once evidence proves a prerequisite, implement and test the actual planned behavior instead of spending the phase trying to prove the architecture repeatedly. Where cleaner refactoring replaces needless layers or code duplication, prefer it within the contract. Ask for owner decision only for substantial deviations or genuine information/access blockers.
 
-The work is successful when Gemini has built the complete independent production pipeline, established an approved original premium visual language, and then produced a complete evidence-backed stock Linux icon library from scratch, with real editable source, self-contained SVG assets and actual validated multiplatform exports. It is not successful merely because the code builds or the catalogue looks impressive in a screenshot.
+Phase 2 application batches
+
+1. Audit exact desktop names separately from stock mappings. Record evidence in plan/research.
+2. Check official source, license scope, trademark conditions and permitted treatment. Record unresolved cases without importing files or assigning aliases.
+3. Pin approved bytes, notices and terms. Follow docs/third-party.md for descriptor fields and shared enclosure placement.
+4. Validate, test and build offline. Check subset isolation and full-bundle rights, source hashes and checksums.
+5. Review upstream, Default and Dark at desktop sizes across renderers. Compare unaffected exports to the last baseline.
+6. Update the existing research record, coverage, integration docs and tasks. Record deferrals. Keep publication separate.
+
+Chunk 2 migrates browser and internet applications. Continue in order with productivity (3), development (4), graphics (5), multimedia (6), communications (7), utilities (8), gaming (9), networking, security and virtualization (10), science and education (11), then ongoing maintenance (12). These are review batches, not quotas.
 
 End of implementation specification.

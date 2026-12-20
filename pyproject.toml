@@ -15,6 +15,7 @@ license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Asaad Khan" }]
 requires-python = ">=3.11"
 dependencies = [
+    "packaging==26.4",
     "lxml==6.2.1",
     "pillow==13.0.0",
     "icnsutil==1.1.0",

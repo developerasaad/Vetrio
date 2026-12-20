@@ -16,6 +16,8 @@ from lxml import etree
 from .catalogue import ensure_within, load_xml_file
 from .color import dark_artwork_paint, luminance, mix_hex, transform_color, transform_palette
 from .licenses import SVG_RIGHTS
+from .provenance import rights
+from .validation import validate_svg_bytes
 from .model import DesignSystem, LayerBinding, PaletteRamp, ResolvedSelection, VetrioError
 
 SVG_NS = "http://www.w3.org/2000/svg"
@@ -498,6 +500,50 @@ def _apply_material_to_element(
                     parent.insert(parent.index(shape) + 1, cl_clone)
 
 
+def _check_vector(root: etree._Element, *, wrapper: bool = False) -> None:
+    # Only local vector shapes and paints can cross the import boundary.
+    tags = {"svg", "g", "path", "circle", "ellipse", "line", "polygon", "polyline",
+            "rect", "defs", "linearGradient", "radialGradient", "stop", "clipPath", "title", "desc"}
+    attrs = set("viewBox id d transform fill fill-rule clip-rule clip-path stroke stroke-linecap "
+                "stroke-linejoin stroke-width stroke-miterlimit opacity fill-opacity stroke-opacity "
+                "x y width height r rx ry cx cy points x1 x2 y1 y2 fx fy gradientUnits gradientTransform "
+                "stop-color stop-opacity offset".split())
+    if wrapper:
+        attrs.update(("data-ref", "data-role"))
+    if root.getroottree().xpath("//processing-instruction()"):
+        raise VetrioError("Processing instruction in application source")
+    for node in root.iter():
+        if node.tag is etree.Comment:
+            continue
+        if etree.QName(node).namespace != SVG_NS or etree.QName(node).localname not in tags:
+            raise VetrioError(f"Unsupported application element {node.tag}")
+        if node != root and node.tag == root.tag:
+            raise VetrioError("Nested SVG viewport is unsupported")
+        for key, value in node.attrib.items():
+            if key not in attrs or re.search(r"[\\;@]|/\*|currentColor", value, re.I):
+                raise VetrioError(f"Unsupported application attribute {key}")
+            if "url" in value.lower() and not re.fullmatch(r"url\(#[a-zA-Z_][\w.-]*\)", value):
+                raise VetrioError("Only local SVG paint references are supported")
+
+
+def _append_mark(out, selection):
+    icon = selection.icon
+    src = load_xml_file(icon.descriptor_path.parent / "upstream.svg", icon.id)
+    _check_vector(src)
+    x, y, size = icon.raw["placement"]
+    left, top, width, height = validate_svg_bytes(etree.tostring(src), icon.id)["viewBox"]
+    scale = size / max(width, height)
+    tx = x + (size - width * scale) / 2 - left * scale
+    ty = y + (size - height * scale) / 2 - top * scale
+    frame = etree.SubElement(out, f"{{{SVG_NS}}}g", id="upstream",
+                             transform=f"translate({tx:.12g} {ty:.12g}) scale({scale:.12g})")
+    _rewrite_local_ids(src, "source")
+    src.tag = f"{{{SVG_NS}}}g"
+    for key in ("width", "height", "viewBox"):
+        src.attrib.pop(key, None)
+    frame.append(src)
+
+
 def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
     """Compose a complete, standalone, self-contained SVG from source + shared definitions."""
     src_root = load_xml_file(selection.source_path, f"{selection.icon.id} source")
@@ -515,7 +561,10 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
     desc_el.text = selection.icon.description
     meta_el = etree.SubElement(out_root, f"{{{SVG_NS}}}metadata")
     rights_el = etree.SubElement(meta_el, f"{{{DC_NS}}}rights")
-    rights_el.text = SVG_RIGHTS
+    origin = selection.icon.provenance
+    rights_el.text = SVG_RIGHTS if origin == "original" else rights(origin) + " See THIRD_PARTY_NOTICES.md."
+    if origin != "original":
+        _check_vector(src_root, wrapper=True)
 
     # Copy children of source SVG into output root, preserving defs and groups.
     for child in src_root:
@@ -604,6 +653,10 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem) -> bytes:
                 val = elem.get(attr)
                 if val in ("#1F2630", "#000000", "#000"):
                     elem.set(attr, ink_target)
+
+    # Insert after material resolution so Dark never transforms brand paint.
+    if origin != "original":
+        _append_mark(out_root, selection)
 
     # Mirror direction-sensitive artwork inside a clean root transform for RTL.
     if selection.rtl:

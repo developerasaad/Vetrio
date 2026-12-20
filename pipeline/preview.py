@@ -130,15 +130,18 @@ def generate_reference_previews(root: Path, out_dir: Path) -> list[Path]:
     if optional:
         written.append(_render_grid_sheet(
             "Vetrio · Third-party applications",
-            "Independent alternatives · Default at 96 px · use third-party.json for exact matches",
-            [(icon.title, _compose_opt(icon, design)) for icon in optional],
-            cols=4, out_path=out_dir / "third-party.png",
+            "Upstream, Default and Dark at 96 px",
+            [(icon.title + " " + label, data) for icon in optional for label, data in (
+                ("source", (icon.descriptor_path.parent / "upstream.svg").read_bytes()),
+                ("default", _compose_opt(icon, design)),
+                ("dark", _compose_opt(icon, design, appearance="dark")))],
+            cols=3, out_path=out_dir / "third-party.png",
         ))
 
     # 1. Applications (Light & Dark)
     written.append(_render_grid_sheet(
         "Vetrio · Applications (Default)",
-        f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'application')} original icons · 96px from standalone SVGs",
+        f"Design v{design.version} · {sum(1 for i in icons.values() if i.family == 'application')} icons · 96px from standalone SVGs",
         collect(["application"]),
         icon_size=96, cols=6, bg=LIGHT_BG, ink=INK_DARK, rule=RULE_LIGHT,
         out_path=out_dir / "apps.png",

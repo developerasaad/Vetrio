@@ -75,9 +75,9 @@ recorded.
 
 Full builds are atomic: work happens in a sibling staging directory, and the
 output directory is swapped into place only after everything validates. If
-any step fails, the previous good output is untouched. Subset builds
-(`vetrio build <id>`) merge into the existing output and write a
-`subset-manifest.json` instead.
+any step fails, the previous good output is untouched. Use a separate clean directory for a subset. Its
+`subset-manifest.json` and `SUBSET-SHA256SUMS` cover the requested files.
+A full build emits `SHA256SUMS`. Both include LICENSE and NOTICE.
 
 The build writes `dist/catalogue.json` containing the full inventory,
 selections, artifact paths with SHA-256 hashes and byte sizes, the
@@ -88,16 +88,13 @@ generated archives carry complete licensing information.
 
 ## Optional applications
 
-The `third-party` keyword in an application descriptor marks an independent
-alternative. Include its exact lookup names in `compatibility/third-party.json`.
-Validation requires a mapping for every marked icon, rejects keys shared
-with a stock table and prevents either table from targeting the other set.
-The full build copies this map and generates `previews/third-party.png`.
-The source package and artwork work offline. No vendor logo is fetched.
-
-For a single icon, run `vetrio build application/firefox --out dist`.
-For the complete lookup table use a full build. A subset build leaves
-existing compatibility files untouched. See [integration examples](internet.md).
+The [integration guide](third-party.md) describes the descriptor and the
+offline notice generator. `provenance.py` checks pinned inputs, license
+references and review fields. `compose.py` inserts the isolated source
+after resolving the enclosure. The manifest’s root license applies to
+first-party contributions. Each imported entry carries its own provenance.
+The bundle includes relevant notices, terms and sources. Exact optional
+aliases remain separate from the three stock maps.
 
 ## Checking an extension
 

@@ -5,7 +5,38 @@
   "title": "Chromium",
   "description": "A blue lens inside a white ring with three blue sectors.",
   "source": "artwork.svg",
-  "provenance": "original",
+  "provenance": {
+    "kind": "third-party",
+    "upstream": {
+      "file": "upstream.svg",
+      "url": "https://github.com/chromium/chromium/blob/24f783582b758da5108393c1364733e405aa8a85/chrome/app/theme/chromium/product_logo.svg",
+      "revision": "24f783582b758da5108393c1364733e405aa8a85",
+      "sha256": "8d258980e03725a15d842cce436f566ec9de945f9c306b547325458ac1efd900",
+      "copyright": [
+        "Copyright 2015 The Chromium Authors"
+      ],
+      "license": "BSD-3-Clause",
+      "licenseUrl": "https://github.com/chromium/chromium/blob/24f783582b758da5108393c1364733e405aa8a85/LICENSE",
+      "licenseFiles": {
+        "licenses/Chromium-BSD-3-Clause.txt": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b"
+      }
+    },
+    "review": {
+      "decision": "include",
+      "date": "2026-12-20",
+      "policyUrl": "https://github.com/chromium/chromium/blob/24f783582b758da5108393c1364733e405aa8a85/docs/google_chrome_branded_builds.md",
+      "basis": "The project identifies the public Chromium assets as open source. The repository license permits redistribution and modification with notices and a non-endorsement condition.",
+      "trademark": "Use the intact blue mark only to identify Chromium. No Chrome assets, endorsement or trademark grant."
+    },
+    "modifications": {
+      "description": "Uniform scale and placement on a separate Vetrio enclosure. Local SVG identifiers are namespaced. The foreground paths and colours are unchanged.",
+      "copyright": [
+        "Vetrio enclosure: Copyright (c) 2026 Asaad Khan"
+      ],
+      "license": "LicenseRef-Vetrio-Community-1.0",
+      "wrapperSha256": "d1d063b4161eff7eef7acbc02f10e5f9df113f6746ba43acca858fc3759d3a6a"
+    }
+  },
   "keywords": [
     "chromium",
     "internet",
@@ -19,9 +50,9 @@
       "shadow": "ground"
     }
   },
-  "opticalSizes": {
-    "compact": {
-      "source": "compact.svg"
-    }
-  }
+  "placement": [
+    45,
+    45,
+    166
+  ]
 }

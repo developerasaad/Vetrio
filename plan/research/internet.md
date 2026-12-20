@@ -5,13 +5,12 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Phase 2 · Browsers and internet
 
-Design 1.8.1 revises the drawings in 435c611. This owner-requested batch covers independent
-desktop alternatives, separate from the original stock scope. Third-party
-identities never replace a stock concept. The next batch is productivity.
+Design 2.0.0 replaces the independent brand drawings from 1.9.0.
+Only Chromium has active entries in the optional map. No stock alias changed.
 
-## Evidence checked on 2026-12-20
+## Historical lookup evidence
 
-The [lookup table](../../docs/internet.md) links each of the 17 Flatpak
+The [lookup table](https://github.com/developerasaad/Vetrio/blob/f638b1198512b1e30bebf2d6ece848b21d52f479/docs/internet.md) links each of the 17 Flatpak
 IDs to its listing. The mixed-case org.mozilla.Thunderbird URL opened the
 ESR listing. Use the two current lower-case IDs, without case folding.
 A store listing verifies an application identifier, not vendor sponsorship
@@ -26,50 +25,44 @@ and [Transmission GTK](https://github.com/transmission/transmission/blob/main/gt
 These are lookup candidates, not claims about packages installed on a
 given machine. Keep beta, development and nightly icons upstream.
 
-## Design record
+## Artwork review on 2026-12-20
 
-The common geometry, light direction and appearance roles come from the
-application family. No upstream path data, logo files or font outlines
-were imported. Public material helps identify the product. A package or
-software license is never recorded as permission to modify a trademark.
+Include Chromium using the exact public product SVG and accompanying BSD terms.
+See the [pinned record](../../artwork/applications/chromium/icon.json) and
+[notices](../../THIRD_PARTY_NOTICES.md). Apply the separate enclosure behind
+the unmodified foreground. Keep the two exact identifiers.
 
-| Product reference | Independent design decision |
-| --- | --- |
-| [Firefox](https://www.mozilla.org/en-US/foundation/trademarks/policy/) | A pointed muzzle and a curling flame tail enclose a violet globe. |
-| [Chrome](https://about.google/brand-resource-center/guidance/) | A blue lens inside a white ring with red, gold and green sectors. |
-| [Chromium](https://www.chromium.org/) | A blue lens inside a white ring with three blue sectors. |
-| [Opera](https://brand.opera.com/) | A scarlet O with a narrow opening and a deep carmine return. |
-| [Brave](https://brave.com/brave-branding-assets/) | A white lion face, stepped crown and separate jaw within a vermilion mane. |
-| [Vivaldi](https://vivaldi.com/press/) | A recessed red V with a curved inner stroke on a white medallion. |
-| [Edge](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) | An open blue spiral with a mint-green crest sweeping across the top. |
-| [LibreWolf](https://librewolf.net/license-disclaimers/) | An upturned white wolf in a fine white ring on cyan glass. |
-| [Web](https://apps.gnome.org/Epiphany/) | A globe of broad green and blue panels with gently curved polar caps. |
-| [Falkon](https://www.falkon.org/) | A long white falcon profile with a gold-edged breast on a lilac disc. |
-| [Thunderbird](https://www.thunderbird.net/) | A sapphire bird wraps two curved wings around a round white envelope. |
-| [Geary](https://wiki.gnome.org/Apps/Geary) | An ivory letter in a square golden tray with a deep front cutout. |
-| [FileZilla](https://filezilla-project.org/) | An italic white F joins the z across a deep red field. |
-| [Transmission](https://transmissionbt.com/) | A horizontal red handle rests over a silver transfer gate and a down arrow. |
-| [qBittorrent](https://www.qbittorrent.org/) | Opposed lowercase q and b in ice blue and white on a blue disc. |
-| [Remmina](https://remmina.org/) | Two interlocking angle marks inside a split blue and green ring. |
+The following 15 integrations are deferred. These are limits of the evidence
+reviewed for this distribution. They do not imply that all uses are forbidden.
+Keep native lookup until the source, scope of permission and treatment are
+verified. Repeat the [review](../../docs/third-party.md) before restoring a key.
 
-These references establish neither clearance nor a right to distribute
-official logos. For GNOME see its [trademark guidelines](https://foundation.gnome.org/trademark-guidelines/).
-Leave [Tor Browser](https://www.torproject.org/about/trademark/) and other
-unreviewed identities upstream. The collection does not override application
-bundles, store metadata or package branding.
+| Application | Evidence | Outstanding question or constraint |
+| --- | --- | --- |
+| Google Chrome | [Branding split](https://github.com/chromium/chromium/blob/24f783582b758da5108393c1364733e405aa8a85/docs/google_chrome_branded_builds.md) · [Google guidance](https://about.google/brand-resource-center/guidance/) | Public Chromium assets do not establish permission for Chrome artwork. |
+| Firefox | [Mozilla policy](https://www.mozilla.org/en-US/foundation/trademarks/policy/) | Verify independent redistribution and the proposed launcher treatment. |
+| Thunderbird | [Rights](https://updates.thunderbird.net/en-US/thunderbird/about/rights/) | Obtain evidence covering use of the mark separately from code rights. |
+| Opera | [Brand guide](https://brand.opera.com/) | Verify permission for standalone redistribution and enclosure placement. Avoid custom variants. |
+| Brave | [Terms](https://brave.com/terms-of-use/) · [Assets](https://brave.com/brave-branding-assets/) | Respect restrictions on alteration. Asset availability alone does not clear this bundle. |
+| Vivaldi | [Press resources](https://vivaldi.com/press/) | Check the exact vector and separate logo restrictions alongside attribution terms. The press archive was unavailable during review. |
+| Microsoft Edge | [Brand guidelines](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/mscle/documents/presentations/Microsoft_Edge_trademark_guidelines_2026.pdf) | Verify standalone SVG distribution, placement and small-size permissions. |
+| LibreWolf | [Disclaimers](https://librewolf.net/license-disclaimers/) | Confirm the exact official SVG and its rights separately from site and code terms. |
+| FileZilla | [Trademark policy](https://filezilla-project.org/trademark_policy.php) | Confirm independent redistribution and treatment in a separate asset library. |
+| Geary | [Vector](https://github.com/GNOME/geary/blob/663e94131d9e10c1b0877cb7001f66954706a97c/icons/hicolor/scalable/apps/org.gnome.Geary.svg) · [Terms](https://github.com/GNOME/geary/blob/663e94131d9e10c1b0877cb7001f66954706a97c/COPYING.icons) | The icon credits cover other artwork. Confirm the launcher separately. |
+| GNOME Web | [Vector](https://github.com/GNOME/epiphany/blob/09e0d02675aa1575de5e20373cb72f212ee80a92/data/icons/hicolor/scalable/apps/org.gnome.Epiphany.svg) · [Terms](https://github.com/GNOME/epiphany/blob/09e0d02675aa1575de5e20373cb72f212ee80a92/COPYING) | Confirm terms for the launcher and compatibility of the composition with the project’s GPL terms. |
+| Transmission | [Vector](https://github.com/transmission/transmission/blob/4c99ee734cd91797f003b66efc371c7e5915ece2/icons/hicolor_apps_scalable_transmission.svg) · [Terms](https://github.com/transmission/transmission/blob/4c99ee734cd91797f003b66efc371c7e5915ece2/icons/SOURCES.md) | The icon source list does not identify this launcher. Establish its author and terms. |
+| Falkon | [Vector](https://github.com/KDE/falkon/blob/a6a1e0c7bbca1df5144cfc6a002783f1a863746c/src/lib/data/icons/falkon.svg) · [Terms](https://github.com/KDE/falkon/blob/a6a1e0c7bbca1df5144cfc6a002783f1a863746c/COPYING) | Verify the scope of GPL coverage for this SVG and the proposed combined export. |
+| qBittorrent | [Vector](https://github.com/qbittorrent/qBittorrent/blob/06b83d49b4e222ac3e30abc6da23aadf2c23b430/dist/unix/menuicons/scalable/apps/qbittorrent.svg) · [Terms](https://github.com/qbittorrent/qBittorrent/blob/06b83d49b4e222ac3e30abc6da23aadf2c23b430/COPYING) | The source license alone did not resolve launcher rights or downstream obligations for mixed artwork. |
+| Remmina | [Vector](https://github.com/FreeRDP/Remmina/blob/bb33690d870e9121379ad86e8dec019e06695c96/data/desktop/scalable/apps/org.remmina.Remmina.svg) · [Terms](https://github.com/FreeRDP/Remmina/blob/bb33690d870e9121379ad86e8dec019e06695c96/COPYING) | Establish the exact asset grant and compatibility with the enclosure before shipping. |
 
-## Review
+## Local verification
 
-The 1.8.1 comparison used project artwork for
-[GNOME Web](https://github.com/GNOME/epiphany/blob/main/data/icons/hicolor/scalable/apps/org.gnome.Epiphany.svg),
-[Geary](https://github.com/GNOME/geary/blob/main/icons/hicolor/scalable/apps/org.gnome.Geary.svg)
-and [Falkon](https://github.com/KDE/falkon/blob/master/src/lib/data/icons/falkon.svg).
-The [Dashboard Icons catalogue](https://github.com/homarr-labs/dashboard-icons/tree/main/svg)
-provided secondary visual references for the other applications. These
-comparisons concern the subjects and their proportions. Vetrio supplies
-the enclosure, materials, highlights and shadows.
-
-Inspect both appearances and the small Default exports. Fifteen
-applications have separate compact drawings. Vivaldi keeps a single
-master because the V inside the disc remains clear at 16 px.
-Review in a running Tilanux session is pending.
+Compared the original, Default and Dark at 16, 24, 32, 48, 64, 128, 256,
+512 and 1024 px. Checked alpha coverage with resvg-py 0.5.0, QtSvg 6.8.2
+and librsvg 2.60.0. Reviewed resvg proofs and both application sheets.
+The mark retains its white ring, blue segments and optical placement.
+At 48 px the largest mean absolute alpha difference against resvg for
+either composition was 1.57/255 in QtSvg and 1.38/255 in librsvg.
+All 838 SVGs produced visible output in QtSvg and librsvg at 48 px.
+All 4,134 stock assets match 1.9.0 byte for byte. Desktop integration
+and owner review are still pending.

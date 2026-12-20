@@ -9,7 +9,6 @@ Specification: Original, curated SVG icon library and offline asset production p
 Owner: Asaad Khan
 Target: Stock Linux desktop icon coverage; independent, directly integrable multiplatform assets
 First consumer: Tilanux (Debian-based desktop operating system)
-Implementation model: Gemini 4 Neon
 Status: Architecture specification for a new project. No implementation, reference collection approval, complete inventory audit or renderer conformance result is claimed.
 Project name: Vetrio
 Repository: https://github.com/developerasaad/Vetrio.git
@@ -44,7 +43,7 @@ Companion documents, when prepared:
 
 Do not invent content for those documents or treat a task tracker as a conflicting spec. The architecture provides their contracts. Exact radii, palette values, gradient stops, light positions, geometry, optical metrics and artistic parameters are to be established by original design exploration in Phase 1, then recorded in design.md and the corresponding machine-readable definitions. No arbitrary Apple-derived numeric recipe or unverified inventory total is established by this file. Maintain consistency between the documents and the actual implementation. Changes to the product, especially expansion into a rendering engine or theme installer, require a separate owner decision; they are not permissible shortcuts.
 
-This project is to be executed in exactly two phases using Gemini 4 Neon:
+Vetrio has two phases.
     Phase 1: Complete production pipeline, design system and representative reference artwork.
     Phase 2: Complete audited stock Linux inventory and full original icon collection.
 
@@ -183,10 +182,12 @@ The following is a contract sketch. Exact schema fields can be finalized in impl
 The example describes responsibilities, not a fixed aesthetic, accepted palette or final required schema. The command shape is original authored artwork, not a model-generated generic glyph. The actual source SVG uses stable local group/element identifiers corresponding to the declared roles. An ordinary authoring SVG that is already fully composed may be accepted only if its appearance still follows the shared system and does not duplicate significant shared visual definitions. Manual exceptions must be deliberate, reviewable and minimal. An author may keep necessary bespoke artwork details, not arbitrary independent colour, highlight and shadow systems. For a simple flat symbol, the source may be just native paths with a declared ink role; do not demand layers, material bindings and extra metadata that add no meaning.
 
 Source ownership and provenance:
-- All production geometry and art is original. Preserve author/source history through ordinary version control and appropriate metadata/attribution.
+- Stock production geometry and artwork are original. Preserve authorship and source history.
 - Never import assets from Apple or Linux icon libraries into the production artwork tree. Research checkouts and temporary audit files live outside that tree; their assets are not build input.
 - Do not ship traced, extracted, modified or mechanically converted reference art. No borrowing Apple's resource geometry or the shape paths from third-party icon sets.
-- References document principles or required concepts. They do not confer rights in an asset. Repository code, tool dependencies and artwork licensing remain separate. Record owner and attribution accurately; the final project license must be explicitly selected by the owner, not guessed or copied from another project.
+- The Vetrio Community License 1.0 applies to first-party work. The application descriptor records each upstream source, rights, review and modification separately.
+
+Optional integrations use the same compositor and exporters as stock. Keep pinned upstream bytes separate from the enclosure. Apply appearance changes to Vetrio layers before inserting the uniformly fitted mark. Validate inputs offline. Generate notices, export rights and checksums from the selected records. Never make stock lookup depend on brand availability. See docs/third-party.md for admission and fallback.
 - Avoid unrelated images, embedded fonts or external linked resources in editable icon artwork where possible; the principal output must remain independently usable vector artwork.
 
 3.3 Single source versus output

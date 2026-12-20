@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.9.0",
+  "version": "2.0.0",
   "description": "Vetrio static lighting and depth conventions with restrained ground shadows and razor-sharp dual-edge separation.",
   "keyLight": {
     "description": "Overhead light with a slight left bias. Reflections follow local surface normals.",

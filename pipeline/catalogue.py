@@ -13,6 +13,7 @@ from typing import Any
 from lxml import etree
 
 from .color import parse_hex
+from .provenance import validate_origin
 from .model import (
     DesignSystem,
     FamilyPolicy,
@@ -307,7 +308,7 @@ def discover_icons(root: Path, design: DesignSystem) -> dict[str, IconDescriptor
             optical_sizes=optical_sizes,
             directional=bool(data.get("directional", False)),
             recolorable=bool(data.get("recolorable", family.supports_recolorable)),
-            provenance=str(data.get("provenance", "original")),
+            provenance=data.get("provenance"),
             keywords=tuple(str(k) for k in data.get("keywords", ())),
             schema=int(data["schema"]),
             export_native_containers=data.get("exportNativeContainers"),
@@ -315,6 +316,7 @@ def discover_icons(root: Path, design: DesignSystem) -> dict[str, IconDescriptor
             emblem_demo_parent=data.get("emblemDemoParent"),
             raw=data,
         )
+        validate_origin(root, icons[icon_id])
 
     return dict(sorted(icons.items()))
 

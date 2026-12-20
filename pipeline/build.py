@@ -21,6 +21,7 @@ from .exports.ico import DEFAULT_ICO_SIZES, write_ico
 from .exports.png import render_png_bytes, write_png
 from .exports.svg import write_svg
 from .exports.webp import write_webp
+from .provenance import check_notices, package_notices
 from .licenses import AUTHOR, COPYRIGHT, LICENSE_ID, LICENSE_NAME, PRODUCT
 from .model import ExportArtifact, IconDescriptor, VetrioError
 from .optimize import optimize_svg
@@ -279,6 +280,7 @@ def build_all(
     design = load_design_system(root)
     all_icons = discover_icons(root, design)
     compat_maps = load_compatibility_maps(root, all_icons)
+    check_notices(root, all_icons)
 
     if icon_ids:
         unknown = [i for i in icon_ids if i not in all_icons]
@@ -286,6 +288,13 @@ def build_all(
             raise VetrioError(f"Unknown icon ID(s): {unknown}")
         selected_icons: dict[str, IconDescriptor] = {i: all_icons[i] for i in sorted(set(icon_ids))}
         is_subset = True
+        if (out_dir / "catalogue.json").exists():
+            raise VetrioError("Use a separate subset directory to preserve full catalogue checksums and notices")
+        previous = out_dir / "subset-manifest.json"
+        if previous.is_file():
+            old = json.loads(previous.read_text(encoding="utf-8"))
+            if {i["id"] for i in old["icons"]} != set(selected_icons):
+                raise VetrioError("Choose a clean output directory for a different subset")
     else:
         selected_icons = all_icons
         is_subset = False
@@ -362,14 +371,7 @@ def build_all(
                     encoding="utf-8",
                 )
 
-        # Include the complete license and notice with distributable output.
-        if not is_subset:
-            for notice_name in ("LICENSE", "NOTICE"):
-                notice_src = root / notice_name
-                if notice_src.is_file():
-                    (staging / notice_name).write_text(
-                        notice_src.read_text(encoding="utf-8"), encoding="utf-8"
-                    )
+        package_notices(root, staging, selected_icons)
 
         # Demonstrate real combined parent + emblem SVG export if requested in full build.
         if not is_subset and "svg" in formats:
@@ -419,6 +421,7 @@ def build_all(
             "designVersion": design.version,
             "buildScope": "subset" if is_subset else "full",
             "license": {
+                "scope": "Vetrio contributions only. See icon provenance for upstream terms.",
                 "name": LICENSE_NAME,
                 "id": LICENSE_ID,
                 "copyright": COPYRIGHT,
@@ -464,6 +467,10 @@ def build_all(
             json.dumps(manifest, indent=2) + "\n",
             encoding="utf-8",
         )
+
+        records = [f"{_sha256_file(p)}  {p.relative_to(staging).as_posix()}\n"
+                   for p in sorted(staging.rglob("*")) if p.is_file()]
+        (staging / ("SUBSET-SHA256SUMS" if is_subset else "SHA256SUMS")).write_bytes("".join(records).encode())
 
         # Publish atomically for full builds; merge into out_dir only for explicit subset builds.
         if is_subset:

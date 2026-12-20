@@ -3,13 +3,13 @@
 # SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 # Pinned offline production dependencies for Vetrio (Python 3.11+)
 icnsutil==1.1.0
+packaging==26.4
 lxml==6.2.1
 pillow==13.0.0
 resvg-py==0.5.0
 
 # Development / test dependencies
 iniconfig==2.3.1
-packaging==26.4
 pluggy==1.7.0
 Pygments==2.21.0
 pytest==9.2.0
