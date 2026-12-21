@@ -5,27 +5,45 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio provides original stock icons for Linux desktops and a C++20 library
-for compositing layered artwork and adapting installed icons. Use exported
-SVG, PNG, ICO, ICNS and WebP files directly. Embedding [libvetrio](docs/api.md)
-is optional for consumers.
+Vetrio is a collection of 359 original icons for Linux desktops, available
+in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
+directly in your desktop or application.
 
-- **First-party author and copyright holder:** Asaad Khan
-- **Repository:** https://github.com/developerasaad/Vetrio
-- **License:** Vetrio Community License 1.0 (`LicenseRef-Vetrio-Community-1.0`) — see
-  [LICENSE](LICENSE), [NOTICE](NOTICE) and [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)
-- **Status** — Design 3.0.0 candidate, native ABI 1. Linux is the current build target.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/vetrio-dark.png">
+  <img src="docs/images/vetrio-default.png" width="100%" alt="Vetrio icons for applications, folders, documents and devices, including Files, Mail, Music, PDF, a laptop and headphones">
+</picture>
+
+[Browse the artwork](artwork/) · [Look up an icon](docs/coverage.md) · [Build the collection](#building-and-using-vetrio) · [License](#license-and-contribution)
+
+## Using the icons
+
+Start with the [build artifacts](https://github.com/developerasaad/Vetrio/actions/workflows/build.yml) or
+build locally. Use `catalogue.json` to find the file for a given icon,
+appearance and size. For example, the PDF document has these SVG exports.
+
+| Appearance | Regular | 32 px and smaller |
+| --- | --- | --- |
+| Default | `pdf.svg` | `pdf--compact.svg` |
+| Dark | `pdf--dark.svg` | `pdf--compact--dark.svg` |
+
+All four files live in `svg/document/`. Every document and device has
+compact artwork. For toolbar and status symbols, use `currentColor` to
+match the surrounding interface.
+
+The optional [libvetrio library](docs/api.md) provides a C interface to
+the C++20 compositor. It can also [adapt installed application icons](docs/third-party.md)
+while preserving their original artwork.
 
 ## The collection
 
-359 original icons cover 37 applications, 37 settings, 19 folders, 3 system
-objects, 37 documents, 43 devices, 13 categories, 121 actions, 33 status
-indicators and 16 emblems. Default and Dark are the supported appearances.
-Functional symbols can inherit the host’s ink through `currentColor`.
-
-All 37 documents and 43 devices have [compact drawings](docs/design.md#files-and-physical-objects)
-for small views. At 32 px and below, use `--compact.svg` or
-`--compact--dark.svg` to keep the illustration legible.
+| Family | Icons | Family | Icons |
+| --- | ---: | --- | ---: |
+| Applications | 37 | Settings | 37 |
+| Folders | 19 | System objects | 3 |
+| Documents | 37 | Devices | 43 |
+| Categories | 13 | Actions | 121 |
+| Status indicators | 33 | Emblems | 16 |
 
 A full build produces 1,014 selections and three emblem compositions. The
 5,135 assets include 1,017 standalone SVGs, 3,562 PNGs, 139 ICO files, 139
@@ -36,8 +54,8 @@ For installed applications, supply the original artwork to the [adaptive
 API](docs/third-party.md). Replace old output directories when upgrading.
 The bundled Chromium wrapper and its two lookups were withdrawn in 3.0.
 
-Three stock compatibility maps translate external naming systems into Vetrio
-canonical ids: `compatibility/linux-names.json` (625 keys),
+Three compatibility maps resolve external names to Vetrio IDs. The maps
+include `compatibility/linux-names.json` (625 keys),
 `compatibility/mime-types.json` (714 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (45 keys).
 See `compatibility/inventory.json` for the pinned upstream reference sources
@@ -49,6 +67,8 @@ and emblems use a 24×24 grid. See [the design guide](docs/design.md) for
 the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
+
+Design 3.0.0 is a release candidate. The native library uses ABI 1.
 
 On Debian 13 with Python 3.11 or later, build the native library before
 running the full pipeline. The tools work offline once installed.
@@ -110,12 +130,11 @@ byte sizes for every artifact.
 - `docs/` — public technical documentation.
 - `.github/workflows/build.yml` — CI build, validation and artifact upload.
 
-`dist/` (gitignored) holds generated output; reproduce it locally with
+Generated files go to `dist/`. Reproduce them locally with
 `vetrio build --out dist` or take it from the CI artifacts.
 
 ## Documentation
 
-- [AGENTS.md](AGENTS.md) — working instructions for coding agents.
 - [docs/licensing.md](docs/licensing.md) — ownership and redistribution.
 - [docs/third-party.md](docs/third-party.md) — adaptive image processing.
 
