@@ -1,0 +1,50 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="body" transform="translate(128 128) scale(.9) translate(-128 -128) ">
+    <rect x="46" y="46" width="164" height="164" rx="22" fill="none"/>
+  </g>
+  <g transform="translate(128 128) scale(.9) translate(-128 -128) rotate(0 128 128)">
+    <rect x="66" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="94" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="122" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="150" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="178" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+  </g>
+  <g transform="translate(128 128) scale(.9) translate(-128 -128) rotate(90 128 128)">
+    <rect x="66" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="94" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="122" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="150" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="178" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+  </g>
+  <g transform="translate(128 128) scale(.9) translate(-128 -128) rotate(180 128 128)">
+    <rect x="66" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="94" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="122" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="150" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="178" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+  </g>
+  <g transform="translate(128 128) scale(.9) translate(-128 -128) rotate(270 128 128)">
+    <rect x="66" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="94" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="122" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="150" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+    <rect x="178" y="27" width="12" height="24" rx="4" fill="#AC8B53"/>
+  </g>
+  <rect x="48" y="48" width="160" height="160" rx="19" fill="#38465D" transform="translate(128 128) scale(.9) translate(-128 -128) "/>
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="aluminum" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#F3F5FA"/>
+      <stop offset="1" stop-color="#A8B2C2"/>
+    </linearGradient>
+  </defs>
+  <g data-surface="satin" transform="translate(128 128) scale(.9) translate(-128 -128) ">
+    <rect x="73" y="73" width="110" height="110" rx="13" fill="url(#aluminum)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <path d="M84 87h16L84 103Z" fill="#65738B" transform="translate(128 128) scale(.9) translate(-128 -128) "/>
+</svg>

@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "device/optical-drive",
   "family": "device",
-  "title": "Optical Disc",
-  "description": "A clear spindle surrounded by a silver recording surface and two spectral bands.",
+  "title": "Optical Drive",
+  "description": "A slot-loading enclosure with a recessed disc outline.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -14,10 +14,8 @@
   },
   "provenance": "original",
   "keywords": [
-    "optical",
-    "cd",
-    "dvd",
-    "bluray",
-    "disc"
+    "drive",
+    "slot",
+    "optical"
   ]
 }

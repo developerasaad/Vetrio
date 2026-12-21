@@ -3,7 +3,7 @@
   "id": "document/spreadsheet",
   "family": "document",
   "title": "Spreadsheet",
-  "description": "Spreadsheet with a printed format mark on folded paper.",
+  "description": "A green table with a rising series of columns.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

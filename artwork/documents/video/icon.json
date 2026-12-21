@@ -3,7 +3,7 @@
   "id": "document/video",
   "family": "document",
   "title": "Video File",
-  "description": "Video File with a printed format mark on folded paper.",
+  "description": "Video File on a folded sheet shared across related formats.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

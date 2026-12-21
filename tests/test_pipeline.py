@@ -543,3 +543,54 @@ def test_stale_or_missing_terms_block_build(imported_workspace, tmp_path):
     next((ws / "licenses").glob("*.txt")).unlink()
     with pytest.raises(VetrioError, match="Invalid source path"):
         build_all(ws, tmp_path / "out", jobs=1)
+
+
+def test_file_resolution_and_device_boundaries():
+    from pipeline.resolve import resolve_mime
+
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    tables = load_compatibility_maps(REPO_ROOT, icons)
+    mime = tables["mime-types.json"]
+    names = tables["linux-names.json"]["mappings"]
+    for value, expected in {
+        "text/csv; charset=utf-8": "csv",
+        "TEXT/XML": "xml",
+        "application/x-vhd-disk": "virtual-disk",
+        "application/x-n64-rom": "game-rom",
+        "application/x-compressed-iso": "disk-image",
+        "application/x-xz-compressed-tar": "archive",
+        "application/vnd.debian.binary-package": "package",
+        "application/vnd.ms-excel.sheet.macroEnabled.12": "spreadsheet",
+        "model/gltf+json": "model",
+        "image/x-unknown-camera": "image",
+        "application/unknown": "generic",
+    }.items():
+        assert resolve_mime(mime, value) == f"document/{expected}"
+    assert resolve_mime(mime, "application/x-vhd-disk", "drive-harddisk") == "document/virtual-disk"
+    assert resolve_mime(mime, "application/other", "font-x-generic") == "document/font"
+    assert resolve_mime(mime, "inode/directory") == "folder/folder"
+    for key in ("mappings", "genericIconClasses", "fallbacks"):
+        assert all(target in icons and not target.startswith("device/") for target in mime[key].values())
+    for pair in (("drive-optical", "media-optical"), ("audio-headset", "audio-headphones"),
+                 ("modem", "network-router"), ("drive-partition", "drive-harddisk")):
+        assert names[pair[0]] != names[pair[1]]
+
+
+def test_document_compact_appearances():
+    design = load_design_system(REPO_ROOT)
+    for icon in discover_icons(REPO_ROOT, design).values():
+        if icon.family == "document":
+            assert {s["appearance"] for s in default_selections(icon)
+                    if s["optical_size"] == "compact"} == {"default", "dark"}
+
+
+def test_small_dark_document_uses_compact_artwork(tmp_path):
+    out = tmp_path / "dist"
+    build_all(REPO_ROOT, out, icon_ids=["document/spreadsheet"],
+              formats=("svg", "png"), with_previews=False)
+    name = "spreadsheet--compact--dark"
+    svg = (out / "svg" / "document" / f"{name}.svg").read_bytes()
+    for size in (16, 22, 24, 32):
+        png = out / "png" / str(size) / "document" / f"{name}.png"
+        assert png.read_bytes() == render_png_bytes(svg, size, size)

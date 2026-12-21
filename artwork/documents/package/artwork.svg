@@ -4,12 +4,6 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient gradientUnits="userSpaceOnUse" id="label-ink" data-role="paper-ink" x1="68" y1="170" x2="188" y2="207">
-      <stop offset="0" stop-color="#7A4F91"/>
-      <stop offset="1" stop-color="#4D2E5E"/>
-    </linearGradient>
-  </defs>
   <g id="sheet">
     <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
   </g>
@@ -19,15 +13,12 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <g transform="translate(128,116)">
-    <polygon points="0,-38 36,-18 0,2 -36,-18" fill="#A06CB8" data-role="paper-ink"/>
-    <polygon points="-36,-18 0,2 0,42 -36,22" fill="#70448A"/>
-    <polygon points="36,-18 0,2 0,42 36,22" fill="#522F66"/>
-    <path d="M -18,-28 L 18,-8" stroke="#F0E2F8" stroke-width="4" stroke-linecap="round"/>
-  </g>
-  <g fill="none" stroke="url(#label-ink)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1)">
-    <path d="M 94 200 L 94 180 L 103 180 C 108 180 110 183 110 186 C 110 189 108 192 103 192 L 94 192"/>
-    <path d="M 120 200 L 128 180 L 136 200 M 122 194 L 134 194"/>
-    <path d="M 146 180 L 146 200 M 158 180 L 148 190 L 159 200"/>
+  <g transform="translate(128 136) scale(1.14) translate(-128 -116)">
+    <g transform="translate(128,116)">
+      <polygon points="0,-38 36,-18 0,2 -36,-18" fill="#A06CB8" data-role="paper-ink"/>
+      <polygon points="-36,-18 0,2 0,42 -36,22" fill="#70448A"/>
+      <polygon points="36,-18 0,2 0,42 36,22" fill="#522F66"/>
+      <path d="M -18,-28 L 18,-8" stroke="#F0E2F8" stroke-width="4" stroke-linecap="round"/>
+    </g>
   </g>
 </svg>

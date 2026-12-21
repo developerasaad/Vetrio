@@ -124,3 +124,20 @@ The C consumer, C++ native test executable and all 15 Python native tests
 passed locally against the installed library. The repository workflow
 covers the clean CMake build, CTest and full catalogue checks. A live
 Tilanux desktop review remains outstanding.
+
+## Documents and devices
+
+Compared the full export against a separate build of 72c5c97 on Debian 13.
+All 635 application files and 2,579 other files outside the two edited
+families matched byte for byte. The new build contains 353 concepts and
+4,621 assets. SHA256SUMS passed. All 222 document and device SVGs also
+rendered independently with librsvg.
+
+Reviewed both appearances, including compact documents. Opened the
+gear hub through the paper and increased the contrast of the headset
+boom after the Dark review. Reduced the CPU footprint and removed the
+extra photo illustration from the memory card.
+
+The installed C consumer and native test executable passed against
+libvetrio 1.0.0. The local environment lacked CMake. Clean native builds
+and CTest run in CI. No desktop session or release was part of this pass.

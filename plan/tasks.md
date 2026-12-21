@@ -19,3 +19,10 @@ See [implementation](implementation.md) for the governing sequence.
 The [verification record](research/native-verification.md#application-and-storage-artwork)
 covers the new drawings and their desktop-size checks. Review both appearances
 on Tilanux before publication. Release and OS integration remain separate.
+
+## System icons
+
+- [x] Separate file and device lookups, refine the document and peripheral families and add compact Dark documents.
+- [ ] Review the exported collection in Tilanux before release.
+
+See the [coverage audit](research/coverage-audit.md#document-and-device-update).

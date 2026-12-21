@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/optical-disc",
+  "family": "device",
+  "title": "Optical Disc",
+  "description": "A clear spindle surrounded by a silver recording surface and two spectral bands.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "optical",
+    "cd",
+    "dvd",
+    "bluray",
+    "disc"
+  ]
+}

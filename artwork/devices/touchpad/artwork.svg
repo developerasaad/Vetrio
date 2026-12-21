@@ -12,10 +12,8 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <g id="body">
     <rect x="25" y="54" width="206" height="148" rx="20" fill="none"/>
   </g>
-  <rect x="34" y="63" width="188" height="130" rx="14" fill="url(#ice)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="34" y="63" width="188" height="130" rx="14" fill="url(#ice)" stroke="url(#rim)" stroke-width="2" data-surface="frost"/>
   <g filter="url(#touch)">
-    <path d="M93 144L128 109L163 144M93 115L128 80L163 115" fill="none" stroke="#40546F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M94 145L128 111L162 145M94 118L128 84L162 118" fill="none" stroke="#40546F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path d="M47 169H209" fill="none" stroke="#566780" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".68"/>
-  <path d="M128 170V192" fill="none" stroke="#566780" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".68"/>
 </svg>

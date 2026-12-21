@@ -105,6 +105,20 @@ def default_selections(icon: IconDescriptor) -> list[dict[str, Any]]:
     primary_state = icon.default_state if icon.states else None
     for opt in sorted(icon.optical_sizes):
         selections.append({"appearance": "default", "state": primary_state, "optical_size": opt, "rtl": False})
+        if icon.family == "document" and "dark" in icon.appearances:
+            selections.append({"appearance": "dark", "state": primary_state, "optical_size": opt, "rtl": False})
     if icon.directional:
         selections.append({"appearance": "default", "state": primary_state, "optical_size": None, "rtl": True})
     return selections
+
+
+def resolve_mime(table: dict[str, Any], mime_type: str, generic_icon: str | None = None) -> str:
+    """Resolve a file type using the exported MIME table and an optional host hint."""
+    name = mime_type.partition(";")[0].strip().lower()
+    if name in table["mappings"]:
+        return table["mappings"][name]
+    if generic_icon in table["genericIconClasses"]:
+        return table["genericIconClasses"][generic_icon]
+    major, slash, subtype = name.partition("/")
+    fallback = table["fallbacks"]
+    return fallback.get(major, fallback["*"]) if slash and subtype else fallback["*"]

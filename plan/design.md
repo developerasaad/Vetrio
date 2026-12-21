@@ -56,3 +56,10 @@ No per-brand rendering branches, redraws, registration batches or mandatory encl
 The [previous design record](https://github.com/developerasaad/Vetrio/blob/42ae704/plan/design.md)
 retains commissioning studies and family construction history. Current tokens and the
 contracts above govern the migration.
+
+## Document and device review
+
+Preserve the approved application set. Check document meaning against
+every mapped format before adding text. Compare each new device with
+its nearest neighbour by silhouette and at small sizes in both appearances.
+Use the [family guide](../docs/design.md#files-and-physical-objects).

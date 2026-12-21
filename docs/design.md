@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 335 canonical concepts. Each family is defined in
+Ten families cover the 353 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -88,7 +88,7 @@ Icons that need legibility at small sizes declare `opticalSizes.compact` in
 their descriptor, pointing at a dedicated compact drawing (`compact.svg`).
 The build uses the compact drawing for default PNG, ICO and ICNS frames up
 to 32 px, while the default SVG remains the full drawing; SVG consumers can
-choose the `--compact` variant at small sizes. Forty-three icons currently
+choose the `--compact` variant at small sizes. Fifty-three icons currently
 declare compact masters — all document icons plus a set of applications
 including Clock, Calendar, System Settings, Disk Utility and Terminal. When
 authoring a new optical master, check the actual 16, 24 and 32 px exports
@@ -142,3 +142,16 @@ should change only the contents of the opening and the space above it.
 
 Stock drawings declare `original`. Imported application artwork requires
 [verified provenance and separate licensing](licensing.md).
+
+## Files and physical objects
+
+Use the page to show the structure of the content. A spreadsheet has a
+header and cells, while delimited data has open gutters. Use a format
+mark only when it applies to every mapped format. Keep the upper right
+corner clear for the fold. Draw the compact version without incidental
+rules, thin outlines or small captions.
+
+Keep media and hardware separate. The disc has a reflective recording
+surface. The drive has a slot and a shallow recess. A disk image keeps
+the folded sheet. Check a headset beside headphones, a modem beside
+a router and a partition beside a whole volume at 24 px.

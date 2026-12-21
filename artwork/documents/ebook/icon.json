@@ -3,7 +3,7 @@
   "id": "document/ebook",
   "family": "document",
   "title": "Electronic Book",
-  "description": "Electronic Book on a folded sheet.",
+  "description": "Electronic Book on a folded sheet shared across related formats.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [

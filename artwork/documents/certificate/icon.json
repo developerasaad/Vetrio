@@ -3,7 +3,7 @@
   "id": "document/certificate",
   "family": "document",
   "title": "Certificate",
-  "description": "Certificate with a printed format mark on folded paper.",
+  "description": "Certificate on a folded sheet shared across related formats.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

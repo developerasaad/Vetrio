@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "document/game-rom",
+  "family": "document",
+  "title": "Game ROM",
+  "description": "A cartridge with a directional control and gold contact strip.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "foreground-strong",
+      "opacity": 0.08
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "game-rom",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

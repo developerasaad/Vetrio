@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "device/partition",
+  "family": "device",
+  "title": "Disk Partition",
+  "description": "A circular volume with one separated sector.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "partition",
+    "device"
+  ]
+}

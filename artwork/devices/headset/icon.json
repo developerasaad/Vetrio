@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/headset",
+  "family": "device",
+  "title": "Headset",
+  "description": "A curved microphone boom extends from the right earcup.",
+  "source": "artwork.svg",
+  "layers": {
+    "band": {
+      "preserveGeometryPaint": true
+    },
+    "earcups": {
+      "preserveGeometryPaint": true
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "headset",
+    "voice",
+    "microphone"
+  ]
+}

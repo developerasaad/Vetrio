@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "document/layered-image",
+  "family": "document",
+  "title": "Layered Image",
+  "description": "Three offset image planes in indigo, blue and cyan.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "foreground-strong",
+      "opacity": 0.08
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "layered-image",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

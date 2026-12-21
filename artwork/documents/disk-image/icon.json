@@ -3,7 +3,7 @@
   "id": "document/disk-image",
   "family": "document",
   "title": "Disk Image",
-  "description": "Disk Image with a printed format mark on folded paper.",
+  "description": "Disk Image on a folded sheet shared across related formats.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

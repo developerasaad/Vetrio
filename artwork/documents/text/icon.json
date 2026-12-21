@@ -3,7 +3,7 @@
   "id": "document/text",
   "family": "document",
   "title": "Plain Text",
-  "description": "A typeset capital T, text lines and an outlined TXT label.",
+  "description": "A drop capital leads a short paragraph.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

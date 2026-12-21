@@ -50,9 +50,30 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 577 keys therefore
+desktop-specific names and symbolic aliases. The 608 keys therefore
 measure lookup coverage, not the number of drawings.
 
-Design 3.0 retains all 335 stock IDs and the three stock lookup tables.
+The expanded collection preserves the original 335 IDs and adds 18.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
+
+## File lookup
+
+Pass the exported MIME table, the file type and the optional generic
+icon name to `pipeline.resolve.resolve_mime`. A host can use the same
+lookup directly from JSON. Strip parameters, trim whitespace and
+lowercase the type. Try `mappings`, then the supplied `genericIconClasses`
+key, then the top-level type in `fallbacks`. The final fallback is
+`fallbacks["*"]`. The 714 exact keys include compatibility spellings.
+
+Use the Linux name table for actual devices. For example, `drive-optical`
+selects the reader and `media-optical` selects the disc. Consumers that
+previously requested `device/optical-drive` for a disc should switch to
+`device/optical-disc`. The file `application/x-vhd-disk` resolves to
+`document/virtual-disk` even if the desktop suggests `drive-harddisk`.
+Unknown formats can use a broad family or the generic page.
+
+For small Dark documents select `opticalSize=compact` with
+`appearance=dark`, for example `svg/document/csv--compact--dark.svg`.
+Shared formats omit ambiguous labels. Display the filename separately
+when the exact extension matters.

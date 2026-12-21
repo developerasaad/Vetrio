@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "device/router",
   "family": "device",
-  "title": "Network Router",
-  "description": "A low base broadcasting two blue signal arcs.",
+  "title": "Wireless Router",
+  "description": "Paired arcs sit above a slim aluminum base.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -15,7 +15,6 @@
   "provenance": "original",
   "keywords": [
     "router",
-    "modem",
     "wifi",
     "network"
   ]

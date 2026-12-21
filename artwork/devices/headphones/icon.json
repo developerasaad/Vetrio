@@ -6,9 +6,17 @@
   "description": "Studio over-ear headphones with padded headband, brushed-metal stems, and angled acoustic ear cushions.",
   "source": "artwork.svg",
   "layers": {
-    "band": { "preserveGeometryPaint": true },
-    "earcups": { "preserveGeometryPaint": true }
+    "band": {
+      "preserveGeometryPaint": true
+    },
+    "earcups": {
+      "preserveGeometryPaint": true
+    }
   },
   "provenance": "original",
-  "keywords": ["headphones", "audio", "headset", "music"]
+  "keywords": [
+    "headphones",
+    "audio",
+    "music"
+  ]
 }

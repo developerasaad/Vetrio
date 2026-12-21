@@ -3,7 +3,7 @@
   "id": "document/presentation",
   "family": "document",
   "title": "Presentation",
-  "description": "Presentation with a printed format mark on folded paper.",
+  "description": "A split chart and legend on a warm slide.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

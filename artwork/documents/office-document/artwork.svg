@@ -4,12 +4,6 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient gradientUnits="userSpaceOnUse" id="label-ink" data-role="paper-ink" x1="68" y1="170" x2="188" y2="207">
-      <stop offset="0" stop-color="#3B76BF"/>
-      <stop offset="1" stop-color="#1E4B87"/>
-    </linearGradient>
-  </defs>
   <g id="sheet">
     <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
   </g>
@@ -19,16 +13,10 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <rect x="70" y="68" width="75" height="10" rx="4" fill="#2A66B5" data-role="paper-ink"/>
-  <rect x="70" y="91" width="47" height="54" rx="5" fill="#6D9ED4"/>
-  <path d="M70 132L85 106L97 126L107 118L117 129V140Q117 145 112 145H75Q70 145 70 140Z" fill="#2155AB"/>
-  <rect x="127" y="92" width="60" height="6" rx="3" fill="#97A9BE"/>
-  <rect x="127" y="108" width="60" height="6" rx="3" fill="#97A9BE"/>
-  <rect x="127" y="124" width="60" height="6" rx="3" fill="#97A9BE"/>
-  <rect x="127" y="140" width="41" height="6" rx="3" fill="#97A9BE"/>
-  <g fill="none" stroke="url(#label-ink)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(3 1)">
-    <path d="M 90 180 L 90 200 L 98 200 C 104 200 107 196 107 190 C 107 184 104 180 98 180 Z"/>
-    <ellipse cx="126" cy="190" rx="8.5" ry="10"/>
-    <path d="M 157 183 C 154 179 144 180 144 190 C 144 200 154 201 157 197"/>
-  </g>
+  <path d="M69 56h78" fill="none" stroke="#306AAE" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-role="paper-ink"/>
+  <rect x="66" y="82" width="54" height="62" rx="5" fill="#90B5DF"/>
+  <path d="M66 129L83 104L99 123L107 114L120 132V139Q120 144 115 144H71Q66 144 66 139Z" fill="#306AAE"/>
+  <circle cx="104" cy="96" r="6" fill="#FFF5D9"/>
+  <path d="M134 86h54M134 100h40M134 114h54M134 128h48M134 142h35" fill="none" stroke="#889AB2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-role="paper-ink"/>
+  <path d="M69 164h118M69 180h118M69 196h76" fill="none" stroke="#889AB2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-role="paper-ink"/>
 </svg>

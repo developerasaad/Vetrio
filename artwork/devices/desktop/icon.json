@@ -3,7 +3,7 @@
   "id": "device/desktop",
   "family": "device",
   "title": "Desktop Computer",
-  "description": "An upright tower with a recessed power switch.",
+  "description": "A compact aluminum tower with a recessed front panel.",
   "source": "artwork.svg",
   "layers": {
     "body": {

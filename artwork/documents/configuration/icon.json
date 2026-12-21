@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "document/configuration",
+  "family": "document",
+  "title": "Configuration",
+  "description": "Three offset controls indicate adjustable parameters.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "foreground-strong",
+      "opacity": 0.08
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "configuration",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

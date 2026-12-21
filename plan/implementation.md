@@ -42,3 +42,11 @@ Complete the following stages in order. Record measured results in research and 
 
 A failed stage requires correction at the responsible source. Retain useful verified work.
 Do not manufacture evidence for unavailable targets or substitute numerical aesthetic scores.
+
+## System icon maintenance
+
+Reconcile file types and device names against the existing mappings first.
+Use aliases for equivalent names. Add a drawing when an existing fallback
+loses a useful distinction. Test the lookup and compare the exported
+assets against a clean baseline, including every application checksum.
+Record the sampled MIME database version and unresolved generic cases.

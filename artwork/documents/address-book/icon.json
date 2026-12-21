@@ -3,7 +3,7 @@
   "id": "document/address-book",
   "family": "document",
   "title": "Contact Card",
-  "description": "Contact Card with a printed format mark on folded paper.",
+  "description": "Contact Card on a folded sheet shared across related formats.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

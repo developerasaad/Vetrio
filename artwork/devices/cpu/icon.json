@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "device/cpu",
+  "family": "device",
+  "title": "Processor",
+  "description": "A central die in a square ceramic package.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "cpu",
+    "device"
+  ]
+}

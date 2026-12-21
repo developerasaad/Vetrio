@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "document/yaml",
+  "family": "document",
+  "title": "YAML Document",
+  "description": "Indented entries branch from one parent.",
+  "source": "artwork.svg",
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "foreground-strong",
+      "opacity": 0.08
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "yaml",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -54,7 +54,8 @@ The `pipeline` package is organized by responsibility:
 `vetrio build` loads the design system and all descriptors, then resolves
 each named state in every declared appearance. Icons without states receive
 one selection per appearance. The primary state also supplies the Default
-compact drawing and RTL mirror when declared. Workers receive the validated
+compact drawing and RTL mirror when declared. Documents also export Dark
+compact SVGs and 16, 22, 24 and 32 px PNGs. Workers receive the validated
 descriptor and shared design definitions from the parent process. This
 keeps catalogue discovery to one pass for the export jobs.
 

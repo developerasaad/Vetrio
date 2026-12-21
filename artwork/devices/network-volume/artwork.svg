@@ -1,0 +1,25 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g id="body">
+    <rect x="35" y="32" width="186" height="192" rx="34" fill="none"/>
+  </g>
+  <defs>
+    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
+    <linearGradient id="aluminum" x1=".45" y1="0" x2=".55" y2="1">
+      <stop offset="0" stop-color="#F3F5FA"/>
+      <stop offset="1" stop-color="#A8B2C2"/>
+    </linearGradient>
+  </defs>
+  <g data-surface="satin">
+    <rect x="37" y="34" width="182" height="178" rx="32" fill="url(#aluminum)" stroke="url(#rim)" stroke-width="2"/>
+  </g>
+  <path d="M128 88V121M86 150V121H170V150" fill="none" stroke="#39475B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="111" y="70" width="34" height="28" rx="7" fill="#386490"/>
+  <rect x="69" y="139" width="34" height="28" rx="7" fill="#386490"/>
+  <rect x="153" y="139" width="34" height="28" rx="7" fill="#386490"/>
+  <path d="M163 217h20" fill="none" stroke="#39475B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

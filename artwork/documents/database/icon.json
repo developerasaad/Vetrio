@@ -3,7 +3,7 @@
   "id": "document/database",
   "family": "document",
   "title": "Database",
-  "description": "Database with a printed format mark on folded paper.",
+  "description": "Database on a folded sheet shared across related formats.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

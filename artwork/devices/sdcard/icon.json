@@ -3,7 +3,7 @@
   "id": "device/sdcard",
   "family": "device",
   "title": "SD Card",
-  "description": "A notched memory card with a blue photo label.",
+  "description": "A notched memory card with gold contacts and a slate inset.",
   "source": "artwork.svg",
   "layers": {
     "body": {

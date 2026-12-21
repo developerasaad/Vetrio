@@ -3,7 +3,7 @@
   "id": "document/template",
   "family": "document",
   "title": "Document Template",
-  "description": "Document Template with a printed format mark on folded paper.",
+  "description": "Document Template on a folded sheet shared across related formats.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

@@ -13,18 +13,8 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <path d="M72 80Q100 72 123 86V145Q100 131 72 139ZM184 80Q156 72 133 86V145Q156 131 184 139Z" fill="#E09543"/>
-  <path d="M145 79L162 76V110L153 102L145 110Z" fill="#FFE8BF"/>
-  <g transform="translate(84.0 178)">
-    <path d="M0 0V20H10C18 20 18 10 9 10H0H8C17 10 17 0 8 0Z" fill="none" stroke="#975621" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-role="paper-ink"/>
-  </g>
-  <g transform="translate(108.0 178)">
-    <path d="M8 0Q16 0 16 10Q16 20 8 20Q0 20 0 10Q0 0 8 0Z" fill="none" stroke="#975621" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-role="paper-ink"/>
-  </g>
-  <g transform="translate(132.0 178)">
-    <path d="M8 0Q16 0 16 10Q16 20 8 20Q0 20 0 10Q0 0 8 0Z" fill="none" stroke="#975621" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-role="paper-ink"/>
-  </g>
-  <g transform="translate(156.0 178)">
-    <path d="M0 0V20M15 0L1 10L15 20" fill="none" stroke="#975621" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" data-role="paper-ink"/>
+  <g transform="translate(128 136) scale(1.14) translate(-128 -111)">
+    <path d="M72 80Q100 72 123 86V145Q100 131 72 139ZM184 80Q156 72 133 86V145Q156 131 184 139Z" fill="#E09543"/>
+    <path d="M145 79L162 76V110L153 102L145 110Z" fill="#FFE8BF"/>
   </g>
 </svg>

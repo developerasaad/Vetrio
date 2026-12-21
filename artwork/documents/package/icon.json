@@ -3,7 +3,7 @@
   "id": "document/package",
   "family": "document",
   "title": "Package File",
-  "description": "Package File with a printed format mark on folded paper.",
+  "description": "Package File on a folded sheet shared across related formats.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {

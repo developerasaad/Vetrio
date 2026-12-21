@@ -336,6 +336,17 @@ def load_compatibility_maps(root: Path, icons: dict[str, IconDescriptor]) -> dic
         mappings = data.get("mappings", {})
         if not isinstance(mappings, dict):
             raise VetrioError(f"{fname}: 'mappings' must be an object")
+        if fname == "mime-types.json":
+            for field in ("genericIconClasses", "fallbacks"):
+                group = data.get(field)
+                if not isinstance(group, dict) or (field == "fallbacks" and "*" not in group):
+                    raise VetrioError(f"{fname}: invalid {field}")
+                for key, target in group.items():
+                    if not isinstance(target, str) or target not in icons or target in optional:
+                        raise VetrioError(f"{fname}: invalid {field} target for {key!r}")
+            for key, target in mappings.items():
+                if not isinstance(target, str) or target.startswith("device/") or mappings.get(key.lower()) != target:
+                    raise VetrioError(f"{fname}: invalid file mapping for {key!r}")
         for key, target in mappings.items():
             if not isinstance(target, (str, dict)):
                 raise VetrioError(f"{fname}: invalid target for {key!r}")

@@ -18,14 +18,14 @@ is optional for consumers.
 
 ## The collection
 
-335 original icons cover 37 applications, 37 settings, 19 folders, 3 system
-objects, 27 documents, 29 devices, 13 categories, 121 actions, 33 status
+353 original icons cover 37 applications, 37 settings, 19 folders, 3 system
+objects, 37 documents, 37 devices, 13 categories, 121 actions, 33 status
 indicators and 16 emblems. Default and Dark are the supported appearances.
 Functional symbols can inherit the host’s ink through `currentColor`.
 
-A full build produces 833 selections and three emblem compositions. The
-4,134 assets include 836 standalone SVGs, 2,838 PNGs, 115 ICO files, 115
-ICNS files and 230 lossless WebP images. Vector exports use portable effects.
+A full build produces 916 selections and three emblem compositions. The
+4,621 assets include 919 standalone SVGs, 3,170 PNGs, 133 ICO files, 133
+ICNS files and 266 lossless WebP images. Vector exports use portable effects.
 The raster profile uses native optics where artwork declares a surface.
 
 For installed applications, supply the original artwork to the [adaptive
@@ -33,8 +33,8 @@ API](docs/third-party.md). Replace old output directories when upgrading.
 The bundled Chromium wrapper and its two lookups were withdrawn in 3.0.
 
 Three stock compatibility maps translate external naming systems into Vetrio
-canonical ids: `compatibility/linux-names.json` (577 keys),
-`compatibility/mime-types.json` (614 keys, covering all 23 Shared MIME Info
+canonical ids: `compatibility/linux-names.json` (608 keys),
+`compatibility/mime-types.json` (714 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (45 keys).
 See `compatibility/inventory.json` for the pinned upstream reference sources
 and coverage dispositions behind these maps.
@@ -97,7 +97,7 @@ byte sizes for every artifact.
 - `integrations/` — Python bindings and a standalone C consumer.
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — SVG sources and descriptors (335 concepts).
+- `artwork/` — SVG sources and descriptors (353 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,

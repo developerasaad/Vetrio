@@ -13,8 +13,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <g data-role="paper-ink">
-    <rect x="71" y="87" width="114" height="104" rx="11" fill="#246BD2"/>
-    <path d="M92 111H163M92 137H163M92 163H138" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
+  <rect x="70" y="77" width="60" height="63" rx="5" fill="#306AAE"/>
+  <path d="M151 88h32M151 127h32" fill="none" stroke="#485E7C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" data-role="paper-ink"/>
+  <path d="M76 166h106M76 192h74" fill="none" stroke="#485E7C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" data-role="paper-ink"/>
 </svg>

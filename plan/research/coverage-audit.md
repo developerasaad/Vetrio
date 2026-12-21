@@ -58,3 +58,22 @@ This document records the initial stock baseline. See [the stock extension](stoc
 - **EQUIVALENT:** Redundant aliases mapped semantically (e.g., `media-floppy` → `device/hdd`, `media-tape` → `document/archive`, `audio-headset` → `device/headphones`).
 - **OPTIONAL / DEFERRED:** `weather-*` meteorological status glyphs and niche legacy device silhouettes (`pda`, tape reels).
 - **EXCLUDED:** `face-*` emotes, `flag-aa` placeholder flag, and third-party application brand icons.
+
+## Document and device update
+
+Relative to 72c5c97, 10 new document IDs cover structured data, layered
+art, 3D models, virtual disks, ROMs, signatures and encrypted files.
+Eight device IDs distinguish storage media, volume types and peripherals.
+The earlier equivalent mappings for headsets and optical media are superseded.
+
+The pinned Yaru 256 px inventory listed 308 MIME names and 60 device
+names. WhiteSur listed 298 scalable MIME sources and 54 device sources.
+Aliases and repeated content make those numbers unsuitable as drawing
+targets. Only functional identifiers informed the mapping.
+
+On Debian 13 with Shared MIME Info 2.4 and local application registrations,
+resolve each entry in /usr/share/mime/types with the matching hint from
+/usr/share/mime/generic-icons, when present. Of 994 entries, 547 matched
+directly, 11 used their hint, 279 used the top-level family and 157 used
+the generic fallback. These figures depend on installed packages. They
+measure routing, not visual approval or dedicated artwork coverage.

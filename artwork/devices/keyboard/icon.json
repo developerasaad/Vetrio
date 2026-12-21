@@ -3,7 +3,7 @@
   "id": "device/keyboard",
   "family": "device",
   "title": "Keyboard",
-  "description": "A low silver keyboard with dark keys and an extended space bar.",
+  "description": "Three staggered rows of charcoal keys on a satin deck.",
   "source": "artwork.svg",
   "layers": {
     "body": {
