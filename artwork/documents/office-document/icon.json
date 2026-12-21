@@ -3,7 +3,7 @@
   "id": "document/office-document",
   "family": "document",
   "title": "Office Document",
-  "description": "A typeset page with a blue illustration and two columns.",
+  "description": "A blue manuscript with a white drop capital and aligned text.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

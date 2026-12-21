@@ -3,7 +3,7 @@
   "id": "document/encrypted",
   "family": "document",
   "title": "Encrypted File",
-  "description": "A closed steel shackle on a blue lock.",
+  "description": "A gold lock body with a polished shackle and recessed keyway.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -12,8 +12,8 @@
       "shadow": "ground"
     },
     "fold-shadow": {
-      "color": "foreground-strong",
-      "opacity": 0.08
+      "color": "#263245",
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

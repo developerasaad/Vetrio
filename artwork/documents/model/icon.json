@@ -3,7 +3,7 @@
   "id": "document/model",
   "family": "document",
   "title": "3D Model",
-  "description": "An isometric solid with a recessed corner.",
+  "description": "An isometric sapphire solid with a corner cut away.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -12,8 +12,8 @@
       "shadow": "ground"
     },
     "fold-shadow": {
-      "color": "foreground-strong",
-      "opacity": 0.08
+      "color": "#263245",
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

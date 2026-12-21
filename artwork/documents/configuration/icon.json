@@ -3,7 +3,7 @@
   "id": "document/configuration",
   "family": "document",
   "title": "Configuration",
-  "description": "Three offset controls indicate adjustable parameters.",
+  "description": "Three satin adjustment tracks with blue glass knobs.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -12,8 +12,8 @@
       "shadow": "ground"
     },
     "fold-shadow": {
-      "color": "foreground-strong",
-      "opacity": 0.08
+      "color": "#263245",
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

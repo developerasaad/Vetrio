@@ -23,6 +23,10 @@ objects, 37 documents, 37 devices, 13 categories, 121 actions, 33 status
 indicators and 16 emblems. Default and Dark are the supported appearances.
 Functional symbols can inherit the host’s ink through `currentColor`.
 
+All 37 documents have [compact drawings](docs/design.md#files-and-physical-objects)
+for file lists. At 32 px and below, use `--compact.svg` or
+`--compact--dark.svg` to keep the illustration legible without a caption.
+
 A full build produces 916 selections and three emblem compositions. The
 4,621 assets include 919 standalone SVGs, 3,170 PNGs, 133 ICO files, 133
 ICNS files and 266 lossless WebP images. Vector exports use portable effects.

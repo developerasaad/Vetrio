@@ -75,5 +75,6 @@ Unknown formats can use a broad family or the generic page.
 
 For small Dark documents select `opticalSize=compact` with
 `appearance=dark`, for example `svg/document/csv--compact--dark.svg`.
-Shared formats omit ambiguous labels. Display the filename separately
-when the exact extension matters.
+Regular captions describe the family. For example, `SHEET` covers multiple
+spreadsheet formats. Use the filename or MIME data for the exact extension.
+Compact drawings omit the caption in both appearances.

@@ -3,7 +3,7 @@
   "id": "document/ebook",
   "family": "document",
   "title": "Electronic Book",
-  "description": "Electronic Book on a folded sheet shared across related formats.",
+  "description": "An open amber book with a folded red page marker.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -18,7 +18,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

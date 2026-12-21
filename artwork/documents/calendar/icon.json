@@ -3,7 +3,7 @@
   "id": "document/calendar",
   "family": "document",
   "title": "Calendar File",
-  "description": "Calendar File on a folded sheet shared across related formats.",
+  "description": "A bound calendar with a vermilion header and one marked day.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

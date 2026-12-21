@@ -3,7 +3,7 @@
   "id": "document/disk-image",
   "family": "document",
   "title": "Disk Image",
-  "description": "Disk Image on a folded sheet shared across related formats.",
+  "description": "A reflective optical disc with a clear hub and spectral bands.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

@@ -3,7 +3,7 @@
   "id": "document/font",
   "family": "document",
   "title": "Font File",
-  "description": "Editorial typeface specimen sheet featuring balanced 'Aa' glyphs.",
+  "description": "A serif capital and lowercase specimen in graphite.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

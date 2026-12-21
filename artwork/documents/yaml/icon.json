@@ -3,7 +3,7 @@
   "id": "document/yaml",
   "family": "document",
   "title": "YAML Document",
-  "description": "Indented entries branch from one parent.",
+  "description": "Three indigo nodes connected by a branching line.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -12,8 +12,8 @@
       "shadow": "ground"
     },
     "fold-shadow": {
-      "color": "foreground-strong",
-      "opacity": 0.08
+      "color": "#263245",
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

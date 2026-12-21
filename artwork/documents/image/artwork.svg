@@ -5,49 +5,88 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="img-sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4A86C8"/>
-      <stop offset="0.55" stop-color="#87BCE8"/>
-      <stop offset="1" stop-color="#E7D8C5"/>
-    </linearGradient>
-    <linearGradient id="img-far" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4B6E9C"/>
-      <stop offset="1" stop-color="#2D4A70"/>
-    </linearGradient>
-    <linearGradient id="img-near" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2E7B74"/>
-      <stop offset="1" stop-color="#194B49"/>
-    </linearGradient>
-    <radialGradient id="img-sun" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#FFF7DC"/>
-      <stop offset="0.65" stop-color="#F7C974"/>
-      <stop offset="1" stop-color="#F7C974" stop-opacity="0.0"/>
-    </radialGradient>
-    <clipPath id="img-frame-clip">
-      <rect x="64" y="80" width="128" height="100" rx="10"/>
+    <clipPath id="page">
+      <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
     </clipPath>
+    <linearGradient id="crease" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#182138" stop-opacity="0.31"/>
+      <stop offset="1.0000" stop-color="#192238" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tip" x1="0" y1="1" x2=".67" y2=".33">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="0.5000" stop-color="#F5F8FF" stop-opacity="0.77"/>
+      <stop offset="1.0000" stop-color="#B3C0D4" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#2B8CDC" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#97D7F5" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#FFE2AD" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#FFBE85" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="bay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#95E5F8" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#2EAFC1" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#064568" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="bank" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#4488AB" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#17426E" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="dunes" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFD88D" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FF7D48" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#A24449" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.4" result="blur"/>
+      <feOffset in="blur" dy="4" result="down"/>
+      <feFlood flood-color="#0F2039" flood-opacity=".22" result="tone"/>
+      <feComposite in="tone" in2="down" operator="in" result="shade"/>
+      <feMerge>
+        <feMergeNode in="shade"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="label-ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="20" data-role="paper-ink">
+      <stop offset="0.0000" stop-color="#727881" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#646C78" stop-opacity="1"/>
+    </linearGradient>
   </defs>
   <g id="sheet">
     <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
   </g>
+  <g clip-path="url(#page)">
+    <g transform="translate(128 114) scale(0.9215) translate(-128 -116)" filter="url(#lift)">
+      <g transform="rotate(-13 128 116)">
+        <rect x="73" y="72" width="106" height="82" rx="5" fill="#FFFFFF" opacity="1"/>
+        <rect x="77" y="76" width="98" height="74" rx="2" fill="url(#dunes)" opacity="1"/>
+        <path d="M77 116Q124 78 175 109V150H77Z" fill="#CD5348" opacity="1"/>
+      </g>
+      <g transform="rotate(6 128 116)">
+        <rect x="74" y="79" width="111" height="83" rx="5" fill="#FFFFFF" opacity="1"/>
+        <rect x="78" y="83" width="103" height="75" rx="2" fill="url(#sky)" opacity="1"/>
+        <circle cx="116" cy="116" r="13" fill="#FFF9CF" opacity="1"/>
+        <path d="M78 115L99 125L124 122L151 109L181 118V142H78Z" fill="#7686BB" opacity="1"/>
+        <rect x="78" y="131" width="103" height="27" rx="0" fill="url(#bay)" opacity="1"/>
+        <path d="M181 93L163 104L150 126L132 137H181Z" fill="url(#bank)" opacity="1"/>
+        <path d="M78 111L97 127L105 139L128 146L78 150ZM181 124L166 135L158 150L134 158H181Z" fill="#0D4453" opacity="1"/>
+      </g>
+    </g>
+    <g transform="translate(128 185) scale(.86)" stroke="url(#label-ink)" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="square" fill="none">
+      <path transform="translate(-47.5 0)" d="M0 0V20"/>
+      <path transform="translate(-40.5 0)" d="M0 20V0L10 19L20 0V20"/>
+      <path transform="translate(-13.5 0)" d="M0 20L8 0H10L18 20M4 14H14"/>
+      <path transform="translate(11.5 0)" d="M16 5C14 -3 0 -2 0 10C0 23 17 24 17 12V11H10"/>
+      <path transform="translate(35.5 0)" d="M12 0H0V20H12M0 9.7H11"/>
+    </g>
+  </g>
   <g id="fold-shadow">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
   </g>
+  <path d="M168 48Q168 64 180 64H212V71H181Q165 71 168 48Z" fill="url(#crease)"/>
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <!-- Editorial framed landscape illustration -->
-  <g clip-path="url(#img-frame-clip)">
-    <rect x="64" y="80" width="128" height="100" fill="url(#img-sky)"/>
-    <circle cx="96" cy="108" r="24" fill="url(#img-sun)"/>
-    <circle cx="96" cy="108" r="10.5" fill="#FFF8E3"/>
-    <!-- Far layered ridge -->
-    <path d="M 60 156 L 94 128 C 101 122 108 122 115 129 L 138 152 L 158 134 C 165 128 172 128 179 135 L 198 154 L 198 184 L 60 184 Z" fill="url(#img-far)"/>
-    <!-- Foreground sculpted hill -->
-    <path d="M 60 166 C 84 148 112 146 138 164 C 158 150 178 148 198 162 L 198 184 L 60 184 Z" fill="url(#img-near)"/>
-  </g>
-  <rect x="64" y="80" width="128" height="100" rx="10" fill="none" stroke="#1F3047" stroke-opacity="0.18" stroke-width="1.2"/>
-  <!-- Quiet editorial caption bars below image -->
-  <rect x="68" y="196" width="76" height="5.5" rx="2.75" fill="#8C99AD" fill-opacity="0.72"/>
-  <rect x="68" y="209" width="46" height="4.5" rx="2.25" fill="#C2CBD9"/>
+  <path data-ref="geometry/document-sheet.svg#doc-fold-shape" fill="url(#tip)" opacity=".65"/>
+  <path d="M168 21V53Q168 64 179 64H211" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity=".84"/>
 </svg>

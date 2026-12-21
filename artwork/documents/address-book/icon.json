@@ -3,7 +3,7 @@
   "id": "document/address-book",
   "family": "document",
   "title": "Contact Card",
-  "description": "Contact Card on a folded sheet shared across related formats.",
+  "description": "A silver portrait on a leather contact book with colored index tabs.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

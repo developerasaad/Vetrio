@@ -23,6 +23,7 @@ on Tilanux before publication. Release and OS integration remain separate.
 ## System icons
 
 - [x] Separate file and device lookups, refine the document and peripheral families and add compact Dark documents.
+- [x] Extend the six paper references to all 37 documents and [review both appearances](research/native-verification.md#document-artwork).
 - [ ] Review the exported collection in Tilanux before release.
 
 See the [coverage audit](research/coverage-audit.md#document-and-device-update).

@@ -3,7 +3,7 @@
   "id": "document/image",
   "family": "document",
   "title": "Image Document",
-  "description": "Document sheet framing a serene layered dusk landscape illustration with editorial caption bars.",
+  "description": "Two photographic prints with a sunlit inlet in the foreground.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

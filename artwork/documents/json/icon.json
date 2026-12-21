@@ -3,7 +3,7 @@
   "id": "document/json",
   "family": "document",
   "title": "JSON Document",
-  "description": "JSON Document on a folded sheet.",
+  "description": "A pair of satin turquoise braces encloses two value points.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -17,7 +17,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

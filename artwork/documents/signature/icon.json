@@ -3,7 +3,7 @@
   "id": "document/signature",
   "family": "document",
   "title": "Digital Signature",
-  "description": "A single continuous ink stroke above a signing line.",
+  "description": "A fountain pen nib above a cobalt signature stroke.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -12,8 +12,8 @@
       "shadow": "ground"
     },
     "fold-shadow": {
-      "color": "foreground-strong",
-      "opacity": 0.08
+      "color": "#263245",
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

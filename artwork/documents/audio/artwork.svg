@@ -5,43 +5,61 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="aud-grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3F8FD1"/>
-      <stop offset="0.52" stop-color="#2D968A"/>
-      <stop offset="1" stop-color="#4A64B0"/>
+    <clipPath id="page">
+      <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+    </clipPath>
+    <linearGradient id="crease" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#182138" stop-opacity="0.31"/>
+      <stop offset="1.0000" stop-color="#192238" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="aud-panel" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#EEF4F8"/>
-      <stop offset="1" stop-color="#E1EAF2"/>
+    <linearGradient id="tip" x1="0" y1="1" x2=".67" y2=".33">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="0.5000" stop-color="#F5F8FF" stop-opacity="0.77"/>
+      <stop offset="1.0000" stop-color="#B3C0D4" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="tone1" x1=".25" y1="0" x2=".7" y2="1">
+      <stop offset="0.0000" stop-color="#FF9870" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FF4057" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#C51167" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.4" result="blur"/>
+      <feOffset in="blur" dy="4" result="down"/>
+      <feFlood flood-color="#0F2039" flood-opacity=".22" result="tone"/>
+      <feComposite in="tone" in2="down" operator="in" result="shade"/>
+      <feMerge>
+        <feMergeNode in="shade"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="label-ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="20" data-role="paper-ink">
+      <stop offset="0.0000" stop-color="#727881" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#646C78" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="sheet">
     <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
   </g>
+  <g clip-path="url(#page)">
+    <g transform="translate(128 114) scale(0.9119999999999999) translate(-128 -116)" filter="url(#lift)">
+      <path d="M92 93Q92 85 101 83L167 68Q174 67 174 74V140C174 159 138 164 138 146Q138 133 164 131V92L102 106V153C102 173 66 178 66 160Q66 145 92 144Z" fill="url(#tone1)" opacity="1"/>
+      <path d="M96 105V91Q96 88 102 87L168 72" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+    </g>
+    <g transform="translate(128 185) scale(.86)" stroke="url(#label-ink)" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="square" fill="none">
+      <path transform="translate(-47 0)" d="M0 20L8 0H10L18 20M4 14H14"/>
+      <path transform="translate(-22 0)" d="M0 0V13C0 23 15 23 15 13V0"/>
+      <path transform="translate(0 0)" d="M0 0H6C19 0 19 20 6 20H0Z"/>
+      <path transform="translate(23 0)" d="M0 0V20"/>
+      <path transform="translate(30 0)" d="M0 10C0 -4 17 -4 17 10S0 24 0 10Z"/>
+    </g>
+  </g>
   <g id="fold-shadow">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
   </g>
+  <path d="M168 48Q168 64 180 64H212V71H181Q165 71 168 48Z" fill="url(#crease)"/>
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <!-- Subtle recessed acoustic track card -->
-  <rect x="64" y="78" width="128" height="106" rx="14" fill="url(#aud-panel)"/>
-  <rect x="64" y="78" width="128" height="106" rx="14" fill="none" stroke="#8DA0B8" stroke-opacity="0.22" stroke-width="1"/>
-  <!-- Fine center zero-axis line -->
-  <line x1="76" y1="131" x2="180" y2="131" stroke="#7E97B0" stroke-opacity="0.26" stroke-width="1.2"/>
-  <!-- Symmetrically sculpted acoustic waveform bars -->
-  <g fill="url(#aud-grad)">
-    <rect x="81" y="121" width="7" height="20" rx="3.5"/>
-    <rect x="94" y="108" width="7" height="46" rx="3.5"/>
-    <rect x="107" y="114" width="7" height="34" rx="3.5"/>
-    <rect x="120" y="94" width="7" height="74" rx="3.5"/>
-    <rect x="133" y="102" width="7" height="58" rx="3.5"/>
-    <rect x="146" y="115" width="7" height="32" rx="3.5"/>
-    <rect x="159" y="105" width="7" height="52" rx="3.5"/>
-    <rect x="172" y="120" width="7" height="22" rx="3.5"/>
-  </g>
-  <!-- Minimal playback timeline ruler -->
-  <rect x="68" y="199" width="120" height="4.5" rx="2.25" fill="#CFD8E5"/>
-  <rect x="68" y="199" width="66" height="4.5" rx="2.25" fill="#2D8C85"/>
-  <circle cx="134" cy="201.25" r="4.5" fill="#FFFFFF" stroke="#2D8C85" stroke-width="2"/>
+  <path data-ref="geometry/document-sheet.svg#doc-fold-shape" fill="url(#tip)" opacity=".65"/>
+  <path d="M168 21V53Q168 64 179 64H211" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity=".84"/>
 </svg>

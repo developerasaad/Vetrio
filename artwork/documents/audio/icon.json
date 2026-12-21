@@ -3,7 +3,7 @@
   "id": "document/audio",
   "family": "document",
   "title": "Audio Document",
-  "description": "Document sheet featuring a recessed acoustic track panel, tapered waveform bars, and timeline.",
+  "description": "A suspended pair of notes in coral glass.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

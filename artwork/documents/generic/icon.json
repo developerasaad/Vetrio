@@ -3,7 +3,7 @@
   "id": "document/generic",
   "family": "document",
   "title": "Generic Document",
-  "description": "A folded sheet with a heading and two short paragraphs.",
+  "description": "A loose pair of unmarked silver sheets.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -12,8 +12,8 @@
       "shadow": "ground"
     },
     "fold-shadow": {
-      "color": "foreground-strong",
-      "opacity": 0.08
+      "color": "#263245",
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

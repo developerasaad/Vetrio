@@ -3,7 +3,7 @@
   "id": "document/executable",
   "family": "document",
   "title": "Executable",
-  "description": "Executable on a folded sheet shared across related formats.",
+  "description": "A machined steel wheel with a dark recessed hub.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

@@ -145,11 +145,22 @@ Stock drawings declare `original`. Imported application artwork requires
 
 ## Files and physical objects
 
-Use the page to show the structure of the content. A spreadsheet has a
-header and cells, while delimited data has open gutters. Use a format
-mark only when it applies to every mapped format. Keep the upper right
-corner clear for the fold. Draw the compact version without incidental
-rules, thin outlines or small captions.
+All 37 documents use the same folded sheet. Place one illustration above
+a short caption. The picture should distinguish related files on its own.
+For example, CSV uses columns of values, Spreadsheet uses a green chart
+and Database uses a cylinder. A disk image shows a disc inside the page,
+while a virtual disk shows stacked volumes.
+
+On the 256-unit canvas, centre the illustration near (128, 114). Leave the
+44-unit fold clear. Centre the outlined caption at x = 128 with its top
+at y = 185. Use the existing `paper-ink` role for the caption and any
+graphite strokes that would disappear against Dark paper. Keep the type
+name appropriate for every mapped format.
+
+For 16–32 px, omit the caption and the illustration shadow. Enlarge the
+subject and move its centre down to (128, 134). Simplify details that
+merge at 16 px, such as the rows of values in CSV. Check both appearances
+against the regular drawing at 48 px.
 
 Keep media and hardware separate. The disc has a reflective recording
 surface. The drive has a slot and a shallow recess. A disk image keeps

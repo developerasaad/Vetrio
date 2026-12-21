@@ -59,7 +59,11 @@ contracts above govern the migration.
 
 ## Document and device review
 
-Preserve the approved application set. Check document meaning against
-every mapped format before adding text. Compare each new device with
-its nearest neighbour by silhouette and at small sizes in both appearances.
+Use PDF, Spreadsheet, Source Code, Image, Video and Certificate as the
+document references. Keep their paper, fold, lighting and caption placement.
+Review new drawings without captions first, then check the regular label
+against every mapped format. Preserve the approved application set.
+
+Compare each new device with its nearest neighbour by silhouette and at
+small sizes in both appearances.
 Use the [family guide](../docs/design.md#files-and-physical-objects).

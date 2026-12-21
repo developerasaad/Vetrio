@@ -3,7 +3,7 @@
   "id": "document/csv",
   "family": "document",
   "title": "Delimited Data",
-  "description": "Three columns of values separated by open gutters.",
+  "description": "Three narrow columns of aqua values with open gutters.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -12,8 +12,8 @@
       "shadow": "ground"
     },
     "fold-shadow": {
-      "color": "foreground-strong",
-      "opacity": 0.08
+      "color": "#263245",
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

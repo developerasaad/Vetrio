@@ -3,7 +3,7 @@
   "id": "document/markdown",
   "family": "document",
   "title": "Markdown Document",
-  "description": "Markdown Document on a folded sheet shared across related formats.",
+  "description": "A graphite M with a descending blue arrow.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -18,7 +18,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

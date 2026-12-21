@@ -3,7 +3,7 @@
   "id": "document/virtual-disk",
   "family": "document",
   "title": "Virtual Disk",
-  "description": "A blue virtual volume over a second backing layer.",
+  "description": "Two stacked blue volumes with luminous status slots.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -12,8 +12,8 @@
       "shadow": "ground"
     },
     "fold-shadow": {
-      "color": "foreground-strong",
-      "opacity": 0.08
+      "color": "#263245",
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

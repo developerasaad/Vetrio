@@ -3,7 +3,7 @@
   "id": "document/text",
   "family": "document",
   "title": "Plain Text",
-  "description": "A drop capital leads a short paragraph.",
+  "description": "A raised graphite serif capital on plain paper.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

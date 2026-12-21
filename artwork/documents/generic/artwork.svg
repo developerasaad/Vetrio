@@ -4,19 +4,70 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <clipPath id="page">
+      <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+    </clipPath>
+    <linearGradient id="crease" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#182138" stop-opacity="0.31"/>
+      <stop offset="1.0000" stop-color="#192238" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tip" x1="0" y1="1" x2=".67" y2=".33">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="0.5000" stop-color="#F5F8FF" stop-opacity="0.77"/>
+      <stop offset="1.0000" stop-color="#B3C0D4" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="tone1" x1=".25" y1="0" x2=".7" y2="1">
+      <stop offset="0.0000" stop-color="#93B6DE" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#496A93" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="tone2" x1=".25" y1="0" x2=".7" y2="1">
+      <stop offset="0.0000" stop-color="#F8FBFF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#D9E5F3" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#A3BBD6" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.4" result="blur"/>
+      <feOffset in="blur" dy="4" result="down"/>
+      <feFlood flood-color="#0F2039" flood-opacity=".22" result="tone"/>
+      <feComposite in="tone" in2="down" operator="in" result="shade"/>
+      <feMerge>
+        <feMergeNode in="shade"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="label-ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="20" data-role="paper-ink">
+      <stop offset="0.0000" stop-color="#727881" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#646C78" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
   <g id="sheet">
     <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g clip-path="url(#page)">
+    <g transform="translate(128 114) scale(0.95) translate(-128 -116)" filter="url(#lift)">
+      <g transform="rotate(-13 128 116)">
+        <rect x="90" y="69" width="75" height="95" rx="7" fill="url(#tone1)" opacity="1"/>
+      </g>
+      <g transform="rotate(8 128 116)">
+        <rect x="90" y="68" width="80" height="100" rx="7" fill="#6482A8" opacity="1"/>
+        <rect x="93" y="71" width="74" height="94" rx="6" fill="url(#tone2)" opacity="1"/>
+      </g>
+    </g>
+    <g transform="translate(128 185) scale(.86)" stroke="url(#label-ink)" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="square" fill="none">
+      <path transform="translate(-28.5 0)" d="M0 20V0H12M0 9H10"/>
+      <path transform="translate(-9.5 0)" d="M0 0V20"/>
+      <path transform="translate(-2.5 0)" d="M0 0V20H12"/>
+      <path transform="translate(16.5 0)" d="M12 0H0V20H12M0 9.7H11"/>
+    </g>
   </g>
   <g id="fold-shadow">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
   </g>
+  <path d="M168 48Q168 64 180 64H212V71H181Q165 71 168 48Z" fill="url(#crease)"/>
   <g id="fold">
     <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
   </g>
-  <rect x="68" y="68" width="69" height="10" rx="4" fill="#697C94" data-role="paper-ink"/>
-  <rect x="68" y="95" width="118" height="7" rx="3" fill="#9BAEC2"/>
-  <rect x="68" y="114" width="118" height="7" rx="3" fill="#9BAEC2"/>
-  <rect x="68" y="133" width="78" height="7" rx="3" fill="#9BAEC2"/>
-  <rect x="68" y="166" width="118" height="7" rx="3" fill="#9BAEC2"/>
-  <rect x="68" y="185" width="92" height="7" rx="3" fill="#9BAEC2"/>
+  <path data-ref="geometry/document-sheet.svg#doc-fold-shape" fill="url(#tip)" opacity=".65"/>
+  <path d="M168 21V53Q168 64 179 64H211" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity=".84"/>
 </svg>

@@ -3,7 +3,7 @@
   "id": "document/template",
   "family": "document",
   "title": "Document Template",
-  "description": "Document Template on a folded sheet shared across related formats.",
+  "description": "A cobalt layout grid with a reserved image and two text columns.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

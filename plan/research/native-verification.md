@@ -141,3 +141,23 @@ extra photo illustration from the memory card.
 The installed C consumer and native test executable passed against
 libvetrio 1.0.0. The local environment lacked CMake. Clean native builds
 and CTest run in CI. No desktop session or release was part of this pass.
+
+## Document artwork
+
+The 31 new drawings join the six approved references. All 120 SVG and
+PNG exports from the reference review matched byte for byte. File IDs,
+MIME mappings and application artwork stayed unchanged.
+
+Reviewed all 37 documents in Default and Dark at 128 px and checked
+the compact drawings at 16, 24 and 32 px. The first Dark pass lost
+contrast in the Font, Text and Markdown lettering. Those marks, the
+configuration tracks and XML punctuation now use paper ink. Adjusted CSV
+and JSON colours and separated the generic file sheets at small sizes.
+Rendered all 148 SVGs with librsvg and compared the regular drawings
+at 48 px in both appearances.
+
+Catalogue validation and 59 Python tests passed. The installed C consumer
+and native test executable passed. The document subset passed checksum
+verification for 888 assets across SVG, PNG, WebP, ICO and ICNS. The local
+environment lacked CMake, so clean native builds and CTest remain CI checks.
+Desktop review on Tilanux is still pending.

@@ -3,13 +3,21 @@
   "id": "document/archive",
   "family": "document",
   "title": "Archive Document",
-  "description": "Rigid linen-sand archive parcel with precision dark zipper track and brushed titanium pull clasp.",
+  "description": "A silver zipper closes two panels of sand-colored canvas.",
   "source": "artwork.svg",
   "layers": {
-    "box": {
-      "material": "matte",
-      "palette": "sand",
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
       "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.025
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
     }
   },
   "provenance": "original",

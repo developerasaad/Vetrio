@@ -3,7 +3,7 @@
   "id": "document/layered-image",
   "family": "document",
   "title": "Layered Image",
-  "description": "Three offset image planes in indigo, blue and cyan.",
+  "description": "Three offset glass planes in violet, blue and cyan.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -12,8 +12,8 @@
       "shadow": "ground"
     },
     "fold-shadow": {
-      "color": "foreground-strong",
-      "opacity": 0.08
+      "color": "#263245",
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

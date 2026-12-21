@@ -3,7 +3,7 @@
   "id": "document/source-code",
   "family": "document",
   "title": "Source Code Document",
-  "description": "Document sheet with recessed syntax panel, indented token bars, and geometric code brackets.",
+  "description": "Two folded blue brackets with a graphite slash.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",

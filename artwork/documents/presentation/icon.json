@@ -3,7 +3,7 @@
   "id": "document/presentation",
   "family": "document",
   "title": "Presentation",
-  "description": "A split chart and legend on a warm slide.",
+  "description": "A warm presentation panel on an aluminum easel.",
   "source": "artwork.svg",
   "layers": {
     "sheet": {
@@ -13,7 +13,7 @@
     },
     "fold-shadow": {
       "color": "#263245",
-      "opacity": 0.14
+      "opacity": 0.025
     },
     "fold": {
       "material": "paper",
