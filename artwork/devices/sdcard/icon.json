@@ -3,12 +3,12 @@
   "id": "device/sdcard",
   "family": "device",
   "title": "SD Card",
-  "description": "A notched memory card with gold contacts and a slate inset.",
+  "description": "Notched memory card with contact fingers and a write lock.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "smoked-glass",
-      "palette": "graphite",
+      "material": "satin-metal",
+      "palette": "titanium",
       "shadow": "ground"
     }
   },
@@ -18,5 +18,10 @@
     "flash",
     "memory",
     "storage"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

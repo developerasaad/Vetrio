@@ -3,7 +3,7 @@
   "id": "device/hdd",
   "family": "device",
   "title": "Hard Drive",
-  "description": "A silver drive with a recessed platter and concentric spindle.",
+  "description": "Stamped metal cover with a circular spindle recess and side fasteners.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "harddisk",
     "drive",
     "storage"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

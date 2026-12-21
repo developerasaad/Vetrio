@@ -3,7 +3,7 @@
   "id": "device/tablet",
   "family": "device",
   "title": "Tablet",
-  "description": "Ultra-thin anodized slate tablet with edge-to-edge optical glass display.",
+  "description": "Wide glass tablet with an inset camera.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "slate",
     "ipad",
     "touch"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

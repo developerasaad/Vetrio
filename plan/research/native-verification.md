@@ -161,3 +161,20 @@ and native test executable passed. The document subset passed checksum
 verification for 888 assets across SVG, PNG, WebP, ICO and ICNS. The local
 environment lacked CMake, so clean native builds and CTest remain CI checks.
 Desktop review on Tilanux is still pending.
+
+## Device artwork
+
+Compared the eight approved source sets with the final device tree.
+All eight matched byte for byte. Reviewed 43 devices in Default and Dark
+at 128 px and in compact rows at 16, 24 and 32 px. Connected the USB hub
+cable, tightened the lower drive enclosures and increased separation on
+the headset boom, tape reels and UPS vents. All 172 device SVGs rendered
+in librsvg. M.2 contacts are difficult to resolve at 16 px. Use the
+generic SSD if the host does not identify the form factor.
+
+The full build produced 5,135 assets for 359 concepts. SHA256SUMS passed.
+Compared with the pre-device exports including the approved documents,
+all 4,102 assets outside the device family and its SSD warning composition
+matched byte for byte. The 1,032 device exports include 688 PNG, 172 SVG,
+86 WebP, 43 ICO and 43 ICNS files. The installed native tests and C consumer
+passed. CMake and CTest were unavailable locally. Desktop review remains open.

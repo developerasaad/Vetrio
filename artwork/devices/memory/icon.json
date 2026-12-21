@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "device/memory",
+  "family": "device",
+  "title": "Memory Module",
+  "description": "Keyed memory module with a single bank of packages.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "memory",
+    "hardware"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "id": "device/printer",
   "family": "device",
   "title": "Printer",
-  "description": "A printed page emerging from a single dark opening.",
+  "description": "A compact printer with a recessed output bay and a curved printed page.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "print",
     "paper",
     "office"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

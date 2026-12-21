@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "device/projector",
+  "family": "device",
+  "title": "Projector",
+  "description": "Short throw projector with an offset lens and louvred vent.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "projector",
+    "hardware"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

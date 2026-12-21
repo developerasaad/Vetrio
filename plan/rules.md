@@ -111,6 +111,7 @@ Each concept starts with its meaning, usage context, silhouette, optical proport
 
 - Stock applications require individually composed original forms. Preserve third-party identity and its existing background.
 - Folders, places, files, storage, devices, settings, actions, status, emblems and categories must have purposeful family relationships rather than being forced into the same launcher silhouette.
+- For hardware, preserve the silhouette, connected parts and material boundaries across appearances. Follow the [device guide](../docs/design.md#device-construction).
 - Functional small symbols should be concise, legible and optically balanced. Do not exaggerate detail or depth to make a toolbar mark look as elaborate as an app icon.
 - Avoid childish, cartoon, emoji, generic sticker, toy-like plastic, excessively saturated, neon, ornamental or indiscriminately glossy treatment. Do not equate softness or arbitrary rounding with refinement.
 - Use material selectively and deliberately. Rich surfaces, gradients, curves, clipping, highlights, transparency and shadows must serve a coherent object and light arrangement. Avoid blanket glass overlays and unrelated shadow systems.

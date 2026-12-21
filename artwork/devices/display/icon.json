@@ -3,13 +3,25 @@
   "id": "device/display",
   "family": "device",
   "title": "Display",
-  "description": "Slim-bezel aluminum desktop display with brushed chin, sculpted stand, and serene abstract wallpaper.",
+  "description": "Edge-lit panel on a tapered alloy stand with a low foot.",
   "source": "artwork.svg",
   "layers": {
-    "stand": { "preserveGeometryPaint": true },
-    "frame": { "material": "matte", "palette": "graphite", "shadow": "ground" },
-    "screen": { "preserveGeometryPaint": true }
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
   },
   "provenance": "original",
-  "keywords": ["display", "monitor", "screen", "hardware"]
+  "keywords": [
+    "display",
+    "monitor",
+    "screen",
+    "hardware"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

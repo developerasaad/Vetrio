@@ -3,12 +3,12 @@
   "id": "device/gamepad",
   "family": "device",
   "title": "Game Controller",
-  "description": "Sculpted matte-graphite ergonomic controller with recessed D-pad and tactile face buttons.",
+  "description": "Twin grips with a direction pad and four action buttons.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
-      "palette": "graphite",
+      "material": "satin-metal",
+      "palette": "titanium",
       "shadow": "ground"
     }
   },
@@ -18,5 +18,10 @@
     "controller",
     "gaming",
     "joystick"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

@@ -3,7 +3,7 @@
   "id": "device/microphone",
   "family": "device",
   "title": "Microphone",
-  "description": "A suspended microphone with three silver sound bars.",
+  "description": "Slotted microphone capsule on a polished yoke.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "mic",
     "audio",
     "record"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

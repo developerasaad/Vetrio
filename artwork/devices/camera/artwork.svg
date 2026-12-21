@@ -5,19 +5,80 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <radialGradient id="dcam-l" cx="0.38" cy="0.32" r="0.65">
-      <stop offset="0" stop-color="#6CB9EC"/>
-      <stop offset="0.45" stop-color="#224470"/>
-      <stop offset="1" stop-color="#0C1320"/>
+    <linearGradient id="shell" x1="0" y1="0" x2=".84" y2="1">
+      <stop offset="0.0000" stop-color="#FDFEFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#E2E6ED" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#C5CAD3" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#AFB6C2" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0000" stop-color="#676F7F" stop-opacity="1"/>
+      <stop offset="0.2000" stop-color="#EDF0F5" stop-opacity="1"/>
+      <stop offset="0.4000" stop-color="#ABB0BD" stop-opacity="1"/>
+      <stop offset="0.6000" stop-color="#878B97" stop-opacity="1"/>
+      <stop offset="0.8000" stop-color="#DDE0E6" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#656B77" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2=".84" y2="1" data-role="field">
+      <stop offset="0.0000" stop-color="#494D56" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#24262D" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#17191F" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#08090C" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0000" stop-color="#101115" stop-opacity="1"/>
+      <stop offset="0.2500" stop-color="#3F424B" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#25272F" stop-opacity="1"/>
+      <stop offset="0.7500" stop-color="#101116" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#08090D" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".84" y2="1">
+      <stop offset="0.0000" stop-color="#F6FBFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#919BAF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#383F4B" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#AFB7C7" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#F8FAFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#B6BAC4" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#797F8D" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#474C5A" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="lens">
+      <stop offset="0.0000" stop-color="#040714" stop-opacity="1"/>
+      <stop offset="0.2000" stop-color="#0A1125" stop-opacity="1"/>
+      <stop offset="0.4000" stop-color="#1B466B" stop-opacity="1"/>
+      <stop offset="0.6000" stop-color="#0D1C3C" stop-opacity="1"/>
+      <stop offset="0.8000" stop-color="#080E18" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#141B28" stop-opacity="1"/>
     </radialGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2=".84" y2="1">
+      <stop offset="0.0000" stop-color="#A0DAFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#447ECC" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#393589" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#0E1324" stop-opacity="1"/>
+    </linearGradient>
   </defs>
-  <rect x="64" y="54" width="44" height="22" rx="6" fill="#9CA8BA" transform="translate(0 -2)"/>
-  <g id="body" transform="translate(0 -2)">
-    <rect x="24" y="70" width="208" height="136" rx="24"/>
+  <g id="body">
+    <path d="M22 95Q22 77 39 77H88L99 58Q102 52 110 52H151Q158 52 162 59L173 77H217Q234 77 234 94V186Q234 202 217 202H39Q22 202 22 185Z" fill="#0B0C11" opacity="1"/>
   </g>
-  <circle cx="128" cy="140" r="52" fill="#B8C3D4" transform="translate(0 -2)"/>
-  <circle cx="128" cy="140" r="43" fill="#222A36" transform="translate(0 -2)"/>
-  <circle cx="128" cy="140" r="35" fill="url(#dcam-l)" transform="translate(0 -2)" data-surface="glass"/>
-  <ellipse cx="115" cy="126" rx="9" ry="5.5" transform="translate(128 126) scale(1) translate(-128 -128) rotate(-35 115 126)" fill="#FFFFFF" fill-opacity="0.46"/>
-  <circle cx="128" cy="138" r="18" fill="#0C172C" opacity=".78"/>
+  <rect x="42" y="66" width="31" height="15" rx="5" fill="url(#edge)" opacity="1"/>
+  <rect x="187" y="68" width="28" height="12" rx="3" fill="url(#rubber)" opacity="1"/>
+  <path d="M22 95Q22 77 39 77H88L99 58Q102 52 110 52H151Q158 52 162 59L173 77H217Q234 77 234 94V186Q234 202 217 202H39Q22 202 22 185Z" fill="url(#shell)" opacity="1"/>
+  <rect x="22" y="98" width="212" height="104" rx="15" fill="url(#dark)" opacity="1"/>
+  <rect x="22" y="86" width="50" height="116" rx="15" fill="url(#rubber)" opacity="1"/>
+  <rect x="112" y="62" width="32" height="9" rx="3" fill="url(#dark)" opacity="1"/>
+  <rect x="192" y="83" width="23" height="9" rx="3" fill="url(#lip)" opacity="1"/>
+  <circle cx="135" cy="141" r="63" fill="#0B0C11" opacity="1"/>
+  <circle cx="135" cy="138" r="62" fill="url(#rim)" opacity="1"/>
+  <circle cx="135" cy="138" r="59" fill="url(#rubber)" opacity="1"/>
+  <circle cx="135" cy="138" r="52" fill="#0B0C11" opacity="1"/>
+  <circle cx="135" cy="138" r="49" fill="url(#rim)" opacity="1"/>
+  <circle cx="135" cy="138" r="47" fill="url(#lens)" opacity="1"/>
+  <circle cx="135" cy="138" r="30" fill="url(#coat)" opacity="1"/>
+  <circle cx="135" cy="138" r="26" fill="url(#lens)" opacity="1"/>
+  <circle cx="135" cy="138" r="14" fill="#040914" opacity="1"/>
+  <path d="M99 125Q117 85 158 106Q130 101 115 131Z" fill="#9DDFFF" opacity="0.44"/>
+  <circle cx="120" cy="121" r="7" fill="#D0EDFF" opacity="0.8"/>
+  <circle cx="151" cy="155" r="4" fill="#789EFF" opacity="0.86"/>
 </svg>

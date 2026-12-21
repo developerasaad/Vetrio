@@ -3,7 +3,7 @@
   "id": "device/phone",
   "family": "device",
   "title": "Smartphone",
-  "description": "Machined chamfered pocket handset with high-contrast dusk display.",
+  "description": "Portrait handset with a camera island.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "mobile",
     "smartphone",
     "handset"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

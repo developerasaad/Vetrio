@@ -67,3 +67,7 @@ against every mapped format. Preserve the approved application set.
 Compare each new device with its nearest neighbour by silhouette and at
 small sizes in both appearances.
 Use the [family guide](../docs/design.md#files-and-physical-objects).
+
+Follow the [device references](../docs/design.md#device-construction)
+for materials and viewing angles. Compare the M.2 drive with the memory
+module and check the display, laptop, tablet and television together.

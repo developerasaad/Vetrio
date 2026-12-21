@@ -3,14 +3,13 @@
   "id": "device/headphones",
   "family": "device",
   "title": "Headphones",
-  "description": "Studio over-ear headphones with padded headband, brushed-metal stems, and angled acoustic ear cushions.",
+  "description": "Over-ear headphones with a continuous arch, pivoting cups and soft cushions.",
   "source": "artwork.svg",
   "layers": {
-    "band": {
-      "preserveGeometryPaint": true
-    },
-    "earcups": {
-      "preserveGeometryPaint": true
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
     }
   },
   "provenance": "original",
@@ -18,5 +17,10 @@
     "headphones",
     "audio",
     "music"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

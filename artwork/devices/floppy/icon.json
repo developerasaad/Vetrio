@@ -3,7 +3,7 @@
   "id": "device/floppy",
   "family": "device",
   "title": "Floppy Disk",
-  "description": "A square disk with a sliding shutter and paper label.",
+  "description": "Dark diskette with a sliding shutter and writing panel.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -13,8 +13,13 @@
   "layers": {
     "body": {
       "material": "satin-metal",
-      "palette": "graphite",
+      "palette": "titanium",
       "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
     }
   }
 }

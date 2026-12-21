@@ -3,7 +3,7 @@
   "id": "device/scanner",
   "family": "device",
   "title": "Scanner",
-  "description": "A single cyan scan line crossing a sheet of paper.",
+  "description": "Flatbed scanner with a lit carriage beneath glass.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "scan",
     "flatbed",
     "digitize"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

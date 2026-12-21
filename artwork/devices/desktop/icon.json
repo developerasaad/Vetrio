@@ -3,7 +3,7 @@
   "id": "device/desktop",
   "family": "device",
   "title": "Desktop Computer",
-  "description": "A compact aluminum tower with a recessed front panel.",
+  "description": "Alloy tower with a black intake and twin front sockets.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "tower",
     "pc",
     "workstation"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

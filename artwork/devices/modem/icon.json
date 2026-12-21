@@ -3,7 +3,7 @@
   "id": "device/modem",
   "family": "device",
   "title": "Modem",
-  "description": "A narrow vertical receiver with opposed data arrows.",
+  "description": "Upright broadband modem with a vertical bank of indicators.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -16,5 +16,10 @@
   "keywords": [
     "modem",
     "device"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

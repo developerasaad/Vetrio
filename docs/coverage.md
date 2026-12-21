@@ -50,10 +50,10 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 608 keys therefore
+desktop-specific names and symbolic aliases. The 625 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The expanded collection preserves the original 335 IDs and adds 18.
+The collection preserves the original 335 IDs and now contains 359.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
@@ -78,3 +78,29 @@ For small Dark documents select `opticalSize=compact` with
 Regular captions describe the family. For example, `SHEET` covers multiple
 spreadsheet formats. Use the filename or MIME data for the exact extension.
 Compact drawings omit the caption in both appearances.
+
+## Device lookup
+
+The 43 devices include six additions. The host can request any device
+by canonical ID. Use the Linux map when only an icon name is available.
+
+| Input | Canonical ID |
+| --- | --- |
+| Known M.2 solid-state module | `device/m2-ssd` |
+| `drive-harddisk-solidstate` | `device/ssd` |
+| `memory` | `device/memory` |
+| `display-projector` | `device/projector` |
+| `tv`, `video-television` | `device/television` |
+| `battery-ups`, `uninterruptible-power-supply` | `device/ups` |
+| `ac-adapter` | `device/ac-adapter` |
+| `tablet` | `device/tablet` |
+| `input-tablet` | `device/graphics-tablet` |
+
+NVMe alone does not establish the drive's physical shape. Keep the
+generic SSD when the form factor is unknown. A mounted network volume
+uses `device/network-volume` regardless of the remote enclosure.
+
+Select `opticalSize=compact` up to 32 px. For example, the headset
+exports include `svg/device/headset--compact.svg` and
+`svg/device/headset--compact--dark.svg`. Compact PNGs are available
+at 16, 22, 24 and 32 px in both appearances.

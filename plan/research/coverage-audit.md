@@ -77,3 +77,19 @@ resolve each entry in /usr/share/mime/types with the matching hint from
 directly, 11 used their hint, 279 used the top-level family and 157 used
 the generic fallback. These figures depend on installed packages. They
 measure routing, not visual approval or dedicated artwork coverage.
+
+## Device names after 4647354
+
+The local Breeze and Adwaita device SVG inventories had 103 and 67
+distinct names after stripping a trailing symbolic suffix. Only names
+informed coverage. A name in a theme does not prove a desktop requests it.
+
+Seventeen new Linux keys cover five new drawings and aliases for existing
+hardware. The sixth drawing, M.2 SSD, is a direct host choice. The generic
+SSD lookup remains unchanged. See [device lookup](../../docs/coverage.md#device-lookup).
+There are 625 Linux keys and 359 canonical IDs. MIME and Tilanux keys
+are unchanged.
+
+Defer additional enclosure variants, wearables, earbuds, GPU, security
+key, microSD, dock and network switch until a consumer identifies them.
+Review encrypted and system volumes as roles separately from hardware.

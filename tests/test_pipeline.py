@@ -577,20 +577,33 @@ def test_file_resolution_and_device_boundaries():
         assert names[pair[0]] != names[pair[1]]
 
 
-def test_document_compact_appearances():
+def test_document_and_device_compact_appearances():
     design = load_design_system(REPO_ROOT)
     for icon in discover_icons(REPO_ROOT, design).values():
-        if icon.family == "document":
+        if icon.family in {"document", "device"}:
             assert {s["appearance"] for s in default_selections(icon)
                     if s["optical_size"] == "compact"} == {"default", "dark"}
 
 
-def test_small_dark_document_uses_compact_artwork(tmp_path):
+@pytest.mark.parametrize(("family", "subject"), [("document", "spreadsheet"), ("device", "keyboard")])
+def test_small_dark_export_uses_compact_artwork(tmp_path, family, subject):
     out = tmp_path / "dist"
-    build_all(REPO_ROOT, out, icon_ids=["document/spreadsheet"],
+    build_all(REPO_ROOT, out, icon_ids=[f"{family}/{subject}"],
               formats=("svg", "png"), with_previews=False)
-    name = "spreadsheet--compact--dark"
-    svg = (out / "svg" / "document" / f"{name}.svg").read_bytes()
+    name = f"{subject}--compact--dark"
+    svg = (out / "svg" / family / f"{name}.svg").read_bytes()
     for size in (16, 22, 24, 32):
-        png = out / "png" / str(size) / "document" / f"{name}.png"
+        png = out / "png" / str(size) / family / f"{name}.png"
         assert png.read_bytes() == render_png_bytes(svg, size, size)
+
+
+def test_device_aliases_and_storage_form_factor():
+    icons = discover_icons(REPO_ROOT, load_design_system(REPO_ROOT))
+    names = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    assert names["tablet"] == "device/tablet"
+    assert names["input-tablet"] == "device/graphics-tablet"
+    assert names["battery-ups"] == names["uninterruptible-power-supply"] == "device/ups"
+    assert names["tv"] == names["video-television"] == "device/television"
+    assert names["display-projector"] == "device/projector"
+    assert names["drive-harddisk-solidstate"] == "device/ssd"
+    assert "device/m2-ssd" in icons

@@ -3,7 +3,7 @@
   "id": "device/external-drive",
   "family": "device",
   "title": "External Drive",
-  "description": "An amber volume carrying an inset USB trident.",
+  "description": "Portable graphite enclosure with a recessed cable socket.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -18,6 +18,11 @@
       "material": "satin-metal",
       "palette": "titanium",
       "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
     }
   }
 }

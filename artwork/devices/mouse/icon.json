@@ -3,12 +3,12 @@
   "id": "device/mouse",
   "family": "device",
   "title": "Mouse",
-  "description": "Symmetrical ergonomic anodized wireless mouse with satin scroll wheel.",
+  "description": "Split shell mouse with a rubber scroll wheel.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "matte",
-      "palette": "slate",
+      "material": "satin-metal",
+      "palette": "titanium",
       "shadow": "ground"
     }
   },
@@ -18,5 +18,10 @@
     "pointer",
     "wireless",
     "input"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

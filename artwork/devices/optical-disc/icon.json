@@ -3,7 +3,7 @@
   "id": "device/optical-disc",
   "family": "device",
   "title": "Optical Disc",
-  "description": "A clear spindle surrounded by a silver recording surface and two spectral bands.",
+  "description": "Reflective disc with a transparent spindle hole.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -19,5 +19,10 @@
     "dvd",
     "bluray",
     "disc"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

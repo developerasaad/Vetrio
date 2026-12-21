@@ -3,7 +3,7 @@
   "id": "device/cpu",
   "family": "device",
   "title": "Processor",
-  "description": "A central die in a square ceramic package.",
+  "description": "Square heat spreader with an indexed substrate and gold contacts.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -16,5 +16,10 @@
   "keywords": [
     "cpu",
     "device"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

@@ -3,7 +3,7 @@
   "id": "device/router",
   "family": "device",
   "title": "Wireless Router",
-  "description": "Paired arcs sit above a slim aluminum base.",
+  "description": "Twin aerials above a low network base.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -17,5 +17,10 @@
     "router",
     "wifi",
     "network"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

@@ -5,25 +5,57 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
-      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
-      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
+    <linearGradient id="shell" x1="0" y1="0" x2=".84" y2="1">
+      <stop offset="0.0000" stop-color="#FDFEFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#E2E6ED" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#C5CAD3" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#AFB6C2" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0000" stop-color="#676F7F" stop-opacity="1"/>
+      <stop offset="0.2000" stop-color="#EDF0F5" stop-opacity="1"/>
+      <stop offset="0.4000" stop-color="#ABB0BD" stop-opacity="1"/>
+      <stop offset="0.6000" stop-color="#878B97" stop-opacity="1"/>
+      <stop offset="0.8000" stop-color="#DDE0E6" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#656B77" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2=".84" y2="1" data-role="field">
+      <stop offset="0.0000" stop-color="#494D56" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#24262D" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#17191F" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#08090C" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0000" stop-color="#101115" stop-opacity="1"/>
+      <stop offset="0.2500" stop-color="#3F424B" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#25272F" stop-opacity="1"/>
+      <stop offset="0.7500" stop-color="#101116" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#08090D" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".84" y2="1">
+      <stop offset="0.0000" stop-color="#F6FBFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#919BAF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#383F4B" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#AFB7C7" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#F8FAFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#B6BAC4" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#797F8D" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#474C5A" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
-    <rect x="71" y="88" width="114" height="142" rx="27" fill="none"/>
+    <g transform="rotate(30 128 128)">
+      <rect x="89" y="81" width="78" height="149" rx="15" fill="#0B0C11" opacity="1"/>
+    </g>
   </g>
-  <rect x="88" y="29" width="80" height="64" rx="7" fill="url(#alloy)" stroke="url(#rim)" stroke-width="2"/>
-  <rect x="100" y="48" width="19" height="16" rx="3" fill="url(#well)"/>
-  <rect x="137" y="48" width="19" height="16" rx="3" fill="url(#well)"/>
-  <g filter="url(#touch)">
-    <path d="M128 185V125M128 165L104 147V137M128 176L152 158V144" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M116 130L128 110L140 130Z" fill="#FFFFFF"/>
-    <circle cx="104" cy="136" r="7" fill="#FFFFFF"/>
-    <rect x="145" y="132" width="14" height="14" rx="2" fill="#FFFFFF"/>
-    <circle cx="128" cy="189" r="9" fill="#FFFFFF"/>
+  <g transform="rotate(30 128 128)">
+    <rect x="96" y="26" width="64" height="70" rx="3" fill="url(#edge)" opacity="1"/>
+    <rect x="105" y="43" width="15" height="13" rx="0" fill="#0B0C11" opacity="1"/>
+    <rect x="136" y="43" width="15" height="13" rx="0" fill="#0B0C11" opacity="1"/>
+    <rect x="89" y="81" width="78" height="149" rx="15" fill="url(#rubber)" opacity="1"/>
+    <rect x="89" y="81" width="78" height="133" rx="14" fill="url(#shell)" opacity="1"/>
+    <rect x="107" y="187" width="42" height="13" rx="7" fill="url(#dark)" opacity="1"/>
   </g>
 </svg>

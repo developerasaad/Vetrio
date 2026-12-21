@@ -3,7 +3,7 @@
   "id": "device/network-volume",
   "family": "device",
   "title": "Network Volume",
-  "description": "A connected volume with three linked nodes.",
+  "description": "Mounted network volume with a recessed globe.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -16,5 +16,10 @@
   "keywords": [
     "network-volume",
     "device"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

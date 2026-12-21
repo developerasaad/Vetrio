@@ -3,7 +3,7 @@
   "id": "device/tape",
   "family": "device",
   "title": "Magnetic Tape",
-  "description": "Two visible spools inside a tape cartridge.",
+  "description": "Magnetic cartridge with twin reels and a tapered gate.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -13,8 +13,13 @@
   "layers": {
     "body": {
       "material": "satin-metal",
-      "palette": "graphite",
+      "palette": "titanium",
       "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
     }
   }
 }

@@ -3,7 +3,7 @@
   "id": "device/raid",
   "family": "device",
   "title": "Disk Array",
-  "description": "Three stacked drives in one enclosure.",
+  "description": "Four removable drive carriers with individual release tabs.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -16,5 +16,10 @@
   "keywords": [
     "raid",
     "device"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

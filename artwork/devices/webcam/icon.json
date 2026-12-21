@@ -3,7 +3,7 @@
   "id": "device/webcam",
   "family": "device",
   "title": "Webcam",
-  "description": "Sculpted aluminum optical webcam head on minimalist hinged desk pedestal.",
+  "description": "Single lens on a hinged monitor clip.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "video",
     "camera",
     "conference"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

@@ -3,12 +3,12 @@
   "id": "device/speaker",
   "family": "device",
   "title": "Speaker",
-  "description": "One bass cone and a silver tweeter on a graphite cabinet.",
+  "description": "Graphite speaker with a recessed woofer and alloy tweeter.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "smoked-glass",
-      "palette": "graphite",
+      "material": "satin-metal",
+      "palette": "titanium",
       "shadow": "ground"
     }
   },
@@ -18,5 +18,10 @@
     "audio",
     "monitor",
     "sound"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

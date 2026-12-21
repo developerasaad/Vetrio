@@ -3,7 +3,7 @@
   "id": "device/graphics-tablet",
   "family": "device",
   "title": "Graphics Tablet",
-  "description": "Pressure stylus crossing a slate drawing surface.",
+  "description": "Pen tablet with a side strip of command keys.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -14,8 +14,13 @@
   "layers": {
     "body": {
       "material": "satin-metal",
-      "palette": "slate",
+      "palette": "titanium",
       "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
     }
   }
 }

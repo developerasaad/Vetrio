@@ -3,7 +3,7 @@
   "id": "device/optical-drive",
   "family": "device",
   "title": "Optical Drive",
-  "description": "A slot-loading enclosure with a recessed disc outline.",
+  "description": "Slot-loading reader with a dark felt opening.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -17,5 +17,10 @@
     "drive",
     "slot",
     "optical"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

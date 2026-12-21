@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "device/m2-ssd",
+  "family": "device",
+  "title": "M.2 Solid-State Drive",
+  "description": "A keyed M.2 module with two memory packages and a mounting notch.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "m2",
+    "ssd",
+    "storage"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

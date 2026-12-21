@@ -3,7 +3,7 @@
   "id": "device/keyboard",
   "family": "device",
   "title": "Keyboard",
-  "description": "Three staggered rows of charcoal keys on a satin deck.",
+  "description": "Low aluminium keyboard with staggered graphite keys and a centred spacebar.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -18,5 +18,10 @@
     "input",
     "typing",
     "peripheral"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

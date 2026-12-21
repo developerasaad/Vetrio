@@ -5,40 +5,84 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="lap-deck" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#BFC8D6"/>
-      <stop offset="0.22" stop-color="#EFF3F8"/>
-      <stop offset="0.78" stop-color="#E4EAF3"/>
-      <stop offset="1" stop-color="#9CA8BA"/>
+    <linearGradient id="shell" x1="0" y1="0" x2=".84" y2="1">
+      <stop offset="0.0000" stop-color="#FDFEFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#E2E6ED" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#C5CAD3" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#AFB6C2" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="lap-lip" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#A6B1C2"/>
-      <stop offset="1" stop-color="#768296"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0000" stop-color="#676F7F" stop-opacity="1"/>
+      <stop offset="0.2000" stop-color="#EDF0F5" stop-opacity="1"/>
+      <stop offset="0.4000" stop-color="#ABB0BD" stop-opacity="1"/>
+      <stop offset="0.6000" stop-color="#878B97" stop-opacity="1"/>
+      <stop offset="0.8000" stop-color="#DDE0E6" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#656B77" stop-opacity="1"/>
     </linearGradient>
-    <clipPath id="lap-scr-clip">
-      <rect x="44" y="66" width="168" height="106" rx="5"/>
+    <linearGradient id="dark" x1="0" y1="0" x2=".84" y2="1" data-role="field">
+      <stop offset="0.0000" stop-color="#494D56" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#24262D" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#17191F" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#08090C" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0000" stop-color="#101115" stop-opacity="1"/>
+      <stop offset="0.2500" stop-color="#3F424B" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#25272F" stop-opacity="1"/>
+      <stop offset="0.7500" stop-color="#101116" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#08090D" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".84" y2="1">
+      <stop offset="0.0000" stop-color="#F6FBFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#919BAF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#383F4B" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#AFB7C7" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#F8FAFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#B6BAC4" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#797F8D" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#474C5A" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2=".6" y2="1">
+      <stop offset="0.0000" stop-color="#0D1749" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#354BDA" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#85CEFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#16BFD6" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1=".15" x2=".42" y2="1">
+      <stop offset="0.0000" stop-color="#ADEBFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#386EF9" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#1C2AB9" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#10154F" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2=".3" y2="1">
+      <stop offset="0.0000" stop-color="#DCCFFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#8867F4" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#462CC6" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#191064" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="bounds">
+      <rect x="37" y="58" width="182" height="121" rx="4" fill="#FFFFFF" opacity="1"/>
     </clipPath>
   </defs>
-  <ellipse cx="128" cy="197" rx="106" ry="6" fill="#0B1321" fill-opacity="0.16" transform="translate(0 3)"/>
-  <!-- Slim dark anodized display lid -->
-  <g id="lid" transform="translate(0 3)">
-    <path d="M 48 56 L 208 56 C 215.7 56 222 62.3 222 70 L 222 178 L 34 178 L 34 70 C 34 62.3 40.3 56 48 56 Z"/>
+  <g id="body">
+    <rect x="29" y="51" width="198" height="139" rx="11" fill="#0B0C11" opacity="1"/>
   </g>
-  <!-- Calm layered horizon wallpaper inside bezel -->
-  <g id="screen" clip-path="url(#lap-scr-clip)" transform="translate(0 3)">
-    <g data-ref="geometry/horizon.svg#landscape" transform="translate(44 66) scale(0.84 0.8833333333333333)"/>
+  <rect x="29" y="50" width="198" height="142" rx="11" fill="url(#rim)" opacity="1"/>
+  <rect x="31" y="52" width="194" height="133" rx="10" fill="#0B0C11" opacity="1"/>
+  <rect x="37" y="58" width="182" height="121" rx="5" fill="url(#sky)" opacity="1"/>
+  <g clip-path="url(#bounds)">
+    <g transform="translate(37 58) scale(0.91 1.0083333333333333)">
+      <path d="M-1 97C54 22 107 117 201 3V122H-1Z" fill="url(#wave)" opacity="1"/>
+      <path d="M-1 113C73 47 119 149 201 31V122H-1Z" fill="url(#silk)" opacity="1"/>
+      <path d="M-1 119Q34 91 100 97Q165 103 201 67V122H-1Z" fill="url(#wave)" opacity="1"/>
+      <path d="M0 0H96L38 120H0Z" fill="#FFFFFF" opacity="0.055"/>
+    </g>
   </g>
-  <!-- Tiny centered camera lens dot -->
-  <circle cx="128" cy="61.5" r="1.8" fill="#5A677A" fill-opacity="0.8" transform="translate(0 3)"/>
-  <!-- Machined aluminum unibody base deck & center thumb notch -->
-  <g id="base" transform="translate(0 3)">
-    <path d="M 16 178 L 240 178 L 240 185 C 240 190.5 235.5 195 230 195 L 26 195 C 20.5 195 16 190.5 16 185 Z" fill="url(#lap-deck)"/>
-    <path d="M 16 186 L 240 186 C 240 191 235.5 195 230 195 L 26 195 C 20.5 195 16 191 16 186 Z" fill="url(#lap-lip)"/>
-    <!-- Crisp dark hinge bar -->
-    <rect x="40" y="175" width="176" height="4" rx="2" fill="#161C26"/>
-    <!-- Subtle thumb recess notch -->
-    <path d="M 108 178 L 148 178 L 146 182 C 145.4 183.2 144.2 184 142.8 184 L 113.2 184 C 111.8 184 110.6 183.2 110 182 Z" fill="#8C98AA"/>
-    <line x1="20" y1="179" x2="106" y2="179" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1"/>
-    <line x1="150" y1="179" x2="236" y2="179" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1"/>
-  </g>
+  <circle cx="128" cy="55" r="1.6" fill="#384258" opacity="1"/>
+  <path d="M13 190H243Q242 203 223 203H33Q14 203 13 190Z" fill="url(#edge)" opacity="1"/>
+  <path d="M30 181H226L243 191H13Z" fill="url(#shell)" opacity="1"/>
+  <path d="M15 192H241" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+  <path d="M104 191H152Q151 197 145 197H111Q105 197 104 191Z" fill="url(#lip)" opacity="1"/>
 </svg>

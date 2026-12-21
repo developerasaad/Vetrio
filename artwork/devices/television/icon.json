@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "device/television",
+  "family": "device",
+  "title": "Television",
+  "description": "Wide panel on two angled feet.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "television",
+    "hardware"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

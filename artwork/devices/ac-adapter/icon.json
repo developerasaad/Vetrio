@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "device/ac-adapter",
+  "family": "device",
+  "title": "AC Adapter",
+  "description": "White wall charger with paired pins and a USB-C port.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "material": "satin-metal",
+      "palette": "titanium",
+      "shadow": "ground"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "ac-adapter",
+    "hardware"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

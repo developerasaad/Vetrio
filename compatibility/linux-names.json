@@ -3,6 +3,7 @@
   "scope": "phase-2-stock-linux",
   "description": "Curated Freedesktop Icon Naming Spec and stock Linux desktop compatibility mappings onto Vetrio canonical icons and states.",
   "mappings": {
+    "ac-adapter": "device/ac-adapter",
     "accessories-calculator": "application/calculator",
     "accessories-character-map": "application/character-map",
     "accessories-color-picker": "application/color-picker",
@@ -146,6 +147,7 @@
       "id": "status/battery",
       "state": "low"
     },
+    "battery-ups": "device/ups",
     "bluetooth-active-symbolic": {
       "id": "status/bluetooth",
       "state": "on"
@@ -188,6 +190,7 @@
       "id": "status/brightness",
       "state": "high"
     },
+    "display-projector": "device/projector",
     "document-new": "action/new-file",
     "document-new-symbolic": "action/new-file",
     "document-open": "action/open",
@@ -225,6 +228,7 @@
     "drive-partition": "device/partition",
     "drive-removable-media": "device/external-drive",
     "drive-removable-media-usb": "device/usb-drive",
+    "drive-removable-media-usb-pendrive": "device/usb-drive",
     "edit-clear": "action/clear",
     "edit-clear-symbolic": "action/clear",
     "edit-copy": "action/copy",
@@ -368,6 +372,7 @@
     "image-svg+xml-compressed": "document/svg",
     "image-vnd.adobe.photoshop": "document/layered-image",
     "image-x-generic": "document/image",
+    "input-gamepad": "device/gamepad",
     "input-gaming": "device/gamepad",
     "input-keyboard": "device/keyboard",
     "input-mouse": "device/mouse",
@@ -459,10 +464,14 @@
     "media-flash-sd-mmc": "device/sdcard",
     "media-floppy": "device/floppy",
     "media-optical": "device/optical-disc",
+    "media-optical-audio": "device/optical-disc",
     "media-optical-bd": "device/optical-disc",
+    "media-optical-blu-ray": "device/optical-disc",
     "media-optical-cd": "device/optical-disc",
     "media-optical-cd-audio": "device/optical-disc",
+    "media-optical-data": "device/optical-disc",
     "media-optical-dvd": "device/optical-disc",
+    "media-optical-video": "device/optical-disc",
     "media-playback-pause": "action/pause",
     "media-playback-pause-symbolic": "action/pause",
     "media-playback-start": "action/play",
@@ -484,7 +493,9 @@
     "media-skip-forward": "action/skip-forward",
     "media-skip-forward-symbolic": "action/skip-forward",
     "media-tape": "device/tape",
+    "memory": "device/memory",
     "message-rfc822": "document/email",
+    "microphone": "device/microphone",
     "microphone-sensitivity-high-symbolic": {
       "id": "status/microphone",
       "state": "on"
@@ -495,6 +506,7 @@
     },
     "model-obj": "document/model",
     "modem": "device/modem",
+    "monitor": "device/display",
     "mpv": "application/video-player",
     "multimedia-audio-player": "application/music-player",
     "multimedia-audio-recorder": "application/sound-recorder",
@@ -658,6 +670,7 @@
       "id": "status/printer",
       "state": "error"
     },
+    "printer-laser": "device/printer",
     "printer-printing": {
       "id": "status/printer",
       "state": "printing"
@@ -751,6 +764,7 @@
     "system-software-update": "settings/software-update",
     "system-suspend": "action/suspend",
     "system-switch-user": "action/switch-user",
+    "tablet": "device/tablet",
     "task-due": {
       "id": "status/task",
       "state": "due"
@@ -779,6 +793,8 @@
     "tools-check-spelling-symbolic": "action/spell-check",
     "totem": "application/video-player",
     "transform-crop": "action/crop",
+    "tv": "device/television",
+    "uninterruptible-power-supply": "device/ups",
     "usb-hub": "device/usb-hub",
     "user-available": {
       "id": "status/presence",
@@ -832,6 +848,7 @@
     "utilities-system-monitor": "application/activity-monitor",
     "utilities-terminal": "application/terminal",
     "video-display": "device/display",
+    "video-television": "device/television",
     "video-x-generic": "document/video",
     "view-fullscreen": "action/fullscreen",
     "view-fullscreen-symbolic": "action/fullscreen",

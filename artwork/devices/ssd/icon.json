@@ -3,7 +3,7 @@
   "id": "device/ssd",
   "family": "device",
   "title": "Solid-State Drive",
-  "description": "A graphite volume with a single etched memory chip.",
+  "description": "A satin drive with recessed SATA power and data contacts.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -19,5 +19,10 @@
     "storage",
     "disk",
     "nvme"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

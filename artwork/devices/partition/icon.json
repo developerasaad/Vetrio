@@ -3,7 +3,7 @@
   "id": "device/partition",
   "family": "device",
   "title": "Disk Partition",
-  "description": "A circular volume with one separated sector.",
+  "description": "A split volume with one selected partition.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -16,5 +16,10 @@
   "keywords": [
     "partition",
     "device"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

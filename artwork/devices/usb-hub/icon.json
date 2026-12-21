@@ -3,7 +3,7 @@
   "id": "device/usb-hub",
   "family": "device",
   "title": "USB Hub",
-  "description": "Three sockets share a short upstream lead.",
+  "description": "Four downstream ports and a short captive cable.",
   "source": "artwork.svg",
   "layers": {
     "body": {
@@ -16,5 +16,10 @@
   "keywords": [
     "usb-hub",
     "device"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

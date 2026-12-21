@@ -50,3 +50,8 @@ Use aliases for equivalent names. Add a drawing when an existing fallback
 loses a useful distinction. Test the lookup and compare the exported
 assets against a clean baseline, including every application checksum.
 Record the sampled MIME database version and unresolved generic cases.
+
+For devices, verify both compact selections with the same build used for
+documents. Inspect the 16, 24 and 32 px rows alongside regular artwork.
+A new hardware form factor needs a reliable host signal or a direct
+canonical request. Keep the broader lookup for ambiguous hardware.

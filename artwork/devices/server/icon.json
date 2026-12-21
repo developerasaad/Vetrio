@@ -3,7 +3,7 @@
   "id": "device/server",
   "family": "device",
   "title": "Network Server",
-  "description": "A vertical pair of drive bays in a compact enclosure.",
+  "description": "Three shallow rack units with inset vents and activity lights.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -15,6 +15,11 @@
       "material": "satin-metal",
       "palette": "titanium",
       "shadow": "ground"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
     }
   }
 }

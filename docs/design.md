@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 353 canonical concepts. Each family is defined in
+Ten families cover the 359 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -88,8 +88,8 @@ Icons that need legibility at small sizes declare `opticalSizes.compact` in
 their descriptor, pointing at a dedicated compact drawing (`compact.svg`).
 The build uses the compact drawing for default PNG, ICO and ICNS frames up
 to 32 px, while the default SVG remains the full drawing; SVG consumers can
-choose the `--compact` variant at small sizes. Fifty-three icons currently
-declare compact masters — all document icons plus a set of applications
+choose the `--compact` variant at small sizes. Ninety-six icons currently
+declare compact masters — all documents and devices plus a set of applications
 including Clock, Calendar, System Settings, Disk Utility and Terminal. When
 authoring a new optical master, check the actual 16, 24 and 32 px exports
 against the 48 px version, with the light and dark sheets inspected together.
@@ -166,3 +166,18 @@ Keep media and hardware separate. The disc has a reflective recording
 surface. The drive has a slot and a shallow recess. A disk image keeps
 the folded sheet. Check a headset beside headphones, a modem beside
 a router and a partition beside a whole volume at 24 px.
+
+## Device construction
+
+Start with the view that distinguishes the object. Show the contacts of
+a storage module, the front of a display and the top of a mouse. Keep
+related enclosures at the same angle. Anchor the stand, boom, plug or
+cable to its housing. Check that each opening still reads as a recess
+against both light and dark backgrounds.
+
+Use satin metal on the enclosure, a dark inset for rubber or vents, and
+reflections on glass. Keep a clear opening under the headphone band.
+For compact artwork reduce key rows, contacts and vents where needed.
+Preserve the distinction between the headset boom and the earcups, and
+between a laptop lip and a display foot. Use the approved SSD, M.2 SSD,
+Laptop, Display, Keyboard, Headphones, Camera and Printer as references.

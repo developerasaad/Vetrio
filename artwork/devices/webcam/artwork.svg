@@ -5,19 +5,59 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <radialGradient id="wbc-g" cx="0.35" cy="0.32" r="0.65">
-      <stop offset="0" stop-color="#6CB9EC"/>
-      <stop offset="0.5" stop-color="#1E3A63"/>
-      <stop offset="1" stop-color="#0B111C"/>
-    </radialGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2=".84" y2="1">
+      <stop offset="0.0000" stop-color="#FDFEFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#E2E6ED" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#C5CAD3" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#AFB6C2" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0000" stop-color="#676F7F" stop-opacity="1"/>
+      <stop offset="0.2000" stop-color="#EDF0F5" stop-opacity="1"/>
+      <stop offset="0.4000" stop-color="#ABB0BD" stop-opacity="1"/>
+      <stop offset="0.6000" stop-color="#878B97" stop-opacity="1"/>
+      <stop offset="0.8000" stop-color="#DDE0E6" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#656B77" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2=".84" y2="1" data-role="field">
+      <stop offset="0.0000" stop-color="#494D56" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#24262D" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#17191F" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#08090C" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0000" stop-color="#101115" stop-opacity="1"/>
+      <stop offset="0.2500" stop-color="#3F424B" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#25272F" stop-opacity="1"/>
+      <stop offset="0.7500" stop-color="#101116" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#08090D" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".84" y2="1">
+      <stop offset="0.0000" stop-color="#F6FBFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#919BAF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#383F4B" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#AFB7C7" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#F8FAFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#B6BAC4" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#797F8D" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#474C5A" stop-opacity="1"/>
+    </linearGradient>
   </defs>
-  <rect x="114" y="176" width="28" height="28" fill="#8D99AD"/>
-  <rect x="74" y="198" width="108" height="22" rx="11" fill="#5E697A"/>
   <g id="body">
-    <circle cx="128" cy="112" r="76"/>
+    <rect x="31" y="63" width="194" height="114" rx="52" fill="#0B0C11" opacity="1"/>
   </g>
-  <circle cx="128" cy="112" r="56" fill="#242C38"/>
-  <circle cx="128" cy="112" r="38" fill="url(#wbc-g)"/>
-  <circle cx="128" cy="50" r="4.5" fill="#46D996"/>
-  <ellipse cx="115" cy="99" rx="9" ry="5" transform="rotate(-35 115 99)" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="96" y="157" width="64" height="47" rx="9" fill="url(#rubber)" opacity="1"/>
+  <rect x="62" y="193" width="132" height="18" rx="8" fill="url(#lip)" opacity="1"/>
+  <rect x="29" y="58" width="198" height="116" rx="55" fill="url(#rim)" opacity="1"/>
+  <rect x="33" y="62" width="190" height="108" rx="53" fill="url(#dark)" opacity="1"/>
+  <circle cx="128" cy="116" r="50" fill="#0B0C11" opacity="1"/>
+  <circle cx="128" cy="116" r="44" fill="url(#rim)" opacity="1"/>
+  <circle cx="128" cy="116" r="37.5" fill="url(#dark)" opacity="1"/>
+  <circle cx="128" cy="116" r="29.5" fill="#122C54" opacity="1"/>
+  <circle cx="128" cy="116" r="21" fill="#345E95" opacity="1"/>
+  <circle cx="128" cy="116" r="17" fill="#081327" opacity="1"/>
+  <circle cx="116.5" cy="104.5" r="7.5" fill="#95DCFF" opacity="0.84"/>
+  <circle cx="199" cy="116" r="5" fill="#59EABD" opacity="1"/>
 </svg>
