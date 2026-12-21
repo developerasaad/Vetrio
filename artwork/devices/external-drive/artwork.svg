@@ -5,26 +5,43 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient data-role="recess" id="deep" x1=".48" y1="0" x2=".52" y2="1">
-      <stop offset="0" stop-color="#101B35" stop-opacity="1"/>
-      <stop offset="1" stop-color="#334567" stop-opacity="1"/>
+    <linearGradient id="light" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".77"/>
+      <stop offset="0.2500" stop-color="#FFFFFF" stop-opacity=".24"/>
+      <stop offset="0.5000" stop-color="#F6FCFF" stop-opacity=".02"/>
+      <stop offset="0.7500" stop-color="#FFFFFF" stop-opacity=".07"/>
+      <stop offset="1.0000" stop-color="#E8F7FF" stop-opacity=".34"/>
     </linearGradient>
-    <linearGradient data-role="mark" id="aqua" x1=".48" y1="0" x2=".52" y2="1">
-      <stop offset="0" stop-color="#A9FFFA" stop-opacity="1"/>
-      <stop offset="0.5" stop-color="#14EAC5" stop-opacity="1"/>
-      <stop offset="1" stop-color="#00AAB4" stop-opacity="1"/>
+    <linearGradient id="amber" data-role="pane" x1=".47" y1="0" x2=".53" y2="1">
+      <stop offset="0.0000" stop-color="#FFD569" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#FFB232" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#F89F23" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#F48A17" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="goldwall" data-role="pane" x1="0" y1=".5" x2="1" y2=".5">
+      <stop offset="0.0000" stop-color="#C16B21" stop-opacity="1"/>
+      <stop offset="0.2500" stop-color="#E89432" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#F8A336" stop-opacity="1"/>
+      <stop offset="0.7500" stop-color="#F59A30" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#C57422" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="bronze" data-role="field" x1=".47" y1="0" x2=".53" y2="1">
+      <stop offset="0.0000" stop-color="#9B510F" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#B76A16" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
-    <rect x="52" y="26" width="152" height="204" rx="33" fill="none"/>
+    <path d="M37 100C40 60 40 44 53 33C65 22 80 22 128 22C176 22 191 22 203 33C216 44 216 60 219 100L226 176V187C226 219 215 232 180 232H76C41 232 30 219 30 187V176Z" fill="none" transform="translate(128 128) scale(.91 .955) translate(-128 -128)"/>
   </g>
-  <rect x="63" y="36" width="130" height="141" rx="23" fill="url(#deep)" stroke="url(#rim)" stroke-width="2"/>
-  <g filter="url(#touch)">
-    <path d="M128 145V72M109 91L128 72L147 91M128 124L157 108V98M128 139L99 123V111" fill="none" stroke="url(#opal)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(128 128) scale(.91 .955) translate(-128 -128)" data-surface="satin">
+    <path d="M37 100C40 60 40 44 53 33C65 22 80 22 128 22C176 22 191 22 203 33C216 44 216 60 219 100L226 176V187C226 219 215 232 180 232H76C41 232 30 219 30 187V176Z" fill="url(#goldwall)"/>
+    <path d="M37 100C40 60 40 44 53 33C65 22 80 22 128 22C176 22 191 22 203 33C216 44 216 60 219 100L226 176C228 205 207 212 181 212H75C49 212 28 205 30 176Z" fill="url(#amber)" stroke="url(#light)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="161" y="220" width="18" height="4" rx="2" fill="#F9FFFF" opacity=".95"/>
   </g>
-  <rect x="98" y="195" width="60" height="15" rx="7.5" fill="url(#deep)"/>
-  <circle cx="174" cy="202" r="4" fill="url(#aqua)"/>
+  <g transform="translate(128 119) scale(.94) translate(-128 -128)">
+    <path d="M128 76L143 99H132V126L151 115V102H159V116Q159 120 155 122L132 136V163H124V152L101 138Q97 136 97 132V117H105V130L124 142V99H113Z" fill="url(#bronze)"/>
+    <circle cx="128" cy="172" r="11" fill="url(#bronze)"/>
+    <circle cx="101" cy="115" r="8" fill="url(#bronze)"/>
+    <rect x="147" y="92" width="16" height="16" rx="2" fill="url(#bronze)"/>
+  </g>
 </svg>

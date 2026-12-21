@@ -5,34 +5,68 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <linearGradient id="leaf" data-role="face" x1=".75" y1=".1" x2=".5" y2="1">
-      <stop offset="0.0000" stop-color="#FBFEFF" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#E0F4FF" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#87C6FF" stop-opacity="1"/>
+    <linearGradient id="base" data-role="field" x1=".47" y1="0" x2=".53" y2="1">
+      <stop offset="0.0000" stop-color="#2FB9FC" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#21A7FD" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#198EFB" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="blue" data-role="pane" x1=".25" y1="0" x2=".7" y2="1">
-      <stop offset="0.0000" stop-color="#64E9FF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#098CFF" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#004BDC" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#102A9F" stop-opacity="1"/>
+    <linearGradient id="light" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".77"/>
+      <stop offset="0.2500" stop-color="#FFFFFF" stop-opacity=".24"/>
+      <stop offset="0.5000" stop-color="#F6FCFF" stop-opacity=".02"/>
+      <stop offset="0.7500" stop-color="#FFFFFF" stop-opacity=".07"/>
+      <stop offset="1.0000" stop-color="#E8F7FF" stop-opacity=".34"/>
     </linearGradient>
-    <linearGradient id="glaze" data-role="veil" x1="0" y1="0" x2=".8" y2=".66">
-      <stop offset="0.0000" stop-color="#D7FFFF" stop-opacity=".66"/>
-      <stop offset="0.5000" stop-color="#ABE4FF" stop-opacity=".05"/>
-      <stop offset="1.0000" stop-color="#83CFFF" stop-opacity="0"/>
+    <linearGradient id="soft" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".38"/>
+      <stop offset="0.3333" stop-color="#FFFFFF" stop-opacity=".09"/>
+      <stop offset="0.6667" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1.0000" stop-color="#CDF3FF" stop-opacity=".23"/>
+    </linearGradient>
+    <filter id="contact" x="-60%" y="-65%" width="220%" height="240%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4.5"/>
+      <feOffset dy="4" result="cast"/>
+      <feFlood flood-color="#152540" flood-opacity="0.2"/>
+      <feComposite in2="cast" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="index" data-role="face" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.3333" stop-color="#F6FCFF" stop-opacity="1"/>
+      <stop offset="0.6667" stop-color="#E0F5FF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#C8EBFF" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="fold" data-role="pane" x1=".05" y1=".85" x2=".95" y2=".03">
+      <stop offset="0.0000" stop-color="#72C3F5" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#B8E0FF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#FFFFFF" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="current" data-role="veil" cx=".22" cy=".15" r=".87">
+      <stop offset="0.0000" stop-color="#73EEFF" stop-opacity=".43"/>
+      <stop offset="1.0000" stop-color="#0985FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tab" data-role="pane" x1=".15" y1=".03" x2=".37" y2=".9">
+      <stop offset="0.0000" stop-color="#9CE9FF" stop-opacity=".90"/>
+      <stop offset="0.5000" stop-color="#3AB8FF" stop-opacity=".76"/>
+      <stop offset="1.0000" stop-color="#1A90F9" stop-opacity=".64"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#leaf)"/>
-  <path d="M132 79H195M132 105H177" fill="none" stroke="#326EB3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M132 132H190" fill="none" stroke="#326EB3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".58"/>
-  <path d="M24 128C24 76 24 54 39 39C53 25 71 24 112 24V110C112 124 117 129 128 137L142 147Q154 156 154 172V232H128C76 232 54 232 39 217C24 202 24 180 24 128Z" fill="url(#blue)" fill-opacity=".95" data-surface="glass"/>
-  <path d="M24 128C24 76 24 54 39 39C53 25 71 24 112 24V110C112 124 117 129 128 137L142 147Q154 156 154 172C125 126 56 149 24 190Z" fill="url(#glaze)"/>
-  <path d="M111 26V110C111 124 116 130 128 138L141 148Q153 157 153 172V230" fill="none" stroke="url(#rim)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="51" y="60" width="35" height="53" rx="8" fill="url(#opal)" opacity=".96"/>
-  <path d="M60 76H77M60 87H72" fill="none" stroke="#4299E7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#base)"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#current)"/>
+  <path d="M105 71Q105 41 135 41H159Q169 41 176 48L209 81Q216 88 216 98V165Q216 215 169 215H118Q105 215 105 202Z" fill="url(#index)" data-surface="glass" filter="url(#contact)" stroke="url(#light)" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M159 41Q169 41 176 48L209 81Q216 88 216 98Q216 85 201 85H185Q172 85 172 72V55Q172 41 159 41Z" fill="url(#fold)" stroke="url(#light)" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M40 103Q40 63 79 63H98Q108 63 115 71L133 92Q139 99 139 110V202Q139 215 126 215H87Q40 215 40 165Z" fill="url(#tab)" data-surface="glass" stroke="url(#light)" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="78" y="99" width="8" height="19" rx="4" fill="#06142A"/>
+  <rect x="166" y="99" width="8" height="19" rx="4" fill="#06142A"/>
+  <path d="M74 154C102 181 153 178 181 150" fill="none" stroke="#04112A" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g opacity=".72">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" transform="translate(128 128) rotate(0) scale(0.985) translate(-128 -128)" stroke="url(#soft)" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" transform="translate(128 128) rotate(0) scale(0.994) translate(-128 -128)" stroke="url(#light)" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
 </svg>

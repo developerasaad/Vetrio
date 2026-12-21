@@ -14,9 +14,8 @@ See [implementation](implementation.md) for the governing sequence.
 - [x] Migrate raster production and retire production brand wrappers.
 - [x] Redesign nine applications and review stock families.
 - [x] Verify native packaging, distribution integrity and visual results.
+- [x] Refine File Manager and App Store and verify the nine application and storage drawings.
 
-Owner visual approval, release and Tilanux integration remain separate.
-
-The [Linux verification record](research/native-verification.md) covers
-the 335-icon candidate, test results, native dependencies and limitations.
-Review on the target desktop before publication.
+The [verification record](research/native-verification.md#application-and-storage-artwork)
+covers the new drawings and their desktop-size checks. Review both appearances
+on Tilanux before publication. Release and OS integration remain separate.

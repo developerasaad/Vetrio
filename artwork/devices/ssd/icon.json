@@ -3,7 +3,7 @@
   "id": "device/ssd",
   "family": "device",
   "title": "Solid-State Drive",
-  "description": "Three solid-state memory cells form a single inset blue array.",
+  "description": "A graphite volume with a single etched memory chip.",
   "source": "artwork.svg",
   "layers": {
     "body": {

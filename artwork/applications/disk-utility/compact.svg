@@ -5,41 +5,74 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
-    <linearGradient id="field" data-role="field" x1=".45" y1="0" x2=".55" y2="1">
-      <stop offset="0.0000" stop-color="#4D5F79" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#253049" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#0A1125" stop-opacity="1"/>
+    <linearGradient id="base" data-role="field" x1=".47" y1="0" x2=".53" y2="1">
+      <stop offset="0.0000" stop-color="#DDDDDF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#D4D4D5" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#C2C2C4" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="free" data-role="face" x1=".4" y1="0" x2=".72" y2="1">
+    <linearGradient id="light" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".77"/>
+      <stop offset="0.2500" stop-color="#FFFFFF" stop-opacity=".24"/>
+      <stop offset="0.5000" stop-color="#F6FCFF" stop-opacity=".02"/>
+      <stop offset="0.7500" stop-color="#FFFFFF" stop-opacity=".07"/>
+      <stop offset="1.0000" stop-color="#E8F7FF" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="soft" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".38"/>
+      <stop offset="0.3333" stop-color="#FFFFFF" stop-opacity=".09"/>
+      <stop offset="0.6667" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1.0000" stop-color="#CDF3FF" stop-opacity=".23"/>
+    </linearGradient>
+    <filter id="contact" x="-60%" y="-65%" width="220%" height="240%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4.5"/>
+      <feOffset dy="4" result="cast"/>
+      <feFlood flood-color="#152540" flood-opacity="0.2"/>
+      <feComposite in2="cast" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="porcelain" data-role="face" x1=".47" y1="0" x2=".53" y2="1">
       <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#E9F5FF" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#ADBDD6" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FDFEFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#EDF1F8" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="sector" data-role="face" x1=".45" y1="0" x2=".55" y2="1">
-      <stop offset="0.0000" stop-color="#92FDFF" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#36BBFF" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#1361F6" stop-opacity="1"/>
+    <linearGradient id="graphite" data-role="field" x1=".47" y1="0" x2=".53" y2="1">
+      <stop offset="0.0000" stop-color="#626468" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#717377" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#7E8085" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="slice" data-role="face" x1=".45" y1="0" x2=".55" y2="1">
-      <stop offset="0.0000" stop-color="#3EAAFF" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#2356DB" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="hub" data-role="face" x1=".45" y1="0" x2=".55" y2="1">
-      <stop offset="0.0000" stop-color="#111731" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#445A7B" stop-opacity="1"/>
+    <clipPath id="enclosureClip">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+    </clipPath>
+    <filter id="relief" x="-60%" y="-65%" width="220%" height="240%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.2"/>
+      <feOffset dy="3" result="cast"/>
+      <feFlood flood-color="#151619" flood-opacity="0.24"/>
+      <feComposite in2="cast" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="spindle" data-role="pane" x1=".47" y1="0" x2=".53" y2="1">
+      <stop offset="0.0000" stop-color="#60666C" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#8A9097" stop-opacity="1"/>
     </linearGradient>
   </defs>
   <g id="body">
     <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
   </g>
-  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#field)"/>
-  <circle cx="128" cy="128" r="82" fill="url(#hub)" filter="url(#touch)"/>
-  <path d="M121 46V92A37 37 0 1 0 163 141L207 154A83 83 0 1 1 121 46Z" fill="url(#free)" data-surface="satin" stroke="url(#rim)" stroke-width="2"/>
-  <path d="M132 39A86 86 0 0 1 217 121L171 121A41 41 0 0 0 132 84Z" fill="url(#sector)" data-surface="glass" stroke="url(#rim)" stroke-width="2"/>
-  <path d="M165 129L210 129L209 146L164 134Z" fill="url(#slice)"/>
-  <circle cx="128" cy="128" r="19" fill="url(#alloy)"/>
-  <circle cx="128" cy="128" r="8" fill="url(#hub)"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#base)"/>
+  <circle cx="128" cy="112" r="53" fill="url(#porcelain)" filter="url(#contact)" stroke="url(#light)" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="128" cy="112" r="21" fill="url(#spindle)"/>
+  <circle cx="128" cy="112" r="10" fill="url(#porcelain)"/>
+  <g clip-path="url(#enclosureClip)" data-surface="satin">
+    <path d="M94 235V219C94 206 91 201 78 191C56 174 44 151 44 123C44 101 53 80 68 67Q75 61 75 72V115C75 145 99 167 128 167C157 167 181 145 181 115V72Q181 61 188 67C203 80 212 101 212 123C212 151 200 174 178 191C165 201 162 206 162 219V235Z" fill="url(#graphite)" filter="url(#relief)" stroke="url(#light)" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g opacity=".8">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" transform="translate(128 128) rotate(0) scale(0.985) translate(-128 -128)" stroke="url(#soft)" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" transform="translate(128 128) rotate(0) scale(0.994) translate(-128 -128)" stroke="url(#light)" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
 </svg>

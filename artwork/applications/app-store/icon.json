@@ -3,7 +3,7 @@
   "id": "application/app-store",
   "family": "application",
   "title": "App Store",
-  "description": "A striped glass canopy above a recessed shop entrance.",
+  "description": "Two frosted rails meet over a folded download chevron.",
   "source": "artwork.svg",
   "layers": {
     "body": {

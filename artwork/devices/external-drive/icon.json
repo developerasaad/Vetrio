@@ -3,7 +3,7 @@
   "id": "device/external-drive",
   "family": "device",
   "title": "External Drive",
-  "description": "A compact removable volume with a USB port.",
+  "description": "An amber volume carrying an inset USB trident.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [

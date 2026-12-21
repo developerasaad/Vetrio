@@ -61,3 +61,66 @@ numbers describe this environment only.
 
 ARM64, Windows, macOS, live Tilanux presentation and owner visual approval
 remain unverified. No release or operating system change is included.
+
+## Application and storage artwork
+
+The artwork revision covers five applications and four storage devices
+on the f05d632 pipeline. The renderer, tokens, IDs and aliases are unchanged.
+
+### Reference study
+
+Read Apple's [App icons guidance](https://developer.apple.com/design/human-interface-guidelines/app-icons)
+through its [structured source](https://developer.apple.com/tutorials/data/design/human-interface-guidelines/app-icons.json).
+The [WWDC25 icon session](https://developer.apple.com/videos/play/wwdc2025/220/)
+explains the use of front views, simple shapes and selective translucency.
+Vetrio supplies static artwork for Linux. It cannot reproduce live lighting
+from an Apple device.
+
+Reviewed [Basic Apple Guy's early comparison](https://basicappleguy.com/basicappleblog/macos-golden-gate-icon-comparison)
+and inspected the Beta 5 images in the [community reference archive](https://github.com/zagnut531/macOS-27-Icons).
+The archive represents a particular prerelease build. The working set
+included Finder, App Store, Disk Utility, DVD Player, Image Capture, Photo
+Booth, Activity Monitor, System Settings, Preview, Mail, TextEdit and Music.
+None of those files are package inputs. Camera uses the lens composition
+associated with [iOS Camera](https://www.iosicongallery.com/icons/camera-2025-10-20/).
+It is an interpretation for Vetrio's camera application.
+
+### Design decisions
+
+- File Manager keeps the ink smile. A folded white page sits behind a blue
+  tab. The two sheets share a baseline. Raising the minimum opacity of
+  the tab removed a diagonal seam in the sampled glass.
+- App Store has one rounded peak and a V in its crossbar. The earlier
+  square highlights drifted off the sloping strips. The new highlights
+  use the intersections of the crossbar and the two arms. Compact
+  artwork uses a separate clip for the thicker strokes.
+- Camera centers the lens on silver. Only the glass carries colour.
+- Disk Utility cradles a disk in an open spanner. The handle reaches the
+  bottom edge and the enclosure clips its shadow.
+- Disk Image Writer places the write control below the spindle. A central
+  arrow obscured the hub. Optical Disc shares the foil and has a clear hole.
+- The three drives use one case. The platter on the silver volume switches
+  to pale ink in Dark. The graphite SSD carries a chip and the amber
+  removable volume carries the connector mark.
+
+### Verification
+
+Built the nine IDs with the existing Debian 13 x86-64 libvetrio 1.0.0.
+Verified all 146 exports against the subset checksums. The two identity
+changes account for 40 files. All 106 outputs for the other seven icons
+match the reviewed profile study byte for byte.
+
+Viewed the 16, 24, 32, 48, 64 and 128 px Default rows, both appearances
+at 128 px, enlarged details and the 1024 px ICNS artwork. The optional
+SSD warning composite keeps the chip visible.
+
+All 12 optimization comparisons produced zero pixel difference. Rendered
+the 21 standalone SVGs and the warning composite independently with librsvg.
+Compared with resvg, the largest mean absolute RGBA channel difference at
+128 px was 1.548 out of 255 for Disk Image Writer. At 32 px the largest
+was 7.614 for compact File Manager. Edge smoothing differs between renderers.
+
+The C consumer, C++ native test executable and all 15 Python native tests
+passed locally against the installed library. The repository workflow
+covers the clean CMake build, CTest and full catalogue checks. A live
+Tilanux desktop review remains outstanding.

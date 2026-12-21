@@ -3,7 +3,7 @@
   "id": "device/optical-drive",
   "family": "device",
   "title": "Optical Disc",
-  "description": "Precision prismatic polycarbonate optical disc with iridescent sheen wedges.",
+  "description": "A clear spindle surrounded by a silver recording surface and two spectral bands.",
   "source": "artwork.svg",
   "layers": {
     "body": {

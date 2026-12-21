@@ -3,7 +3,7 @@
   "id": "device/hdd",
   "family": "device",
   "title": "Hard Drive",
-  "description": "A blue recording surface rests in a shallow silver volume.",
+  "description": "A silver drive with a recessed platter and concentric spindle.",
   "source": "artwork.svg",
   "layers": {
     "body": {

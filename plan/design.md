@@ -14,13 +14,13 @@ Inspect on both backgrounds. The target is an original collection informed by th
 
 | Group | Composition and review questions |
 | --- | --- |
-| File Manager | Build a distinctive blue file index from overlapping surfaces. Distinguish it from a folder and a document. Avoid a face or a wallet. |
-| App Store | Construct a marketplace symbol from architectural geometry. Retire the four tiles and stacked dashboard. |
-| Camera | Give the lens a precise iris, a deep pupil and restrained reflected colour. Omit camera hardware. |
+| File Manager | A translucent blue tab overlaps a white page with a folded corner. Keep the eyes clear of the fold. At compact sizes thicken the ink without shifting the face. |
+| App Store | Join two frosted strips at one rounded peak. Fold the crossbar into a downward V. Clip its two bright overlaps to the strips, including at compact sizes. |
+| Camera | Center a graphite lens on neutral silver. Confine the blue, violet and teal to the glass. Leave the pupil almost black. |
 | Color Picker | Make colour itself the subject. Use a continuous spectrum and one clear sampling point. |
 | Character Map | Draw the type. Check spacing and counters at compact size. Distinguish character selection from Dictionary. |
-| Disk Utility | Expose partition structure and a single inspection cue. Keep hardware details out. |
-| Disk Image Writer | Show the act of writing to a volume. Avoid repeating the utility symbol. Review related devices together. |
+| Disk Utility | A broad spanner meets the lower edge of the enclosure. Fit a pale circular disk between the jaws and keep its hub legible at 16 px. |
+| Disk Image Writer | Seat a write control below the spindle. Keep the arrow clear of the center hole and relate the foil to Optical Disc. |
 | Terminal | Balance a crisp prompt and cursor on a quiet ink field. Avoid chrome, neon and redundant framing. |
 | Video Player | Relate playback to motion through a distinct silhouette and overlapping light. Avoid the old isolated triangle. |
 
