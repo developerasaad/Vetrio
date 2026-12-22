@@ -260,8 +260,8 @@ jobs:
           retention-days: 30
 
   release:
-    name: Publish Vetrio v3.0.5
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == '8da23d761945d13e7e5e5450c1b6be39d825dc71' && github.event.head_commit.message == 'Publish Vetrio v3.0.5 after validation'
+    name: Publish Vetrio v3.0.6
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == 'b98eae4c6a615988f54e679adc359121a4cbd76a' && github.event.head_commit.message == 'Publish Vetrio v3.0.6 after validation'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -281,7 +281,7 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.5-assets.zip .)
+          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.6-assets.zip .)
           test "$(find assets/svg/folder -name '*.svg' | wc -l)" -eq 38
           test "$(find assets/svg/settings -name '*.svg' | wc -l)" -eq 92
           test "$(find assets/png -path '*/settings/*.png' | wc -l)" -eq 368
@@ -301,7 +301,7 @@ jobs:
           test "$(find assets/svg/action -name '*.svg' | wc -l)" -eq 640
           test "$(find assets/png -path '*/action/*.png' | wc -l)" -eq 1792
           jq -e '[.icons[] | select(.family == "action")] | length == 243' assets/catalogue.json
-          jq -e '.mappings | length == 1215' assets/compatibility/linux-names.json
+          jq -e '.mappings | length == 1277' assets/compatibility/linux-names.json
           test -s assets/svg/action/preview-pane--compact--dark--rtl.svg
           test -s assets/svg/action/disconnect-server.svg
           test -s assets/svg/action/reply-list--dark.svg
@@ -312,34 +312,42 @@ jobs:
             test -s "assets/svg/status/$state--dark.svg"
           done
           test -s assets/svg/status/keyboard-brightness--dark.svg
-          jq -e '.counts.canonicalConcepts == 522 and .counts.totalArtifacts == 8217' assets/catalogue.json
+          test "$(find assets/svg/device -name '*.svg' | wc -l)" -eq 244
+          test "$(find assets/png -path '*/device/*.png' | wc -l)" -eq 976
+          jq -e '[.icons[] | select(.family == "device")] | length == 59' assets/catalogue.json
+          for device in gpu docking-station printer printer--network partition partition--multiple; do
+            for suffix in "" --dark --compact --compact--dark; do
+              test -s "assets/svg/device/$device$suffix.svg"
+            done
+          done
+          jq -e '.counts.canonicalConcepts == 538 and .counts.totalArtifacts == 8641' assets/catalogue.json
           jq -e '[.mappings | keys[] | select(startswith("battery-level-"))] | length == 53' assets/compatibility/linux-names.json
           tar -tzf vetrio-linux-x86_64.tar.gz > /dev/null
-          sha256sum Vetrio-3.0.5-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
+          sha256sum Vetrio-3.0.6-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
           cat > notes.md <<'EOF'
-          Vetrio v3.0.5 adds 112 status drawings in Default and Dark. The collection now includes 522 icons, with 275 states across 64 status icons.
+          Vetrio v3.0.6 redraws all 43 existing devices and adds 16 more, including the GPU, docking station, USB receiver and fingerprint reader.
 
-          - Show cellular signal, secured Wi-Fi, Bluetooth pairing and SIM status.
-          - Display battery level while plugged in without charging, and track mouse, keyboard and phone batteries.
-          - Identify paused recordings, hardware microphone blocks, screen privacy and nighttime weather.
+          - Network printers and multiple partitions have dedicated variants. All 61 drawings include regular and compact artwork in Default and Dark.
+          - Existing device paths are unchanged. Install the updated compatibility maps for 62 new Linux lookup names.
+          - `multimedia-player` now selects the physical player. Use `application/music-player` for the music app.
 
-          All previous status files retain their paths and artwork. Update the compatibility maps alongside the artwork for 291 new Linux lookup names. See the [full list of additions](https://github.com/developerasaad/Vetrio/blob/v3.0.5/docs/status-plan.md).
+          See the [device guide](https://github.com/developerasaad/Vetrio/blob/v3.0.6/docs/devices.md) and [lookup changes](https://github.com/developerasaad/Vetrio/blob/v3.0.6/docs/device-plan.md).
 
           ## Downloads
-          - **Vetrio-3.0.5-assets.zip** contains 8,217 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
+          - **Vetrio-3.0.6-assets.zip** contains 8,641 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
           - **vetrio-linux-x86_64.tar.gz** contains the optional native library and development headers for Linux x86-64.
           - **SHA256SUMS** verifies both downloads.
 
-          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.5/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.5/LICENSE) before distribution. Commercial use requires written authorization.
+          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.6/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.6/LICENSE) before distribution. Commercial use requires written authorization.
           EOF
-          gh release create v3.0.5 --target "$GITHUB_SHA" --latest --title "Vetrio v3.0.5" --notes-file notes.md Vetrio-3.0.5-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
-          gh release view v3.0.5 --json isDraft,isPrerelease,assets,url | jq -e '
+          gh release create v3.0.6 --target "$GITHUB_SHA" --latest --title "Vetrio v3.0.6" --notes-file notes.md Vetrio-3.0.6-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
+          gh release view v3.0.6 --json isDraft,isPrerelease,assets,url | jq -e '
             select(.isDraft == false and .isPrerelease == false)
             | select((.assets | length) == 3 and all(.assets[]; .size > 0))
             | .url'
           mkdir verified
-          gh release download v3.0.5 --dir verified
+          gh release download v3.0.6 --dir verified
           cmp SHA256SUMS verified/SHA256SUMS
           (cd verified && sha256sum -c SHA256SUMS)
-          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v3.0.5
-          test "$(gh api "repos/$GH_REPO/git/ref/tags/v3.0.5" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v3.0.6
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v3.0.6" --jq .object.sha)" = "$GITHUB_SHA"
