@@ -18,21 +18,15 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Vetrio v3.0.4 adds [85 toolbar actions](docs/action-plan.md) in Default
-and Dark, bringing the collection to 243 actions. The additions cover
-file management, desktop controls, editing, playback, mail and calendars.
-All 158 previous actions retain their IDs and artwork.
+Vetrio v3.0.5 adds [112 status drawings](docs/status-plan.md) in Default
+and Dark. The menu bar can now show battery level while plugged in without
+charging, distinguish a paired Bluetooth device from a connected one,
+and show when a recording is paused.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/action-expansion-dark.png">
-  <img src="docs/images/action-expansion-default.png" width="100%" alt="The 85 toolbar actions added in Vetrio 3.0.4, including Extract Archive, Preview Pane and Reply to List">
-</picture>
+All previous status files retain their paths and artwork. Update the
+compatibility maps alongside the icons to use the 291 new Linux lookup names.
 
-Update the compatibility maps with the artwork to use all 124 new Linux
-lookup names. Preserve the [symbolic suffix](docs/coverage.md#toolbar-actions)
-for Run Command, Colour Picker and Print Preview.
-
-Download the [v3.0.4 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.4/Vetrio-3.0.4-assets.zip)
+Download the [v3.0.5 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.5/Vetrio-3.0.5-assets.zip)
 and extract it into a clean directory. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -62,6 +56,11 @@ Use `play.svg` or `play--dark.svg` in either reading direction. Use
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/actions-dark.png">
   <img src="docs/images/actions-default.png" width="100%" alt="File, storage, capture, playback and editing actions on sample toolbar buttons">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/action-expansion-dark.png">
+  <img src="docs/images/action-expansion-default.png" width="100%" alt="The 85 toolbar actions added in Vetrio 3.0.4, including Extract Archive, Preview Pane and Reply to List">
 </picture>
 
 The [64 status icons](docs/coverage.md#menu-bar-status) cover 275 states in
@@ -94,9 +93,7 @@ Keyboard Layout and Open-Source Licenses.
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
-[Download Vetrio v3.0.4](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.4) for the stable collection, native library and checksums.
-The counts here describe main. The [112 additional status drawings](docs/status-plan.md)
-are newer than that archive.
+[Download Vetrio v3.0.5](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.5) for the stable collection, native library and checksums.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -129,7 +126,7 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The stable v3.0.4 artwork release uses Design 3.0.0. The Python pipeline
+The stable v3.0.5 artwork release uses Design 3.0.0. The Python pipeline
 has its own version (0.2.0), and the native library uses ABI 1.
 
 On Debian 13 with Python 3.11 or later, build the native library before
