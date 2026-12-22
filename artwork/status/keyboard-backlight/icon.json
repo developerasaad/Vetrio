@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/keyboard-backlight",
+  "family": "status",
+  "title": "Keyboard Backlight",
+  "description": "Keyboard Backlight indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "keyboard",
+    "backlight"
+  ],
+  "defaultState": "medium",
+  "states": {
+    "off": {
+      "description": "Off.",
+      "hideLayers": [
+        "state-medium"
+      ]
+    },
+    "medium": {
+      "description": "Medium.",
+      "hideLayers": [
+        "state-off"
+      ]
+    }
+  }
+}

@@ -363,3 +363,13 @@ All 584 SVGs and 1,632 PNGs matched byte for byte. The 19 additions
 contribute 56 SVGs and 160 PNGs, including six compact masters and two
 directional controls. The catalogue describes stock commands. Desktop
 placement and actual Tilanux menu bindings remain outside this review.
+
+## Status expansion
+
+The [Colloid inventory](https://github.com/vinceliuice/Colloid-icon-theme/tree/ceac6608ecd0e40025cbc2ebbd32bf0e0f4ebc6a)
+supplied lookup names. See [status decisions](../../docs/status-plan.md).
+Compared both appearances of all 14 studies at 15, 21, 22, 32 and 96 px.
+The integrated renders matched. Inspected all 112 additions in both
+appearances, including the 21 px battery in a 15 px row. All 326 SVGs
+and 978 PNGs from the previous status collection matched byte for byte.
+Live placement in Tilanux remains open.

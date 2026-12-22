@@ -17,6 +17,8 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 2. Read [the visual system](../../../docs/design.md) and the relevant
    section of [coverage](../../../docs/coverage.md). Inspect current
    descriptors, source drawings and mappings before proposing a new ID.
+   For status, compare the [reference states](../../../docs/status.md)
+   and check [lookup decisions](../../../docs/status-plan.md).
    For actions, apply [the drawing guide](../../../docs/actions.md).
    Use [the action plan](../../../docs/action-plan.md) to find open
    questions. A study entry grants no approval to draw or ship it.

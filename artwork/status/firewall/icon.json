@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "status/firewall",
+  "family": "status",
+  "title": "Firewall",
+  "description": "Firewall indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "firewall"
+  ],
+  "defaultState": "normal",
+  "states": {
+    "normal": {
+      "description": "Normal.",
+      "hideLayers": [
+        "state-error",
+        "state-panic",
+        "state-shields-up"
+      ]
+    },
+    "error": {
+      "description": "Error.",
+      "hideLayers": [
+        "state-normal",
+        "state-panic",
+        "state-shields-up"
+      ]
+    },
+    "panic": {
+      "description": "Panic.",
+      "hideLayers": [
+        "state-normal",
+        "state-error",
+        "state-shields-up"
+      ]
+    },
+    "shields-up": {
+      "description": "Shields up.",
+      "hideLayers": [
+        "state-normal",
+        "state-error",
+        "state-panic"
+      ]
+    }
+  }
+}

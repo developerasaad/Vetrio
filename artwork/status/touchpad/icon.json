@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "status/touchpad",
+  "family": "status",
+  "title": "Touchpad",
+  "description": "Touchpad indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "touchpad"
+  ],
+  "defaultState": "on",
+  "states": {
+    "on": {
+      "description": "On.",
+      "hideLayers": [
+        "state-off"
+      ]
+    },
+    "off": {
+      "description": "Off.",
+      "hideLayers": [
+        "state-on"
+      ]
+    }
+  }
+}

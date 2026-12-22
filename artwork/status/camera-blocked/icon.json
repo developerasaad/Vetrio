@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/camera-blocked",
+  "family": "status",
+  "title": "Camera Blocked",
+  "description": "Camera blocked by hardware.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "camera",
+    "blocked"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/num-lock",
+  "family": "status",
+  "title": "Num Lock",
+  "description": "Numeric keypad enabled.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "num",
+    "lock"
+  ]
+}

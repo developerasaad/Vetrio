@@ -18,7 +18,13 @@
         "state-searching",
         "state-connecting",
         "state-limited",
-        "state-authentication"
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
       ]
     },
     "low": {
@@ -31,7 +37,13 @@
         "state-searching",
         "state-connecting",
         "state-limited",
-        "state-authentication"
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
       ]
     },
     "medium": {
@@ -44,7 +56,13 @@
         "state-searching",
         "state-connecting",
         "state-limited",
-        "state-authentication"
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
       ]
     },
     "full": {
@@ -57,7 +75,13 @@
         "state-searching",
         "state-connecting",
         "state-limited",
-        "state-authentication"
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
       ]
     },
     "off": {
@@ -70,7 +94,13 @@
         "state-searching",
         "state-connecting",
         "state-limited",
-        "state-authentication"
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
       ]
     },
     "searching": {
@@ -83,7 +113,13 @@
         "state-off",
         "state-connecting",
         "state-limited",
-        "state-authentication"
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
       ]
     },
     "connecting": {
@@ -96,7 +132,13 @@
         "state-off",
         "state-searching",
         "state-limited",
-        "state-authentication"
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
       ]
     },
     "limited": {
@@ -109,7 +151,13 @@
         "state-off",
         "state-searching",
         "state-connecting",
-        "state-authentication"
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
       ]
     },
     "authentication": {
@@ -122,7 +170,127 @@
         "state-off",
         "state-searching",
         "state-connecting",
-        "state-limited"
+        "state-limited",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
+      ]
+    },
+    "secured-none": {
+      "description": "Secured Wi-Fi, none signal.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
+      ]
+    },
+    "limited-none": {
+      "description": "Limited Wi-Fi, none signal.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication",
+        "state-secured-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
+      ]
+    },
+    "secured-low": {
+      "description": "Secured Wi-Fi, low signal.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-limited-low",
+        "state-secured-medium",
+        "state-limited-medium"
+      ]
+    },
+    "limited-low": {
+      "description": "Limited Wi-Fi, low signal.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-secured-medium",
+        "state-limited-medium"
+      ]
+    },
+    "secured-medium": {
+      "description": "Secured Wi-Fi, medium signal.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-limited-medium"
+      ]
+    },
+    "limited-medium": {
+      "description": "Limited Wi-Fi, medium signal.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication",
+        "state-secured-none",
+        "state-limited-none",
+        "state-secured-low",
+        "state-limited-low",
+        "state-secured-medium"
       ]
     }
   },

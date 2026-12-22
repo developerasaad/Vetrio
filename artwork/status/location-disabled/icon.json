@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/location-disabled",
+  "family": "status",
+  "title": "Location Disabled",
+  "description": "Location services disabled.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "location",
+    "disabled"
+  ]
+}

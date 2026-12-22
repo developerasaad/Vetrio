@@ -58,4 +58,63 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
       <circle cx="12" cy="19" r="2.1" fill="#1F2630"/>
     </g>
   </g>
+  <g id="state-low" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(-2.65 1.25) scale(.9)">
+      <g>
+        <rect x="8.2" y="1.6" width="7.6" height="13" rx="3.8" fill="#1F2630"/>
+        <path fill="none" stroke="#1F2630" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" d="M5 10.5V11A7 7 0 0 0 19 11V10.5M12 18V21.5M8.7 21.5H15.3"/>
+      </g>
+    </g>
+    <g opacity=".25">
+      <path d="M17.6 6.8q2.35 3.3 0 6.6" fill="none" stroke="#1F2630" stroke-width="1.95"/>
+      <path d="M20.4 4q4.45 6.1 0 12.2" fill="none" stroke="#1F2630" stroke-width="1.95"/>
+    </g>
+  </g>
+  <g id="state-medium" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(-2.65 1.25) scale(.9)">
+      <g>
+        <rect x="8.2" y="1.6" width="7.6" height="13" rx="3.8" fill="#1F2630"/>
+        <path fill="none" stroke="#1F2630" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" d="M5 10.5V11A7 7 0 0 0 19 11V10.5M12 18V21.5M8.7 21.5H15.3"/>
+      </g>
+    </g>
+    <path d="M17.6 6.8q2.35 3.3 0 6.6" fill="none" stroke="#1F2630" stroke-width="1.95"/>
+    <g opacity=".25">
+      <path d="M20.4 4q4.45 6.1 0 12.2" fill="none" stroke="#1F2630" stroke-width="1.95"/>
+    </g>
+  </g>
+  <g id="state-high" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(-2.65 1.25) scale(.9)">
+      <g>
+        <rect x="8.2" y="1.6" width="7.6" height="13" rx="3.8" fill="#1F2630"/>
+        <path fill="none" stroke="#1F2630" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" d="M5 10.5V11A7 7 0 0 0 19 11V10.5M12 18V21.5M8.7 21.5H15.3"/>
+      </g>
+    </g>
+    <path d="M17.6 6.8q2.35 3.3 0 6.6" fill="none" stroke="#1F2630" stroke-width="1.95"/>
+    <path d="M20.4 4q4.45 6.1 0 12.2" fill="none" stroke="#1F2630" stroke-width="1.95"/>
+  </g>
+  <g id="state-hardware-blocked" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="hardware-blocked-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <circle cx="17.9" cy="17.7" r="6.8" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#hardware-blocked-cutout)">
+      <g transform="translate(-1.6 0)">
+        <g>
+          <rect x="8.2" y="1.6" width="7.6" height="13" rx="3.8" fill="#1F2630"/>
+          <path fill="none" stroke="#1F2630" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" d="M5 10.5V11A7 7 0 0 0 19 11V10.5M12 18V21.5M8.7 21.5H15.3"/>
+        </g>
+      </g>
+    </g>
+    <defs>
+      <mask id="hardware-blocked-bar" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <path d="M15.4 17.7h5" fill="none" stroke="black" stroke-width="2"/>
+      </mask>
+    </defs>
+    <g mask="url(#hardware-blocked-bar)">
+      <rect x="12.8" y="12.6" width="10.2" height="10.2" rx="5.1" fill="#1F2630"/>
+    </g>
+  </g>
 </svg>

@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 503 canonical concepts. Each family is defined in
+Ten families cover the 522 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -233,6 +233,8 @@ signals denied access. Keep the backing inside the SVG so the host only
 needs to place the overlay.
 
 ## Menu bar symbols
+
+Use the [status guide](status.md) for reference drawings and small-size checks.
 
 Draw on a 24-unit square and check the silhouette at 15 px. Reserve a
 21 px wide slot for the battery. Center its square canvas at 21 px and

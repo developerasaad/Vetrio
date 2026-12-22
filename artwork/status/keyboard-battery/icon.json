@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "status/keyboard-battery",
+  "family": "status",
+  "title": "Keyboard Battery",
+  "description": "Keyboard Battery indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "keyboard",
+    "battery"
+  ],
+  "defaultState": "full",
+  "states": {
+    "empty": {
+      "description": "Keyboard battery, empty.",
+      "hideLayers": [
+        "state-caution",
+        "state-low",
+        "state-medium",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "caution": {
+      "description": "Keyboard battery, caution.",
+      "hideLayers": [
+        "state-empty",
+        "state-low",
+        "state-medium",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "low": {
+      "description": "Keyboard battery, low.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-medium",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "medium": {
+      "description": "Keyboard battery, medium.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-low",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "good": {
+      "description": "Keyboard battery, good.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-low",
+        "state-medium",
+        "state-full"
+      ]
+    },
+    "full": {
+      "description": "Keyboard battery, full.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-low",
+        "state-medium",
+        "state-good"
+      ]
+    }
+  }
+}

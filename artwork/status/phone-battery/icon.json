@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "status/phone-battery",
+  "family": "status",
+  "title": "Phone Battery",
+  "description": "Phone Battery indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "phone",
+    "battery"
+  ],
+  "defaultState": "full",
+  "states": {
+    "empty": {
+      "description": "Phone battery, empty.",
+      "hideLayers": [
+        "state-caution",
+        "state-low",
+        "state-medium",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "caution": {
+      "description": "Phone battery, caution.",
+      "hideLayers": [
+        "state-empty",
+        "state-low",
+        "state-medium",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "low": {
+      "description": "Phone battery, low.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-medium",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "medium": {
+      "description": "Phone battery, medium.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-low",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "good": {
+      "description": "Phone battery, good.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-low",
+        "state-medium",
+        "state-full"
+      ]
+    },
+    "full": {
+      "description": "Phone battery, full.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-low",
+        "state-medium",
+        "state-good"
+      ]
+    }
+  }
+}

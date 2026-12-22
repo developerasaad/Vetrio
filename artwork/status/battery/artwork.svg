@@ -39,5 +39,20 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
         <path fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" d="M10 10V7M14 10V7"/>
       </g>
     </g>
+    <g id="plugged" stroke-linecap="round" stroke-linejoin="round">
+      <g id="plug-ink">
+        <path fill="#1F2630" fill-rule="evenodd" d="M18.4 10.3h7v1.9q0 2.7-2.55 3.05v2h-1.9v-2Q18.4 14.9 18.4 12.2Z"/>
+        <path d="M20.1 10.5V7.4m3.6 3.1V7.4" fill="none" stroke="#1F2630" stroke-width="1.7"/>
+      </g>
+      <defs id="plug-inverse">
+        <mask maskUnits="userSpaceOnUse" x="0" y="0" width="34" height="24" id="plug-cutout">
+          <rect x="0" y="0" width="34" height="24" rx="0" fill="white"/>
+          <g transform="translate(-10 0)">
+            <path fill="black" fill-rule="evenodd" d="M18.4 10.3h7v1.9q0 2.7-2.55 3.05v2h-1.9v-2Q18.4 14.9 18.4 12.2Z"/>
+            <path d="M20.1 10.5V7.4m3.6 3.1V7.4" fill="none" stroke="black" stroke-width="1.7"/>
+          </g>
+        </mask>
+      </defs>
+    </g>
   </g>
 </svg>

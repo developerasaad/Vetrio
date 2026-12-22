@@ -1,0 +1,36 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-empty" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5.5" y="1.7" width="13" height="20.6" rx="3.4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <path d="M10.5 5h3" fill="none" stroke="#1F2630" stroke-width="1.65"/>
+  </g>
+  <g id="state-caution" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5.5" y="1.7" width="13" height="20.6" rx="3.4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <path d="M10.5 5h3" fill="none" stroke="#1F2630" stroke-width="1.65"/>
+    <rect x="7.7" y="17.8" width="8.6" height="2.3" rx="1.35" fill="#EF4148"/>
+  </g>
+  <g id="state-low" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5.5" y="1.7" width="13" height="20.6" rx="3.4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <path d="M10.5 5h3" fill="none" stroke="#1F2630" stroke-width="1.65"/>
+    <rect x="7.7" y="15.5" width="8.6" height="4.6" rx="1.35" fill="#E6A211"/>
+  </g>
+  <g id="state-medium" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5.5" y="1.7" width="13" height="20.6" rx="3.4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <path d="M10.5 5h3" fill="none" stroke="#1F2630" stroke-width="1.65"/>
+    <rect x="7.7" y="12.9" width="8.6" height="7.2" rx="1.35" fill="#1F2630"/>
+  </g>
+  <g id="state-good" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5.5" y="1.7" width="13" height="20.6" rx="3.4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <path d="M10.5 5h3" fill="none" stroke="#1F2630" stroke-width="1.65"/>
+    <rect x="7.7" y="10.0" width="8.6" height="10.1" rx="1.35" fill="#1F2630"/>
+  </g>
+  <g id="state-full" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5.5" y="1.7" width="13" height="20.6" rx="3.4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <path d="M10.5 5h3" fill="none" stroke="#1F2630" stroke-width="1.65"/>
+    <rect x="7.7" y="6.55" width="8.6" height="13.55" rx="1.35" fill="#1F2630"/>
+  </g>
+</svg>

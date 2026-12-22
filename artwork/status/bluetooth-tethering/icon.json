@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "status/bluetooth-tethering",
+  "family": "status",
+  "title": "Bluetooth Tethering",
+  "description": "Bluetooth Tethering indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "bluetooth",
+    "tethering"
+  ],
+  "defaultState": "available",
+  "states": {
+    "available": {
+      "description": "Available.",
+      "hideLayers": [
+        "state-active",
+        "state-inactive",
+        "state-secured"
+      ]
+    },
+    "active": {
+      "description": "Active.",
+      "hideLayers": [
+        "state-available",
+        "state-inactive",
+        "state-secured"
+      ]
+    },
+    "inactive": {
+      "description": "Inactive.",
+      "hideLayers": [
+        "state-available",
+        "state-active",
+        "state-secured"
+      ]
+    },
+    "secured": {
+      "description": "Secured.",
+      "hideLayers": [
+        "state-available",
+        "state-active",
+        "state-inactive"
+      ]
+    }
+  }
+}

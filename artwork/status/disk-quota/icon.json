@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "status/disk-quota",
+  "family": "status",
+  "title": "Disk Quota",
+  "description": "Disk Quota indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "disk",
+    "quota"
+  ],
+  "defaultState": "normal",
+  "states": {
+    "normal": {
+      "description": "Storage quota usage, normal.",
+      "hideLayers": [
+        "state-low",
+        "state-high",
+        "state-critical"
+      ]
+    },
+    "low": {
+      "description": "Storage quota usage, low.",
+      "hideLayers": [
+        "state-normal",
+        "state-high",
+        "state-critical"
+      ]
+    },
+    "high": {
+      "description": "Storage quota usage, high.",
+      "hideLayers": [
+        "state-normal",
+        "state-low",
+        "state-critical"
+      ]
+    },
+    "critical": {
+      "description": "Storage quota usage, critical.",
+      "hideLayers": [
+        "state-normal",
+        "state-low",
+        "state-high"
+      ]
+    }
+  }
+}

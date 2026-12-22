@@ -36,6 +36,8 @@ permission before submitting files.
 
 ## Choose the right workflow
 
+For menu bar work, read [Drawing status symbols](docs/status.md) and
+check the [status inventory](docs/status-plan.md).
 For toolbar changes, start with [Drawing toolbar actions](docs/actions.md).
 Check [the action plan](docs/action-plan.md) before adding a name.
 The [repository skill](.agents/skills/vetrio-icons/SKILL.md) points coding

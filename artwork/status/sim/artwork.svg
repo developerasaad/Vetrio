@@ -1,0 +1,26 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-locked" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="locked-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="12.5" y="8" width="11" height="14" rx="4" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#locked-cutout)">
+      <path d="M5 19V5q0-2.7 2.7-2.7h6.1l5.1 5.1v2.1M5 19q0 2.4 2.5 2.4H11M8.7 8.3v4.8" fill="none" stroke="#1F2630" stroke-width="2"/>
+    </g>
+    <g transform="translate(10.5 9.1) scale(0.6)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path d="M7.3 10V7.5a4.7 4.7 0 0 1 9.4 0V10" fill="none" stroke="#1F2630" stroke-width="2.6"/>
+    </g>
+  </g>
+  <g id="state-missing" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 19V5q0-2.7 2.7-2.7h6.1l5.1 5.1v2.1M5 19q0 2.4 2.5 2.4H11M8.7 8.3v4.8" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <path d="M14 14l7 7m0-7-7 7" fill="none" stroke="#1F2630" stroke-width="2.45"/>
+  </g>
+</svg>

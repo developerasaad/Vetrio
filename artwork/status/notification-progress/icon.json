@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/notification-progress",
+  "family": "status",
+  "title": "Notification Progress",
+  "description": "Notification Progress indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "notification",
+    "progress"
+  ],
+  "defaultState": "inactive",
+  "states": {
+    "inactive": {
+      "description": "Inactive.",
+      "hideLayers": [
+        "state-active"
+      ]
+    },
+    "active": {
+      "description": "Active.",
+      "hideLayers": [
+        "state-inactive"
+      ]
+    }
+  }
+}

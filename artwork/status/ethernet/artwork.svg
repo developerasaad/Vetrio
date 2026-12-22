@@ -57,4 +57,20 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
     <circle cx="12" cy="12" r="1.5" fill="#1F2630"/>
     <circle cx="17.5" cy="12" r="1.5" fill="#1F2630"/>
   </g>
+  <g id="state-secured" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="secured-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="11.8" y="10.5" width="13" height="14" rx="4.7" fill="black"/>
+        <path d="M7.4 8V13M12 8V10M16.6 8V9" fill="none" stroke="black" stroke-width="2.2"/>
+      </mask>
+    </defs>
+    <g mask="url(#secured-cutout)">
+      <path fill="#1F2630" d="M5 4H19Q22 4 22 7V16Q22 18 20 18H16V20.3H8V18H4Q2 18 2 16V7Q2 4 5 4Z"/>
+    </g>
+    <g transform="translate(11.4 10.25) scale(0.56)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path d="M7.3 10V7.5a4.7 4.7 0 0 1 9.4 0V10" fill="none" stroke="#1F2630" stroke-width="2.6"/>
+    </g>
+  </g>
 </svg>

@@ -82,16 +82,52 @@
     "audio-headset": "device/headset",
     "audio-headset-symbolic": "status/headset",
     "audio-input-microphone": "device/microphone",
+    "audio-input-microphone-high": {
+      "id": "status/microphone",
+      "state": "high"
+    },
+    "audio-input-microphone-high-symbolic": {
+      "id": "status/microphone",
+      "state": "high"
+    },
+    "audio-input-microphone-low": {
+      "id": "status/microphone",
+      "state": "low"
+    },
+    "audio-input-microphone-low-symbolic": {
+      "id": "status/microphone",
+      "state": "low"
+    },
+    "audio-input-microphone-medium": {
+      "id": "status/microphone",
+      "state": "medium"
+    },
+    "audio-input-microphone-medium-symbolic": {
+      "id": "status/microphone",
+      "state": "medium"
+    },
     "audio-interface": "device/audio-interface",
     "audio-recorder": "application/sound-recorder",
+    "audio-recorder-paused": {
+      "id": "status/recording",
+      "state": "paused"
+    },
     "audio-speakers": "device/speaker",
     "audio-volume-high": {
       "id": "status/volume",
       "state": "high"
     },
+    "audio-volume-high-danger": {
+      "id": "status/volume",
+      "state": "danger"
+    },
     "audio-volume-high-symbolic": {
       "id": "status/volume",
       "state": "high"
+    },
+    "audio-volume-high-warning": {
+      "id": "status/volume",
+      "state": "warning"
     },
     "audio-volume-low": {
       "id": "status/volume",
@@ -134,6 +170,22 @@
       "state": "zero"
     },
     "audio-x-generic": "document/audio",
+    "auth-sim-locked": {
+      "id": "status/sim",
+      "state": "locked"
+    },
+    "auth-sim-locked-symbolic": {
+      "id": "status/sim",
+      "state": "locked"
+    },
+    "auth-sim-missing": {
+      "id": "status/sim",
+      "state": "missing"
+    },
+    "auth-sim-missing-symbolic": {
+      "id": "status/sim",
+      "state": "missing"
+    },
     "battery": {
       "id": "status/battery",
       "state": "full"
@@ -174,6 +226,10 @@
       "id": "status/battery",
       "state": "level-0-charging"
     },
+    "battery-level-0-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-0-plugged-in"
+    },
     "battery-level-0-symbolic": {
       "id": "status/battery",
       "state": "empty"
@@ -185,6 +241,10 @@
     "battery-level-10-charging-symbolic": {
       "id": "status/battery",
       "state": "level-10-charging"
+    },
+    "battery-level-10-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-10-plugged-in"
     },
     "battery-level-10-saver-symbolic": {
       "id": "status/battery",
@@ -202,6 +262,10 @@
       "id": "status/battery",
       "state": "level-100-charging"
     },
+    "battery-level-100-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-100-plugged-in"
+    },
     "battery-level-100-saver-symbolic": {
       "id": "status/battery",
       "state": "level-100-saver"
@@ -217,6 +281,10 @@
     "battery-level-20-charging-symbolic": {
       "id": "status/battery",
       "state": "level-20-charging"
+    },
+    "battery-level-20-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-20-plugged-in"
     },
     "battery-level-20-saver-symbolic": {
       "id": "status/battery",
@@ -234,6 +302,10 @@
       "id": "status/battery",
       "state": "level-30-charging"
     },
+    "battery-level-30-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-30-plugged-in"
+    },
     "battery-level-30-saver-symbolic": {
       "id": "status/battery",
       "state": "level-30-saver"
@@ -249,6 +321,10 @@
     "battery-level-40-charging-symbolic": {
       "id": "status/battery",
       "state": "level-40-charging"
+    },
+    "battery-level-40-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-40-plugged-in"
     },
     "battery-level-40-saver-symbolic": {
       "id": "status/battery",
@@ -266,6 +342,10 @@
       "id": "status/battery",
       "state": "level-50-charging"
     },
+    "battery-level-50-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-50-plugged-in"
+    },
     "battery-level-50-saver-symbolic": {
       "id": "status/battery",
       "state": "level-50-saver"
@@ -281,6 +361,10 @@
     "battery-level-60-charging-symbolic": {
       "id": "status/battery",
       "state": "level-60-charging"
+    },
+    "battery-level-60-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-60-plugged-in"
     },
     "battery-level-60-saver-symbolic": {
       "id": "status/battery",
@@ -298,6 +382,10 @@
       "id": "status/battery",
       "state": "charging"
     },
+    "battery-level-70-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-70-plugged-in"
+    },
     "battery-level-70-saver-symbolic": {
       "id": "status/battery",
       "state": "level-70-saver"
@@ -314,6 +402,10 @@
       "id": "status/battery",
       "state": "level-80-charging"
     },
+    "battery-level-80-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-80-plugged-in"
+    },
     "battery-level-80-saver-symbolic": {
       "id": "status/battery",
       "state": "level-80-saver"
@@ -329,6 +421,10 @@
     "battery-level-90-charging-symbolic": {
       "id": "status/battery",
       "state": "level-90-charging"
+    },
+    "battery-level-90-plugged-in-symbolic": {
+      "id": "status/battery",
+      "state": "level-90-plugged-in"
     },
     "battery-level-90-saver-symbolic": {
       "id": "status/battery",
@@ -349,6 +445,22 @@
     "battery-missing-symbolic": {
       "id": "status/battery",
       "state": "missing"
+    },
+    "battery-profile-performance": {
+      "id": "status/power-mode",
+      "state": "performance"
+    },
+    "battery-profile-performance-symbolic": {
+      "id": "status/power-mode",
+      "state": "performance"
+    },
+    "battery-profile-powersave": {
+      "id": "status/power-mode",
+      "state": "saver"
+    },
+    "battery-profile-powersave-symbolic": {
+      "id": "status/power-mode",
+      "state": "saver"
     },
     "battery-unknown-symbolic": {
       "id": "status/battery",
@@ -379,6 +491,30 @@
       "id": "status/bluetooth",
       "state": "off"
     },
+    "bluetooth-disconnected": {
+      "id": "status/bluetooth",
+      "state": "on"
+    },
+    "bluetooth-disconnected-symbolic": {
+      "id": "status/bluetooth",
+      "state": "on"
+    },
+    "bluetooth-hardware-disabled": {
+      "id": "status/bluetooth",
+      "state": "hardware-blocked"
+    },
+    "bluetooth-hardware-disabled-symbolic": {
+      "id": "status/bluetooth",
+      "state": "hardware-blocked"
+    },
+    "bluetooth-paired": {
+      "id": "status/bluetooth",
+      "state": "paired"
+    },
+    "bluetooth-paired-symbolic": {
+      "id": "status/bluetooth",
+      "state": "paired"
+    },
     "bluetooth-symbolic": {
       "id": "status/bluetooth",
       "state": "on"
@@ -400,6 +536,9 @@
     "call-stop-symbolic": "action/call-stop",
     "camera-disabled": "status/camera-disabled",
     "camera-disabled-symbolic": "status/camera-disabled",
+    "camera-hardware-disabled": "status/camera-blocked",
+    "camera-hardware-disabled-symbolic": "status/camera-blocked",
+    "camera-off": "status/camera-disabled",
     "camera-on": "status/camera-active",
     "camera-photo": "device/camera",
     "camera-photo-symbolic": "device/camera",
@@ -428,6 +567,30 @@
     "dialog-warning": "status/warning",
     "dialog-warning-symbolic": "status/warning",
     "disk-image-writer": "application/disk-image-writer",
+    "disk-quota": {
+      "id": "status/disk-quota",
+      "state": "normal"
+    },
+    "disk-quota-critical": {
+      "id": "status/disk-quota",
+      "state": "critical"
+    },
+    "disk-quota-high": {
+      "id": "status/disk-quota",
+      "state": "high"
+    },
+    "disk-quota-low": {
+      "id": "status/disk-quota",
+      "state": "low"
+    },
+    "display-brightness-off": {
+      "id": "status/brightness",
+      "state": "off"
+    },
+    "display-brightness-off-symbolic": {
+      "id": "status/brightness",
+      "state": "off"
+    },
     "display-brightness-symbolic": {
       "id": "status/brightness",
       "state": "high"
@@ -566,6 +729,22 @@
     "file-roller": "application/archive-manager",
     "find-location": "action/location",
     "find-location-symbolic": "action/location",
+    "firewall-applet": {
+      "id": "status/firewall",
+      "state": "normal"
+    },
+    "firewall-applet-error": {
+      "id": "status/firewall",
+      "state": "error"
+    },
+    "firewall-applet-panic": {
+      "id": "status/firewall",
+      "state": "panic"
+    },
+    "firewall-applet-shields_up": {
+      "id": "status/firewall",
+      "state": "shields-up"
+    },
     "focus": "status/focus",
     "focus-symbolic": "status/focus",
     "folder": "folder/folder",
@@ -689,9 +868,33 @@
     "input-gamepad": "device/gamepad",
     "input-gaming": "device/gamepad",
     "input-keyboard": "device/keyboard",
+    "input-keyboard-capslock": "status/caps-lock",
+    "input-keyboard-capslock-symbolic": "status/caps-lock",
+    "input-keyboard-numlock": "status/num-lock",
+    "input-keyboard-numlock-symbolic": "status/num-lock",
+    "input-keyboard-virtual": {
+      "id": "status/virtual-keyboard",
+      "state": "on"
+    },
+    "input-keyboard-virtual-off": {
+      "id": "status/virtual-keyboard",
+      "state": "off"
+    },
+    "input-keyboard-virtual-on": {
+      "id": "status/virtual-keyboard",
+      "state": "on"
+    },
     "input-mouse": "device/mouse",
     "input-tablet": "device/graphics-tablet",
     "input-touchpad": "device/touchpad",
+    "input-touchpad-off": {
+      "id": "status/touchpad",
+      "state": "off"
+    },
+    "input-touchpad-on": {
+      "id": "status/touchpad",
+      "state": "on"
+    },
     "insert-image": "action/insert-image",
     "insert-image-symbolic": "action/insert-image",
     "insert-link": "action/link",
@@ -704,8 +907,52 @@
     "internet-mail": "application/mail",
     "internet-web-browser": "application/browser",
     "kate": "application/text-editor",
+    "keyboard-battery-caution": {
+      "id": "status/keyboard-battery",
+      "state": "caution"
+    },
+    "keyboard-battery-empty": {
+      "id": "status/keyboard-battery",
+      "state": "empty"
+    },
+    "keyboard-battery-full": {
+      "id": "status/keyboard-battery",
+      "state": "full"
+    },
+    "keyboard-battery-good": {
+      "id": "status/keyboard-battery",
+      "state": "good"
+    },
+    "keyboard-battery-low": {
+      "id": "status/keyboard-battery",
+      "state": "low"
+    },
+    "keyboard-battery-medium": {
+      "id": "status/keyboard-battery",
+      "state": "medium"
+    },
     "keyboard-brightness": "status/keyboard-brightness",
+    "keyboard-brightness-high": "status/keyboard-brightness",
+    "keyboard-brightness-high-symbolic": "status/keyboard-brightness",
+    "keyboard-brightness-medium": {
+      "id": "status/keyboard-backlight",
+      "state": "medium"
+    },
+    "keyboard-brightness-medium-symbolic": {
+      "id": "status/keyboard-backlight",
+      "state": "medium"
+    },
+    "keyboard-brightness-off": {
+      "id": "status/keyboard-backlight",
+      "state": "off"
+    },
+    "keyboard-brightness-off-symbolic": {
+      "id": "status/keyboard-backlight",
+      "state": "off"
+    },
     "keyboard-brightness-symbolic": "status/keyboard-brightness",
+    "keyboard-caps-lock": "status/caps-lock",
+    "keyboard-caps-lock-symbolic": "status/caps-lock",
     "keyboard-layout": "status/keyboard-layout",
     "keyboard-layout-symbolic": "status/keyboard-layout",
     "konsole": "application/terminal",
@@ -715,6 +962,10 @@
     "list-remove": "action/remove",
     "list-remove-symbolic": "action/remove",
     "list-remove-user": "action/user-remove",
+    "location-active": "status/location-active",
+    "location-active-symbolic": "status/location-active",
+    "location-disabled": "status/location-disabled",
+    "location-disabled-symbolic": "status/location-disabled",
     "location-services-active": "status/location-active",
     "mail-archive": "action/archive-mail",
     "mail-archive-symbolic": "action/archive-mail",
@@ -806,6 +1057,8 @@
     "media-playlist-append": "action/queue-append",
     "media-playlist-append-next": "action/play-next",
     "media-playlist-repeat": "action/repeat",
+    "media-playlist-repeat-one": "action/repeat-one",
+    "media-playlist-repeat-one-symbolic": "action/repeat-one",
     "media-playlist-repeat-song": "action/repeat-one",
     "media-playlist-repeat-song-symbolic": "action/repeat-one",
     "media-playlist-repeat-symbolic": "action/repeat",
@@ -843,9 +1096,33 @@
       "id": "status/microphone",
       "state": "muted"
     },
+    "microphone-hardware-disabled": {
+      "id": "status/microphone",
+      "state": "hardware-blocked"
+    },
+    "microphone-hardware-disabled-symbolic": {
+      "id": "status/microphone",
+      "state": "hardware-blocked"
+    },
     "microphone-sensitivity-high-symbolic": {
       "id": "status/microphone",
       "state": "on"
+    },
+    "microphone-sensitivity-low": {
+      "id": "status/microphone",
+      "state": "low"
+    },
+    "microphone-sensitivity-low-symbolic": {
+      "id": "status/microphone",
+      "state": "low"
+    },
+    "microphone-sensitivity-medium": {
+      "id": "status/microphone",
+      "state": "medium"
+    },
+    "microphone-sensitivity-medium-symbolic": {
+      "id": "status/microphone",
+      "state": "medium"
     },
     "microphone-sensitivity-muted-symbolic": {
       "id": "status/microphone",
@@ -856,12 +1133,276 @@
     "monitor": "device/display",
     "mount-archive": "action/archive-mount",
     "mount-archive-symbolic": "action/archive-mount",
+    "mouse-battery-caution": {
+      "id": "status/mouse-battery",
+      "state": "caution"
+    },
+    "mouse-battery-empty": {
+      "id": "status/mouse-battery",
+      "state": "empty"
+    },
+    "mouse-battery-full": {
+      "id": "status/mouse-battery",
+      "state": "full"
+    },
+    "mouse-battery-good": {
+      "id": "status/mouse-battery",
+      "state": "good"
+    },
+    "mouse-battery-low": {
+      "id": "status/mouse-battery",
+      "state": "low"
+    },
+    "mouse-battery-medium": {
+      "id": "status/mouse-battery",
+      "state": "medium"
+    },
     "mpv": "application/video-player",
     "multimedia-audio-player": "application/music-player",
     "multimedia-audio-recorder": "application/sound-recorder",
     "multimedia-player": "application/music-player",
     "multimedia-video-player": "application/video-player",
     "multimedia-volume-control": "settings/sound",
+    "network-bluetooth": {
+      "id": "status/bluetooth-tethering",
+      "state": "available"
+    },
+    "network-bluetooth-activated": {
+      "id": "status/bluetooth-tethering",
+      "state": "active"
+    },
+    "network-bluetooth-activated-locked": {
+      "id": "status/bluetooth-tethering",
+      "state": "secured"
+    },
+    "network-bluetooth-activated-locked-symbolic": {
+      "id": "status/bluetooth-tethering",
+      "state": "secured"
+    },
+    "network-bluetooth-activated-symbolic": {
+      "id": "status/bluetooth-tethering",
+      "state": "active"
+    },
+    "network-bluetooth-inactive": {
+      "id": "status/bluetooth-tethering",
+      "state": "inactive"
+    },
+    "network-bluetooth-inactive-symbolic": {
+      "id": "status/bluetooth-tethering",
+      "state": "inactive"
+    },
+    "network-bluetooth-symbolic": {
+      "id": "status/bluetooth-tethering",
+      "state": "available"
+    },
+    "network-cellular-acquiring": {
+      "id": "status/cellular",
+      "state": "searching"
+    },
+    "network-cellular-acquiring-symbolic": {
+      "id": "status/cellular",
+      "state": "searching"
+    },
+    "network-cellular-connected": {
+      "id": "status/cellular",
+      "state": "connected"
+    },
+    "network-cellular-connected-symbolic": {
+      "id": "status/cellular",
+      "state": "connected"
+    },
+    "network-cellular-disabled": {
+      "id": "status/cellular",
+      "state": "off"
+    },
+    "network-cellular-disabled-symbolic": {
+      "id": "status/cellular",
+      "state": "off"
+    },
+    "network-cellular-disconnected": {
+      "id": "status/cellular",
+      "state": "offline"
+    },
+    "network-cellular-disconnected-symbolic": {
+      "id": "status/cellular",
+      "state": "offline"
+    },
+    "network-cellular-error": {
+      "id": "status/cellular",
+      "state": "error"
+    },
+    "network-cellular-error-symbolic": {
+      "id": "status/cellular",
+      "state": "error"
+    },
+    "network-cellular-hardware-disabled": {
+      "id": "status/cellular",
+      "state": "hardware-blocked"
+    },
+    "network-cellular-hardware-disabled-symbolic": {
+      "id": "status/cellular",
+      "state": "hardware-blocked"
+    },
+    "network-cellular-no-route": {
+      "id": "status/cellular",
+      "state": "no-route"
+    },
+    "network-cellular-no-route-symbolic": {
+      "id": "status/cellular",
+      "state": "no-route"
+    },
+    "network-cellular-offline": {
+      "id": "status/cellular",
+      "state": "offline"
+    },
+    "network-cellular-offline-symbolic": {
+      "id": "status/cellular",
+      "state": "offline"
+    },
+    "network-cellular-secure-signal-excellent": {
+      "id": "status/cellular",
+      "state": "secured-full"
+    },
+    "network-cellular-secure-signal-excellent-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-full"
+    },
+    "network-cellular-secure-signal-good": {
+      "id": "status/cellular",
+      "state": "secured-good"
+    },
+    "network-cellular-secure-signal-good-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-good"
+    },
+    "network-cellular-secure-signal-low": {
+      "id": "status/cellular",
+      "state": "secured-low"
+    },
+    "network-cellular-secure-signal-low-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-low"
+    },
+    "network-cellular-secure-signal-none": {
+      "id": "status/cellular",
+      "state": "secured-none"
+    },
+    "network-cellular-secure-signal-none-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-none"
+    },
+    "network-cellular-secure-signal-ok": {
+      "id": "status/cellular",
+      "state": "secured-medium"
+    },
+    "network-cellular-secure-signal-ok-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-medium"
+    },
+    "network-cellular-secure-signal-weak": {
+      "id": "status/cellular",
+      "state": "secured-low"
+    },
+    "network-cellular-secure-signal-weak-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-low"
+    },
+    "network-cellular-signal-acquiring": {
+      "id": "status/cellular",
+      "state": "searching"
+    },
+    "network-cellular-signal-excellent": {
+      "id": "status/cellular",
+      "state": "full"
+    },
+    "network-cellular-signal-excellent-secure": {
+      "id": "status/cellular",
+      "state": "secured-full"
+    },
+    "network-cellular-signal-excellent-secure-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-full"
+    },
+    "network-cellular-signal-excellent-symbolic": {
+      "id": "status/cellular",
+      "state": "full"
+    },
+    "network-cellular-signal-good": {
+      "id": "status/cellular",
+      "state": "good"
+    },
+    "network-cellular-signal-good-secure": {
+      "id": "status/cellular",
+      "state": "secured-good"
+    },
+    "network-cellular-signal-good-secure-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-good"
+    },
+    "network-cellular-signal-good-symbolic": {
+      "id": "status/cellular",
+      "state": "good"
+    },
+    "network-cellular-signal-low": {
+      "id": "status/cellular",
+      "state": "low"
+    },
+    "network-cellular-signal-low-secure": {
+      "id": "status/cellular",
+      "state": "secured-low"
+    },
+    "network-cellular-signal-low-symbolic": {
+      "id": "status/cellular",
+      "state": "low"
+    },
+    "network-cellular-signal-none": {
+      "id": "status/cellular",
+      "state": "none"
+    },
+    "network-cellular-signal-none-secure": {
+      "id": "status/cellular",
+      "state": "secured-none"
+    },
+    "network-cellular-signal-none-secure-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-none"
+    },
+    "network-cellular-signal-none-symbolic": {
+      "id": "status/cellular",
+      "state": "none"
+    },
+    "network-cellular-signal-ok": {
+      "id": "status/cellular",
+      "state": "medium"
+    },
+    "network-cellular-signal-ok-secure": {
+      "id": "status/cellular",
+      "state": "secured-medium"
+    },
+    "network-cellular-signal-ok-secure-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-medium"
+    },
+    "network-cellular-signal-ok-symbolic": {
+      "id": "status/cellular",
+      "state": "medium"
+    },
+    "network-cellular-signal-weak": {
+      "id": "status/cellular",
+      "state": "low"
+    },
+    "network-cellular-signal-weak-secure": {
+      "id": "status/cellular",
+      "state": "secured-low"
+    },
+    "network-cellular-signal-weak-secure-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-low"
+    },
+    "network-cellular-signal-weak-symbolic": {
+      "id": "status/cellular",
+      "state": "low"
+    },
     "network-connect": "action/connect-server",
     "network-disconnect": "action/disconnect-server",
     "network-error": {
@@ -887,6 +1428,126 @@
     "network-limited-symbolic": {
       "id": "status/network",
       "state": "restricted"
+    },
+    "network-mobile-0": {
+      "id": "status/cellular",
+      "state": "none"
+    },
+    "network-mobile-0-locked": {
+      "id": "status/cellular",
+      "state": "secured-none"
+    },
+    "network-mobile-0-locked-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-none"
+    },
+    "network-mobile-0-symbolic": {
+      "id": "status/cellular",
+      "state": "none"
+    },
+    "network-mobile-100": {
+      "id": "status/cellular",
+      "state": "full"
+    },
+    "network-mobile-100-locked": {
+      "id": "status/cellular",
+      "state": "secured-full"
+    },
+    "network-mobile-100-locked-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-full"
+    },
+    "network-mobile-100-symbolic": {
+      "id": "status/cellular",
+      "state": "full"
+    },
+    "network-mobile-20": {
+      "id": "status/cellular",
+      "state": "low"
+    },
+    "network-mobile-20-locked": {
+      "id": "status/cellular",
+      "state": "secured-low"
+    },
+    "network-mobile-20-locked-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-low"
+    },
+    "network-mobile-20-symbolic": {
+      "id": "status/cellular",
+      "state": "low"
+    },
+    "network-mobile-40": {
+      "id": "status/cellular",
+      "state": "medium"
+    },
+    "network-mobile-40-locked": {
+      "id": "status/cellular",
+      "state": "secured-medium"
+    },
+    "network-mobile-40-locked-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-medium"
+    },
+    "network-mobile-40-symbolic": {
+      "id": "status/cellular",
+      "state": "medium"
+    },
+    "network-mobile-60": {
+      "id": "status/cellular",
+      "state": "medium"
+    },
+    "network-mobile-60-locked": {
+      "id": "status/cellular",
+      "state": "secured-medium"
+    },
+    "network-mobile-60-locked-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-medium"
+    },
+    "network-mobile-60-symbolic": {
+      "id": "status/cellular",
+      "state": "medium"
+    },
+    "network-mobile-80": {
+      "id": "status/cellular",
+      "state": "good"
+    },
+    "network-mobile-80-locked": {
+      "id": "status/cellular",
+      "state": "secured-good"
+    },
+    "network-mobile-80-locked-symbolic": {
+      "id": "status/cellular",
+      "state": "secured-good"
+    },
+    "network-mobile-80-symbolic": {
+      "id": "status/cellular",
+      "state": "good"
+    },
+    "network-mobile-available": {
+      "id": "status/cellular",
+      "state": "available"
+    },
+    "network-mobile-available-symbolic": {
+      "id": "status/cellular",
+      "state": "available"
+    },
+    "network-mobile-off": {
+      "id": "status/cellular",
+      "state": "off"
+    },
+    "network-mobile-off-symbolic": {
+      "id": "status/cellular",
+      "state": "off"
+    },
+    "network-mobile-on": {
+      "id": "status/cellular",
+      "state": "available"
+    },
+    "network-mobile-on-symbolic": {
+      "id": "status/cellular",
+      "state": "available"
     },
     "network-modem": "device/modem",
     "network-offline": {
@@ -948,6 +1609,14 @@
       "id": "status/vpn",
       "state": "error"
     },
+    "network-vpn-no-route": {
+      "id": "status/vpn",
+      "state": "no-route"
+    },
+    "network-vpn-no-route-symbolic": {
+      "id": "status/vpn",
+      "state": "no-route"
+    },
     "network-vpn-symbolic": "status/vpn",
     "network-wired": {
       "id": "status/ethernet",
@@ -960,6 +1629,18 @@
     "network-wired-acquiring-symbolic": {
       "id": "status/ethernet",
       "state": "connecting"
+    },
+    "network-wired-activated": {
+      "id": "status/ethernet",
+      "state": "connected"
+    },
+    "network-wired-activated-locked": {
+      "id": "status/ethernet",
+      "state": "secured"
+    },
+    "network-wired-activated-symbolic": {
+      "id": "status/ethernet",
+      "state": "connected"
     },
     "network-wired-disconnected": {
       "id": "status/ethernet",
@@ -981,6 +1662,14 @@
       "id": "status/ethernet",
       "state": "off"
     },
+    "network-wired-secure": {
+      "id": "status/ethernet",
+      "state": "secured"
+    },
+    "network-wired-secure-symbolic": {
+      "id": "status/ethernet",
+      "state": "secured"
+    },
     "network-wired-symbolic": {
       "id": "status/ethernet",
       "state": "connected"
@@ -988,6 +1677,78 @@
     "network-wireless": {
       "id": "status/wifi",
       "state": "full"
+    },
+    "network-wireless-0": {
+      "id": "status/wifi",
+      "state": "disconnected"
+    },
+    "network-wireless-0-limited": {
+      "id": "status/wifi",
+      "state": "limited-none"
+    },
+    "network-wireless-0-locked": {
+      "id": "status/wifi",
+      "state": "secured-none"
+    },
+    "network-wireless-100": {
+      "id": "status/wifi",
+      "state": "full"
+    },
+    "network-wireless-100-limited": {
+      "id": "status/wifi",
+      "state": "limited"
+    },
+    "network-wireless-100-locked": {
+      "id": "status/wifi",
+      "state": "authentication"
+    },
+    "network-wireless-20": {
+      "id": "status/wifi",
+      "state": "low"
+    },
+    "network-wireless-20-limited": {
+      "id": "status/wifi",
+      "state": "limited-low"
+    },
+    "network-wireless-20-locked": {
+      "id": "status/wifi",
+      "state": "secured-low"
+    },
+    "network-wireless-40": {
+      "id": "status/wifi",
+      "state": "medium"
+    },
+    "network-wireless-40-limited": {
+      "id": "status/wifi",
+      "state": "limited-medium"
+    },
+    "network-wireless-40-locked": {
+      "id": "status/wifi",
+      "state": "secured-medium"
+    },
+    "network-wireless-60": {
+      "id": "status/wifi",
+      "state": "medium"
+    },
+    "network-wireless-60-limited": {
+      "id": "status/wifi",
+      "state": "limited-medium"
+    },
+    "network-wireless-60-locked": {
+      "id": "status/wifi",
+      "state": "secured-medium"
+    },
+    "network-wireless-80": {
+      "id": "status/wifi",
+      "state": "full"
+    },
+    "network-wireless-80-limited": {
+      "id": "status/wifi",
+      "state": "limited"
+    },
+    "network-wireless-80-locked": {
+      "id": "status/wifi",
+      "state": "authentication"
     },
     "network-wireless-acquiring": {
       "id": "status/wifi",
@@ -1005,13 +1766,53 @@
       "id": "status/wifi",
       "state": "full"
     },
+    "network-wireless-connected-20": {
+      "id": "status/wifi",
+      "state": "low"
+    },
+    "network-wireless-connected-25": {
+      "id": "status/wifi",
+      "state": "low"
+    },
+    "network-wireless-connected-25-symbolic": {
+      "id": "status/wifi",
+      "state": "low"
+    },
     "network-wireless-connected-33": {
       "id": "status/wifi",
       "state": "low"
     },
+    "network-wireless-connected-40": {
+      "id": "status/wifi",
+      "state": "medium"
+    },
+    "network-wireless-connected-50": {
+      "id": "status/wifi",
+      "state": "medium"
+    },
+    "network-wireless-connected-50-symbolic": {
+      "id": "status/wifi",
+      "state": "medium"
+    },
+    "network-wireless-connected-60": {
+      "id": "status/wifi",
+      "state": "medium"
+    },
     "network-wireless-connected-66": {
       "id": "status/wifi",
       "state": "medium"
+    },
+    "network-wireless-connected-75": {
+      "id": "status/wifi",
+      "state": "full"
+    },
+    "network-wireless-connected-75-symbolic": {
+      "id": "status/wifi",
+      "state": "full"
+    },
+    "network-wireless-connected-80": {
+      "id": "status/wifi",
+      "state": "full"
     },
     "network-wireless-disabled": {
       "id": "status/wifi",
@@ -1020,6 +1821,14 @@
     "network-wireless-disabled-symbolic": {
       "id": "status/wifi",
       "state": "off"
+    },
+    "network-wireless-disconnected": {
+      "id": "status/wifi",
+      "state": "disconnected"
+    },
+    "network-wireless-disconnected-symbolic": {
+      "id": "status/wifi",
+      "state": "disconnected"
     },
     "network-wireless-hotspot": "status/hotspot",
     "network-wireless-hotspot-symbolic": "status/hotspot",
@@ -1031,6 +1840,10 @@
       "id": "status/wifi",
       "state": "limited"
     },
+    "network-wireless-off": {
+      "id": "status/wifi",
+      "state": "off"
+    },
     "network-wireless-offline": {
       "id": "status/wifi",
       "state": "disconnected"
@@ -1039,17 +1852,69 @@
       "id": "status/wifi",
       "state": "disconnected"
     },
+    "network-wireless-secure-signal-excellent": {
+      "id": "status/wifi",
+      "state": "authentication"
+    },
+    "network-wireless-secure-signal-good": {
+      "id": "status/wifi",
+      "state": "authentication"
+    },
+    "network-wireless-secure-signal-low": {
+      "id": "status/wifi",
+      "state": "secured-low"
+    },
+    "network-wireless-secure-signal-none": {
+      "id": "status/wifi",
+      "state": "secured-none"
+    },
+    "network-wireless-secure-signal-ok": {
+      "id": "status/wifi",
+      "state": "secured-medium"
+    },
+    "network-wireless-secure-signal-weak": {
+      "id": "status/wifi",
+      "state": "secured-low"
+    },
+    "network-wireless-signal-excellent-secure": {
+      "id": "status/wifi",
+      "state": "authentication"
+    },
+    "network-wireless-signal-excellent-secure-symbolic": {
+      "id": "status/wifi",
+      "state": "authentication"
+    },
     "network-wireless-signal-excellent-symbolic": {
       "id": "status/wifi",
       "state": "full"
+    },
+    "network-wireless-signal-good-secure": {
+      "id": "status/wifi",
+      "state": "authentication"
+    },
+    "network-wireless-signal-good-secure-symbolic": {
+      "id": "status/wifi",
+      "state": "authentication"
     },
     "network-wireless-signal-good-symbolic": {
       "id": "status/wifi",
       "state": "medium"
     },
+    "network-wireless-signal-low-secure": {
+      "id": "status/wifi",
+      "state": "secured-low"
+    },
     "network-wireless-signal-none": {
       "id": "status/wifi",
       "state": "disconnected"
+    },
+    "network-wireless-signal-none-secure": {
+      "id": "status/wifi",
+      "state": "secured-none"
+    },
+    "network-wireless-signal-none-secure-symbolic": {
+      "id": "status/wifi",
+      "state": "secured-none"
     },
     "network-wireless-signal-none-symbolic": {
       "id": "status/wifi",
@@ -1059,9 +1924,25 @@
       "id": "status/wifi",
       "state": "medium"
     },
+    "network-wireless-signal-ok-secure": {
+      "id": "status/wifi",
+      "state": "secured-medium"
+    },
+    "network-wireless-signal-ok-secure-symbolic": {
+      "id": "status/wifi",
+      "state": "secured-medium"
+    },
     "network-wireless-signal-ok-symbolic": {
       "id": "status/wifi",
       "state": "medium"
+    },
+    "network-wireless-signal-weak-secure": {
+      "id": "status/wifi",
+      "state": "secured-low"
+    },
+    "network-wireless-signal-weak-secure-symbolic": {
+      "id": "status/wifi",
+      "state": "secured-low"
     },
     "network-wireless-signal-weak-symbolic": {
       "id": "status/wifi",
@@ -1071,6 +1952,14 @@
     "network_fs": "device/network-volume",
     "night-light-symbolic": "status/night-light",
     "notes": "application/notes",
+    "notification-progress-active": {
+      "id": "status/notification-progress",
+      "state": "active"
+    },
+    "notification-progress-inactive": {
+      "id": "status/notification-progress",
+      "state": "inactive"
+    },
     "notifications": {
       "id": "status/notification",
       "state": "none"
@@ -1123,10 +2012,74 @@
     "org.gnome.Software": "application/app-store",
     "org.gnome.Terminal": "application/terminal",
     "org.gnome.TextEditor": "application/text-editor",
+    "orientation-landscape": {
+      "id": "status/orientation",
+      "state": "landscape"
+    },
+    "orientation-landscape-inverse": {
+      "id": "status/orientation",
+      "state": "landscape-inverse"
+    },
+    "orientation-landscape-inverse-symbolic": {
+      "id": "status/orientation",
+      "state": "landscape-inverse"
+    },
+    "orientation-landscape-symbolic": {
+      "id": "status/orientation",
+      "state": "landscape"
+    },
+    "orientation-portrait": {
+      "id": "status/orientation",
+      "state": "portrait"
+    },
+    "orientation-portrait-inverse": {
+      "id": "status/orientation",
+      "state": "portrait-inverse"
+    },
+    "orientation-portrait-inverse-symbolic": {
+      "id": "status/orientation",
+      "state": "portrait-inverse"
+    },
+    "orientation-portrait-symbolic": {
+      "id": "status/orientation",
+      "state": "portrait"
+    },
     "package-x-generic": "document/package",
     "password-manager": "application/passwords",
     "pda": "device/phone",
     "phone": "device/phone",
+    "phone-battery-caution": {
+      "id": "status/phone-battery",
+      "state": "caution"
+    },
+    "phone-battery-empty": {
+      "id": "status/phone-battery",
+      "state": "empty"
+    },
+    "phone-battery-full": {
+      "id": "status/phone-battery",
+      "state": "full"
+    },
+    "phone-battery-good": {
+      "id": "status/phone-battery",
+      "state": "good"
+    },
+    "phone-battery-low": {
+      "id": "status/phone-battery",
+      "state": "low"
+    },
+    "phone-battery-medium": {
+      "id": "status/phone-battery",
+      "state": "medium"
+    },
+    "power-profile-balanced": {
+      "id": "status/power-mode",
+      "state": "balanced"
+    },
+    "power-profile-balanced-symbolic": {
+      "id": "status/power-mode",
+      "state": "balanced"
+    },
     "power-profile-performance": {
       "id": "status/power-mode",
       "state": "performance"
@@ -1218,14 +2171,56 @@
       "state": "stop"
     },
     "rhythmbox": "application/music-player",
+    "rotation-allowed": {
+      "id": "status/rotation",
+      "state": "allowed"
+    },
+    "rotation-allowed-symbolic": {
+      "id": "status/rotation",
+      "state": "allowed"
+    },
+    "rotation-locked": {
+      "id": "status/rotation",
+      "state": "locked"
+    },
+    "rotation-locked-landscape": {
+      "id": "status/rotation",
+      "state": "locked-landscape"
+    },
+    "rotation-locked-portrait": {
+      "id": "status/rotation",
+      "state": "locked-portrait"
+    },
+    "rotation-locked-symbolic": {
+      "id": "status/rotation",
+      "state": "locked"
+    },
     "scanner": "device/scanner",
     "scanner-utility": "application/document-scanner",
     "screen-capture": "status/screen-capture",
     "screen-capture-symbolic": "status/screen-capture",
+    "screen-privacy": {
+      "id": "status/screen-privacy",
+      "state": "on"
+    },
+    "screen-privacy-disabled": {
+      "id": "status/screen-privacy",
+      "state": "off"
+    },
+    "screen-privacy-disabled-symbolic": {
+      "id": "status/screen-privacy",
+      "state": "off"
+    },
+    "screen-privacy-symbolic": {
+      "id": "status/screen-privacy",
+      "state": "on"
+    },
     "screen-rotate-auto-off": "action/auto-rotate-off",
     "screen-rotate-auto-off-symbolic": "action/auto-rotate-off",
     "screen-rotate-auto-on": "action/auto-rotate",
     "screen-rotate-auto-on-symbolic": "action/auto-rotate",
+    "screen-shared": "status/screen-share",
+    "screen-shared-symbolic": "status/screen-share",
     "screenshot-ui-show-pointer": "action/capture-pointer",
     "screenshot-ui-show-pointer-symbolic": "action/capture-pointer",
     "security-high": {
@@ -1374,6 +2369,18 @@
       "id": "status/task",
       "state": "past-due"
     },
+    "temperature-cold": {
+      "id": "status/temperature",
+      "state": "cold"
+    },
+    "temperature-normal": {
+      "id": "status/temperature",
+      "state": "normal"
+    },
+    "temperature-warm": {
+      "id": "status/temperature",
+      "state": "warm"
+    },
     "text-csv": "document/csv",
     "text-html": "document/html",
     "text-markdown": "document/markdown",
@@ -1484,6 +2491,30 @@
       "id": "status/weather",
       "state": "clear"
     },
+    "weather-clouds": {
+      "id": "status/weather",
+      "state": "overcast"
+    },
+    "weather-clouds-night": {
+      "id": "status/weather",
+      "state": "overcast-night"
+    },
+    "weather-clouds-night-symbolic": {
+      "id": "status/weather",
+      "state": "overcast-night"
+    },
+    "weather-clouds-symbolic": {
+      "id": "status/weather",
+      "state": "overcast"
+    },
+    "weather-cloudy": {
+      "id": "status/weather",
+      "state": "overcast"
+    },
+    "weather-cloudy-symbolic": {
+      "id": "status/weather",
+      "state": "overcast"
+    },
     "weather-few-clouds": {
       "id": "status/weather",
       "state": "few-clouds"
@@ -1508,6 +2539,18 @@
       "id": "status/weather",
       "state": "fog"
     },
+    "weather-freezing-rain": {
+      "id": "status/weather",
+      "state": "freezing-rain"
+    },
+    "weather-freezing-rain-symbolic": {
+      "id": "status/weather",
+      "state": "freezing-rain"
+    },
+    "weather-hail": {
+      "id": "status/weather",
+      "state": "hail"
+    },
     "weather-haze": {
       "id": "status/weather",
       "state": "haze"
@@ -1524,9 +2567,25 @@
       "id": "status/weather",
       "state": "heavy-rain"
     },
+    "weather-none-available": {
+      "id": "status/weather",
+      "state": "unavailable"
+    },
+    "weather-none-available-symbolic": {
+      "id": "status/weather",
+      "state": "unavailable"
+    },
     "weather-overcast": {
       "id": "status/weather",
       "state": "overcast"
+    },
+    "weather-overcast-night": {
+      "id": "status/weather",
+      "state": "overcast-night"
+    },
+    "weather-overcast-night-symbolic": {
+      "id": "status/weather",
+      "state": "overcast-night"
     },
     "weather-overcast-symbolic": {
       "id": "status/weather",
@@ -1543,6 +2602,14 @@
     "weather-showers": {
       "id": "status/weather",
       "state": "showers"
+    },
+    "weather-showers-night": {
+      "id": "status/weather",
+      "state": "showers-night"
+    },
+    "weather-showers-night-symbolic": {
+      "id": "status/weather",
+      "state": "showers-night"
     },
     "weather-showers-scattered": {
       "id": "status/weather",
@@ -1568,6 +2635,14 @@
       "id": "status/weather",
       "state": "snow"
     },
+    "weather-snow-night": {
+      "id": "status/weather",
+      "state": "snow-night"
+    },
+    "weather-snow-night-symbolic": {
+      "id": "status/weather",
+      "state": "snow-night"
+    },
     "weather-snow-symbolic": {
       "id": "status/weather",
       "state": "snow"
@@ -1576,15 +2651,47 @@
       "id": "status/weather",
       "state": "storm"
     },
+    "weather-storm-night": {
+      "id": "status/weather",
+      "state": "storm-night"
+    },
+    "weather-storm-night-symbolic": {
+      "id": "status/weather",
+      "state": "storm-night"
+    },
     "weather-storm-symbolic": {
       "id": "status/weather",
       "state": "storm"
+    },
+    "weather-storm-tornado": {
+      "id": "status/weather",
+      "state": "tornado"
+    },
+    "weather-storm-tornado-symbolic": {
+      "id": "status/weather",
+      "state": "tornado"
+    },
+    "weather-tornado": {
+      "id": "status/weather",
+      "state": "tornado"
+    },
+    "weather-tornado-symbolic": {
+      "id": "status/weather",
+      "state": "tornado"
     },
     "weather-wind": {
       "id": "status/weather",
       "state": "wind"
     },
     "weather-wind-symbolic": {
+      "id": "status/weather",
+      "state": "wind"
+    },
+    "weather-windy": {
+      "id": "status/weather",
+      "state": "wind"
+    },
+    "weather-windy-symbolic": {
       "id": "status/weather",
       "state": "wind"
     },

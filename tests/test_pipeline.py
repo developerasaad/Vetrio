@@ -776,3 +776,29 @@ def test_toolbar_aliases_and_physical_sidebars():
     assert icons["action/reply-list"].directional
     assert icons["action/view-compact"].directional
     assert "compact" in icons["action/archive-mount"].optical_sizes
+
+
+def test_status_compatibility_and_distinct_power_sources():
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    linux = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    for level in range(0, 101, 10):
+        key = f"battery-level-{level}-plugged-in-symbolic"
+        target = linux[key]
+        assert target == {"id": "status/battery", "state": f"level-{level}-plugged-in"}
+        assert target != linux[f"battery-level-{level}-charging-symbolic"]
+        selected = resolve_selection(icons[target["id"]], design, state=target["state"])
+        assert "bolt" in selected.hidden_layers
+        assert "plugged" not in selected.hidden_layers
+        assert float(selected.element_attrs["level"]["width"]) == pytest.approx(21.4 * level / 100)
+    for level, band in ((0, "none"), (20, "low"), (40, "medium"), (60, "medium")):
+        for suffix, prefix in (("locked", "secured"), ("limited", "limited")):
+            assert linux[f"network-wireless-{level}-{suffix}"] == {
+                "id": "status/wifi", "state": f"{prefix}-{band}"}
+    assert linux["bluetooth-paired"]["state"] == "paired"
+    assert linux["microphone-hardware-disabled"]["state"] == "hardware-blocked"
+    assert linux["audio-recorder-paused"]["state"] == "paused"
+    assert linux["keyboard-brightness-high"] == "status/keyboard-brightness"
+    assert linux["weather-none-available"]["state"] == "unavailable"
+    assert linux["network-mobile-60-locked"]["state"] == "secured-medium"
+    assert "network-mobile-60-5g-locked" not in linux

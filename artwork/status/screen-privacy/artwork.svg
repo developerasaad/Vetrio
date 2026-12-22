@@ -1,0 +1,24 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-on" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4.4 3.8h15.2q2.6 0 2.6 2.6V15q0 2.6-2.6 2.6H4.4q-2.6 0-2.6-2.6V6.4q0-2.6 2.6-2.6ZM12 18v2.65M8.5 21h7" fill="none" stroke="#1F2630" stroke-width="1.95"/>
+    <path fill="#1F2630" fill-rule="evenodd" d="M12 5.9 16.6 7.5v3q0 3.35-4.6 5.25-4.6-1.9-4.6-5.25v-3Z"/>
+  </g>
+  <g id="state-off" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="off-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <path d="M3.25 2.9 21 21.1" fill="none" stroke="black" stroke-width="5.3"/>
+      </mask>
+    </defs>
+    <g mask="url(#off-cutout)">
+      <path d="M4.4 3.8h15.2q2.6 0 2.6 2.6V15q0 2.6-2.6 2.6H4.4q-2.6 0-2.6-2.6V6.4q0-2.6 2.6-2.6ZM12 18v2.65M8.5 21h7" fill="none" stroke="#1F2630" stroke-width="1.95"/>
+      <path fill="#1F2630" fill-rule="evenodd" d="M12 5.9 16.6 7.5v3q0 3.35-4.6 5.25-4.6-1.9-4.6-5.25v-3Z"/>
+    </g>
+    <path d="M3.25 2.9 21 21.1" fill="none" stroke="#1F2630" stroke-width="2.25"/>
+  </g>
+</svg>

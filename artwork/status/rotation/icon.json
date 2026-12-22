@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "status/rotation",
+  "family": "status",
+  "title": "Rotation",
+  "description": "Rotation indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "rotation"
+  ],
+  "defaultState": "allowed",
+  "states": {
+    "locked": {
+      "description": "Locked.",
+      "hideLayers": [
+        "state-allowed",
+        "state-locked-portrait",
+        "state-locked-landscape"
+      ]
+    },
+    "allowed": {
+      "description": "Allowed.",
+      "hideLayers": [
+        "state-locked",
+        "state-locked-portrait",
+        "state-locked-landscape"
+      ]
+    },
+    "locked-portrait": {
+      "description": "Locked portrait.",
+      "hideLayers": [
+        "state-locked",
+        "state-allowed",
+        "state-locked-landscape"
+      ]
+    },
+    "locked-landscape": {
+      "description": "Locked landscape.",
+      "hideLayers": [
+        "state-locked",
+        "state-allowed",
+        "state-locked-portrait"
+      ]
+    }
+  }
+}

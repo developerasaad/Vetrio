@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "status/mouse-battery",
+  "family": "status",
+  "title": "Mouse Battery",
+  "description": "Mouse Battery indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "mouse",
+    "battery"
+  ],
+  "defaultState": "full",
+  "states": {
+    "empty": {
+      "description": "Mouse battery, empty.",
+      "hideLayers": [
+        "state-caution",
+        "state-low",
+        "state-medium",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "caution": {
+      "description": "Mouse battery, caution.",
+      "hideLayers": [
+        "state-empty",
+        "state-low",
+        "state-medium",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "low": {
+      "description": "Mouse battery, low.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-medium",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "medium": {
+      "description": "Mouse battery, medium.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-low",
+        "state-good",
+        "state-full"
+      ]
+    },
+    "good": {
+      "description": "Mouse battery, good.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-low",
+        "state-medium",
+        "state-full"
+      ]
+    },
+    "full": {
+      "description": "Mouse battery, full.",
+      "hideLayers": [
+        "state-empty",
+        "state-caution",
+        "state-low",
+        "state-medium",
+        "state-good"
+      ]
+    }
+  }
+}

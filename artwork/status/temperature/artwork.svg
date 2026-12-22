@@ -1,0 +1,25 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-cold" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.65 12V5.35a3.35 3.35 0 1 1 6.7 0V12a5.55 5.55 0 1 1-6.7 0Z" fill="none" stroke="#1F2630" stroke-width="1.85"/>
+    <circle cx="12" cy="16.45" r="2.55" fill="#1F2630"/>
+    <path d="M12 16V13" fill="none" stroke="#1F2630" stroke-width="2.25"/>
+    <path d="M18.8 5H21m-2.2 4H20" fill="none" stroke="#1F2630" stroke-width="1.75"/>
+  </g>
+  <g id="state-normal" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.65 12V5.35a3.35 3.35 0 1 1 6.7 0V12a5.55 5.55 0 1 1-6.7 0Z" fill="none" stroke="#1F2630" stroke-width="1.85"/>
+    <circle cx="12" cy="16.45" r="2.55" fill="#1F2630"/>
+    <path d="M12 16V9" fill="none" stroke="#1F2630" stroke-width="2.25"/>
+    <path d="M18.8 5H21m-2.2 4H20" fill="none" stroke="#1F2630" stroke-width="1.75"/>
+  </g>
+  <g id="state-warm" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.65 12V5.35a3.35 3.35 0 1 1 6.7 0V12a5.55 5.55 0 1 1-6.7 0Z" fill="none" stroke="#1F2630" stroke-width="1.85"/>
+    <circle cx="12" cy="16.45" r="2.55" fill="#1F2630"/>
+    <path d="M12 16V5" fill="none" stroke="#1F2630" stroke-width="2.25"/>
+    <path d="M18.8 5H21m-2.2 4H20" fill="none" stroke="#1F2630" stroke-width="1.75"/>
+  </g>
+</svg>

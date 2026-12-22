@@ -50,10 +50,10 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 924 keys therefore
+desktop-specific names and symbolic aliases. The 1,215 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 503.
+The collection preserves the original 335 IDs and now contains 522.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
@@ -110,7 +110,7 @@ with `play.svg` or `play--dark.svg`.
 ## Menu bar status
 
 Use the Linux name without its `.svg` suffix in `compatibility/linux-names.json`.
-The 45 status IDs select 163 states, each with a Default and Dark SVG.
+The 64 status IDs select 275 states, each with a Default and Dark SVG.
 Use the catalogue to find paths. For example, VPN now has separate states.
 Replace direct links to `vpn.svg` with the connected state or resolve `network-vpn`.
 
@@ -130,7 +130,15 @@ For the battery, round to the nearest ten percent and use
 `battery-level-N[-charging][-saver]-symbolic`. Omit the saver suffix at zero.
 The 42 combinations share one outline. Four more states cover unknown
 capacity, an absent battery, service warnings and external power.
+When connected to power without charging, use `battery-level-N-plugged-in-symbolic`
+for the eleven known levels from 0 to 100. Use `external` when the level is
+unknown. These bring the battery family to 57 states.
 A name can resolve to an older state such as `medium` at 50%.
+
+For backlight off and medium, select `status/keyboard-backlight`. High
+retains the single `status/keyboard-brightness` drawing and original path.
+See the [status inventory](status-plan.md) for signal thresholds, host
+labels and command names excluded from the map.
 
 The mappings follow the Tilanux menu bar's naming conventions. The host
 still decides which symbol to show. A shell that draws its own Wi-Fi

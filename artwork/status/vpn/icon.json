@@ -18,7 +18,8 @@
       "hideLayers": [
         "state-disconnected",
         "state-connecting",
-        "state-error"
+        "state-error",
+        "state-no-route"
       ]
     },
     "disconnected": {
@@ -26,7 +27,8 @@
       "hideLayers": [
         "state-connected",
         "state-connecting",
-        "state-error"
+        "state-error",
+        "state-no-route"
       ]
     },
     "connecting": {
@@ -34,7 +36,8 @@
       "hideLayers": [
         "state-connected",
         "state-disconnected",
-        "state-error"
+        "state-error",
+        "state-no-route"
       ]
     },
     "error": {
@@ -42,7 +45,17 @@
       "hideLayers": [
         "state-connected",
         "state-disconnected",
-        "state-connecting"
+        "state-connecting",
+        "state-no-route"
+      ]
+    },
+    "no-route": {
+      "description": "VPN connected without a route.",
+      "hideLayers": [
+        "state-connected",
+        "state-disconnected",
+        "state-connecting",
+        "state-error"
       ]
     }
   }

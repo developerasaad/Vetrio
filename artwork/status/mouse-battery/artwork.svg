@@ -1,0 +1,66 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-empty" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.15 8.65a6.85 6.85 0 1 1 13.7 0v6.7a6.85 6.85 0 1 1-13.7 0ZM12 5v4.15" fill="none" stroke="#1F2630" stroke-width="2.05"/>
+  </g>
+  <g id="state-caution" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.15 8.65a6.85 6.85 0 1 1 13.7 0v6.7a6.85 6.85 0 1 1-13.7 0ZM12 5v4.15" fill="none" stroke="#1F2630" stroke-width="2.05"/>
+    <defs>
+      <mask id="caution-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="5" y="0" width="14" height="18.0" rx="0" fill="black"/>
+        <path d="M12 5v4.15" fill="none" stroke="black" stroke-width="4.4"/>
+      </mask>
+    </defs>
+    <g mask="url(#caution-cutout)">
+      <rect x="7.4" y="6.65" width="9.2" height="13.65" rx="4.6" fill="#EF4148"/>
+    </g>
+  </g>
+  <g id="state-low" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.15 8.65a6.85 6.85 0 1 1 13.7 0v6.7a6.85 6.85 0 1 1-13.7 0ZM12 5v4.15" fill="none" stroke="#1F2630" stroke-width="2.05"/>
+    <path fill="#E6A211" fill-rule="evenodd" d="M7.4 15.7h9.2a4.62 4.62 0 0 1-9.2 0Z"/>
+  </g>
+  <g id="state-medium" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.15 8.65a6.85 6.85 0 1 1 13.7 0v6.7a6.85 6.85 0 1 1-13.7 0ZM12 5v4.15" fill="none" stroke="#1F2630" stroke-width="2.05"/>
+    <defs>
+      <mask id="medium-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="5" y="0" width="14" height="13.1" rx="0" fill="black"/>
+        <path d="M12 5v4.15" fill="none" stroke="black" stroke-width="4.4"/>
+      </mask>
+    </defs>
+    <g mask="url(#medium-cutout)">
+      <rect x="7.4" y="6.65" width="9.2" height="13.65" rx="4.6" fill="#1F2630"/>
+    </g>
+  </g>
+  <g id="state-good" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.15 8.65a6.85 6.85 0 1 1 13.7 0v6.7a6.85 6.85 0 1 1-13.7 0ZM12 5v4.15" fill="none" stroke="#1F2630" stroke-width="2.05"/>
+    <defs>
+      <mask id="good-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="5" y="0" width="14" height="10.2" rx="0" fill="black"/>
+        <path d="M12 5v4.15" fill="none" stroke="black" stroke-width="4.4"/>
+      </mask>
+    </defs>
+    <g mask="url(#good-cutout)">
+      <rect x="7.4" y="6.65" width="9.2" height="13.65" rx="4.6" fill="#1F2630"/>
+    </g>
+  </g>
+  <g id="state-full" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.15 8.65a6.85 6.85 0 1 1 13.7 0v6.7a6.85 6.85 0 1 1-13.7 0ZM12 5v4.15" fill="none" stroke="#1F2630" stroke-width="2.05"/>
+    <defs>
+      <mask id="full-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="5" y="0" width="14" height="6.75" rx="0" fill="black"/>
+        <path d="M12 5v4.15" fill="none" stroke="black" stroke-width="4.4"/>
+      </mask>
+    </defs>
+    <g mask="url(#full-cutout)">
+      <rect x="7.4" y="6.65" width="9.2" height="13.65" rx="4.6" fill="#1F2630"/>
+    </g>
+  </g>
+</svg>

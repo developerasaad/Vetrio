@@ -17,13 +17,22 @@
     "saver": {
       "description": "Saver.",
       "hideLayers": [
-        "state-performance"
+        "state-performance",
+        "state-balanced"
       ]
     },
     "performance": {
       "description": "Performance.",
       "hideLayers": [
-        "state-saver"
+        "state-saver",
+        "state-balanced"
+      ]
+    },
+    "balanced": {
+      "description": "Balanced power profile.",
+      "hideLayers": [
+        "state-saver",
+        "state-performance"
       ]
     }
   }

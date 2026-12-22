@@ -1,0 +1,31 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-portrait" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(0 12 12)">
+      <rect x="5.65" y="1.95" width="12.7" height="20.1" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2.2"/>
+      <path d="M10 18.35h4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="state-landscape" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(90 12 12)">
+      <rect x="5.65" y="1.95" width="12.7" height="20.1" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2.2"/>
+      <path d="M10 18.35h4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="state-portrait-inverse" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(180 12 12)">
+      <rect x="5.65" y="1.95" width="12.7" height="20.1" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2.2"/>
+      <path d="M10 18.35h4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    </g>
+  </g>
+  <g id="state-landscape-inverse" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(270 12 12)">
+      <rect x="5.65" y="1.95" width="12.7" height="20.1" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2.2"/>
+      <path d="M10 18.35h4" fill="none" stroke="#1F2630" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

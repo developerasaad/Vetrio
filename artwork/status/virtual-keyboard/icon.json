@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/virtual-keyboard",
+  "family": "status",
+  "title": "Virtual Keyboard",
+  "description": "Virtual Keyboard indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "virtual",
+    "keyboard"
+  ],
+  "defaultState": "on",
+  "states": {
+    "on": {
+      "description": "On.",
+      "hideLayers": [
+        "state-off"
+      ]
+    },
+    "off": {
+      "description": "Off.",
+      "hideLayers": [
+        "state-on"
+      ]
+    }
+  }
+}

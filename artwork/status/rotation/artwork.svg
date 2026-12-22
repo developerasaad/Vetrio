@@ -1,0 +1,52 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-locked" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21.55 12A9.55 9.55 0 1 1 18.85 5.35" fill="none" stroke="#1F2630" stroke-width="2.15"/>
+    <path fill="#1F2630" fill-rule="evenodd" d="M16.05 6.4 20.1 2.1q.65-.7.78.22l.45 4.6q.07.75-.68.68l-4.4-.44q-.95-.1-.2-.76Z"/>
+    <g transform="translate(6.05 6.15) scale(0.5)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path d="M7.3 10V7.5a4.7 4.7 0 0 1 9.4 0V10" fill="none" stroke="#1F2630" stroke-width="2.6"/>
+    </g>
+  </g>
+  <g id="state-allowed" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21.55 12A9.55 9.55 0 1 1 18.85 5.35" fill="none" stroke="#1F2630" stroke-width="2.15"/>
+    <path fill="#1F2630" fill-rule="evenodd" d="M16.05 6.4 20.1 2.1q.65-.7.78.22l.45 4.6q.07.75-.68.68l-4.4-.44q-.95-.1-.2-.76Z"/>
+    <g transform="rotate(30 12 12)">
+      <rect x="9" y="7.45" width="6" height="9.1" rx="1.7" fill="none" stroke="#1F2630" stroke-width="1.8"/>
+    </g>
+  </g>
+  <g id="state-locked-portrait" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="locked-portrait-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="10.55" y="8.7" width="14" height="16" rx="5" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#locked-portrait-cutout)">
+      <rect x="3.2" y="2" width="12.1" height="20" rx="3" fill="none" stroke="#1F2630" stroke-width="2.1"/>
+    </g>
+    <g transform="translate(10.75 9.65) scale(0.59)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path d="M7.3 10V7.5a4.7 4.7 0 0 1 9.4 0V10" fill="none" stroke="#1F2630" stroke-width="2.6"/>
+    </g>
+  </g>
+  <g id="state-locked-landscape" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="locked-landscape-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="10.55" y="8.7" width="14" height="16" rx="5" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#locked-landscape-cutout)">
+      <rect x="1.7" y="4.1" width="20.6" height="14.7" rx="3" fill="none" stroke="#1F2630" stroke-width="2.1"/>
+    </g>
+    <g transform="translate(10.75 9.65) scale(0.59)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path d="M7.3 10V7.5a4.7 4.7 0 0 1 9.4 0V10" fill="none" stroke="#1F2630" stroke-width="2.6"/>
+    </g>
+  </g>
+</svg>

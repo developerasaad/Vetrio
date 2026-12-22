@@ -18,21 +18,32 @@
       "description": "High brightness.",
       "hideLayers": [
         "state-medium",
-        "state-low"
+        "state-low",
+        "state-off"
       ]
     },
     "medium": {
       "description": "Medium brightness.",
       "hideLayers": [
         "state-high",
-        "state-low"
+        "state-low",
+        "state-off"
       ]
     },
     "low": {
       "description": "Low brightness.",
       "hideLayers": [
         "state-high",
-        "state-medium"
+        "state-medium",
+        "state-off"
+      ]
+    },
+    "off": {
+      "description": "Off.",
+      "hideLayers": [
+        "state-high",
+        "state-medium",
+        "state-low"
       ]
     }
   }

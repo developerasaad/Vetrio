@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "status/sim",
+  "family": "status",
+  "title": "SIM",
+  "description": "SIM indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "sim"
+  ],
+  "defaultState": "locked",
+  "states": {
+    "locked": {
+      "description": "Locked.",
+      "hideLayers": [
+        "state-missing"
+      ]
+    },
+    "missing": {
+      "description": "Missing.",
+      "hideLayers": [
+        "state-locked"
+      ]
+    }
+  }
+}

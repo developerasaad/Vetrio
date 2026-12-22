@@ -14,7 +14,9 @@
         "state-off",
         "state-connected",
         "state-connecting",
-        "state-unavailable"
+        "state-unavailable",
+        "state-paired",
+        "state-hardware-blocked"
       ]
     },
     "off": {
@@ -23,7 +25,9 @@
         "state-on",
         "state-connected",
         "state-connecting",
-        "state-unavailable"
+        "state-unavailable",
+        "state-paired",
+        "state-hardware-blocked"
       ]
     },
     "connected": {
@@ -32,7 +36,9 @@
         "state-on",
         "state-off",
         "state-connecting",
-        "state-unavailable"
+        "state-unavailable",
+        "state-paired",
+        "state-hardware-blocked"
       ]
     },
     "connecting": {
@@ -41,7 +47,9 @@
         "state-on",
         "state-off",
         "state-connected",
-        "state-unavailable"
+        "state-unavailable",
+        "state-paired",
+        "state-hardware-blocked"
       ]
     },
     "unavailable": {
@@ -50,7 +58,31 @@
         "state-on",
         "state-off",
         "state-connected",
-        "state-connecting"
+        "state-connecting",
+        "state-paired",
+        "state-hardware-blocked"
+      ]
+    },
+    "paired": {
+      "description": "Paired with a device.",
+      "hideLayers": [
+        "state-on",
+        "state-off",
+        "state-connected",
+        "state-connecting",
+        "state-unavailable",
+        "state-hardware-blocked"
+      ]
+    },
+    "hardware-blocked": {
+      "description": "Bluetooth blocked by hardware.",
+      "hideLayers": [
+        "state-on",
+        "state-off",
+        "state-connected",
+        "state-connecting",
+        "state-unavailable",
+        "state-paired"
       ]
     }
   },

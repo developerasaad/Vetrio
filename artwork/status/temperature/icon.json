@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "status/temperature",
+  "family": "status",
+  "title": "Temperature",
+  "description": "Temperature indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "temperature"
+  ],
+  "defaultState": "normal",
+  "states": {
+    "cold": {
+      "description": "Cold.",
+      "hideLayers": [
+        "state-normal",
+        "state-warm"
+      ]
+    },
+    "normal": {
+      "description": "Normal.",
+      "hideLayers": [
+        "state-cold",
+        "state-warm"
+      ]
+    },
+    "warm": {
+      "description": "Warm.",
+      "hideLayers": [
+        "state-cold",
+        "state-normal"
+      ]
+    }
+  }
+}

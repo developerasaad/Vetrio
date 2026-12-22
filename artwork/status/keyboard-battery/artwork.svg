@@ -1,0 +1,66 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-empty" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="4.3" width="21" height="15.4" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <circle cx="5.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="8.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="12.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="15.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="19.0" cy="8.35" r="1" fill="#1F2630"/>
+    <rect x="4.7" y="11.85" width="14.6" height="5" rx="1.5" fill="none" stroke="#1F2630" stroke-width="1.3"/>
+  </g>
+  <g id="state-caution" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="4.3" width="21" height="15.4" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <circle cx="5.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="8.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="12.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="15.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="19.0" cy="8.35" r="1" fill="#1F2630"/>
+    <rect x="4.7" y="11.85" width="14.6" height="5" rx="1.5" fill="none" stroke="#1F2630" stroke-width="1.3"/>
+    <rect x="6" y="13.15" width="2.4" height="2.4" rx="0.65" fill="#EF4148"/>
+  </g>
+  <g id="state-low" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="4.3" width="21" height="15.4" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <circle cx="5.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="8.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="12.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="15.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="19.0" cy="8.35" r="1" fill="#1F2630"/>
+    <rect x="4.7" y="11.85" width="14.6" height="5" rx="1.5" fill="none" stroke="#1F2630" stroke-width="1.3"/>
+    <rect x="6" y="13.15" width="4.8" height="2.4" rx="0.65" fill="#E6A211"/>
+  </g>
+  <g id="state-medium" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="4.3" width="21" height="15.4" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <circle cx="5.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="8.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="12.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="15.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="19.0" cy="8.35" r="1" fill="#1F2630"/>
+    <rect x="4.7" y="11.85" width="14.6" height="5" rx="1.5" fill="none" stroke="#1F2630" stroke-width="1.3"/>
+    <rect x="6" y="13.15" width="7.2" height="2.4" rx="0.65" fill="#1F2630"/>
+  </g>
+  <g id="state-good" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="4.3" width="21" height="15.4" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <circle cx="5.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="8.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="12.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="15.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="19.0" cy="8.35" r="1" fill="#1F2630"/>
+    <rect x="4.7" y="11.85" width="14.6" height="5" rx="1.5" fill="none" stroke="#1F2630" stroke-width="1.3"/>
+    <rect x="6" y="13.15" width="9.6" height="2.4" rx="0.65" fill="#1F2630"/>
+  </g>
+  <g id="state-full" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="4.3" width="21" height="15.4" rx="3.1" fill="none" stroke="#1F2630" stroke-width="2"/>
+    <circle cx="5.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="8.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="12.0" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="15.5" cy="8.35" r="1" fill="#1F2630"/>
+    <circle cx="19.0" cy="8.35" r="1" fill="#1F2630"/>
+    <rect x="4.7" y="11.85" width="14.6" height="5" rx="1.5" fill="none" stroke="#1F2630" stroke-width="1.3"/>
+    <rect x="6" y="13.15" width="12.0" height="2.4" rx="0.65" fill="#1F2630"/>
+  </g>
+</svg>

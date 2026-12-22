@@ -16,13 +16,22 @@
     "active": {
       "description": "Active.",
       "hideLayers": [
-        "state-stop"
+        "state-stop",
+        "state-paused"
       ]
     },
     "stop": {
       "description": "Stop.",
       "hideLayers": [
-        "state-active"
+        "state-active",
+        "state-paused"
+      ]
+    },
+    "paused": {
+      "description": "Audio recording paused.",
+      "hideLayers": [
+        "state-active",
+        "state-stop"
       ]
     }
   }

@@ -20,7 +20,8 @@
       "hideLayers": [
         "state-off",
         "state-limited",
-        "state-connecting"
+        "state-connecting",
+        "state-secured"
       ]
     },
     "off": {
@@ -28,7 +29,8 @@
       "hideLayers": [
         "state-connected",
         "state-limited",
-        "state-connecting"
+        "state-connecting",
+        "state-secured"
       ]
     },
     "limited": {
@@ -36,7 +38,8 @@
       "hideLayers": [
         "state-connected",
         "state-off",
-        "state-connecting"
+        "state-connecting",
+        "state-secured"
       ]
     },
     "connecting": {
@@ -44,7 +47,17 @@
       "hideLayers": [
         "state-connected",
         "state-off",
-        "state-limited"
+        "state-limited",
+        "state-secured"
+      ]
+    },
+    "secured": {
+      "description": "Secured.",
+      "hideLayers": [
+        "state-connected",
+        "state-off",
+        "state-limited",
+        "state-connecting"
       ]
     }
   }

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "status/orientation",
+  "family": "status",
+  "title": "Orientation",
+  "description": "Orientation indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "recolorable": true,
+  "keywords": [
+    "orientation"
+  ],
+  "defaultState": "portrait",
+  "states": {
+    "portrait": {
+      "description": "Portrait.",
+      "hideLayers": [
+        "state-landscape",
+        "state-portrait-inverse",
+        "state-landscape-inverse"
+      ]
+    },
+    "landscape": {
+      "description": "Landscape.",
+      "hideLayers": [
+        "state-portrait",
+        "state-portrait-inverse",
+        "state-landscape-inverse"
+      ]
+    },
+    "portrait-inverse": {
+      "description": "Portrait inverse.",
+      "hideLayers": [
+        "state-portrait",
+        "state-landscape",
+        "state-landscape-inverse"
+      ]
+    },
+    "landscape-inverse": {
+      "description": "Landscape inverse.",
+      "hideLayers": [
+        "state-portrait",
+        "state-landscape",
+        "state-portrait-inverse"
+      ]
+    }
+  }
+}

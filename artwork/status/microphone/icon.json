@@ -19,7 +19,11 @@
       "hideLayers": [
         "state-muted",
         "state-active",
-        "state-unavailable"
+        "state-unavailable",
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-hardware-blocked"
       ]
     },
     "muted": {
@@ -27,7 +31,11 @@
       "hideLayers": [
         "state-on",
         "state-active",
-        "state-unavailable"
+        "state-unavailable",
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-hardware-blocked"
       ]
     },
     "active": {
@@ -35,7 +43,11 @@
       "hideLayers": [
         "state-on",
         "state-muted",
-        "state-unavailable"
+        "state-unavailable",
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-hardware-blocked"
       ]
     },
     "unavailable": {
@@ -43,7 +55,59 @@
       "hideLayers": [
         "state-on",
         "state-muted",
-        "state-active"
+        "state-active",
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-hardware-blocked"
+      ]
+    },
+    "low": {
+      "description": "Low microphone gain.",
+      "hideLayers": [
+        "state-on",
+        "state-muted",
+        "state-active",
+        "state-unavailable",
+        "state-medium",
+        "state-high",
+        "state-hardware-blocked"
+      ]
+    },
+    "medium": {
+      "description": "Medium microphone gain.",
+      "hideLayers": [
+        "state-on",
+        "state-muted",
+        "state-active",
+        "state-unavailable",
+        "state-low",
+        "state-high",
+        "state-hardware-blocked"
+      ]
+    },
+    "high": {
+      "description": "High microphone gain.",
+      "hideLayers": [
+        "state-on",
+        "state-muted",
+        "state-active",
+        "state-unavailable",
+        "state-low",
+        "state-medium",
+        "state-hardware-blocked"
+      ]
+    },
+    "hardware-blocked": {
+      "description": "Microphone blocked by hardware.",
+      "hideLayers": [
+        "state-on",
+        "state-muted",
+        "state-active",
+        "state-unavailable",
+        "state-low",
+        "state-medium",
+        "state-high"
       ]
     }
   }

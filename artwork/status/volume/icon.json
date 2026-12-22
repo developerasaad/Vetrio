@@ -16,7 +16,9 @@
         "state-high",
         "state-muted",
         "state-unavailable",
-        "state-amplified"
+        "state-amplified",
+        "state-danger",
+        "state-warning"
       ]
     },
     "low": {
@@ -27,7 +29,9 @@
         "state-high",
         "state-muted",
         "state-unavailable",
-        "state-amplified"
+        "state-amplified",
+        "state-danger",
+        "state-warning"
       ]
     },
     "medium": {
@@ -38,7 +42,9 @@
         "state-high",
         "state-muted",
         "state-unavailable",
-        "state-amplified"
+        "state-amplified",
+        "state-danger",
+        "state-warning"
       ]
     },
     "high": {
@@ -49,7 +55,9 @@
         "state-medium",
         "state-muted",
         "state-unavailable",
-        "state-amplified"
+        "state-amplified",
+        "state-danger",
+        "state-warning"
       ]
     },
     "muted": {
@@ -60,7 +68,9 @@
         "state-medium",
         "state-high",
         "state-unavailable",
-        "state-amplified"
+        "state-amplified",
+        "state-danger",
+        "state-warning"
       ]
     },
     "unavailable": {
@@ -71,7 +81,9 @@
         "state-medium",
         "state-high",
         "state-muted",
-        "state-amplified"
+        "state-amplified",
+        "state-danger",
+        "state-warning"
       ]
     },
     "amplified": {
@@ -82,7 +94,35 @@
         "state-medium",
         "state-high",
         "state-muted",
-        "state-unavailable"
+        "state-unavailable",
+        "state-danger",
+        "state-warning"
+      ]
+    },
+    "danger": {
+      "description": "Dangerously high volume.",
+      "hideLayers": [
+        "state-zero",
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-muted",
+        "state-unavailable",
+        "state-amplified",
+        "state-warning"
+      ]
+    },
+    "warning": {
+      "description": "High volume warning.",
+      "hideLayers": [
+        "state-zero",
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-muted",
+        "state-unavailable",
+        "state-amplified",
+        "state-danger"
       ]
     }
   },

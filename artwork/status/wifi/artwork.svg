@@ -110,4 +110,112 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
       <path fill="none" stroke="#1F2630" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M7.3 10V7.5A4.7 4.7 0 0 1 16.7 7.5V10"/>
     </g>
   </g>
+  <g id="state-secured-none" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="secured-none-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="11.9" y="10.45" width="13" height="14" rx="5.1" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#secured-none-cutout)">
+      <g opacity=".25">
+        <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+        <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+        <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+      </g>
+    </g>
+    <g transform="translate(11.4 10.25) scale(0.56)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path d="M7.3 10V7.5a4.7 4.7 0 0 1 9.4 0V10" fill="none" stroke="#1F2630" stroke-width="2.6"/>
+    </g>
+  </g>
+  <g id="state-limited-none" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="limited-none-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="15.75" y="10" width="6.5" height="13.7" rx="3" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#limited-none-cutout)">
+      <g opacity=".25">
+        <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+        <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+        <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+      </g>
+    </g>
+    <path d="M19 11.8v5.3" fill="none" stroke="#1F2630" stroke-width="2.55"/>
+    <circle cx="19" cy="21" r="1.47" fill="#1F2630"/>
+  </g>
+  <g id="state-secured-low" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="secured-low-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="11.9" y="10.45" width="13" height="14" rx="5.1" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#secured-low-cutout)">
+      <g opacity=".25">
+        <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+        <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+      </g>
+      <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+    </g>
+    <g transform="translate(11.4 10.25) scale(0.56)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path d="M7.3 10V7.5a4.7 4.7 0 0 1 9.4 0V10" fill="none" stroke="#1F2630" stroke-width="2.6"/>
+    </g>
+  </g>
+  <g id="state-limited-low" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="limited-low-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="15.75" y="10" width="6.5" height="13.7" rx="3" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#limited-low-cutout)">
+      <g opacity=".25">
+        <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+        <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+      </g>
+      <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+    </g>
+    <path d="M19 11.8v5.3" fill="none" stroke="#1F2630" stroke-width="2.55"/>
+    <circle cx="19" cy="21" r="1.47" fill="#1F2630"/>
+  </g>
+  <g id="state-secured-medium" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="secured-medium-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="11.9" y="10.45" width="13" height="14" rx="5.1" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#secured-medium-cutout)">
+      <g opacity=".25">
+        <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+      </g>
+      <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+      <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+    </g>
+    <g transform="translate(11.4 10.25) scale(0.56)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path d="M7.3 10V7.5a4.7 4.7 0 0 1 9.4 0V10" fill="none" stroke="#1F2630" stroke-width="2.6"/>
+    </g>
+  </g>
+  <g id="state-limited-medium" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="limited-medium-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="15.75" y="10" width="6.5" height="13.7" rx="3" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#limited-medium-cutout)">
+      <g opacity=".25">
+        <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+      </g>
+      <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+      <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+    </g>
+    <path d="M19 11.8v5.3" fill="none" stroke="#1F2630" stroke-width="2.55"/>
+    <circle cx="19" cy="21" r="1.47" fill="#1F2630"/>
+  </g>
 </svg>

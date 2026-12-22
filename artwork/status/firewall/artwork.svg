@@ -1,0 +1,55 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-normal" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="normal-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <path d="M4 9h16M5 14h14M12 3v6M8.5 9v5M15.5 9v5M12 14v7" fill="none" stroke="black" stroke-width="1.5"/>
+      </mask>
+    </defs>
+    <g mask="url(#normal-cutout)">
+      <path fill="#1F2630" d="M12 1.4 21 4.5V10.5Q21 18.3 12 22.6Q3 18.3 3 10.5V4.5Z"/>
+    </g>
+  </g>
+  <g id="state-error" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="error-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <path d="M12 6.7v5.1" fill="none" stroke="black" stroke-width="2.65"/>
+        <circle cx="12" cy="15.8" r="1.45" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#error-cutout)">
+      <path fill="#E6A211" d="M12 1.4 21 4.5V10.5Q21 18.3 12 22.6Q3 18.3 3 10.5V4.5Z"/>
+    </g>
+  </g>
+  <g id="state-panic" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="panic-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <rect x="6.5" y="10" width="11" height="3" rx="1.4" fill="black"/>
+      </mask>
+    </defs>
+    <g mask="url(#panic-cutout)">
+      <path fill="#EF4148" d="M12 1.4 21 4.5V10.5Q21 18.3 12 22.6Q3 18.3 3 10.5V4.5Z"/>
+    </g>
+  </g>
+  <g id="state-shields-up" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <mask id="shields-up-cutout" maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30">
+        <rect x="-2" y="-2" width="40" height="30" rx="0" fill="white"/>
+        <g transform="translate(5.5 4) scale(0.54)">
+          <rect x="4" y="10" width="16" height="11.5" rx="3" fill="black"/>
+          <path d="M7.3 10V7.5a4.7 4.7 0 0 1 9.4 0V10" fill="none" stroke="black" stroke-width="2.6"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#shields-up-cutout)">
+      <path fill="#1F2630" d="M12 1.4 21 4.5V10.5Q21 18.3 12 22.6Q3 18.3 3 10.5V4.5Z"/>
+    </g>
+  </g>
+</svg>
