@@ -260,8 +260,8 @@ jobs:
           retention-days: 30
 
   release:
-    name: Publish Vetrio 3.0.0 RC 1
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == '652ccb74369679c268826dca37429a7283984615' && github.event.head_commit.message == 'Publish Vetrio 3.0.0 RC 1 after validation'
+    name: Publish Vetrio 3.0.0 RC 2
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == 'a00ae3b553a018ba568d5c7239623a32d40d6faf' && github.event.head_commit.message == 'Publish Vetrio 3.0.0 RC 2 after validation'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -281,17 +281,18 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.0-rc.1-assets.zip .)
+          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.0-rc.2-assets.zip .)
+          test "$(find assets/svg/folder -name '*.svg' | wc -l)" -eq 38
           tar -tzf vetrio-linux-x86_64.tar.gz > /dev/null
-          sha256sum Vetrio-3.0.0-rc.1-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
+          sha256sum Vetrio-3.0.0-rc.2-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
           cat > notes.md <<'EOF'
-          Vetrio brings 359 original icons to Linux desktops in Default and Dark. This release candidate includes 43 devices and 37 document types with compact artwork for 16–32 px views.
+          RC 2 updates all 19 folders in Default and Dark with a shared blue panel, a narrower opening and recessed symbols. Existing folder IDs and file paths are unchanged. Replace the RC 1 assets and catalogue together.
 
           ## Downloads
-          - **Vetrio-3.0.0-rc.1-assets.zip** contains 5,135 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
+          - **Vetrio-3.0.0-rc.2-assets.zip** contains 5,135 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
           - **vetrio-linux-x86_64.tar.gz** contains the optional native library and development headers for Linux x86-64.
           - **SHA256SUMS** verifies both downloads.
 
-          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.0-rc.1/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.0-rc.1/LICENSE) before distribution. Commercial use requires written authorization.
+          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.0-rc.2/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.0-rc.2/LICENSE) before distribution. Commercial use requires written authorization.
           EOF
-          gh release create v3.0.0-rc.1 --target "$GITHUB_SHA" --prerelease --title "Vetrio 3.0.0 RC 1" --notes-file notes.md Vetrio-3.0.0-rc.1-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
+          gh release create v3.0.0-rc.2 --target "$GITHUB_SHA" --prerelease --title "Vetrio 3.0.0 RC 2" --notes-file notes.md Vetrio-3.0.0-rc.2-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS

@@ -10,8 +10,8 @@ in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/vetrio-dark.png">
-  <img src="docs/images/vetrio-default.png" width="100%" alt="Vetrio icons for applications, folders, documents and devices, including Files, Mail, Music, PDF, a laptop and headphones">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/vetrio-dark.png?rc=2">
+  <img src="docs/images/vetrio-default.png?rc=2" width="100%" alt="Vetrio icons for applications, folders, documents and devices, including eight blue folders with recessed symbols">
 </picture>
 
 [Browse the artwork](artwork/) · [Look up an icon](docs/coverage.md) · [Build the collection](#building-and-using-vetrio) · [License](#license-and-contribution)
@@ -39,7 +39,7 @@ while preserving their original artwork.
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
-The gallery shows the current branch. Tagged downloads retain their original artwork.
+[Download Vetrio 3.0.0 RC 2](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.0-rc.2) for the updated folder collection.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
