@@ -3,13 +3,11 @@
   "id": "device/ssd",
   "family": "device",
   "title": "Solid-State Drive",
-  "description": "A satin drive with recessed SATA power and data contacts.",
+  "description": "Paired gold contacts in a recessed connector bay.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

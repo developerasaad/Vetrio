@@ -1,0 +1,45 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g0" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#b7bfcd"/>
+      <stop offset="0.5" stop-color="#e8ebf1" data-dark-stop-color="#858e9e"/>
+      <stop offset="1" stop-color="#b5bdca" data-dark-stop-color="#5b6271"/>
+    </linearGradient>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
+    </linearGradient>
+    <linearGradient id="g2" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#505661" data-dark-stop-color="#535965"/>
+      <stop offset="0.5" stop-color="#292e38" data-dark-stop-color="#30343f"/>
+      <stop offset="1" stop-color="#13161d" data-dark-stop-color="#171a21"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <circle cx="128" cy="128" r="101" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <circle cx="128" cy="128" r="92" fill="#10131b" data-dark-fill="#10131b"/>
+    <g transform="rotate(0 128 128)">
+      <path d="M126 121Q72 94 93 58Q116 34 155 52Q126 73 146 121Z" fill="url(#g0)" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(72 128 128)">
+      <path d="M126 121Q72 94 93 58Q116 34 155 52Q126 73 146 121Z" fill="url(#g0)" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(144 128 128)">
+      <path d="M126 121Q72 94 93 58Q116 34 155 52Q126 73 146 121Z" fill="url(#g0)" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(216 128 128)">
+      <path d="M126 121Q72 94 93 58Q116 34 155 52Q126 73 146 121Z" fill="url(#g0)" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(288 128 128)">
+      <path d="M126 121Q72 94 93 58Q116 34 155 52Q126 73 146 121Z" fill="url(#g0)" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <circle cx="128" cy="128" r="27" fill="url(#g2)" stroke="#10131b" stroke-width="5" data-dark-stroke="#10131b"/>
+    <circle cx="128" cy="128" r="18" fill="url(#g1)"/>
+  </g>
+</svg>

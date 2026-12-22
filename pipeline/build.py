@@ -142,7 +142,10 @@ def _process_icon(
                         else family.supports_native_containers)
         compact_planes = []
         compact_svg = None
-        if is_primary and icon.family != "action" and "compact" in icon.optical_sizes and set(formats) & {"png", "ico", "icns", "webp"}:
+        needs_compact = is_primary or (
+            icon.family == "device" and resolved.appearance == "default" and resolved.optical_size is None
+        )
+        if needs_compact and icon.family != "action" and "compact" in icon.optical_sizes and set(formats) & {"png", "ico", "icns", "webp"}:
             compact = resolve_selection(icon, design, optical_size="compact", state=resolved.state)
             compact_svg = optimize_svg(compose_svg(compact, design, planes=compact_planes))
             validate_svg_bytes(compact_svg, compact.selection_key)

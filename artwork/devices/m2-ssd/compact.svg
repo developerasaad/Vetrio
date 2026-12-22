@@ -3,71 +3,37 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <linearGradient id="shell" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#FDFEFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#E2E6ED" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#C5CAD3" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#AFB6C2" stop-opacity="1"/>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.0000" stop-color="#676F7F" stop-opacity="1"/>
-      <stop offset="0.2000" stop-color="#EDF0F5" stop-opacity="1"/>
-      <stop offset="0.4000" stop-color="#ABB0BD" stop-opacity="1"/>
-      <stop offset="0.6000" stop-color="#878B97" stop-opacity="1"/>
-      <stop offset="0.8000" stop-color="#DDE0E6" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#656B77" stop-opacity="1"/>
+    <linearGradient id="g2" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#505661" data-dark-stop-color="#535965"/>
+      <stop offset="0.5" stop-color="#292e38" data-dark-stop-color="#30343f"/>
+      <stop offset="1" stop-color="#13161d" data-dark-stop-color="#171a21"/>
     </linearGradient>
-    <linearGradient id="dark" x1="0" y1="0" x2=".84" y2="1" data-role="field">
-      <stop offset="0.0000" stop-color="#494D56" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#24262D" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#17191F" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#08090C" stop-opacity="1"/>
+    <linearGradient id="g5" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#fff2b3" data-dark-stop-color="#ffebad"/>
+      <stop offset="0.5" stop-color="#f1c66f" data-dark-stop-color="#e3b869"/>
+      <stop offset="1" stop-color="#c88a3a" data-dark-stop-color="#b7813b"/>
     </linearGradient>
-    <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.0000" stop-color="#101115" stop-opacity="1"/>
-      <stop offset="0.2500" stop-color="#3F424B" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#25272F" stop-opacity="1"/>
-      <stop offset="0.7500" stop-color="#101116" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#08090D" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#F6FBFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#919BAF" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#383F4B" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#AFB7C7" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#F8FAFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#B6BAC4" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#797F8D" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#474C5A" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="board" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#489990" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#21665E" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#11453F" stop-opacity="1"/>
+    <linearGradient id="g9" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#95f0dc" data-dark-stop-color="#95f0dc"/>
+      <stop offset="0.5" stop-color="#1eaea7" data-dark-stop-color="#1eaea7"/>
+      <stop offset="1" stop-color="#155981" data-dark-stop-color="#155981"/>
     </linearGradient>
   </defs>
   <g id="body">
-    <g transform="rotate(-26 128 128) translate(0 2)">
-      <path d="M21 97H226V159H21V137A9 9 0 0 0 21 119Z" fill="#0B0C11" opacity="1"/>
-    </g>
-  </g>
-  <g transform="rotate(-26 128 128)">
-    <path d="M21 97H226V159H21V137A9 9 0 0 0 21 119Z" fill="url(#board)" opacity="1"/>
-    <path d="M22 115A13 13 0 0 1 22 141" fill="none" stroke="#D9B979" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-    <rect x="225" y="97" width="13" height="41" rx="1" fill="#DFBE75" opacity="1"/>
-    <rect x="225" y="144" width="13" height="15" rx="1" fill="#DFBE75" opacity="1"/>
-    <rect x="44" y="104" width="49" height="49" rx="3" fill="#0B0C11" opacity="1"/>
-    <rect x="45" y="104" width="47" height="46" rx="2" fill="url(#dark)" opacity="1"/>
-    <rect x="98" y="104" width="49" height="49" rx="3" fill="#0B0C11" opacity="1"/>
-    <rect x="99" y="104" width="47" height="46" rx="2" fill="url(#dark)" opacity="1"/>
-    <rect x="165" y="110" width="35" height="36" rx="2" fill="url(#dark)" opacity="1"/>
-    <rect x="208" y="104" width="9" height="6" rx="1" fill="url(#lip)" opacity="1"/>
-    <rect x="208" y="117" width="9" height="6" rx="1" fill="url(#lip)" opacity="1"/>
-    <rect x="208" y="130" width="9" height="6" rx="1" fill="url(#lip)" opacity="1"/>
-    <rect x="208" y="143" width="9" height="6" rx="1" fill="url(#lip)" opacity="1"/>
+    <rect x="192" y="90" width="26" height="72" rx="8" fill="url(#g2)"/>
+    <rect x="205" y="96" width="25" height="22" rx="3" fill="url(#g5)"/>
+    <rect x="205" y="128" width="25" height="24" rx="3" fill="url(#g5)"/>
+    <rect x="26" y="88" width="185" height="83" rx="19" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="26" y="84" width="185" height="83" rx="19" fill="url(#g9)" stroke="url(#g1)" stroke-width="5"/>
+    <circle cx="47" cy="126" r="13" fill="url(#g2)" stroke="url(#g1)" stroke-width="4"/>
+    <rect x="75" y="97" width="53" height="56" rx="9" fill="url(#g2)"/>
+    <rect x="136" y="97" width="58" height="56" rx="9" fill="url(#g2)"/>
   </g>
 </svg>

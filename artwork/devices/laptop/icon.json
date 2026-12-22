@@ -3,13 +3,11 @@
   "id": "device/laptop",
   "family": "device",
   "title": "Laptop",
-  "description": "Thin notebook with a recessed hinge and a milled opening lip.",
+  "description": "A recessed screen above a silver lip with a central notch.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

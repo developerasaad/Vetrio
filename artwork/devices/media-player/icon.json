@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/media-player",
+  "family": "device",
+  "title": "Media Player",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "media",
+    "player"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A play indicator above a circular control.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

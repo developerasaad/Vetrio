@@ -5,13 +5,13 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a collection of 522 original icons for Linux desktops, available
+Vetrio is a collection of 538 original icons for Linux desktops, available
 in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/vetrio-dark.png?v=3.0.5">
-  <img src="docs/images/vetrio-default.png?v=3.0.5" width="100%" alt="Vetrio icons for applications, folders, documents, devices, Settings and categories, with toolbar actions and menu bar states below">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/vetrio-dark.png?v=devices-59">
+  <img src="docs/images/vetrio-default.png?v=devices-59" width="100%" alt="Vetrio icons for applications, folders, documents, devices, Settings and categories, with toolbar actions and menu bar states below">
 </picture>
 
 [Browse the artwork](artwork/) · [Look up an icon](docs/coverage.md) · [Build the collection](#building-and-using-vetrio) · [License](#license-and-contribution)
@@ -91,21 +91,29 @@ Keyboard Layout and Open-Source Licenses.
   <img src="docs/images/categories-default.png" width="100%" alt="The 13 application categories followed by five additional Settings tiles">
 </picture>
 
+The [59 devices](docs/devices.md) include a GPU, a docking station and a
+fingerprint reader. Network printers and multiple partitions have their
+own states in both appearances. See [device lookups](docs/device-plan.md)
+for the new names and the change to `multimedia-player`.
+
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
 [Download Vetrio v3.0.5](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.5) for the stable collection, native library and checksums.
+
+The counts and previews reflect the source tree. The device redesign
+is newer than the stable archive.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
 | Applications | 38 | Settings | 46 |
 | Folders | 19 | System objects | 3 |
-| Documents | 37 | Devices | 43 |
+| Documents | 37 | Devices | 59 |
 | Categories | 13 | Actions | 243 |
 | Status indicators | 64 | Emblems | 16 |
 
-A full build produces 1,799 selections and three emblem compositions. The
-8,217 assets include 1,802 standalone SVGs, 5,855 PNGs, 140 ICO files, 140
-ICNS files and 280 lossless WebP images. Vector exports use portable effects.
+A full build produces 1,871 selections and three emblem compositions. The
+8,641 assets include 1,874 standalone SVGs, 6,143 PNGs, 156 ICO files, 156
+ICNS files and 312 lossless WebP images. Vector exports use portable effects.
 The raster profile uses native optics where artwork declares a surface.
 
 For installed applications, supply the original artwork to the [adaptive
@@ -113,7 +121,7 @@ API](docs/third-party.md). Replace old output directories when upgrading.
 The bundled Chromium wrapper and its two lookups were withdrawn in 3.0.
 
 Three compatibility maps resolve external names to Vetrio IDs. The maps
-include `compatibility/linux-names.json` (1,215 keys),
+include `compatibility/linux-names.json` (1,277 keys),
 `compatibility/mime-types.json` (714 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (142 keys).
 See `compatibility/inventory.json` for the pinned upstream reference sources
@@ -180,7 +188,7 @@ byte sizes for every artifact.
 - `integrations/` — Python bindings and a standalone C consumer.
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — SVG sources and descriptors (522 concepts).
+- `artwork/` — SVG sources and descriptors (538 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,

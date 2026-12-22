@@ -36,6 +36,8 @@ permission before submitting files.
 
 ## Choose the right workflow
 
+For devices, read [Drawing devices](docs/devices.md) and the
+[device lookup decisions](docs/device-plan.md).
 For menu bar work, read [Drawing status symbols](docs/status.md) and
 check the [status inventory](docs/status-plan.md).
 For toolbar changes, start with [Drawing toolbar actions](docs/actions.md).

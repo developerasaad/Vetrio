@@ -50,10 +50,10 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 1,215 keys therefore
+desktop-specific names and symbolic aliases. The 1,277 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 522.
+The collection preserves the original 335 IDs and now contains 538.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
@@ -177,7 +177,12 @@ Compact drawings omit the caption in both appearances.
 
 ## Device lookup
 
-The 43 devices include six additions. The host can request any device
+The [59 devices](device-plan.md) include 16 additions. Network printers
+and multiple partitions are alternate states. For example, use
+`printer--network--compact--dark.svg` for a small network printer in Dark.
+The base files remain `printer.svg` and `partition.svg`.
+The Linux name `multimedia-player` now selects `device/media-player`.
+The host can request any device
 by canonical ID. Use the Linux map when only an icon name is available.
 
 | Input | Canonical ID |

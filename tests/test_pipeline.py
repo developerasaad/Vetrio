@@ -802,3 +802,29 @@ def test_status_compatibility_and_distinct_power_sources():
     assert linux["weather-none-available"]["state"] == "unavailable"
     assert linux["network-mobile-60-locked"]["state"] == "secured-medium"
     assert "network-mobile-60-5g-locked" not in linux
+
+
+@pytest.mark.parametrize(("name", "state", "alias"), [
+    ("partition", "multiple", "drive-multipartition"),
+    ("printer", "network", "printer-network"),
+])
+def test_device_variants_keep_base_paths_and_compact_exports(tmp_path, name, state, alias):
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    linux = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    assert linux[alias] == {"id": f"device/{name}", "state": state}
+    assert linux["multimedia-player"] == "device/media-player"
+    out = tmp_path / "devices"
+    build_all(REPO_ROOT, out, icon_ids=[f"device/{name}"],
+              formats=("svg", "png"), with_previews=False)
+    for stem in (name, f"{name}--{state}"):
+        for suffix in ("", "--dark"):
+            assert (out / "svg/device" / f"{stem}{suffix}.svg").is_file()
+            compact = f"{stem}--compact{suffix}"
+            svg = (out / "svg/device" / f"{compact}.svg").read_bytes()
+            for size in (16, 22, 24, 32):
+                directory = out / "png" / str(size) / "device"
+                expected = render_png_bytes(svg, size, size)
+                assert (directory / f"{compact}.png").read_bytes() == expected
+                if not suffix and size in design.families["device"].default_png_sizes:
+                    assert (directory / f"{stem}.png").read_bytes() == expected

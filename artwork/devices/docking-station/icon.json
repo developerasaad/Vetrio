@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/docking-station",
+  "family": "device",
+  "title": "Docking Station",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "docking",
+    "station"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A low silver dock with three different front ports.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

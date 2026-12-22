@@ -3,13 +3,11 @@
   "id": "device/ac-adapter",
   "family": "device",
   "title": "AC Adapter",
-  "description": "White wall charger with paired pins and a USB-C port.",
+  "description": "Twin pins above a single recessed charging port.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

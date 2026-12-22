@@ -1,0 +1,37 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g0" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#b7bfcd"/>
+      <stop offset="0.5" stop-color="#e8ebf1" data-dark-stop-color="#858e9e"/>
+      <stop offset="1" stop-color="#b5bdca" data-dark-stop-color="#5b6271"/>
+    </linearGradient>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
+    </linearGradient>
+    <linearGradient id="g5" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#fff2b3" data-dark-stop-color="#ffebad"/>
+      <stop offset="0.5" stop-color="#f1c66f" data-dark-stop-color="#e3b869"/>
+      <stop offset="1" stop-color="#c88a3a" data-dark-stop-color="#b7813b"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <rect x="32" y="54" width="192" height="151" rx="30" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="32" y="50" width="192" height="151" rx="30" fill="url(#g0)" stroke="url(#g1)" stroke-width="5"/>
+    <path d="M67 77h122v78H154V177H102V155H67Z" fill="#10131b" stroke-linecap="round" stroke-linejoin="round" data-dark-fill="#10131b"/>
+    <rect x="72" y="78" width="11.25" height="36" rx="2" fill="url(#g5)"/>
+    <rect x="86.25" y="78" width="11.25" height="36" rx="2" fill="url(#g5)"/>
+    <rect x="100.5" y="78" width="11.25" height="36" rx="2" fill="url(#g5)"/>
+    <rect x="114.75" y="78" width="11.25" height="36" rx="2" fill="url(#g5)"/>
+    <rect x="129" y="78" width="11.25" height="36" rx="2" fill="url(#g5)"/>
+    <rect x="143.25" y="78" width="11.25" height="36" rx="2" fill="url(#g5)"/>
+    <rect x="157.5" y="78" width="11.25" height="36" rx="2" fill="url(#g5)"/>
+    <rect x="171.75" y="78" width="11.25" height="36" rx="2" fill="url(#g5)"/>
+  </g>
+</svg>

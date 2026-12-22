@@ -37,6 +37,7 @@ on Tilanux before publication. Release and OS integration remain separate.
 - [x] Finish the [action audit](research/native-verification.md#final-action-review) with 19 controls and preserve the three launcher keys.
 
 - [x] Integrate the 14 status studies and 98 related drawings. Review both appearances.
+- [x] Redraw 43 devices, integrate 16 new devices and review both [alternate states](../docs/device-plan.md).
 - [ ] Check live panel placement separately during Tilanux integration.
 
 See the [coverage audit](research/coverage-audit.md#document-and-device-update).

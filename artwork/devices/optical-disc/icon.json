@@ -3,13 +3,11 @@
   "id": "device/optical-disc",
   "family": "device",
   "title": "Optical Disc",
-  "description": "Reflective disc with a transparent spindle hole.",
+  "description": "A reflective disc with a clear spindle opening.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

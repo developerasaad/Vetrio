@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 522 canonical concepts. Each family is defined in
+Ten families cover the 538 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -173,18 +173,11 @@ a router and a partition beside a whole volume at 24 px.
 
 ## Device construction
 
-Start with the view that distinguishes the object. Show the contacts of
-a storage module, the front of a display and the top of a mouse. Keep
-related enclosures at the same angle. Anchor the stand, boom, plug or
-cable to its housing. Check that each opening still reads as a recess
-against both light and dark backgrounds.
-
-Use satin metal on the enclosure, a dark inset for rubber or vents, and
-reflections on glass. Keep a clear opening under the headphone band.
-For compact artwork reduce key rows, contacts and vents where needed.
-Preserve the distinction between the headset boom and the earcups, and
-between a laptop lip and a display foot. Use the approved SSD, M.2 SSD,
-Laptop, Display, Keyboard, Headphones, Camera and Printer as references.
+Use the [device guide](devices.md) and [lookup decisions](device-plan.md).
+Choose a recognizable silhouette and one identifying feature. Compare
+the processor with the layered GPU, the receiver with the USB drive and
+the subwoofer with the two-driver speaker. Simplify repeated geometry in
+the compact master and keep supports visible in both appearances.
 
 ## Folders
 

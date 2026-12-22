@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/gpu",
+  "family": "device",
+  "title": "GPU",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "gpu"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "Three colored planes over a graphite processor.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

@@ -3,13 +3,11 @@
   "id": "device/headset",
   "family": "device",
   "title": "Headset",
-  "description": "Over-ear headset with a curved microphone boom.",
+  "description": "A curved microphone extends below the right earcup.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

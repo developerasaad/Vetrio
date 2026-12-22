@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/subwoofer",
+  "family": "device",
+  "title": "Subwoofer",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "subwoofer"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A single recessed driver in a square cabinet.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

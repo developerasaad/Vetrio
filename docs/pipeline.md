@@ -55,7 +55,9 @@ The `pipeline` package is organized by responsibility:
 each named state in every declared appearance. Icons without states receive
 one selection per appearance. The primary state also supplies the Default
 compact drawing and RTL mirror when declared. Documents and devices also export Dark
-compact SVGs and 16, 22, 24 and 32 px PNGs. Actions export both appearances for each supported combination
+compact SVGs and 16, 22, 24 and 32 px PNGs. Each device state receives
+both compact appearances. The standard Default PNG paths through 32 px
+also use that state's compact drawing. Actions export both appearances for each supported combination
 of compact artwork and reading direction. Compact action PNGs use 10, 12 and
 14 px. Workers receive the validated
 descriptor and shared design definitions from the parent process. This

@@ -3,13 +3,11 @@
   "id": "device/touchpad",
   "family": "device",
   "title": "Touchpad",
-  "description": "Satin touch surface with a polished lower lip.",
+  "description": "A satin touch surface with a low inset line.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

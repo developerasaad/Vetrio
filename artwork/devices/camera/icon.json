@@ -3,13 +3,11 @@
   "id": "device/camera",
   "family": "device",
   "title": "Digital Camera",
-  "description": "A stepped magnesium body with a knurled control and coated optical glass.",
+  "description": "Coated lens beneath a raised viewfinder.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

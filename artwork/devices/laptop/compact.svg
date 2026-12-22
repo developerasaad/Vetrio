@@ -3,86 +3,37 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <linearGradient id="shell" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#FDFEFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#E2E6ED" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#C5CAD3" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#AFB6C2" stop-opacity="1"/>
+    <linearGradient id="g0" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#b7bfcd"/>
+      <stop offset="0.5" stop-color="#e8ebf1" data-dark-stop-color="#858e9e"/>
+      <stop offset="1" stop-color="#b5bdca" data-dark-stop-color="#5b6271"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.0000" stop-color="#676F7F" stop-opacity="1"/>
-      <stop offset="0.2000" stop-color="#EDF0F5" stop-opacity="1"/>
-      <stop offset="0.4000" stop-color="#ABB0BD" stop-opacity="1"/>
-      <stop offset="0.6000" stop-color="#878B97" stop-opacity="1"/>
-      <stop offset="0.8000" stop-color="#DDE0E6" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#656B77" stop-opacity="1"/>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
     </linearGradient>
-    <linearGradient id="dark" x1="0" y1="0" x2=".84" y2="1" data-role="field">
-      <stop offset="0.0000" stop-color="#494D56" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#24262D" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#17191F" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#08090C" stop-opacity="1"/>
+    <linearGradient id="g2" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#505661" data-dark-stop-color="#535965"/>
+      <stop offset="0.5" stop-color="#292e38" data-dark-stop-color="#30343f"/>
+      <stop offset="1" stop-color="#13161d" data-dark-stop-color="#171a21"/>
     </linearGradient>
-    <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.0000" stop-color="#101115" stop-opacity="1"/>
-      <stop offset="0.2500" stop-color="#3F424B" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#25272F" stop-opacity="1"/>
-      <stop offset="0.7500" stop-color="#101116" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#08090D" stop-opacity="1"/>
+    <linearGradient id="g8" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#9befff" data-dark-stop-color="#9befff"/>
+      <stop offset="0.5" stop-color="#52abff" data-dark-stop-color="#52abff"/>
+      <stop offset="1" stop-color="#3142cc" data-dark-stop-color="#3142cc"/>
     </linearGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#F6FBFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#919BAF" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#383F4B" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#AFB7C7" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#F8FAFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#B6BAC4" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#797F8D" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#474C5A" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="sky" x1="0" y1="0" x2=".6" y2="1">
-      <stop offset="0.0000" stop-color="#0D1749" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#354BDA" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#85CEFF" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#16BFD6" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="wave" x1="0" y1=".15" x2=".42" y2="1">
-      <stop offset="0.0000" stop-color="#ADEBFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#386EF9" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#1C2AB9" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#10154F" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="silk" x1="0" y1="0" x2=".3" y2="1">
-      <stop offset="0.0000" stop-color="#DCCFFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#8867F4" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#462CC6" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#191064" stop-opacity="1"/>
-    </linearGradient>
-    <clipPath id="bounds">
-      <rect x="37" y="58" width="182" height="116" rx="6" fill="#FFFFFF" opacity="1"/>
-    </clipPath>
   </defs>
   <g id="body">
-    <rect x="29" y="51" width="198" height="139" rx="11" fill="#0B0C11" opacity="1"/>
-  </g>
-  <rect x="29" y="50" width="198" height="142" rx="11" fill="url(#rim)" opacity="1"/>
-  <rect x="31" y="52" width="194" height="128" rx="10" fill="#0B0C11" opacity="1"/>
-  <rect x="37" y="58" width="182" height="116" rx="5" fill="url(#sky)" opacity="1"/>
-  <g clip-path="url(#bounds)">
-    <g transform="translate(37 58) scale(0.91 0.9666666666666667)">
-      <path d="M-1 97C54 22 107 117 201 3V122H-1Z" fill="url(#wave)" opacity="1"/>
-      <path d="M-1 113C73 47 119 149 201 31V122H-1Z" fill="url(#silk)" opacity="1"/>
-      <path d="M-1 119Q34 91 100 97Q165 103 201 67V122H-1Z" fill="url(#wave)" opacity="1"/>
-      <path d="M0 0H96L38 120H0Z" fill="#FFFFFF" opacity="0.055"/>
+    <rect x="36" y="50" width="184" height="135" rx="19" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="36" y="46" width="184" height="135" rx="19" fill="url(#g2)" stroke="url(#g1)" stroke-width="5"/>
+    <rect x="46" y="56" width="164" height="115" rx="11" fill="url(#g8)"/>
+    <g opacity="0.32">
+      <path d="M46 138.8c78.72 0 88.56 -74.75 164 -74.75v27.599999999999998c-72.16 0 -82 77.05000000000001 -164 77.05000000000001Z" fill="#d5fbff" stroke-linecap="round" stroke-linejoin="round" data-dark-fill="#d5fbff"/>
     </g>
+    <path d="M16 176H240Q240 202 214 202H42Q16 202 16 176Z" fill="url(#g0)" stroke="url(#g1)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="101" y="176" width="54" height="8" rx="4" fill="#a6adba" data-dark-fill="#929baa"/>
   </g>
-  <circle cx="128" cy="55" r="1.6" fill="#384258" opacity="1"/>
-  <path d="M13 190H243Q242 203 223 203H33Q14 203 13 190Z" fill="url(#edge)" opacity="1"/>
-  <path d="M30 175H226L246 193H10Z" fill="url(#shell)" opacity="1"/>
-  <path d="M15 192H241" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
-  <path d="M104 191H152Q151 197 145 197H111Q105 197 104 191Z" fill="url(#lip)" opacity="1"/>
 </svg>

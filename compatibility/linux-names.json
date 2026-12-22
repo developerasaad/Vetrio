@@ -79,8 +79,10 @@
     "ark": "application/archive-manager",
     "audio-card": "device/audio-interface",
     "audio-headphones": "device/headphones",
+    "audio-headphones-alt": "device/headphones",
     "audio-headset": "device/headset",
     "audio-headset-symbolic": "status/headset",
+    "audio-headsets": "device/headset",
     "audio-input-microphone": "device/microphone",
     "audio-input-microphone-high": {
       "id": "status/microphone",
@@ -107,12 +109,14 @@
       "state": "medium"
     },
     "audio-interface": "device/audio-interface",
+    "audio-radio": "device/radio",
     "audio-recorder": "application/sound-recorder",
     "audio-recorder-paused": {
       "id": "status/recording",
       "state": "paused"
     },
     "audio-speakers": "device/speaker",
+    "audio-subwoofer": "device/subwoofer",
     "audio-volume-high": {
       "id": "status/volume",
       "state": "high"
@@ -534,6 +538,7 @@
     "call-start-symbolic": "action/call-start",
     "call-stop": "action/call-stop",
     "call-stop-symbolic": "action/call-stop",
+    "camera": "device/camera",
     "camera-disabled": "status/camera-disabled",
     "camera-disabled-symbolic": "status/camera-disabled",
     "camera-hardware-disabled": "status/camera-blocked",
@@ -549,6 +554,7 @@
     "color-picker": "application/color-picker",
     "color-picker-symbolic": "action/pick-color",
     "computer": "system-object/computer",
+    "computer-chip": "device/cpu",
     "computer-laptop": "device/laptop",
     "contact-new": "action/new-contact",
     "contact-new-symbolic": "action/new-contact",
@@ -556,6 +562,7 @@
     "control-center": "status/control-center",
     "control-center-symbolic": "status/control-center",
     "cpu": "device/cpu",
+    "device-harddisk-usb": "device/external-drive",
     "dialog-error": "status/error",
     "dialog-error-symbolic": "status/error",
     "dialog-information": "status/info",
@@ -583,6 +590,7 @@
       "id": "status/disk-quota",
       "state": "low"
     },
+    "display": "device/display",
     "display-brightness-off": {
       "id": "status/brightness",
       "state": "off"
@@ -612,6 +620,7 @@
       "state": "mirroring"
     },
     "display-projector": "device/projector",
+    "dock-usb": "device/docking-station",
     "document-decrypt": "action/decrypt",
     "document-edit-encrypt": "action/encrypt",
     "document-edit-sign": "action/sign-document",
@@ -662,6 +671,10 @@
     "drive-harddisk-usb": "device/external-drive",
     "drive-harddisk-utility": "application/disk-utility",
     "drive-multidisk": "device/raid",
+    "drive-multipartition": {
+      "id": "device/partition",
+      "state": "multiple"
+    },
     "drive-network": "device/network-volume",
     "drive-optical": "device/optical-drive",
     "drive-partition": "device/partition",
@@ -726,9 +739,12 @@
     "eog": "application/photo-viewer",
     "extract-archive": "action/extract",
     "extract-archive-symbolic": "action/extract",
+    "fan": "device/fan",
     "file-roller": "application/archive-manager",
     "find-location": "action/location",
     "find-location-symbolic": "action/location",
+    "fingerprint": "device/fingerprint-reader",
+    "fingerprint-reader": "device/fingerprint-reader",
     "firewall-applet": {
       "id": "status/firewall",
       "state": "normal"
@@ -814,6 +830,14 @@
     "gnome-calculator": "application/calculator",
     "gnome-clocks": "application/clock",
     "gnome-control-center": "application/system-settings",
+    "gnome-dev-flashkey": "device/usb-drive",
+    "gnome-dev-harddisk-usb": "device/external-drive",
+    "gnome-dev-keyboard": "device/keyboard",
+    "gnome-dev-media-sdmmc": "device/sdcard",
+    "gnome-dev-mouse-ball": "device/mouse",
+    "gnome-dev-mouse-optical": "device/mouse",
+    "gnome-dev-pci": "device/pci-card",
+    "gnome-dev-printer": "device/printer",
     "gnome-disks": "application/disk-utility",
     "gnome-system-monitor": "application/activity-monitor",
     "go-bottom": "action/bottom",
@@ -840,6 +864,10 @@
     "go-top-symbolic": "action/top",
     "go-up": "action/up",
     "go-up-symbolic": "action/up",
+    "gpu": "device/gpu",
+    "headphone": "device/headphones",
+    "headphones": "device/headphones",
+    "headset": "device/headset",
     "help-about": "action/info",
     "help-about-symbolic": "action/info",
     "help-browser": "application/help",
@@ -895,6 +923,8 @@
       "id": "status/touchpad",
       "state": "on"
     },
+    "input-touchscreen": "device/touchscreen",
+    "input-tvremote": "device/remote-control",
     "insert-image": "action/insert-image",
     "insert-image-symbolic": "action/insert-image",
     "insert-link": "action/link",
@@ -907,6 +937,7 @@
     "internet-mail": "application/mail",
     "internet-web-browser": "application/browser",
     "kate": "application/text-editor",
+    "keyboard": "device/keyboard",
     "keyboard-battery-caution": {
       "id": "status/keyboard-battery",
       "state": "caution"
@@ -956,6 +987,7 @@
     "keyboard-layout": "status/keyboard-layout",
     "keyboard-layout-symbolic": "status/keyboard-layout",
     "konsole": "application/terminal",
+    "laptop": "device/laptop",
     "list-add": "action/add",
     "list-add-symbolic": "action/add",
     "list-add-user": "action/user-add",
@@ -1031,22 +1063,36 @@
     "mail-unread": "status/mail-unread",
     "mail-unread-symbolic": "status/mail-unread",
     "maps": "application/maps",
+    "media-cdr": "device/optical-disc",
     "media-cdrom": "device/optical-disc",
+    "media-cdrom-audio": "device/optical-disc",
+    "media-cdrw": "device/optical-disc",
     "media-dvd": "device/optical-disc",
+    "media-dvdrw": "device/optical-disc",
     "media-eject": "action/eject",
     "media-eject-symbolic": "action/eject",
     "media-flash": "device/sdcard",
     "media-flash-sd": "device/sdcard",
     "media-flash-sd-mmc": "device/sdcard",
     "media-floppy": "device/floppy",
+    "media-memory-sd": "device/sdcard",
     "media-optical": "device/optical-disc",
     "media-optical-audio": "device/optical-disc",
     "media-optical-bd": "device/optical-disc",
     "media-optical-blu-ray": "device/optical-disc",
     "media-optical-cd": "device/optical-disc",
     "media-optical-cd-audio": "device/optical-disc",
+    "media-optical-cd-r": "device/optical-disc",
+    "media-optical-cd-video": "device/optical-disc",
+    "media-optical-cdr": "device/optical-disc",
     "media-optical-data": "device/optical-disc",
     "media-optical-dvd": "device/optical-disc",
+    "media-optical-dvd-ram": "device/optical-disc",
+    "media-optical-dvd-rom": "device/optical-disc",
+    "media-optical-dvd-rw": "device/optical-disc",
+    "media-optical-dvd-video": "device/optical-disc",
+    "media-optical-mixed-cd": "device/optical-disc",
+    "media-optical-recordable": "device/optical-disc",
     "media-optical-video": "device/optical-disc",
     "media-playback-pause": "action/pause",
     "media-playback-pause-symbolic": "action/pause",
@@ -1070,6 +1116,7 @@
     "media-seek-backward-symbolic": "action/seek-backward",
     "media-seek-forward": "action/seek-forward",
     "media-seek-forward-symbolic": "action/seek-forward",
+    "media-sim-card": "device/sim-card",
     "media-skip-backward": "action/skip-backward",
     "media-skip-backward-symbolic": "action/skip-backward",
     "media-skip-forward": "action/skip-forward",
@@ -1133,6 +1180,7 @@
     "monitor": "device/display",
     "mount-archive": "action/archive-mount",
     "mount-archive-symbolic": "action/archive-mount",
+    "mouse": "device/mouse",
     "mouse-battery-caution": {
       "id": "status/mouse-battery",
       "state": "caution"
@@ -1160,7 +1208,7 @@
     "mpv": "application/video-player",
     "multimedia-audio-player": "application/music-player",
     "multimedia-audio-recorder": "application/sound-recorder",
-    "multimedia-player": "application/music-player",
+    "multimedia-player": "device/media-player",
     "multimedia-video-player": "application/video-player",
     "multimedia-volume-control": "settings/sound",
     "network-bluetooth": {
@@ -1195,6 +1243,7 @@
       "id": "status/bluetooth-tethering",
       "state": "available"
     },
+    "network-card": "device/network-card",
     "network-cellular-acquiring": {
       "id": "status/cellular",
       "state": "searching"
@@ -1566,6 +1615,8 @@
       "id": "status/network-traffic",
       "state": "receive"
     },
+    "network-rj11-female": "device/telephone-port",
+    "network-rj45-female": "device/ethernet-port",
     "network-router": "device/router",
     "network-server": "device/server",
     "network-transmit": {
@@ -2046,6 +2097,7 @@
     },
     "package-x-generic": "document/package",
     "password-manager": "application/passwords",
+    "pci-card": "device/pci-card",
     "pda": "device/phone",
     "phone": "device/phone",
     "phone-battery-caution": {
@@ -2142,6 +2194,10 @@
       "state": "error"
     },
     "printer-laser": "device/printer",
+    "printer-network": {
+      "id": "device/printer",
+      "state": "network"
+    },
     "printer-printing": {
       "id": "status/printer",
       "state": "printing"
@@ -2150,10 +2206,17 @@
       "id": "status/printer",
       "state": "printing"
     },
+    "printer-remote": {
+      "id": "device/printer",
+      "state": "network"
+    },
     "process-stop": "action/stop",
     "process-stop-symbolic": "action/stop",
     "process-working": "status/busy",
     "process-working-symbolic": "status/busy",
+    "processor": "device/cpu",
+    "radio": "device/radio",
+    "ram": "device/memory",
     "recording-active": {
       "id": "status/recording",
       "state": "active"
@@ -2255,6 +2318,9 @@
     "sidebar-expand-right": "action/sidebar-expand-right",
     "sidebar-tree": "action/view-tree",
     "sidebar-tree-symbolic": "action/view-tree",
+    "sim-card": "device/sim-card",
+    "smart-card": "device/smart-card",
+    "smartcard": "device/smart-card",
     "smartphone": "device/phone",
     "software-update-available": {
       "id": "status/update",
@@ -2289,6 +2355,7 @@
       "state": "urgent"
     },
     "sound-recorder": "application/sound-recorder",
+    "speaker": "device/speaker",
     "start-here": "application/launcher",
     "start-here-symbolic": "action/launcher",
     "sync-error": {
@@ -2392,10 +2459,13 @@
     "tools-check-spelling": "action/spell-check",
     "tools-check-spelling-symbolic": "action/spell-check",
     "totem": "application/video-player",
+    "touchpad": "device/touchpad",
     "transform-crop": "action/crop",
     "tv": "device/television",
     "uninterruptible-power-supply": "device/ups",
     "usb-hub": "device/usb-hub",
+    "usb-receiver": "device/usb-receiver",
+    "usb-stick": "device/usb-drive",
     "user-available": {
       "id": "status/presence",
       "state": "available"
@@ -2696,6 +2766,7 @@
       "state": "wind"
     },
     "web-browser": "application/browser",
+    "webcam": "device/webcam",
     "window-close": "action/close",
     "window-close-symbolic": "action/close",
     "window-duplicate": "action/duplicate-window",

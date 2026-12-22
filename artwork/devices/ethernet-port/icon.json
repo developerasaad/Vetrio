@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/ethernet-port",
+  "family": "device",
+  "title": "Ethernet Port",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "ethernet",
+    "port"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A wide stepped Ethernet jack with eight contacts.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

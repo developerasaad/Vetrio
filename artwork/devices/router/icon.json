@@ -3,13 +3,11 @@
   "id": "device/router",
   "family": "device",
   "title": "Wireless Router",
-  "description": "Twin aerials above a low network base.",
+  "description": "Two antennas frame a wireless signal.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

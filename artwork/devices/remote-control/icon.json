@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/remote-control",
+  "family": "device",
+  "title": "Remote Control",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "remote",
+    "control"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A circular navigation pad above three controls.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

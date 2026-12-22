@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/sim-card",
+  "family": "device",
+  "title": "SIM Card",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "sim",
+    "card"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A clipped card corner above segmented gold contacts.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

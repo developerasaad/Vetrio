@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/network-card",
+  "family": "device",
+  "title": "Network Card",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "network",
+    "card"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A recessed Ethernet socket on a short expansion card.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

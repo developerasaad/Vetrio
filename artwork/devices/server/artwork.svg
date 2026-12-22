@@ -3,109 +3,41 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <linearGradient id="shell" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#FDFEFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#E2E6ED" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#C5CAD3" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#AFB6C2" stop-opacity="1"/>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.0000" stop-color="#676F7F" stop-opacity="1"/>
-      <stop offset="0.2000" stop-color="#EDF0F5" stop-opacity="1"/>
-      <stop offset="0.4000" stop-color="#ABB0BD" stop-opacity="1"/>
-      <stop offset="0.6000" stop-color="#878B97" stop-opacity="1"/>
-      <stop offset="0.8000" stop-color="#DDE0E6" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#656B77" stop-opacity="1"/>
+    <linearGradient id="g7" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#718aa3" data-dark-stop-color="#586a78"/>
+      <stop offset="0.5" stop-color="#3a516c" data-dark-stop-color="#324255"/>
+      <stop offset="1" stop-color="#192a43" data-dark-stop-color="#1a293a"/>
     </linearGradient>
-    <linearGradient id="dark" x1="0" y1="0" x2=".84" y2="1" data-role="field">
-      <stop offset="0.0000" stop-color="#494D56" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#24262D" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#17191F" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#08090C" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.0000" stop-color="#101115" stop-opacity="1"/>
-      <stop offset="0.2500" stop-color="#3F424B" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#25272F" stop-opacity="1"/>
-      <stop offset="0.7500" stop-color="#101116" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#08090D" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#F6FBFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#919BAF" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#383F4B" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#AFB7C7" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#F8FAFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#B6BAC4" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#797F8D" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#474C5A" stop-opacity="1"/>
-    </linearGradient>
+    <filter id="cast" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="6" result="offset"/>
+      <feFlood flood-color="#0b1320" flood-opacity=".25"/>
+      <feComposite operator="in" in2="offset"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <g id="body">
-    <rect x="31" y="45" width="194" height="170" rx="13" fill="#0B0C11" opacity="1"/>
-  </g>
-  <g transform="translate(0 0)">
-    <rect x="26" y="41" width="204" height="55" rx="9" fill="url(#lip)" opacity="1"/>
-    <rect x="30" y="44" width="196" height="46" rx="7" fill="url(#shell)" opacity="1"/>
-    <rect x="43" y="53" width="123" height="28" rx="4" fill="#0B0C11" opacity="1"/>
-    <rect x="48" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="57" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="66" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="75" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="84" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="93" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="102" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="111" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="120" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="129" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="138" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="147" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="156" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <circle cx="202" cy="67" r="9" fill="url(#dark)" opacity="1"/>
-    <circle cx="202" cy="67" r="5" fill="#59EABD" opacity="1"/>
-  </g>
-  <g transform="translate(0 59)">
-    <rect x="26" y="41" width="204" height="55" rx="9" fill="url(#lip)" opacity="1"/>
-    <rect x="30" y="44" width="196" height="46" rx="7" fill="url(#shell)" opacity="1"/>
-    <rect x="43" y="53" width="123" height="28" rx="4" fill="#0B0C11" opacity="1"/>
-    <rect x="48" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="57" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="66" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="75" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="84" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="93" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="102" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="111" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="120" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="129" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="138" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="147" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="156" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <circle cx="202" cy="67" r="9" fill="url(#dark)" opacity="1"/>
-    <circle cx="202" cy="67" r="5" fill="#59EABD" opacity="1"/>
-  </g>
-  <g transform="translate(0 118)">
-    <rect x="26" y="41" width="204" height="55" rx="9" fill="url(#lip)" opacity="1"/>
-    <rect x="30" y="44" width="196" height="46" rx="7" fill="url(#shell)" opacity="1"/>
-    <rect x="43" y="53" width="123" height="28" rx="4" fill="#0B0C11" opacity="1"/>
-    <rect x="48" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="57" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="66" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="75" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="84" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="93" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="102" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="111" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="120" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="129" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="138" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="147" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <rect x="156" y="56" width="4" height="22" rx="1" fill="#505965" opacity="1"/>
-    <circle cx="202" cy="67" r="9" fill="url(#dark)" opacity="1"/>
-    <circle cx="202" cy="67" r="5" fill="#59EABD" opacity="1"/>
+  <g id="body" filter="url(#cast)">
+    <rect x="24" y="39" width="208" height="52" rx="14" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="24" y="35" width="208" height="52" rx="14" fill="url(#g7)" stroke="url(#g1)" stroke-width="2"/>
+    <rect x="42" y="51" width="102" height="20" rx="8" fill="#10131b" data-dark-fill="#10131b"/>
+    <circle cx="201" cy="61" r="8" fill="#83f3cd" data-dark-fill="#83f3cd"/>
+    <rect x="24" y="104" width="208" height="52" rx="14" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="24" y="100" width="208" height="52" rx="14" fill="url(#g7)" stroke="url(#g1)" stroke-width="2"/>
+    <rect x="42" y="116" width="102" height="20" rx="8" fill="#10131b" data-dark-fill="#10131b"/>
+    <circle cx="201" cy="126" r="8" fill="#83f3cd" data-dark-fill="#83f3cd"/>
+    <rect x="24" y="169" width="208" height="52" rx="14" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="24" y="165" width="208" height="52" rx="14" fill="url(#g7)" stroke="url(#g1)" stroke-width="2"/>
+    <rect x="42" y="181" width="102" height="20" rx="8" fill="#10131b" data-dark-fill="#10131b"/>
+    <circle cx="201" cy="191" r="8" fill="#83f3cd" data-dark-fill="#83f3cd"/>
   </g>
 </svg>

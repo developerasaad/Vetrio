@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/fingerprint-reader",
+  "family": "device",
+  "title": "Fingerprint Reader",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "fingerprint",
+    "reader"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A fingerprint on a recessed circular sensor.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

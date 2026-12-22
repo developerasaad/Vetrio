@@ -3,13 +3,11 @@
   "id": "device/modem",
   "family": "device",
   "title": "Modem",
-  "description": "Upright broadband modem with a vertical bank of indicators.",
+  "description": "A narrow column of lights on a low foot.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

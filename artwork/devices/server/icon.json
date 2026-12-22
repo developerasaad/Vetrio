@@ -3,7 +3,7 @@
   "id": "device/server",
   "family": "device",
   "title": "Network Server",
-  "description": "Three shallow rack units with inset vents and activity lights.",
+  "description": "Three separate rack units with activity lights.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -12,9 +12,7 @@
   ],
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "opticalSizes": {

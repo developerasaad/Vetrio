@@ -1,6 +1,6 @@
 ---
 name: vetrio-icons
-description: Use for planning, drawing, mapping or reviewing Vetrio stock icons, especially toolbar actions, compact masters, RTL behaviour and Default and Dark exports.
+description: Use for planning, drawing, mapping or reviewing Vetrio stock icons, especially devices, toolbar actions, compact masters, RTL behaviour and Default and Dark exports.
 ---
 <!--
 Copyright (c) 2026 Asaad Khan
@@ -17,6 +17,10 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 2. Read [the visual system](../../../docs/design.md) and the relevant
    section of [coverage](../../../docs/coverage.md). Inspect current
    descriptors, source drawings and mappings before proposing a new ID.
+   For devices, use the [ten references](../../../docs/devices.md) and
+   [lookup decisions](../../../docs/device-plan.md). Identify the nearest
+   competing silhouette. Compare each state in Default and Dark at regular
+   and compact sizes. Check existing paths when adding a state.
    For status, compare the [reference states](../../../docs/status.md)
    and check [lookup decisions](../../../docs/status-plan.md).
    For actions, apply [the drawing guide](../../../docs/actions.md).

@@ -3,7 +3,7 @@
   "id": "device/tape",
   "family": "device",
   "title": "Magnetic Tape",
-  "description": "Magnetic cartridge with twin reels and a tapered gate.",
+  "description": "Twin reels and a tapered lower opening.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -12,9 +12,7 @@
   ],
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "opticalSizes": {

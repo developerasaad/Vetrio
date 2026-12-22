@@ -3,13 +3,11 @@
   "id": "device/ups",
   "family": "device",
   "title": "Uninterruptible Power Supply",
-  "description": "Upright backup supply with a battery meter and cooling slots.",
+  "description": "A battery and bolt above a dark slot.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

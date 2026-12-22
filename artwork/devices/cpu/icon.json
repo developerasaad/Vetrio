@@ -3,13 +3,11 @@
   "id": "device/cpu",
   "family": "device",
   "title": "Processor",
-  "description": "Square heat spreader with an indexed substrate and gold contacts.",
+  "description": "A silver die with a single index dot inside a pin grid.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

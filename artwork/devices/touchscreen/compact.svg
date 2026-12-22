@@ -1,0 +1,37 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
+    </linearGradient>
+    <linearGradient id="g2" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#505661" data-dark-stop-color="#535965"/>
+      <stop offset="0.5" stop-color="#292e38" data-dark-stop-color="#30343f"/>
+      <stop offset="1" stop-color="#13161d" data-dark-stop-color="#171a21"/>
+    </linearGradient>
+    <linearGradient id="g8" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#baf5ff" data-dark-stop-color="#baf5ff"/>
+      <stop offset="0.3333333333333333" stop-color="#569cff" data-dark-stop-color="#569cff"/>
+      <stop offset="0.6666666666666666" stop-color="#4e52e1" data-dark-stop-color="#4e52e1"/>
+      <stop offset="1" stop-color="#2b2187" data-dark-stop-color="#2b2187"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <rect x="20" y="50" width="216" height="160" rx="24" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="20" y="46" width="216" height="160" rx="24" fill="url(#g2)" stroke="url(#g1)" stroke-width="5"/>
+    <rect x="31" y="57" width="194" height="138" rx="15" fill="url(#g8)"/>
+    <g opacity="0.32">
+      <path d="M31 174C80 179 102 78 225 72V101C124 106 122 197 43 195Q31 195 31 174Z" fill="#c9f7ff" stroke-linecap="round" stroke-linejoin="round" data-dark-fill="#c9f7ff"/>
+    </g>
+    <g opacity="0.42">
+      <circle cx="154" cy="123" r="41" fill="none" stroke="#f6faff" stroke-width="9" data-dark-stroke="#f6faff"/>
+    </g>
+    <circle cx="154" cy="123" r="19" fill="none" stroke="#f6faff" stroke-width="10" data-dark-stroke="#f6faff"/>
+  </g>
+</svg>

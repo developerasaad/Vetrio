@@ -373,3 +373,13 @@ The integrated renders matched. Inspected all 112 additions in both
 appearances, including the 21 px battery in a 15 px row. All 326 SVGs
 and 978 PNGs from the previous status collection matched byte for byte.
 Live placement in Tilanux remains open.
+
+## Device family after v3.0.5
+
+The device subset produced 244 SVGs and 976 PNGs. All 1,220 entries
+passed checksum verification. Reviewed all 61 drawings in Default and
+Dark at 128, 32, 24 and 16 px. Connected the M.2 contacts, improved
+contrast on supports and replaced the wireless printer badge with a
+network diagram. Compared the ten integrated studies with their approved
+SVGs using resvg at 48, 128 and 256 px and compact 16, 22, 24 and 32 px.
+All 140 comparisons matched. Live Tilanux verification remains pending.

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/usb-receiver",
+  "family": "device",
+  "title": "USB Receiver",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "usb",
+    "receiver"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A short wireless receiver with an exposed USB plug.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

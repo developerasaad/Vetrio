@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/radio",
+  "family": "device",
+  "title": "Radio",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "radio"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "An angled antenna above a speaker and tuning dial.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

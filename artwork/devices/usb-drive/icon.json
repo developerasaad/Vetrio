@@ -3,13 +3,11 @@
   "id": "device/usb-drive",
   "family": "device",
   "title": "USB Flash Drive",
-  "description": "Slim flash drive with exposed metal plug.",
+  "description": "An exposed plug and a long body with a lanyard opening.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

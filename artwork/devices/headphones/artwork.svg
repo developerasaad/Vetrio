@@ -3,71 +3,48 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <linearGradient id="shell" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#FDFEFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#E2E6ED" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#C5CAD3" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#AFB6C2" stop-opacity="1"/>
+    <linearGradient id="g0" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#b7bfcd"/>
+      <stop offset="0.5" stop-color="#e8ebf1" data-dark-stop-color="#858e9e"/>
+      <stop offset="1" stop-color="#b5bdca" data-dark-stop-color="#5b6271"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.0000" stop-color="#676F7F" stop-opacity="1"/>
-      <stop offset="0.2000" stop-color="#EDF0F5" stop-opacity="1"/>
-      <stop offset="0.4000" stop-color="#ABB0BD" stop-opacity="1"/>
-      <stop offset="0.6000" stop-color="#878B97" stop-opacity="1"/>
-      <stop offset="0.8000" stop-color="#DDE0E6" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#656B77" stop-opacity="1"/>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
     </linearGradient>
-    <linearGradient id="dark" x1="0" y1="0" x2=".84" y2="1" data-role="field">
-      <stop offset="0.0000" stop-color="#494D56" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#24262D" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#17191F" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#08090C" stop-opacity="1"/>
+    <linearGradient id="g2" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#505661" data-dark-stop-color="#535965"/>
+      <stop offset="0.5" stop-color="#292e38" data-dark-stop-color="#30343f"/>
+      <stop offset="1" stop-color="#13161d" data-dark-stop-color="#171a21"/>
     </linearGradient>
-    <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.0000" stop-color="#101115" stop-opacity="1"/>
-      <stop offset="0.2500" stop-color="#3F424B" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#25272F" stop-opacity="1"/>
-      <stop offset="0.7500" stop-color="#101116" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#08090D" stop-opacity="1"/>
+    <linearGradient id="g6" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#bec8d5" data-dark-stop-color="#bbc6d7"/>
+      <stop offset="0.5" stop-color="#9faabc" data-dark-stop-color="#8896aa"/>
+      <stop offset="1" stop-color="#707d92" data-dark-stop-color="#748296"/>
     </linearGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#F6FBFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#919BAF" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#383F4B" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#AFB7C7" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#F8FAFF" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#B6BAC4" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#797F8D" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#474C5A" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="arch" x1="0" y1="0" x2=".84" y2="1">
-      <stop offset="0.0000" stop-color="#939BA8" stop-opacity="1"/>
-      <stop offset="0.3333" stop-color="#575E6C" stop-opacity="1"/>
-      <stop offset="0.6667" stop-color="#333942" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#242833" stop-opacity="1"/>
-    </linearGradient>
+    <filter id="cast" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="6" result="offset"/>
+      <feFlood flood-color="#0b1320" flood-opacity=".25"/>
+      <feComposite operator="in" in2="offset"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <g id="body">
-    <path d="M34 138C26 -9 230 -9 222 138H204C212 16 44 16 52 138Z" fill="#0B0C11" opacity="1"/>
-  </g>
-  <path d="M43 138C35 3 221 3 213 138" fill="none" stroke="url(#arch)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-  <path d="M36 128C34 4 222 4 220 128" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-  <g transform="rotate(-11 56 175)">
-    <rect x="40" y="117" width="11" height="46" rx="5" fill="url(#edge)" opacity="1"/>
-    <rect x="30" y="144" width="41" height="66" rx="19" fill="url(#rim)" opacity="1"/>
-    <rect x="34" y="146" width="34" height="61" rx="16" fill="url(#shell)" opacity="1"/>
-    <rect x="54" y="138" width="26" height="77" rx="12" fill="url(#arch)" opacity="1"/>
-    <path d="M73 148V204" fill="none" stroke="#555963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
-  </g>
-  <g transform="translate(256 0) scale(-1 1) rotate(-11 56 175)">
-    <rect x="40" y="117" width="11" height="46" rx="5" fill="url(#edge)" opacity="1"/>
-    <rect x="30" y="144" width="41" height="66" rx="19" fill="url(#rim)" opacity="1"/>
-    <rect x="34" y="146" width="34" height="61" rx="16" fill="url(#shell)" opacity="1"/>
-    <rect x="54" y="138" width="26" height="77" rx="12" fill="url(#arch)" opacity="1"/>
-    <path d="M73 148V204" fill="none" stroke="#555963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.48"/>
+  <g id="body" filter="url(#cast)">
+    <path d="M50 145V114A78 78 0 0 1 206 114V145" fill="none" stroke="url(#g6)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(0 0)">
+      <rect x="29" y="122" width="49" height="78" rx="24" fill="url(#g0)" stroke="url(#g1)" stroke-width="2"/>
+      <rect x="54" y="113" width="35" height="96" rx="17" fill="url(#g2)" stroke="#a6adba" stroke-width="2" data-dark-stroke="#929baa"/>
+    </g>
+    <g transform="translate(256 0) scale(-1 1)">
+      <rect x="29" y="122" width="49" height="78" rx="24" fill="url(#g0)" stroke="url(#g1)" stroke-width="2"/>
+      <rect x="54" y="113" width="35" height="96" rx="17" fill="url(#g2)" stroke="#a6adba" stroke-width="2" data-dark-stroke="#929baa"/>
+    </g>
   </g>
 </svg>

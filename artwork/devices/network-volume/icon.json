@@ -3,13 +3,11 @@
   "id": "device/network-volume",
   "family": "device",
   "title": "Network Volume",
-  "description": "Mounted network volume with a recessed globe.",
+  "description": "A globe on a graphite volume.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

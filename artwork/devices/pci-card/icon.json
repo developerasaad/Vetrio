@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/pci-card",
+  "family": "device",
+  "title": "PCI Card",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "pci",
+    "card"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "Expansion board with a bracket and a split connector.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

@@ -3,13 +3,11 @@
   "id": "device/sdcard",
   "family": "device",
   "title": "SD Card",
-  "description": "Notched memory card with contact fingers and a write lock.",
+  "description": "Gold contacts above a blue label on a notched memory card.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

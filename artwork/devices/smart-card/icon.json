@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/smart-card",
+  "family": "device",
+  "title": "Smart Card",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "smart",
+    "card"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A landscape card with a stripe and a contact chip.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

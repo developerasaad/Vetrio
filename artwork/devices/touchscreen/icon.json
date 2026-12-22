@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/touchscreen",
+  "family": "device",
+  "title": "Touchscreen",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "touchscreen"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A touch ripple over a blue glass panel.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

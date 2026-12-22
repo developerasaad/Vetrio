@@ -3,13 +3,11 @@
   "id": "device/gamepad",
   "family": "device",
   "title": "Game Controller",
-  "description": "Twin grips with a direction pad and four action buttons.",
+  "description": "Twin grips with a cross and a four-button cluster.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

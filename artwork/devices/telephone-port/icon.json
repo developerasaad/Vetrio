@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "device/telephone-port",
+  "family": "device",
+  "title": "Telephone Port",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "telephone",
+    "port"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "A narrow stepped telephone jack with four contacts.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

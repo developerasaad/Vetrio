@@ -1,0 +1,29 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g0" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#b7bfcd"/>
+      <stop offset="0.5" stop-color="#e8ebf1" data-dark-stop-color="#858e9e"/>
+      <stop offset="1" stop-color="#b5bdca" data-dark-stop-color="#5b6271"/>
+    </linearGradient>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
+    </linearGradient>
+    <linearGradient id="g5" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#fff2b3" data-dark-stop-color="#ffebad"/>
+      <stop offset="0.5" stop-color="#f1c66f" data-dark-stop-color="#e3b869"/>
+      <stop offset="1" stop-color="#c88a3a" data-dark-stop-color="#b7813b"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path d="M73 24H146L202 80V210Q202 230 182 230H73Q54 230 54 210V44Q54 24 73 24Z" fill="url(#g0)" stroke="url(#g1)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="74" y="89" width="108" height="119" rx="21" fill="url(#g5)" stroke="#b78a49" stroke-width="5" data-dark-stroke="#b78a49"/>
+    <path d="M108 89V117L96 130V167L108 179V208M148 89V117L160 130V167L148 179V208M74 130H96M74 167H96M160 130H182M160 167H182" fill="none" stroke="#a67936" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#755535"/>
+  </g>
+</svg>

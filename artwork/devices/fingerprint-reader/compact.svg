@@ -1,0 +1,32 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g0" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#b7bfcd"/>
+      <stop offset="0.5" stop-color="#e8ebf1" data-dark-stop-color="#858e9e"/>
+      <stop offset="1" stop-color="#b5bdca" data-dark-stop-color="#5b6271"/>
+    </linearGradient>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
+    </linearGradient>
+    <linearGradient id="g2" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#505661" data-dark-stop-color="#535965"/>
+      <stop offset="0.5" stop-color="#292e38" data-dark-stop-color="#30343f"/>
+      <stop offset="1" stop-color="#13161d" data-dark-stop-color="#171a21"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <rect x="37" y="37" width="182" height="184" rx="53" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="37" y="33" width="182" height="184" rx="53" fill="url(#g0)" stroke="url(#g1)" stroke-width="5"/>
+    <circle cx="128" cy="125" r="79" fill="url(#g2)" stroke="url(#g1)" stroke-width="5"/>
+    <path d="M77 118C77 49 179 49 179 118" fill="none" stroke="#f6faff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#f6faff"/>
+    <path d="M91 166C108 143 86 100 128 100C161 100 142 147 165 161" fill="none" stroke="#f6faff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#f6faff"/>
+    <path d="M123 181Q134 159 128 129" fill="none" stroke="#f6faff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#f6faff"/>
+  </g>
+</svg>

@@ -3,13 +3,11 @@
   "id": "device/headphones",
   "family": "device",
   "title": "Headphones",
-  "description": "Over-ear headphones with a continuous arch, pivoting cups and soft cushions.",
+  "description": "Cushioned earcups joined by a continuous silver band.",
   "source": "artwork.svg",
   "layers": {
     "body": {
-      "material": "satin-metal",
-      "palette": "titanium",
-      "shadow": "ground"
+      "preserveGeometryPaint": true
     }
   },
   "provenance": "original",

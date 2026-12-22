@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "device/fan",
+  "family": "device",
+  "title": "Fan",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "fan"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  },
+  "description": "Curved blades inside a circular rim.",
+  "layers": {
+    "body": {
+      "preserveGeometryPaint": true
+    }
+  }
+}

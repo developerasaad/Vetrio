@@ -1,0 +1,47 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g0" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#b7bfcd"/>
+      <stop offset="0.5" stop-color="#e8ebf1" data-dark-stop-color="#858e9e"/>
+      <stop offset="1" stop-color="#b5bdca" data-dark-stop-color="#5b6271"/>
+    </linearGradient>
+    <linearGradient id="g1" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#ffffff" data-dark-stop-color="#dee3ea"/>
+      <stop offset="0.5" stop-color="#c7cfda" data-dark-stop-color="#777f90"/>
+      <stop offset="1" stop-color="#8791a0" data-dark-stop-color="#424955"/>
+    </linearGradient>
+    <linearGradient id="g2" x1=".25" x2=".6" y2="1">
+      <stop offset="0" stop-color="#505661" data-dark-stop-color="#535965"/>
+      <stop offset="0.5" stop-color="#292e38" data-dark-stop-color="#30343f"/>
+      <stop offset="1" stop-color="#13161d" data-dark-stop-color="#171a21"/>
+    </linearGradient>
+    <filter id="cast" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <g id="body">
+    <g transform="translate(0 6)" opacity=".25" filter="url(#cast)">
+      <rect x="83" y="41" width="90" height="114" rx="9" fill="#0b1320" data-dark-fill="#0b1320"/>
+      <rect x="83" y="37" width="90" height="114" rx="9" fill="#0b1320" data-dark-fill="#0b1320"/>
+      <rect x="96" y="66" width="21" height="22" rx="3" fill="#0b1320" data-dark-fill="#0b1320"/>
+      <rect x="139" y="66" width="21" height="22" rx="3" fill="#0b1320" data-dark-fill="#0b1320"/>
+      <rect x="59" y="128" width="138" height="88" rx="23" fill="#0b1320" data-dark-fill="#0b1320"/>
+      <rect x="59" y="124" width="138" height="88" rx="23" fill="#0b1320" data-dark-fill="#0b1320"/>
+      <path d="M100 148Q82 168 100 188M156 148Q174 168 156 188" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="128" cy="168" r="10" fill="#0b1320" data-dark-fill="#0b1320"/>
+    </g>
+    <rect x="83" y="41" width="90" height="114" rx="9" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="83" y="37" width="90" height="114" rx="9" fill="url(#g0)" stroke="url(#g1)" stroke-width="2"/>
+    <rect x="96" y="66" width="21" height="22" rx="3" fill="url(#g2)"/>
+    <rect x="139" y="66" width="21" height="22" rx="3" fill="url(#g2)"/>
+    <rect x="59" y="128" width="138" height="88" rx="23" fill="url(#g1)" stroke="#a6adba" stroke-width="1" data-dark-stroke="#929baa"/>
+    <rect x="59" y="124" width="138" height="88" rx="23" fill="url(#g2)" stroke="url(#g1)" stroke-width="2"/>
+    <path d="M100 148Q82 168 100 188M156 148Q174 168 156 188" fill="none" stroke="#f6faff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#f6faff"/>
+    <circle cx="128" cy="168" r="10" fill="#f6faff" data-dark-fill="#f6faff"/>
+  </g>
+</svg>
