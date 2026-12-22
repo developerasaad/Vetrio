@@ -10,8 +10,8 @@ in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/vetrio-dark.png?v=launcher">
-  <img src="docs/images/vetrio-default.png?v=launcher" width="100%" alt="Vetrio icons for applications, folders, documents, devices and Settings, with Launcher first in the top row">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/vetrio-dark.png?v=3.0.5">
+  <img src="docs/images/vetrio-default.png?v=3.0.5" width="100%" alt="Vetrio icons for applications, folders, documents, devices, Settings and categories, with toolbar actions and menu bar states below">
 </picture>
 
 [Browse the artwork](artwork/) · [Look up an icon](docs/coverage.md) · [Build the collection](#building-and-using-vetrio) · [License](#license-and-contribution)
