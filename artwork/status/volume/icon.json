@@ -8,39 +8,82 @@
   "defaultState": "high",
   "recolorable": true,
   "states": {
-    "high": {
-      "description": "High audio output.",
+    "zero": {
+      "description": "Zero.",
       "hideLayers": [
-        "mute-cross"
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-muted",
+        "state-unavailable",
+        "state-amplified"
       ]
     },
     "low": {
       "description": "Low audio output.",
       "hideLayers": [
-        "wave-outer",
-        "mute-cross"
-      ]
-    },
-    "muted": {
-      "description": "Audio muted.",
-      "hideLayers": [
-        "wave-inner",
-        "wave-outer"
-      ],
-      "showLayers": [
-        "mute-cross"
+        "state-zero",
+        "state-medium",
+        "state-high",
+        "state-muted",
+        "state-unavailable",
+        "state-amplified"
       ]
     },
     "medium": {
       "description": "Medium audio output.",
       "hideLayers": [
-        "mute-cross"
-      ],
-      "elementAttrs": {
-        "wave-outer": {
-          "stroke-opacity": "0.32"
-        }
-      }
+        "state-zero",
+        "state-low",
+        "state-high",
+        "state-muted",
+        "state-unavailable",
+        "state-amplified"
+      ]
+    },
+    "high": {
+      "description": "High audio output.",
+      "hideLayers": [
+        "state-zero",
+        "state-low",
+        "state-medium",
+        "state-muted",
+        "state-unavailable",
+        "state-amplified"
+      ]
+    },
+    "muted": {
+      "description": "Audio muted.",
+      "hideLayers": [
+        "state-zero",
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-unavailable",
+        "state-amplified"
+      ]
+    },
+    "unavailable": {
+      "description": "Unavailable.",
+      "hideLayers": [
+        "state-zero",
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-muted",
+        "state-amplified"
+      ]
+    },
+    "amplified": {
+      "description": "Amplified.",
+      "hideLayers": [
+        "state-zero",
+        "state-low",
+        "state-medium",
+        "state-high",
+        "state-muted",
+        "state-unavailable"
+      ]
     }
   },
   "provenance": "original",

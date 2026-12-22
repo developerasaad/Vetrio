@@ -18,26 +18,33 @@
     "connected": {
       "description": "Wired connection active.",
       "hideLayers": [
-        "badge",
-        "slash"
-      ]
-    },
-    "limited": {
-      "description": "Limited connectivity.",
-      "showLayers": [
-        "badge"
-      ],
-      "hideLayers": [
-        "slash"
+        "state-off",
+        "state-limited",
+        "state-connecting"
       ]
     },
     "off": {
       "description": "Disconnected.",
-      "showLayers": [
-        "slash"
-      ],
       "hideLayers": [
-        "badge"
+        "state-connected",
+        "state-limited",
+        "state-connecting"
+      ]
+    },
+    "limited": {
+      "description": "Limited connectivity.",
+      "hideLayers": [
+        "state-connected",
+        "state-off",
+        "state-connecting"
+      ]
+    },
+    "connecting": {
+      "description": "Connecting.",
+      "hideLayers": [
+        "state-connected",
+        "state-off",
+        "state-limited"
       ]
     }
   }

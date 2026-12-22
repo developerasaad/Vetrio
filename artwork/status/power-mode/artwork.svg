@@ -1,0 +1,25 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-saver">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="saver-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <path fill="none" stroke="black" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M5 19 15 10"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#saver-cutout)">
+      <path fill="#1F2630" d="M21.6 2Q21 20 10.5 20C1 20 1 9 9 6Q16 4.7 21.6 2Z"/>
+    </g>
+    <path fill="none" stroke="#1F2630" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" d="M2.6 21 7 17"/>
+  </g>
+  <g id="state-performance">
+    <path fill="none" stroke="#1F2630" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M3 18A10 10 0 1 1 21 18M12 14 17 8"/>
+    <circle cx="12" cy="14" r="2.7" fill="#1F2630"/>
+  </g>
+</svg>

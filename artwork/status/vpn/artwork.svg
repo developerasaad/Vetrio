@@ -4,8 +4,52 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <g fill="none" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 2.8L20 6V11Q20 17 12 21.5Q4 17 4 11V6ZM12 12V15" fill="none"/>
-    <circle cx="12" cy="10" r="1.7" fill="none"/>
+  <g id="state-connected">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="connected-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="12" cy="14.5" r="1.8" fill="black"/>
+          <rect x="11" y="15" width="2" height="4" rx="1" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#connected-cutout)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path fill="none" stroke="#1F2630" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M7.3 10V7.5A4.7 4.7 0 0 1 16.7 7.5V10"/>
+    </g>
+  </g>
+  <g id="state-disconnected">
+    <path fill="none" stroke="#1F2630" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M7.3 10V7.5A4.7 4.7 0 0 1 16.7 7.5"/>
+    <rect x="4" y="11" width="16" height="10" rx="2" fill="none" stroke="#1F2630" stroke-width="2.1"/>
+  </g>
+  <g id="state-connecting">
+    <g opacity="0.55">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path fill="none" stroke="#1F2630" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M7.3 10V7.5A4.7 4.7 0 0 1 16.7 7.5V10"/>
+    </g>
+    <g transform="translate(3 7) scale(0.75)">
+      <circle cx="6.5" cy="12" r="1.5" fill="#1F2630"/>
+      <circle cx="12" cy="12" r="1.5" fill="#1F2630"/>
+      <circle cx="17.5" cy="12" r="1.5" fill="#1F2630"/>
+    </g>
+  </g>
+  <g id="state-error">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="error-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#error-cutout)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path fill="none" stroke="#1F2630" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M7.3 10V7.5A4.7 4.7 0 0 1 16.7 7.5V10"/>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" d="M12 4V13"/>
+      <circle cx="12" cy="19" r="2.1" fill="#1F2630"/>
+    </g>
   </g>
 </svg>

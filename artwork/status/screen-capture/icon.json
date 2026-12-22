@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/screen-capture",
+  "family": "status",
+  "title": "Screen Capture",
+  "description": "Screen capture indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "screen",
+    "capture",
+    "status"
+  ],
+  "recolorable": true
+}

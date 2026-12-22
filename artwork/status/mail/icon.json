@@ -16,32 +16,32 @@
     "read": {
       "description": "Read.",
       "hideLayers": [
-        "state-replied",
+        "state-verified",
         "state-signed",
-        "state-verified"
-      ]
-    },
-    "replied": {
-      "description": "Replied.",
-      "hideLayers": [
-        "state-read",
-        "state-signed",
-        "state-verified"
-      ]
-    },
-    "signed": {
-      "description": "Signed.",
-      "hideLayers": [
-        "state-read",
-        "state-replied",
-        "state-verified"
+        "state-replied"
       ]
     },
     "verified": {
       "description": "Verified.",
       "hideLayers": [
         "state-read",
-        "state-replied",
+        "state-signed",
+        "state-replied"
+      ]
+    },
+    "signed": {
+      "description": "Signed.",
+      "hideLayers": [
+        "state-read",
+        "state-verified",
+        "state-replied"
+      ]
+    },
+    "replied": {
+      "description": "Replied.",
+      "hideLayers": [
+        "state-read",
+        "state-verified",
         "state-signed"
       ]
     }

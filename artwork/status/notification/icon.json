@@ -17,26 +17,33 @@
     "none": {
       "description": "No unread notifications.",
       "hideLayers": [
-        "dot",
-        "slash"
+        "state-active",
+        "state-muted",
+        "state-paused"
       ]
     },
     "active": {
       "description": "Unread notifications.",
-      "showLayers": [
-        "dot"
-      ],
       "hideLayers": [
-        "slash"
+        "state-none",
+        "state-muted",
+        "state-paused"
       ]
     },
     "muted": {
       "description": "Notifications silenced.",
-      "showLayers": [
-        "slash"
-      ],
       "hideLayers": [
-        "dot"
+        "state-none",
+        "state-active",
+        "state-paused"
+      ]
+    },
+    "paused": {
+      "description": "Paused.",
+      "hideLayers": [
+        "state-none",
+        "state-active",
+        "state-muted"
       ]
     }
   }

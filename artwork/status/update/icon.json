@@ -16,13 +16,46 @@
     "available": {
       "description": "Available.",
       "hideLayers": [
-        "state-urgent"
+        "state-urgent",
+        "state-downloading",
+        "state-installing",
+        "state-restart"
       ]
     },
     "urgent": {
       "description": "Urgent.",
       "hideLayers": [
-        "state-available"
+        "state-available",
+        "state-downloading",
+        "state-installing",
+        "state-restart"
+      ]
+    },
+    "downloading": {
+      "description": "Downloading.",
+      "hideLayers": [
+        "state-available",
+        "state-urgent",
+        "state-installing",
+        "state-restart"
+      ]
+    },
+    "installing": {
+      "description": "Installing.",
+      "hideLayers": [
+        "state-available",
+        "state-urgent",
+        "state-downloading",
+        "state-restart"
+      ]
+    },
+    "restart": {
+      "description": "Restart.",
+      "hideLayers": [
+        "state-available",
+        "state-urgent",
+        "state-downloading",
+        "state-installing"
       ]
     }
   }

@@ -21,11 +21,15 @@
         "state-few-clouds-night",
         "state-overcast",
         "state-fog",
+        "state-severe-alert",
         "state-showers",
         "state-showers-scattered",
         "state-snow",
         "state-storm",
-        "state-severe-alert"
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
       ]
     },
     "clear-night": {
@@ -36,11 +40,15 @@
         "state-few-clouds-night",
         "state-overcast",
         "state-fog",
+        "state-severe-alert",
         "state-showers",
         "state-showers-scattered",
         "state-snow",
         "state-storm",
-        "state-severe-alert"
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
       ]
     },
     "few-clouds": {
@@ -51,11 +59,15 @@
         "state-few-clouds-night",
         "state-overcast",
         "state-fog",
+        "state-severe-alert",
         "state-showers",
         "state-showers-scattered",
         "state-snow",
         "state-storm",
-        "state-severe-alert"
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
       ]
     },
     "few-clouds-night": {
@@ -66,11 +78,15 @@
         "state-few-clouds",
         "state-overcast",
         "state-fog",
+        "state-severe-alert",
         "state-showers",
         "state-showers-scattered",
         "state-snow",
         "state-storm",
-        "state-severe-alert"
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
       ]
     },
     "overcast": {
@@ -81,11 +97,15 @@
         "state-few-clouds",
         "state-few-clouds-night",
         "state-fog",
+        "state-severe-alert",
         "state-showers",
         "state-showers-scattered",
         "state-snow",
         "state-storm",
-        "state-severe-alert"
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
       ]
     },
     "fog": {
@@ -96,71 +116,15 @@
         "state-few-clouds",
         "state-few-clouds-night",
         "state-overcast",
+        "state-severe-alert",
         "state-showers",
         "state-showers-scattered",
         "state-snow",
         "state-storm",
-        "state-severe-alert"
-      ]
-    },
-    "showers": {
-      "description": "Showers.",
-      "hideLayers": [
-        "state-clear",
-        "state-clear-night",
-        "state-few-clouds",
-        "state-few-clouds-night",
-        "state-overcast",
-        "state-fog",
-        "state-showers-scattered",
-        "state-snow",
-        "state-storm",
-        "state-severe-alert"
-      ]
-    },
-    "showers-scattered": {
-      "description": "Showers scattered.",
-      "hideLayers": [
-        "state-clear",
-        "state-clear-night",
-        "state-few-clouds",
-        "state-few-clouds-night",
-        "state-overcast",
-        "state-fog",
-        "state-showers",
-        "state-snow",
-        "state-storm",
-        "state-severe-alert"
-      ]
-    },
-    "snow": {
-      "description": "Snow.",
-      "hideLayers": [
-        "state-clear",
-        "state-clear-night",
-        "state-few-clouds",
-        "state-few-clouds-night",
-        "state-overcast",
-        "state-fog",
-        "state-showers",
-        "state-showers-scattered",
-        "state-storm",
-        "state-severe-alert"
-      ]
-    },
-    "storm": {
-      "description": "Storm.",
-      "hideLayers": [
-        "state-clear",
-        "state-clear-night",
-        "state-few-clouds",
-        "state-few-clouds-night",
-        "state-overcast",
-        "state-fog",
-        "state-showers",
-        "state-showers-scattered",
-        "state-snow",
-        "state-severe-alert"
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
       ]
     },
     "severe-alert": {
@@ -175,7 +139,163 @@
         "state-showers",
         "state-showers-scattered",
         "state-snow",
-        "state-storm"
+        "state-storm",
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
+      ]
+    },
+    "showers": {
+      "description": "Showers.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-severe-alert",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
+      ]
+    },
+    "showers-scattered": {
+      "description": "Showers scattered.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-severe-alert",
+        "state-showers",
+        "state-snow",
+        "state-storm",
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
+      ]
+    },
+    "snow": {
+      "description": "Snow.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-severe-alert",
+        "state-showers",
+        "state-showers-scattered",
+        "state-storm",
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
+      ]
+    },
+    "storm": {
+      "description": "Storm.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-severe-alert",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-haze",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
+      ]
+    },
+    "haze": {
+      "description": "Haze.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-severe-alert",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-wind",
+        "state-sleet",
+        "state-heavy-rain"
+      ]
+    },
+    "wind": {
+      "description": "Wind.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-severe-alert",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-haze",
+        "state-sleet",
+        "state-heavy-rain"
+      ]
+    },
+    "sleet": {
+      "description": "Sleet.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-severe-alert",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-haze",
+        "state-wind",
+        "state-heavy-rain"
+      ]
+    },
+    "heavy-rain": {
+      "description": "Heavy rain.",
+      "hideLayers": [
+        "state-clear",
+        "state-clear-night",
+        "state-few-clouds",
+        "state-few-clouds-night",
+        "state-overcast",
+        "state-fog",
+        "state-severe-alert",
+        "state-showers",
+        "state-showers-scattered",
+        "state-snow",
+        "state-storm",
+        "state-haze",
+        "state-wind",
+        "state-sleet"
       ]
     }
   }

@@ -5,7 +5,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a collection of 364 original icons for Linux desktops, available
+Vetrio is a collection of 375 original icons for Linux desktops, available
 in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
@@ -18,7 +18,7 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Start with the [RC 4 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.0-rc.4/Vetrio-3.0.0-rc.4-assets.zip) or
+Start with the [v0.1 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v0.1/Vetrio-0.1-assets.zip) or
 build locally. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -28,8 +28,8 @@ appearance and size. For example, the PDF document has these SVG exports.
 | Dark | `pdf--dark.svg` | `pdf--compact--dark.svg` |
 
 All four files live in `svg/document/`. Every document and device has
-compact artwork. For toolbar and status symbols, use `currentColor` to
-match the surrounding interface.
+compact artwork. For recolorable toolbar and status symbols, set
+`currentColor` on the Default SVG. Dark exports have their own light ink.
 
 The optional [libvetrio library](docs/api.md) provides a C interface to
 the C++20 compositor. It can also [adapt installed application icons](docs/third-party.md)
@@ -37,13 +37,22 @@ while preserving their original artwork.
 
 ## The collection
 
+The [44 status icons](docs/coverage.md#menu-bar-status) cover 162 states in
+Default and Dark. The menu bar can distinguish a disabled radio from a
+disconnected network and show charging and power saver at the same time.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/status-dark.png">
+  <img src="docs/images/status-default.png" width="100%" alt="Vetrio menu bar symbols including connectivity, volume, battery, Control Center, notifications and screen recording">
+</picture>
+
 [Launcher](artwork/applications/launcher/) combines the app grid and search lens. Use `start-here` for the Dock and `start-here-symbolic` for a monochrome panel button.
 
 The [41 Settings icons](docs/coverage.md#settings) cover all 30 Tilanux pages and additional Linux preferences.
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
-[Download Vetrio 3.0.0 RC 4](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.0-rc.4) for Launcher, the updated Linux lookup map and all 364 icons.
+[Download Vetrio v0.1](https://github.com/developerasaad/Vetrio/releases/tag/v0.1) for the complete collection, native library and checksums.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -51,10 +60,10 @@ The [19 folders](docs/design.md#folders) share a blue front panel. Special folde
 | Folders | 19 | System objects | 3 |
 | Documents | 37 | Devices | 43 |
 | Categories | 13 | Actions | 121 |
-| Status indicators | 33 | Emblems | 16 |
+| Status indicators | 44 | Emblems | 16 |
 
-A full build produces 1,025 selections and three emblem compositions. The
-5,195 assets include 1,028 standalone SVGs, 3,607 PNGs, 140 ICO files, 140
+A full build produces 1,187 selections and three emblem compositions. The
+5,843 assets include 1,190 standalone SVGs, 4,093 PNGs, 140 ICO files, 140
 ICNS files and 280 lossless WebP images. Vector exports use portable effects.
 The raster profile uses native optics where artwork declares a surface.
 
@@ -63,7 +72,7 @@ API](docs/third-party.md). Replace old output directories when upgrading.
 The bundled Chromium wrapper and its two lookups were withdrawn in 3.0.
 
 Three compatibility maps resolve external names to Vetrio IDs. The maps
-include `compatibility/linux-names.json` (631 keys),
+include `compatibility/linux-names.json` (766 keys),
 `compatibility/mime-types.json` (714 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (45 keys).
 See `compatibility/inventory.json` for the pinned upstream reference sources
@@ -76,7 +85,8 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-Design 3.0.0 is a release candidate. The native library uses ABI 1.
+The stable v0.1 artwork release uses Design 3.0.0. The Python pipeline
+has its own version (0.2.0), and the native library uses ABI 1.
 
 On Debian 13 with Python 3.11 or later, build the native library before
 running the full pipeline. The tools work offline once installed.
@@ -129,7 +139,7 @@ byte sizes for every artifact.
 - `integrations/` — Python bindings and a standalone C consumer.
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — SVG sources and descriptors (364 concepts).
+- `artwork/` — SVG sources and descriptors (375 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,

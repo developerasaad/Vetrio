@@ -4,9 +4,110 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <path id="arc-outer" d="M 3.2 9.4 C 8.1 4.6 15.9 4.6 20.8 9.4" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round"/>
-  <path id="arc-mid" d="M 6.4 12.8 C 9.5 9.7 14.5 9.7 17.6 12.8" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round"/>
-  <path id="arc-inner" d="M 9.6 16.0 C 10.9 14.7 13.1 14.7 14.4 16.0" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round"/>
-  <circle id="dot" cx="12" cy="18.6" r="1.45" fill="#1F2630"/>
-  <line id="slash" x1="4" y1="4.5" x2="20" y2="20.5" stroke="#1F2630" stroke-width="1.95" stroke-linecap="round"/>
+  <g id="state-disconnected">
+    <g opacity="0.25">
+      <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+    </g>
+    <g opacity="0.25">
+      <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+    </g>
+    <g opacity="0.25">
+      <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+    </g>
+  </g>
+  <g id="state-low">
+    <g opacity="0.25">
+      <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+    </g>
+    <g opacity="0.25">
+      <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+    </g>
+    <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+  </g>
+  <g id="state-medium">
+    <g opacity="0.25">
+      <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+    </g>
+    <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+    <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+  </g>
+  <g id="state-full">
+    <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+    <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+    <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+  </g>
+  <g id="state-off">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="off-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <path fill="none" stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#off-cutout)">
+      <g opacity="0.52">
+        <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+        <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+        <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+      </g>
+    </g>
+    <path fill="none" stroke="#1F2630" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+  </g>
+  <g id="state-searching">
+    <g opacity="0.6">
+      <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+    </g>
+    <g opacity="0.25">
+      <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+      <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+    </g>
+  </g>
+  <g id="state-connecting">
+    <g opacity="0.25">
+      <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+    </g>
+    <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+    <g opacity="0.25">
+      <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+    </g>
+  </g>
+  <g id="state-limited">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="limited-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#limited-cutout)">
+      <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+      <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+      <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" d="M12 4V13"/>
+      <circle cx="12" cy="19" r="2.1" fill="#1F2630"/>
+    </g>
+  </g>
+  <g id="state-authentication">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="authentication-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#authentication-cutout)">
+      <path fill="#1F2630" d="M1 8.2Q.45 7.6 1.15 7.05Q12 -1.15 22.85 7.05Q23.55 7.6 23 8.2L21.5 9.85Q21.05 10.25 20.5 9.84Q12 3.45 3.5 9.84Q2.95 10.25 2.5 9.85Z"/>
+      <path fill="#1F2630" d="M5.2 12.8Q4.6 12.15 5.3 11.65Q12 6.55 18.7 11.65Q19.4 12.15 18.8 12.8L17.25 14.5Q16.9 14.85 16.4 14.55Q12 11.3 7.6 14.55Q7.1 14.85 6.75 14.5Z"/>
+      <path fill="#1F2630" d="M9.1 17.15Q8.5 16.55 9.2 16.1Q12 14.15 14.8 16.1Q15.5 16.55 14.9 17.15L12.6 19.85Q12 20.5 11.4 19.85Z"/>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <rect x="4" y="10" width="16" height="11.5" rx="3" fill="#1F2630"/>
+      <path fill="none" stroke="#1F2630" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M7.3 10V7.5A4.7 4.7 0 0 1 16.7 7.5V10"/>
+    </g>
+  </g>
 </svg>

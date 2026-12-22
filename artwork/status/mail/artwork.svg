@@ -4,20 +4,59 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <g fill="none" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3 9L11 3L19 9M3 9V18Q3 20 5 20H10M3 9L11 14L19 9" fill="none"/>
-    <g id="state-read">
-      <path d="M10 20H17Q19 20 19 18V9" fill="none"/>
+  <g id="state-read">
+    <path fill="none" stroke="#1F2630" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" d="M2 10 12 3 22 10V18Q22 21 19 21H5Q2 21 2 18ZM2 10 12 16 22 10"/>
+  </g>
+  <g id="state-verified">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="verified-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#verified-cutout)">
+      <rect x="1.6" y="4.7" width="20.8" height="14.6" rx="2.6" fill="none" stroke="#1F2630" stroke-width="2.1"/>
+      <path fill="none" stroke="#1F2630" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" d="M2.8 6 12 12.8 21.2 6"/>
     </g>
-    <g id="state-replied">
-      <path d="M16 13L13 16L16 19M13 16H18Q22 16 22 20" fill="none"/>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" d="M4.6 12 10 17.4 19.8 6.5"/>
     </g>
-    <g id="state-signed">
-      <circle cx="17.5" cy="15.5" r="3.2" fill="none"/>
-      <path d="M15 18L14.5 22L17.5 20L20.5 22L20 18" fill="none"/>
+  </g>
+  <g id="state-signed">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="signed-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#signed-cutout)">
+      <rect x="1.6" y="4.7" width="20.8" height="14.6" rx="2.6" fill="none" stroke="#1F2630" stroke-width="2.1"/>
+      <path fill="none" stroke="#1F2630" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" d="M2.8 6 12 12.8 21.2 6"/>
     </g>
-    <g id="state-verified">
-      <path d="M13 17L16 20L22 13" fill="none"/>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <circle cx="12" cy="9" r="5.6" fill="#1F2630"/>
+      <path fill="#1F2630" d="M8 13V22L12 19 16 22V13Z"/>
+    </g>
+  </g>
+  <g id="state-replied">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="replied-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#replied-cutout)">
+      <rect x="1.6" y="4.7" width="20.8" height="14.6" rx="2.6" fill="none" stroke="#1F2630" stroke-width="2.1"/>
+      <path fill="none" stroke="#1F2630" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" d="M2.8 6 12 12.8 21.2 6"/>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="#1F2630" d="M1 10 11 1V7Q22 7 23 21Q19 13 11 14V20Z"/>
     </g>
   </g>
 </svg>

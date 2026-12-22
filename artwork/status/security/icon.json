@@ -16,40 +16,24 @@
   "states": {
     "high": {
       "description": "Secure.",
-      "showLayers": [
-        "mark-ok"
-      ],
       "hideLayers": [
-        "mark-warn"
+        "state-medium",
+        "state-low"
       ]
     },
     "medium": {
       "description": "Caution.",
-      "showLayers": [
-        "mark-warn"
-      ],
       "hideLayers": [
-        "mark-ok"
-      ],
-      "elementAttrs": {
-        "shield": {
-          "fill": "#CC8218"
-        }
-      }
+        "state-high",
+        "state-low"
+      ]
     },
     "low": {
       "description": "At risk.",
-      "showLayers": [
-        "mark-warn"
-      ],
       "hideLayers": [
-        "mark-ok"
-      ],
-      "elementAttrs": {
-        "shield": {
-          "fill": "#C0343B"
-        }
-      }
+        "state-high",
+        "state-medium"
+      ]
     }
   }
 }

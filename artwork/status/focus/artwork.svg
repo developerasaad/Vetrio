@@ -1,0 +1,18 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="focus-cutout">
+      <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+      <g color="black" fill="black">
+        <rect x="5.5" y="10.55" width="13" height="2.9" rx="1.45" fill="black"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#focus-cutout)">
+    <circle cx="12" cy="12" r="10" fill="#1F2630"/>
+  </g>
+</svg>

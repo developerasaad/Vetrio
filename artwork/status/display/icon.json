@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/display",
+  "family": "status",
+  "title": "Display",
+  "description": "Display indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "display",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "external",
+  "states": {
+    "external": {
+      "description": "External.",
+      "hideLayers": [
+        "state-mirroring"
+      ]
+    },
+    "mirroring": {
+      "description": "Mirroring.",
+      "hideLayers": [
+        "state-external"
+      ]
+    }
+  }
+}

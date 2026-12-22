@@ -4,11 +4,50 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <path d="M 3.6 9.3 L 7.0 9.3 L 11.2 5.7 C 11.7 5.3 12.4 5.6 12.4 6.2 L 12.4 17.8 C 12.4 18.4 11.7 18.7 11.2 18.3 L 7.0 14.7 L 3.6 14.7 C 2.9 14.7 2.4 14.2 2.4 13.5 L 2.4 10.5 C 2.4 9.8 2.9 9.3 3.6 9.3 Z" fill="#1F2630"/>
-  <path id="wave-inner" d="M 15.2 9.2 C 16.7 10.7 16.7 13.3 15.2 14.8" fill="none" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round"/>
-  <path id="wave-outer" d="M 18.1 6.6 C 20.9 9.5 20.9 14.5 18.1 17.4" fill="none" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round"/>
-  <g id="mute-cross">
-    <line x1="15.5" y1="9.6" x2="20.3" y2="14.4" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round"/>
-    <line x1="20.3" y1="9.6" x2="15.5" y2="14.4" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round"/>
+  <g id="state-zero">
+    <path fill="#1F2630" d="M1.4 10Q1.4 8.5 3 8.5H5.3L10 4.6Q11.6 3.4 11.6 5.6V18.4Q11.6 20.6 10 19.4L5.3 15.5H3Q1.4 15.5 1.4 14Z"/>
+  </g>
+  <g id="state-low">
+    <path fill="#1F2630" d="M1.4 10Q1.4 8.5 3 8.5H5.3L10 4.6Q11.6 3.4 11.6 5.6V18.4Q11.6 20.6 10 19.4L5.3 15.5H3Q1.4 15.5 1.4 14Z"/>
+    <path fill="none" stroke="#1F2630" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round" d="M14.5 9.5Q16.1 12 14.5 14.5"/>
+  </g>
+  <g id="state-medium">
+    <path fill="#1F2630" d="M1.4 10Q1.4 8.5 3 8.5H5.3L10 4.6Q11.6 3.4 11.6 5.6V18.4Q11.6 20.6 10 19.4L5.3 15.5H3Q1.4 15.5 1.4 14Z"/>
+    <path fill="none" stroke="#1F2630" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round" d="M14.5 9.5Q16.1 12 14.5 14.5"/>
+    <path fill="none" stroke="#1F2630" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round" d="M17.6 7Q20.8 12 17.6 17"/>
+  </g>
+  <g id="state-high">
+    <path fill="#1F2630" d="M1.4 10Q1.4 8.5 3 8.5H5.3L10 4.6Q11.6 3.4 11.6 5.6V18.4Q11.6 20.6 10 19.4L5.3 15.5H3Q1.4 15.5 1.4 14Z"/>
+    <path fill="none" stroke="#1F2630" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round" d="M14.5 9.5Q16.1 12 14.5 14.5"/>
+    <path fill="none" stroke="#1F2630" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round" d="M17.6 7Q20.8 12 17.6 17"/>
+    <path fill="none" stroke="#1F2630" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round" d="M20.45 4.45Q25.4 12 20.45 19.55"/>
+  </g>
+  <g id="state-muted">
+    <path fill="#1F2630" d="M1.4 10Q1.4 8.5 3 8.5H5.3L10 4.6Q11.6 3.4 11.6 5.6V18.4Q11.6 20.6 10 19.4L5.3 15.5H3Q1.4 15.5 1.4 14Z"/>
+    <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M15.4 9 21.4 15M21.4 9 15.4 15"/>
+  </g>
+  <g id="state-unavailable">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="unavailable-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#unavailable-cutout)">
+      <g opacity="0.6">
+        <path fill="#1F2630" d="M1.4 10Q1.4 8.5 3 8.5H5.3L10 4.6Q11.6 3.4 11.6 5.6V18.4Q11.6 20.6 10 19.4L5.3 15.5H3Q1.4 15.5 1.4 14Z"/>
+      </g>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" d="M12 4V13"/>
+      <circle cx="12" cy="19" r="2.1" fill="#1F2630"/>
+    </g>
+  </g>
+  <g id="state-amplified">
+    <path fill="#1F2630" d="M1.4 10Q1.4 8.5 3 8.5H5.3L10 4.6Q11.6 3.4 11.6 5.6V18.4Q11.6 20.6 10 19.4L5.3 15.5H3Q1.4 15.5 1.4 14Z"/>
+    <path fill="none" stroke="#1F2630" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" d="M15 8Q18 12 15 16M18 5Q23 12 18 19"/>
+    <circle cx="22" cy="3.2" r="1.45" fill="#1F2630"/>
   </g>
 </svg>

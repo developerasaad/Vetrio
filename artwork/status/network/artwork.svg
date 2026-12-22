@@ -1,0 +1,40 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-offline">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="offline-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <path fill="none" stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#offline-cutout)">
+      <rect x="2.55" y="2.55" width="18.9" height="18.9" rx="9.45" fill="none" stroke="#1F2630" stroke-width="2.5"/>
+      <path fill="none" stroke="#1F2630" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" d="M2.6 12H21.4M12 2.6Q4.6 12 12 21.4Q19.4 12 12 2.6"/>
+    </g>
+    <path fill="none" stroke="#1F2630" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+  </g>
+  <g id="state-restricted">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="restricted-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#restricted-cutout)">
+      <rect x="2.55" y="2.55" width="18.9" height="18.9" rx="9.45" fill="none" stroke="#1F2630" stroke-width="2.5"/>
+      <path fill="none" stroke="#1F2630" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" d="M2.6 12H21.4M12 2.6Q4.6 12 12 21.4Q19.4 12 12 2.6"/>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" d="M12 4V13"/>
+      <circle cx="12" cy="19" r="2.1" fill="#1F2630"/>
+    </g>
+  </g>
+</svg>

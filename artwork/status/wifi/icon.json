@@ -3,41 +3,134 @@
   "id": "status/wifi",
   "family": "status",
   "title": "Wi-Fi",
-  "description": "Wireless signal indicator with distinct geometric strength tracks and off state.",
+  "description": "Wireless signal strength and connection status.",
   "source": "artwork.svg",
   "defaultState": "full",
   "recolorable": true,
   "states": {
-    "full": {
-      "description": "Strong wireless signal.",
-      "hideLayers": ["slash"]
-    },
-    "medium": {
-      "description": "Moderate wireless signal.",
-      "hideLayers": ["slash"],
-      "elementAttrs": {
-        "arc-outer": { "stroke-opacity": "0.22" }
-      }
+    "disconnected": {
+      "description": "Disconnected.",
+      "hideLayers": [
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication"
+      ]
     },
     "low": {
       "description": "Weak wireless signal.",
-      "hideLayers": ["slash"],
-      "elementAttrs": {
-        "arc-outer": { "stroke-opacity": "0.20" },
-        "arc-mid": { "stroke-opacity": "0.20" }
-      }
+      "hideLayers": [
+        "state-disconnected",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication"
+      ]
+    },
+    "medium": {
+      "description": "Moderate wireless signal.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication"
+      ]
+    },
+    "full": {
+      "description": "Strong wireless signal.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication"
+      ]
     },
     "off": {
-      "description": "Wireless radio disabled or disconnected.",
-      "showLayers": ["slash"],
-      "elementAttrs": {
-        "arc-outer": { "stroke-opacity": "0.26" },
-        "arc-mid": { "stroke-opacity": "0.26" },
-        "arc-inner": { "stroke-opacity": "0.26" },
-        "dot": { "fill-opacity": "0.26" }
-      }
+      "description": "Wireless radio disabled.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-searching",
+        "state-connecting",
+        "state-limited",
+        "state-authentication"
+      ]
+    },
+    "searching": {
+      "description": "Searching.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-connecting",
+        "state-limited",
+        "state-authentication"
+      ]
+    },
+    "connecting": {
+      "description": "Connecting.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-limited",
+        "state-authentication"
+      ]
+    },
+    "limited": {
+      "description": "Limited.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-authentication"
+      ]
+    },
+    "authentication": {
+      "description": "Authentication.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-low",
+        "state-medium",
+        "state-full",
+        "state-off",
+        "state-searching",
+        "state-connecting",
+        "state-limited"
+      ]
     }
   },
   "provenance": "original",
-  "keywords": ["wifi", "wireless", "signal", "network"]
+  "keywords": [
+    "wifi",
+    "wireless",
+    "signal",
+    "network"
+  ]
 }

@@ -4,14 +4,39 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <g fill="none" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M11 20A8 8 0 1 1 19.7 10M11.8 7V12L14 13" fill="none"/>
-    <g id="state-soon">
-      <path d="M18.5 14V17" fill="none"/>
-      <circle cx="18.5" cy="20.5" r="1.1" fill="#1F2630" stroke="none"/>
+  <g id="state-soon">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="soon-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#soon-cutout)">
+      <rect x="2.55" y="2.55" width="18.9" height="18.9" rx="9.45" fill="none" stroke="#1F2630" stroke-width="2.5"/>
+      <path fill="none" stroke="#1F2630" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" d="M12 6.4V12L15.5 14"/>
     </g>
-    <g id="state-missed">
-      <path d="M15 14L21 20M21 14L15 20" fill="none"/>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" d="M12 4V13"/>
+      <circle cx="12" cy="19" r="2.1" fill="#1F2630"/>
+    </g>
+  </g>
+  <g id="state-missed">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="missed-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#missed-cutout)">
+      <rect x="2.55" y="2.55" width="18.9" height="18.9" rx="9.45" fill="none" stroke="#1F2630" stroke-width="2.5"/>
+      <path fill="none" stroke="#1F2630" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" d="M12 6.4V12L15.5 14"/>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" d="M5.7 5.7 18.3 18.3M18.3 5.7 5.7 18.3"/>
     </g>
   </g>
 </svg>

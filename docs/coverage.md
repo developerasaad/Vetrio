@@ -50,12 +50,41 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 631 keys therefore
+desktop-specific names and symbolic aliases. The 766 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 364.
+The collection preserves the original 335 IDs and now contains 375.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
+
+## Menu bar status
+
+Use the Linux name without its `.svg` suffix in `compatibility/linux-names.json`.
+The 44 status IDs select 162 states, each with a Default and Dark SVG.
+Use the catalogue to find paths. For example, VPN now has separate states.
+Replace direct links to `vpn.svg` with the connected state or resolve `network-vpn`.
+
+| Request | Icon | State |
+| --- | --- | --- |
+| `control` | `status/control-center` | Single drawing |
+| `recording-stop` | `status/recording` | `stop` |
+| `network-offline` | `status/network` | `offline` |
+| `network-wireless-disabled` | `status/wifi` | `off` |
+| `network-wireless-connected-00` | `status/wifi` | `disconnected` |
+| `network-wireless-connected-33`, `-66`, `-100` | `status/wifi` | `low`, `medium`, `full` |
+| `network-wireless-no-route` | `status/wifi` | `limited` |
+| `notifications-symbolic`, `notifications-new-symbolic` | `status/notification` | `none`, `active` |
+| `battery-level-70-charging-saver-symbolic` | `status/battery` | `level-70-charging-saver` |
+
+For the battery, round to the nearest ten percent and use
+`battery-level-N[-charging][-saver]-symbolic`. Omit the saver suffix at zero.
+The 42 combinations share one outline. Four more states cover unknown
+capacity, an absent battery, service warnings and external power.
+A name can resolve to an older state such as `medium` at 50%.
+
+The mappings follow the Tilanux menu bar's naming conventions. The host
+still decides which symbol to show. A shell that draws its own Wi-Fi
+glyphs must explicitly select the Vetrio asset to display it.
 
 ## Launcher
 

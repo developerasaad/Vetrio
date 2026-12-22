@@ -4,30 +4,43 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <g fill="none" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-    <g id="state-idle">
-      <path d="M4 9H20M4 15H20" fill="none"/>
+  <g id="state-both">
+    <g opacity="1">
+      <path fill="none" stroke="#1F2630" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M7 20V4M3 8 7 4 11 8"/>
     </g>
-    <g id="state-receive">
-      <g opacity=".28">
-        <path d="M7 19V4M3 8L7 4L11 8" fill="none"/>
-      </g>
+    <g opacity="1">
       <g transform="rotate(180 12 12)">
-        <path d="M7 19V4M3 8L7 4L11 8" fill="none"/>
+        <path fill="none" stroke="#1F2630" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M7 20V4M3 8 7 4 11 8"/>
       </g>
     </g>
-    <g id="state-transmit">
-      <path d="M7 19V4M3 8L7 4L11 8" fill="none"/>
-      <g opacity=".28">
-        <g transform="rotate(180 12 12)">
-          <path d="M7 19V4M3 8L7 4L11 8" fill="none"/>
-        </g>
-      </g>
+  </g>
+  <g id="state-idle">
+    <g opacity="0.36">
+      <path fill="none" stroke="#1F2630" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M7 20V4M3 8 7 4 11 8"/>
     </g>
-    <g id="state-both">
-      <path d="M7 19V4M3 8L7 4L11 8" fill="none"/>
+    <g opacity="0.36">
       <g transform="rotate(180 12 12)">
-        <path d="M7 19V4M3 8L7 4L11 8" fill="none"/>
+        <path fill="none" stroke="#1F2630" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M7 20V4M3 8 7 4 11 8"/>
+      </g>
+    </g>
+  </g>
+  <g id="state-receive">
+    <g opacity="0.23">
+      <path fill="none" stroke="#1F2630" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M7 20V4M3 8 7 4 11 8"/>
+    </g>
+    <g opacity="1">
+      <g transform="rotate(180 12 12)">
+        <path fill="none" stroke="#1F2630" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M7 20V4M3 8 7 4 11 8"/>
+      </g>
+    </g>
+  </g>
+  <g id="state-transmit">
+    <g opacity="1">
+      <path fill="none" stroke="#1F2630" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M7 20V4M3 8 7 4 11 8"/>
+    </g>
+    <g opacity="0.23">
+      <g transform="rotate(180 12 12)">
+        <path fill="none" stroke="#1F2630" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M7 20V4M3 8 7 4 11 8"/>
       </g>
     </g>
   </g>

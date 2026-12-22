@@ -14,36 +14,36 @@
   "recolorable": true,
   "defaultState": "idle",
   "states": {
-    "idle": {
-      "description": "Idle.",
-      "hideLayers": [
-        "state-receive",
-        "state-transmit",
-        "state-both"
-      ]
-    },
-    "receive": {
-      "description": "Receive.",
-      "hideLayers": [
-        "state-idle",
-        "state-transmit",
-        "state-both"
-      ]
-    },
-    "transmit": {
-      "description": "Transmit.",
-      "hideLayers": [
-        "state-idle",
-        "state-receive",
-        "state-both"
-      ]
-    },
     "both": {
       "description": "Both.",
       "hideLayers": [
         "state-idle",
         "state-receive",
         "state-transmit"
+      ]
+    },
+    "idle": {
+      "description": "Idle.",
+      "hideLayers": [
+        "state-both",
+        "state-receive",
+        "state-transmit"
+      ]
+    },
+    "receive": {
+      "description": "Receive.",
+      "hideLayers": [
+        "state-both",
+        "state-idle",
+        "state-transmit"
+      ]
+    },
+    "transmit": {
+      "description": "Transmit.",
+      "hideLayers": [
+        "state-both",
+        "state-idle",
+        "state-receive"
       ]
     }
   }

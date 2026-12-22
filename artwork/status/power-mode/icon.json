@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "status/power-mode",
+  "family": "status",
+  "title": "Power Mode",
+  "description": "Power mode indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "power",
+    "mode",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "saver",
+  "states": {
+    "saver": {
+      "description": "Saver.",
+      "hideLayers": [
+        "state-performance"
+      ]
+    },
+    "performance": {
+      "description": "Performance.",
+      "hideLayers": [
+        "state-saver"
+      ]
+    }
+  }
+}

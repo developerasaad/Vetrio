@@ -10,20 +10,55 @@
   "states": {
     "on": {
       "description": "Adapter enabled.",
-      "hideLayers": ["connected-dots", "slash"]
-    },
-    "connected": {
-      "description": "Adapter connected to a peer device.",
-      "showLayers": ["connected-dots"],
-      "hideLayers": ["slash"]
+      "hideLayers": [
+        "state-off",
+        "state-connected",
+        "state-connecting",
+        "state-unavailable"
+      ]
     },
     "off": {
       "description": "Adapter disabled.",
-      "hideLayers": ["connected-dots"],
-      "showLayers": ["slash"],
-      "elementAttrs": { "rune": { "stroke-opacity": "0.38" } }
+      "hideLayers": [
+        "state-on",
+        "state-connected",
+        "state-connecting",
+        "state-unavailable"
+      ]
+    },
+    "connected": {
+      "description": "Adapter connected to a peer device.",
+      "hideLayers": [
+        "state-on",
+        "state-off",
+        "state-connecting",
+        "state-unavailable"
+      ]
+    },
+    "connecting": {
+      "description": "Connecting.",
+      "hideLayers": [
+        "state-on",
+        "state-off",
+        "state-connected",
+        "state-unavailable"
+      ]
+    },
+    "unavailable": {
+      "description": "Unavailable.",
+      "hideLayers": [
+        "state-on",
+        "state-off",
+        "state-connected",
+        "state-connecting"
+      ]
     }
   },
   "provenance": "original",
-  "keywords": ["bluetooth", "wireless", "device", "pairing"]
+  "keywords": [
+    "bluetooth",
+    "wireless",
+    "device",
+    "pairing"
+  ]
 }

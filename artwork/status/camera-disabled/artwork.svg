@@ -1,0 +1,20 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="camera-disabled-cutout">
+      <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+      <g color="black" fill="black">
+        <path fill="none" stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#camera-disabled-cutout)">
+    <rect x="1.5" y="5.5" width="14" height="13" rx="3.4" fill="#1F2630"/>
+    <path fill="#1F2630" d="M17.3 9 21 6.4Q22.6 5.4 22.6 7.2V16.8Q22.6 18.6 21 17.6L17.3 15Z"/>
+  </g>
+  <path fill="none" stroke="#1F2630" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+</svg>

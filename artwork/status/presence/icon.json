@@ -16,16 +16,8 @@
     "available": {
       "description": "Available.",
       "hideLayers": [
+        "state-idle",
         "state-away",
-        "state-idle",
-        "state-offline"
-      ]
-    },
-    "away": {
-      "description": "Away.",
-      "hideLayers": [
-        "state-available",
-        "state-idle",
         "state-offline"
       ]
     },
@@ -37,12 +29,20 @@
         "state-offline"
       ]
     },
+    "away": {
+      "description": "Away.",
+      "hideLayers": [
+        "state-available",
+        "state-idle",
+        "state-offline"
+      ]
+    },
     "offline": {
       "description": "Offline.",
       "hideLayers": [
         "state-available",
-        "state-away",
-        "state-idle"
+        "state-idle",
+        "state-away"
       ]
     }
   }

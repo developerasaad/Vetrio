@@ -14,39 +14,49 @@
   ],
   "defaultState": "active",
   "states": {
-    "idle": {
-      "description": "Synchronized.",
-      "hideLayers": [
-        "err"
-      ],
-      "elementAttrs": {
-        "arrows": {
-          "opacity": "0.6"
-        },
-        "done": {
-          "opacity": "1"
-        },
-        "donecheck": {
-          "opacity": "1"
-        }
-      }
-    },
     "active": {
       "description": "Synchronizing.",
       "hideLayers": [
-        "err",
-        "done",
-        "donecheck"
+        "state-idle",
+        "state-paused",
+        "state-offline",
+        "state-error"
+      ]
+    },
+    "idle": {
+      "description": "Synchronized.",
+      "hideLayers": [
+        "state-active",
+        "state-paused",
+        "state-offline",
+        "state-error"
+      ]
+    },
+    "paused": {
+      "description": "Paused.",
+      "hideLayers": [
+        "state-active",
+        "state-idle",
+        "state-offline",
+        "state-error"
+      ]
+    },
+    "offline": {
+      "description": "Offline.",
+      "hideLayers": [
+        "state-active",
+        "state-idle",
+        "state-paused",
+        "state-error"
       ]
     },
     "error": {
       "description": "Sync error.",
-      "showLayers": [
-        "err"
-      ],
       "hideLayers": [
-        "done",
-        "donecheck"
+        "state-active",
+        "state-idle",
+        "state-paused",
+        "state-offline"
       ]
     }
   }

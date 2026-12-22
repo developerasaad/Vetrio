@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/control-center",
+  "family": "status",
+  "title": "Control Center",
+  "description": "Control center indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "control",
+    "center",
+    "status"
+  ],
+  "recolorable": true
+}

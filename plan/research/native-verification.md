@@ -204,3 +204,14 @@ Reviewed the eight tiles and search lens in Default and Dark at 128 px
 alongside File Manager and Browser. Checked the compact drawing at 16,
 22, 24 and 32 px. The full-color Linux name selects the application.
 The symbolic name still selects the panel action.
+
+## Menu bar status
+
+Reviewed all 162 state drawings across 44 IDs in both appearances from
+composed and optimized SVGs. Checked 15, 22 and 32 px with a 21 px battery
+at the smallest size. Enlarged small check, pause and warning marks and
+separated the cloud from the sun and moon. Compared the menu bar names
+against Tilanux [Battery.cpp](https://github.com/Tilanux/tilanux/blob/main/System/Library/CoreServices/WindowServer/SystemUIServer/shell/menubar/Battery.cpp),
+[StatusIcon.cpp](https://github.com/Tilanux/tilanux/blob/main/System/Library/CoreServices/WindowServer/SystemUIServer/shell/menubar/StatusIcon.cpp)
+and [WifiUtils.cpp](https://github.com/Tilanux/tilanux/blob/main/System/Library/Frameworks/SystemServices/SystemConfiguration/networkmanager/WifiUtils.cpp).
+The review used rendered assets. Live shell behavior remains untested.

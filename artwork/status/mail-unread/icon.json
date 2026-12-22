@@ -5,7 +5,7 @@
   "title": "Unread Mail",
   "description": "Envelope indicator with unread badge dot.",
   "source": "artwork.svg",
-  "recolorable": false,
+  "recolorable": true,
   "provenance": "original",
   "keywords": [
     "mail",

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/caps-lock",
+  "family": "status",
+  "title": "Caps Lock",
+  "description": "Caps lock indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "caps",
+    "lock",
+    "status"
+  ],
+  "recolorable": true
+}

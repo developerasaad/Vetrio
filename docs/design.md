@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 364 canonical concepts. Each family is defined in
+Ten families cover the 375 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -208,3 +208,19 @@ or the keys on Keyboard. Date & Time has two hands and an unmarked dial.
 Check both appearances at 22 px alongside neighbouring pages. Compare
 Sharing with Network, Software Update with General, and Dock with Menu
 Bar. Verify the full drawing at 128 px before exporting.
+
+## Menu bar symbols
+
+Draw on a 24-unit square and check the silhouette at 15 px. Reserve a
+21 px wide slot for the battery. Center its square canvas at 21 px and
+clip only the transparent vertical margins to the 15 px row. Keep the
+stroke proportions intact. Use the standalone SVG for fractional scaling.
+
+Use solid silhouettes for small subjects and negative space for internal
+details. Cut out the area behind a slash or a badge so the panel can show
+through. A hidden radio, a disconnected radio and an active connection
+need distinct shapes or signal bands. The shell supplies the background.
+
+Default symbols follow the host foreground where marked recolorable.
+Warnings, unread dots, privacy indicators and power states preserve
+their own colors. Supply a text alternative for the current state.

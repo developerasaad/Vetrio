@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/accessibility",
+  "family": "status",
+  "title": "Accessibility",
+  "description": "Accessibility indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "accessibility",
+    "status"
+  ],
+  "recolorable": true
+}

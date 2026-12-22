@@ -1,0 +1,15 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g id="state-active">
+    <rect x="2.55" y="2.55" width="18.9" height="18.9" rx="9.45" fill="none" stroke="#1F2630" stroke-width="2.5"/>
+    <circle cx="12" cy="12" r="5.7" fill="#1F2630"/>
+  </g>
+  <g id="state-stop">
+    <rect x="2.55" y="2.55" width="18.9" height="18.9" rx="9.45" fill="none" stroke="#1F2630" stroke-width="2.5"/>
+    <rect x="7.6" y="7.6" width="8.8" height="8.8" rx="1.8" fill="#1F2630"/>
+  </g>
+</svg>

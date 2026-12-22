@@ -4,10 +4,53 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <path id="rune" d="M 7.2 8.0 L 16.4 16.2 L 12.0 20.0 L 12.0 4.0 L 16.4 7.8 L 7.2 16.0" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
-  <g id="connected-dots">
-    <circle cx="5.2" cy="12" r="1.45" fill="#1F2630"/>
-    <circle cx="18.8" cy="12" r="1.45" fill="#1F2630"/>
+  <g id="state-on">
+    <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M5.5 6.3 17.9 16.55 11.1 21.7V2.3L17.9 7.45 5.5 17.7"/>
   </g>
-  <line id="slash" x1="4.4" y1="4.4" x2="19.6" y2="19.6" stroke="#1F2630" stroke-width="1.95" stroke-linecap="round"/>
+  <g id="state-off">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="off-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <path fill="none" stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#off-cutout)">
+      <g opacity="0.6">
+        <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M5.5 6.3 17.9 16.55 11.1 21.7V2.3L17.9 7.45 5.5 17.7"/>
+      </g>
+    </g>
+    <path fill="none" stroke="#1F2630" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+  </g>
+  <g id="state-connected">
+    <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M5.5 6.3 17.9 16.55 11.1 21.7V2.3L17.9 7.45 5.5 17.7"/>
+    <circle cx="3.2" cy="12" r="1.55" fill="#1F2630"/>
+    <circle cx="20.8" cy="12" r="1.55" fill="#1F2630"/>
+  </g>
+  <g id="state-connecting">
+    <g opacity="0.48">
+      <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M5.5 6.3 17.9 16.55 11.1 21.7V2.3L17.9 7.45 5.5 17.7"/>
+    </g>
+    <path fill="none" stroke="#1F2630" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" d="M1.8 12H5M19 12H22"/>
+  </g>
+  <g id="state-unavailable">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="unavailable-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#unavailable-cutout)">
+      <g opacity="0.55">
+        <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M5.5 6.3 17.9 16.55 11.1 21.7V2.3L17.9 7.45 5.5 17.7"/>
+      </g>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" d="M12 4V13"/>
+      <circle cx="12" cy="19" r="2.1" fill="#1F2630"/>
+    </g>
+  </g>
 </svg>

@@ -3,4 +3,17 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#2C6BB5"/><circle cx="12" cy="7.8" r="1.2" fill="#FFFFFF"/><line x1="12" y1="11" x2="12" y2="16.4" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="info-cutout">
+      <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+      <g color="black" fill="black">
+        <circle cx="12" cy="7.2" r="1.5" fill="black"/>
+        <path fill="none" stroke="black" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" d="M10.5 11H12V17M10 17H14"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#info-cutout)">
+    <circle fill="#2582e6" cx="12" cy="12" r="10.25"/>
+  </g>
+</svg>

@@ -10,5 +10,40 @@
     "vpn",
     "status"
   ],
-  "recolorable": true
+  "recolorable": true,
+  "defaultState": "connected",
+  "states": {
+    "connected": {
+      "description": "Connected.",
+      "hideLayers": [
+        "state-disconnected",
+        "state-connecting",
+        "state-error"
+      ]
+    },
+    "disconnected": {
+      "description": "Disconnected.",
+      "hideLayers": [
+        "state-connected",
+        "state-connecting",
+        "state-error"
+      ]
+    },
+    "connecting": {
+      "description": "Connecting.",
+      "hideLayers": [
+        "state-connected",
+        "state-disconnected",
+        "state-error"
+      ]
+    },
+    "error": {
+      "description": "Error.",
+      "hideLayers": [
+        "state-connected",
+        "state-disconnected",
+        "state-connecting"
+      ]
+    }
+  }
 }

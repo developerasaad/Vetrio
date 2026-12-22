@@ -4,46 +4,44 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <g fill="none" stroke="#1F2630" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="rotate(0 12 12)">
-      <g opacity="1.000">
-        <path d="M12 3V6" fill="none"/>
-      </g>
+  <g transform="rotate(0 12 12)">
+    <g opacity="0.18">
+      <path fill="none" stroke="#1F2630" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M12 2V6"/>
     </g>
-    <g transform="rotate(45 12 12)">
-      <g opacity="0.895">
-        <path d="M12 3V6" fill="none"/>
-      </g>
+  </g>
+  <g transform="rotate(45 12 12)">
+    <g opacity="0.295">
+      <path fill="none" stroke="#1F2630" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M12 2V6"/>
     </g>
-    <g transform="rotate(90 12 12)">
-      <g opacity="0.790">
-        <path d="M12 3V6" fill="none"/>
-      </g>
+  </g>
+  <g transform="rotate(90 12 12)">
+    <g opacity="0.41000000000000003">
+      <path fill="none" stroke="#1F2630" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M12 2V6"/>
     </g>
-    <g transform="rotate(135 12 12)">
-      <g opacity="0.685">
-        <path d="M12 3V6" fill="none"/>
-      </g>
+  </g>
+  <g transform="rotate(135 12 12)">
+    <g opacity="0.525">
+      <path fill="none" stroke="#1F2630" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M12 2V6"/>
     </g>
-    <g transform="rotate(180 12 12)">
-      <g opacity="0.580">
-        <path d="M12 3V6" fill="none"/>
-      </g>
+  </g>
+  <g transform="rotate(180 12 12)">
+    <g opacity="0.64">
+      <path fill="none" stroke="#1F2630" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M12 2V6"/>
     </g>
-    <g transform="rotate(225 12 12)">
-      <g opacity="0.475">
-        <path d="M12 3V6" fill="none"/>
-      </g>
+  </g>
+  <g transform="rotate(225 12 12)">
+    <g opacity="0.7550000000000001">
+      <path fill="none" stroke="#1F2630" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M12 2V6"/>
     </g>
-    <g transform="rotate(270 12 12)">
-      <g opacity="0.370">
-        <path d="M12 3V6" fill="none"/>
-      </g>
+  </g>
+  <g transform="rotate(270 12 12)">
+    <g opacity="0.8700000000000001">
+      <path fill="none" stroke="#1F2630" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M12 2V6"/>
     </g>
-    <g transform="rotate(315 12 12)">
-      <g opacity="0.265">
-        <path d="M12 3V6" fill="none"/>
-      </g>
+  </g>
+  <g transform="rotate(315 12 12)">
+    <g opacity="0.9850000000000001">
+      <path fill="none" stroke="#1F2630" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M12 2V6"/>
     </g>
   </g>
 </svg>

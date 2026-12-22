@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/keyboard-layout",
+  "family": "status",
+  "title": "Keyboard Layout",
+  "description": "Keyboard layout indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "keyboard",
+    "layout",
+    "status"
+  ],
+  "recolorable": true
+}

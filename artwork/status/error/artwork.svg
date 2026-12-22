@@ -3,4 +3,16 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#C0343B"/><path d="M 8.8 8.8 L 15.2 15.2 M 15.2 8.8 L 8.8 15.2" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="error-cutout">
+      <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+      <g color="black" fill="black">
+        <path fill="none" stroke="black" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M8.2 8.2 15.8 15.8M15.8 8.2 8.2 15.8"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#error-cutout)">
+    <circle fill="#e43c48" cx="12" cy="12" r="10.25"/>
+  </g>
+</svg>

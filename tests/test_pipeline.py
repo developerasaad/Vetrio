@@ -647,3 +647,32 @@ def test_settings_dial_has_two_hands_meeting_at_center():
     dial = symbol.find("{*}circle")
     assert (dial.get("cx"), dial.get("cy")) == ("128", "128")
     assert [path.get("d") for path in symbol.findall("{*}path")] == ["M128 82V128L163 148"]
+
+
+def test_menu_bar_names_and_battery_combinations() -> None:
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    names = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    seen = set()
+    for level in range(0, 101, 10):
+        for charging in ("", "-charging"):
+            for saver in (("", "-saver") if level else ("",)):
+                key = f"battery-level-{level}{charging}{saver}-symbolic"
+                target = names[key]
+                assert target["id"] == "status/battery"
+                state = target["state"]
+                assert state not in seen
+                seen.add(state)
+                sel = resolve_selection(icons[target["id"]], design, state=state)
+                assert ("bolt" not in sel.hidden_layers) == bool(charging)
+                attrs = sel.element_attrs["level"]
+                assert float(attrs["width"]) == pytest.approx(21.4 * level / 100)
+                assert (attrs["fill"] == "#E6A412") == bool(saver)
+    assert len(seen) == 42
+    for step, state in zip(("00", "33", "66", "100"), ("disconnected", "low", "medium", "full")):
+        assert names[f"network-wireless-connected-{step}"] == {"id": "status/wifi", "state": state}
+    assert names["network-offline"]["id"] == "status/network"
+    assert names["network-wireless-disabled"]["state"] == "off"
+    assert names["notifications-symbolic"]["state"] == "none"
+    assert names["control"] == "status/control-center"
+    assert names["recording-stop"] == {"id": "status/recording", "state": "stop"}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "status/network",
+  "family": "status",
+  "title": "Network",
+  "description": "Network indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "network",
+    "status"
+  ],
+  "recolorable": true,
+  "defaultState": "offline",
+  "states": {
+    "offline": {
+      "description": "Offline.",
+      "hideLayers": [
+        "state-restricted"
+      ]
+    },
+    "restricted": {
+      "description": "Restricted.",
+      "hideLayers": [
+        "state-offline"
+      ]
+    }
+  }
+}

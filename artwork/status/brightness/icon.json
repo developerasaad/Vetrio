@@ -15,24 +15,25 @@
   "defaultState": "high",
   "states": {
     "high": {
-      "description": "High brightness."
+      "description": "High brightness.",
+      "hideLayers": [
+        "state-medium",
+        "state-low"
+      ]
     },
     "medium": {
       "description": "Medium brightness.",
       "hideLayers": [
-        "diag"
+        "state-high",
+        "state-low"
       ]
     },
     "low": {
       "description": "Low brightness.",
       "hideLayers": [
-        "diag"
-      ],
-      "elementAttrs": {
-        "rays": {
-          "opacity": "0.28"
-        }
-      }
+        "state-high",
+        "state-medium"
+      ]
     }
   }
 }

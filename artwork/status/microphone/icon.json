@@ -17,13 +17,33 @@
     "on": {
       "description": "Microphone active.",
       "hideLayers": [
-        "slash"
+        "state-muted",
+        "state-active",
+        "state-unavailable"
       ]
     },
     "muted": {
       "description": "Microphone muted.",
-      "showLayers": [
-        "slash"
+      "hideLayers": [
+        "state-on",
+        "state-active",
+        "state-unavailable"
+      ]
+    },
+    "active": {
+      "description": "Active.",
+      "hideLayers": [
+        "state-on",
+        "state-muted",
+        "state-unavailable"
+      ]
+    },
+    "unavailable": {
+      "description": "Unavailable.",
+      "hideLayers": [
+        "state-on",
+        "state-muted",
+        "state-active"
       ]
     }
   }

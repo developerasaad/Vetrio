@@ -3,77 +3,680 @@
   "id": "status/battery",
   "family": "status",
   "title": "Battery",
-  "description": "Power capacity indicator with geometric fill levels and charging bolt overlay.",
+  "description": "Charge level with optional charging bolt and power saver fill.",
   "source": "artwork.svg",
   "defaultState": "full",
-  "recolorable": false,
+  "recolorable": true,
   "states": {
-    "full": {
-      "description": "Full charge.",
-      "hideLayers": [
-        "bolt"
-      ],
+    "empty": {
+      "description": "0%.",
       "elementAttrs": {
         "level": {
-          "width": "13.2",
-          "fill": "#2D7F53"
+          "width": "0.0",
+          "rx": "0.0",
+          "fill": "#EF4148"
         }
-      }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
     },
-    "medium": {
-      "description": "Partial charge.",
-      "hideLayers": [
-        "bolt"
-      ],
+    "level-0-charging": {
+      "description": "0% charging.",
       "elementAttrs": {
         "level": {
-          "width": "7.8",
-          "fill": "#1F2630"
+          "width": "0.0",
+          "rx": "0.0",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
         }
-      }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "caution": {
+      "description": "10%.",
+      "elementAttrs": {
+        "level": {
+          "width": "2.14",
+          "rx": "1.0",
+          "fill": "#EF4148"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-10-saver": {
+      "description": "10% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "2.14",
+          "rx": "1.0",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-10-charging": {
+      "description": "10% charging.",
+      "elementAttrs": {
+        "level": {
+          "width": "2.14",
+          "rx": "1.0",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-10-charging-saver": {
+      "description": "10% charging with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "2.14",
+          "rx": "1.0",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
     },
     "low": {
-      "description": "Low charge warning level.",
-      "hideLayers": [
-        "bolt"
-      ],
+      "description": "20%.",
       "elementAttrs": {
         "level": {
-          "width": "3.0",
-          "fill": "#B8373C"
+          "width": "4.28",
+          "rx": "2",
+          "fill": "#1F2630"
         }
-      }
-    },
-    "empty": {
-      "description": "Depleted battery.",
+      },
       "hideLayers": [
-        "level",
-        "bolt"
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-20-saver": {
+      "description": "20% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "4.28",
+          "rx": "2",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-20-charging": {
+      "description": "20% charging.",
+      "elementAttrs": {
+        "level": {
+          "width": "4.28",
+          "rx": "2",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-20-charging-saver": {
+      "description": "20% charging with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "4.28",
+          "rx": "2",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-30": {
+      "description": "30%.",
+      "elementAttrs": {
+        "level": {
+          "width": "6.42",
+          "rx": "2",
+          "fill": "#1F2630"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-30-saver": {
+      "description": "30% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "6.42",
+          "rx": "2",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-30-charging": {
+      "description": "30% charging.",
+      "elementAttrs": {
+        "level": {
+          "width": "6.42",
+          "rx": "2",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-30-charging-saver": {
+      "description": "30% charging with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "6.42",
+          "rx": "2",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-40": {
+      "description": "40%.",
+      "elementAttrs": {
+        "level": {
+          "width": "8.56",
+          "rx": "2",
+          "fill": "#1F2630"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-40-saver": {
+      "description": "40% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "8.56",
+          "rx": "2",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-40-charging": {
+      "description": "40% charging.",
+      "elementAttrs": {
+        "level": {
+          "width": "8.56",
+          "rx": "2",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-40-charging-saver": {
+      "description": "40% charging with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "8.56",
+          "rx": "2",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "medium": {
+      "description": "50%.",
+      "elementAttrs": {
+        "level": {
+          "width": "10.7",
+          "rx": "2",
+          "fill": "#1F2630"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-50-saver": {
+      "description": "50% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "10.7",
+          "rx": "2",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-50-charging": {
+      "description": "50% charging.",
+      "elementAttrs": {
+        "level": {
+          "width": "10.7",
+          "rx": "2",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-50-charging-saver": {
+      "description": "50% charging with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "10.7",
+          "rx": "2",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-60": {
+      "description": "60%.",
+      "elementAttrs": {
+        "level": {
+          "width": "12.84",
+          "rx": "2",
+          "fill": "#1F2630"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-60-saver": {
+      "description": "60% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "12.84",
+          "rx": "2",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-60-charging": {
+      "description": "60% charging.",
+      "elementAttrs": {
+        "level": {
+          "width": "12.84",
+          "rx": "2",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-60-charging-saver": {
+      "description": "60% charging with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "12.84",
+          "rx": "2",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-70": {
+      "description": "70%.",
+      "elementAttrs": {
+        "level": {
+          "width": "14.98",
+          "rx": "2",
+          "fill": "#1F2630"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-70-saver": {
+      "description": "70% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "14.98",
+          "rx": "2",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
       ]
     },
     "charging": {
-      "description": "Actively charging.",
-      "showLayers": [
-        "bolt"
-      ],
+      "description": "70% charging.",
       "elementAttrs": {
         "level": {
-          "width": "9.0",
-          "fill": "#2D7F53"
+          "width": "14.98",
+          "rx": "2",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
         }
-      }
-    },
-    "caution": {
-      "description": "Critical charge.",
+      },
       "hideLayers": [
-        "bolt"
-      ],
+        "exception"
+      ]
+    },
+    "level-70-charging-saver": {
+      "description": "70% charging with power saver.",
       "elementAttrs": {
         "level": {
-          "width": "1.5",
-          "fill": "#B8373C"
+          "width": "14.98",
+          "rx": "2",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
         }
-      }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-80": {
+      "description": "80%.",
+      "elementAttrs": {
+        "level": {
+          "width": "17.12",
+          "rx": "2",
+          "fill": "#1F2630"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-80-saver": {
+      "description": "80% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "17.12",
+          "rx": "2",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-80-charging": {
+      "description": "80% charging.",
+      "elementAttrs": {
+        "level": {
+          "width": "17.12",
+          "rx": "2",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-80-charging-saver": {
+      "description": "80% charging with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "17.12",
+          "rx": "2",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-90": {
+      "description": "90%.",
+      "elementAttrs": {
+        "level": {
+          "width": "19.26",
+          "rx": "2",
+          "fill": "#1F2630"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-90-saver": {
+      "description": "90% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "19.26",
+          "rx": "2",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-90-charging": {
+      "description": "90% charging.",
+      "elementAttrs": {
+        "level": {
+          "width": "19.26",
+          "rx": "2",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-90-charging-saver": {
+      "description": "90% charging with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "19.26",
+          "rx": "2",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "full": {
+      "description": "100%.",
+      "elementAttrs": {
+        "level": {
+          "width": "21.4",
+          "rx": "2",
+          "fill": "#1F2630"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-100-saver": {
+      "description": "100% with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "21.4",
+          "rx": "2",
+          "fill": "#E6A412"
+        }
+      },
+      "hideLayers": [
+        "bolt",
+        "exception"
+      ]
+    },
+    "level-100-charging": {
+      "description": "100% charging.",
+      "elementAttrs": {
+        "level": {
+          "width": "21.4",
+          "rx": "2",
+          "fill": "#29BC60"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "level-100-charging-saver": {
+      "description": "100% charging with power saver.",
+      "elementAttrs": {
+        "level": {
+          "width": "21.4",
+          "rx": "2",
+          "fill": "#E6A412"
+        },
+        "cell": {
+          "mask": "url(#charge-cutout)"
+        }
+      },
+      "hideLayers": [
+        "exception"
+      ]
+    },
+    "unknown": {
+      "description": "Charge unavailable.",
+      "hideLayers": [
+        "level",
+        "bolt",
+        "missing",
+        "health",
+        "external"
+      ]
+    },
+    "missing": {
+      "description": "No battery installed.",
+      "hideLayers": [
+        "level",
+        "bolt",
+        "unknown",
+        "health",
+        "external"
+      ]
+    },
+    "health": {
+      "description": "Battery needs service.",
+      "hideLayers": [
+        "level",
+        "bolt",
+        "unknown",
+        "missing",
+        "external"
+      ]
+    },
+    "external": {
+      "description": "External power without charging.",
+      "hideLayers": [
+        "level",
+        "bolt",
+        "unknown",
+        "missing",
+        "health"
+      ]
     }
   },
   "provenance": "original",

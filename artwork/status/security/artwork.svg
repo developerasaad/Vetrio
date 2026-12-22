@@ -4,7 +4,44 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <path id="shield" d="M 12 3 L 19 5.6 L 19 11.4 C 19 16 15.9 19.2 12 20.8 C 8.1 19.2 5 16 5 11.4 L 5 5.6 Z" fill="#298253"/>
-  <path id="mark-ok" d="M 8.6 11.8 L 11 14.2 L 15.6 9.4" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path id="mark-warn" d="M 12 8 L 12 12.6 M 12 15.6 L 12 15.7" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"/>
+  <g id="state-high">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="high-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <path fill="none" stroke="black" stroke-width="2.45" stroke-linejoin="round" stroke-linecap="round" d="M6.9 12.2 10.4 15.7 17.3 8.4"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#high-cutout)">
+      <path fill="#21965e" d="M12 1.4 21 4.5V10.5Q21 18.3 12 22.6Q3 18.3 3 10.5V4.5Z"/>
+    </g>
+  </g>
+  <g id="state-medium">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="medium-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <path fill="none" stroke="black" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M12 7V12.6"/>
+          <circle cx="12" cy="16.6" r="1.45" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#medium-cutout)">
+      <path fill="#dc840c" d="M12 1.4 21 4.5V10.5Q21 18.3 12 22.6Q3 18.3 3 10.5V4.5Z"/>
+    </g>
+  </g>
+  <g id="state-low">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="low-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <path fill="none" stroke="black" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M8.2 8.2 15.8 15.8M15.8 8.2 8.2 15.8"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#low-cutout)">
+      <path fill="#e43c48" d="M12 1.4 21 4.5V10.5Q21 18.3 12 22.6Q3 18.3 3 10.5V4.5Z"/>
+    </g>
+  </g>
 </svg>

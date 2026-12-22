@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/focus",
+  "family": "status",
+  "title": "Focus",
+  "description": "Focus indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "focus",
+    "status"
+  ],
+  "recolorable": true
+}

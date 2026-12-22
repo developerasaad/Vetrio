@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/camera-disabled",
+  "family": "status",
+  "title": "Camera Disabled",
+  "description": "Camera disabled indicator.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "camera",
+    "disabled",
+    "status"
+  ],
+  "recolorable": true
+}

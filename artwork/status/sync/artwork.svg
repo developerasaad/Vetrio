@@ -4,13 +4,86 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <g id="arrows" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 5.5 11.2 A 6.8 6.8 0 0 1 17.2 7.5"/>
-    <polyline points="14.5,7.8 17.6,8 17.4,4.9"/>
-    <path d="M 18.5 12.8 A 6.8 6.8 0 0 1 6.8 16.5"/>
-    <polyline points="9.5,16.2 6.4,16 6.6,19.1"/>
+  <g id="state-active">
+    <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+    <g transform="rotate(180 12 12)">
+      <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+    </g>
   </g>
-  <circle id="err" cx="18.2" cy="18.2" r="3.4" fill="#C0343B" stroke="#FFFFFF" stroke-width="1"/>
-  <circle id="done" cx="18.2" cy="18.2" r="3.4" fill="#2D7F53" stroke="#FFFFFF" stroke-width="1" opacity="0"/>
-  <path id="donecheck" d="M 16.9 18.2 L 17.8 19.1 L 19.6 17.3" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+  <g id="state-idle">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="idle-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#idle-cutout)">
+      <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+      <g transform="rotate(180 12 12)">
+        <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+      </g>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round" d="M4.6 12 10 17.4 19.8 6.5"/>
+    </g>
+  </g>
+  <g id="state-paused">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="paused-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#paused-cutout)">
+      <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+      <g transform="rotate(180 12 12)">
+        <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+      </g>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <rect x="6" y="5" width="4.6" height="14" rx="1" fill="#1F2630"/>
+      <rect x="13.4" y="5" width="4.6" height="14" rx="1" fill="#1F2630"/>
+    </g>
+  </g>
+  <g id="state-offline">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="offline-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <path fill="none" stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#offline-cutout)">
+      <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+      <g transform="rotate(180 12 12)">
+        <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+      </g>
+    </g>
+    <path fill="none" stroke="#1F2630" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" d="M3.6 3.6 20.4 20.4"/>
+  </g>
+  <g id="state-error">
+    <defs>
+      <mask maskUnits="userSpaceOnUse" x="-2" y="-2" width="40" height="30" id="error-cutout">
+        <rect x="-2" y="-2" width="40" height="30" fill="white"/>
+        <g color="black" fill="black">
+          <circle cx="17.8" cy="17.5" r="7.25" fill="black"/>
+        </g>
+      </mask>
+    </defs>
+    <g mask="url(#error-cutout)">
+      <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+      <g transform="rotate(180 12 12)">
+        <path fill="none" stroke="#1F2630" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" d="M3 10A9.2 9.2 0 0 1 19.8 7L20 3M20 7H15"/>
+      </g>
+    </g>
+    <g transform="translate(11 10.7) scale(0.567)">
+      <path fill="none" stroke="#1F2630" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" d="M12 4V13"/>
+      <circle cx="12" cy="19" r="2.1" fill="#1F2630"/>
+    </g>
+  </g>
 </svg>
