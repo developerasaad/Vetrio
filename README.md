@@ -18,7 +18,7 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Download the [v3.0.1 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.1/Vetrio-3.0.1-assets.zip)
+Download the [v3.0.2 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.2/Vetrio-3.0.2-assets.zip)
 and extract it into a clean directory. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -69,12 +69,12 @@ The [16 emblems](docs/coverage.md#file-emblems) mark file states such as locked,
   <img src="docs/images/settings-default.png" width="100%" alt="Settings sidebar tiles and file emblems over folders and PDF documents">
 </picture>
 
-[Build from source](#building-and-using-vetrio) for these revised tiles and emblems.
-The v3.0.1 downloads contain the earlier artwork.
+Version 3.0.2 includes all 41 redesigned Settings tiles and 16 file emblems
+in Default and Dark. Existing icon IDs and compatibility mappings still work.
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
-[Download Vetrio v3.0.1](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.1) for the stable collection, native library and checksums.
+[Download Vetrio v3.0.2](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.2) for the stable collection, native library and checksums.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -107,7 +107,7 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The stable v3.0.1 artwork release uses Design 3.0.0. The Python pipeline
+The stable v3.0.2 artwork release uses Design 3.0.0. The Python pipeline
 has its own version (0.2.0), and the native library uses ABI 1.
 
 On Debian 13 with Python 3.11 or later, build the native library before
