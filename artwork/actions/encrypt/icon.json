@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/encrypt",
+  "family": "action",
+  "title": "Encrypt Document",
+  "description": "Encrypt the contents of a document.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "encrypt",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/fit-height",
+  "family": "action",
+  "title": "Fit Height",
+  "description": "Scale the content to the available height.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "fit",
+    "height"
+  ]
+}

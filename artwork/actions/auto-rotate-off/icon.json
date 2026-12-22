@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "action/auto-rotate-off",
+  "family": "action",
+  "title": "Disable Auto-Rotation",
+  "description": "Stop automatic display rotation.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "auto",
+    "rotate",
+    "off",
+    "disable",
+    "auto-rotation"
+  ]
+}

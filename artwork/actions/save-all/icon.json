@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/save-all",
+  "family": "action",
+  "title": "Save All",
+  "description": "Save all open documents.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "save",
+    "all"
+  ]
+}

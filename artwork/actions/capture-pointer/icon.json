@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/capture-pointer",
+  "family": "action",
+  "title": "Include Pointer",
+  "description": "Include the pointer in a screen capture.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "capture",
+    "pointer",
+    "include"
+  ]
+}

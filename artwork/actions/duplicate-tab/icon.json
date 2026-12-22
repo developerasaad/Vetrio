@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/duplicate-tab",
+  "family": "action",
+  "title": "Duplicate Tab",
+  "description": "Create a second tab with the same contents.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "duplicate",
+    "tab"
+  ]
+}

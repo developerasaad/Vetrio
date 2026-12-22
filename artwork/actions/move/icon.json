@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/move",
+  "family": "action",
+  "title": "Move",
+  "description": "Move an item into a folder.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "move"
+  ],
+  "directional": true
+}

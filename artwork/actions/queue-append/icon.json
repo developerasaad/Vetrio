@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/queue-append",
+  "family": "action",
+  "title": "Add to Queue",
+  "description": "Append media to the end of the play queue.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "queue",
+    "append",
+    "add",
+    "to"
+  ]
+}

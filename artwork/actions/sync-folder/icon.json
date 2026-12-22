@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/sync-folder",
+  "family": "action",
+  "title": "Sync Folder",
+  "description": "Synchronize the contents of a folder.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "sync",
+    "folder"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

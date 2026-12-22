@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/go-today",
+  "family": "action",
+  "title": "Go to Today",
+  "description": "Jump to the current date.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "go",
+    "today",
+    "to"
+  ]
+}

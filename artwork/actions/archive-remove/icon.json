@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/archive-remove",
+  "family": "action",
+  "title": "Remove Archive Entry",
+  "description": "Remove an item from an archive.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "archive",
+    "remove",
+    "entry"
+  ]
+}

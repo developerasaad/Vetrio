@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/insert-table",
+  "family": "action",
+  "title": "Insert Table",
+  "description": "Insert a table into the document.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "insert",
+    "table"
+  ]
+}

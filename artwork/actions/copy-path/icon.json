@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/copy-path",
+  "family": "action",
+  "title": "Copy Path",
+  "description": "Copy the path of the selected item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "copy",
+    "path"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

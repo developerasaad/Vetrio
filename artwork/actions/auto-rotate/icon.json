@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/auto-rotate",
+  "family": "action",
+  "title": "Auto-Rotate",
+  "description": "Allow the display to rotate automatically.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "auto",
+    "rotate",
+    "auto-rotate"
+  ]
+}

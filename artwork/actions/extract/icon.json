@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/extract",
+  "family": "action",
+  "title": "Extract Archive",
+  "description": "Unpack the contents of an archive.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "extract",
+    "archive"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

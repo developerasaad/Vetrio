@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "action/ungroup",
+  "family": "action",
+  "title": "Ungroup",
+  "description": "Separate the objects in a group.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "ungroup"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/view-tree",
+  "family": "action",
+  "title": "Tree View",
+  "description": "Browse a hierarchy of nested items.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "view",
+    "tree"
+  ],
+  "directional": true
+}

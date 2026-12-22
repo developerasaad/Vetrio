@@ -46,8 +46,8 @@ beside the closest Vetrio controls, with the Linux artwork out of view.
 
 ## The twenty reference drawings
 
-These are the approved comparisons for the family. The set of icons with
-compact artwork happens to have the same count. Check each descriptor.
+These are the approved comparisons for the family. Check the descriptor
+for compact artwork. The six Files references below extend this set.
 
 | Compare these sources | What to preserve |
 | --- | --- |
@@ -57,6 +57,20 @@ compact artwork happens to have the same count. Check each descriptor.
 | [Share][sh], [Sidebar][sb], [Settings][se], [More][mo], [Fullscreen][fs] | The arrow passes through an open rim. The divider carries Sidebar. Check the gaps between teeth, dots and opposing corners at actual size. |
 | [Play][pl], [Pause][pu], [Back 10 seconds][te] | Solid transport marks balance each other. The number is essential to timed seeking. A continuous seek has no number. |
 | [First Aid][fa] | A stethoscope identifies the operation even with no disk behind it. Use the same economy for new utilities. |
+
+## Files references
+
+Use the [six approved Files studies](action-plan.md#first-review) for
+commands that share a container. Compare the original masters at 16 px.
+
+| Source | Detail to keep |
+| --- | --- |
+| [Extract](../artwork/actions/extract/artwork.svg) | The arrow exits through the gap in the archive lid. Keep that gap open beside Upload. |
+| [Connect to Server](../artwork/actions/connect-server/artwork.svg) | The arrow enters the lower bay. The compact version drops the indicator lights. |
+| [Copy Path](../artwork/actions/copy-path/artwork.svg) | The slash sits on the front sheet. Keep space around both ends. |
+| [Duplicate](../artwork/actions/duplicate/artwork.svg) | The plus belongs inside the new item. The rear frame stops short of it. |
+| [Preview Pane](../artwork/actions/preview-pane/artwork.svg) | The larger pane carries the image. Retain the small peak when the rows disappear. |
+| [Column View](../artwork/actions/view-columns/artwork.svg) | The narrow dividers give three equal columns. A single centred divider means Split. |
 
 ## Draw at toolbar scale
 

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/fit-width",
+  "family": "action",
+  "title": "Fit Width",
+  "description": "Scale the content to the available width.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "fit",
+    "width"
+  ]
+}

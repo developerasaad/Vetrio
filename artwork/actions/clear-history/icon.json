@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/clear-history",
+  "family": "action",
+  "title": "Clear History",
+  "description": "Clear the list of recent activity.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "clear",
+    "history"
+  ]
+}

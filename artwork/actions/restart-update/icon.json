@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/restart-update",
+  "family": "action",
+  "title": "Restart and Update",
+  "description": "Install pending updates during restart.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "restart",
+    "update",
+    "and"
+  ]
+}

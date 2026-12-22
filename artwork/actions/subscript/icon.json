@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/subscript",
+  "family": "action",
+  "title": "Subscript",
+  "description": "Set the selected characters as subscript.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "subscript"
+  ]
+}

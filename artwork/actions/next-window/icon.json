@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/next-window",
+  "family": "action",
+  "title": "Next Window",
+  "description": "Switch to the next window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "next",
+    "window"
+  ],
+  "directional": true
+}

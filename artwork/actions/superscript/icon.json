@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/superscript",
+  "family": "action",
+  "title": "Superscript",
+  "description": "Set the selected characters as superscript.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "superscript"
+  ]
+}

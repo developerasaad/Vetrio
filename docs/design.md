@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 418 canonical concepts. Each family is defined in
+Ten families cover the 484 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -87,7 +87,7 @@ appearances fail validation. States such as `weather-clear-night` still work.
 Icons that need legibility at small sizes declare `opticalSizes.compact` in
 their descriptor, pointing at a dedicated compact drawing (`compact.svg`).
 Illustrative masters supply small PNG and native frames through 32 px.
-For actions, 20 drawings have a separate compact master at 10, 12 and
+For actions, 36 drawings have a separate compact master at 10, 12 and
 14 px. Select it explicitly for small controls. Keep the standard master
 above 14 px. Preserve the same center in both appearances.
 

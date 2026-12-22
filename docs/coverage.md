@@ -50,19 +50,30 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 800 keys therefore
+desktop-specific names and symbolic aliases. The 895 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 418.
+The collection preserves the original 335 IDs and now contains 484.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
 ## Toolbar actions
 
-The source collection has 158 actions. The 20 compact masters and the
+The source collection has 224 actions. The 36 compact masters and the
 directional variants are alternate drawings of those actions. Together
-they produce 402 SVGs across Default and Dark. All v0.2 action IDs and
+they produce 584 SVGs across Default and Dark. All v0.2 action IDs and
 lookup keys remain valid.
+
+The [action inventory](action-plan.md) records the 66 additions since
+3.0.3. They add 95 Linux keys, including 28 symbolic spellings. For
+example, `archive-extract` and `extract-archive` both select `action/extract`.
+Use `action/archive-mail` for filing a message and `action/archive-insert`
+for adding an entry to a compressed file. The three commands have different
+effects even though they share a container.
+
+Mirror Preview Pane when the preview follows the trailing edge. Keep the
+numbered list fixed so the digits remain readable. Use explicit split
+directions for equal panes and Sidebar for a navigation toggle.
 
 Use a scoped key in `compatibility/tilanux-names.json` when the same word
 has different meanings in different controls. Strip the SVG extension first.

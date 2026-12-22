@@ -1,0 +1,12 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g fill="none" stroke="#1F2630" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.3 16H5q-2.5 0-2.5-2.5V6q0-2.5 2.5-2.5h9.8q2.5 0 2.5 2.5M2.5 7.4h4.7" stroke-width="1.65"/>
+    <rect x="9.8" y="8.8" width="12.1" height="11.7" rx="2.4" stroke-width="1.7"/>
+    <path d="M13.1 14.65h5.5M15.85 11.9v5.5" stroke-width="1.65"/>
+  </g>
+</svg>

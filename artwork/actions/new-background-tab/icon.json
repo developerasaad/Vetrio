@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/new-background-tab",
+  "family": "action",
+  "title": "New Background Tab",
+  "description": "Open a tab without changing focus.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "new",
+    "background",
+    "tab"
+  ]
+}

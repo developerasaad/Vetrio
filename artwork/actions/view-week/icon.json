@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/view-week",
+  "family": "action",
+  "title": "Week View",
+  "description": "Show a single week.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "view",
+    "week"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

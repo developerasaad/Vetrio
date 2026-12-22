@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/user-remove",
+  "family": "action",
+  "title": "Remove User",
+  "description": "Remove a user account.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "user",
+    "remove"
+  ]
+}

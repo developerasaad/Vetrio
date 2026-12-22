@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/text-color",
+  "family": "action",
+  "title": "Text Colour",
+  "description": "Choose the colour of selected text.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "text",
+    "color",
+    "colour"
+  ]
+}

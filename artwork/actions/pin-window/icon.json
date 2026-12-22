@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/pin-window",
+  "family": "action",
+  "title": "Pin Window",
+  "description": "Keep a window pinned.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "pin",
+    "window"
+  ]
+}

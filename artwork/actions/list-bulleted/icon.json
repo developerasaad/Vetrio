@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/list-bulleted",
+  "family": "action",
+  "title": "Bulleted List",
+  "description": "Format paragraphs as a bulleted list.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "list",
+    "bulleted"
+  ],
+  "directional": true
+}

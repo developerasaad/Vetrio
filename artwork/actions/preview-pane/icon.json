@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "action/preview-pane",
+  "family": "action",
+  "title": "Preview Pane",
+  "description": "Show or hide a preview beside the file list.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "preview",
+    "pane"
+  ],
+  "directional": true,
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

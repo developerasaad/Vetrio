@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/window-list",
+  "family": "action",
+  "title": "Window List",
+  "description": "Show the open windows in a list.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "window",
+    "list"
+  ]
+}

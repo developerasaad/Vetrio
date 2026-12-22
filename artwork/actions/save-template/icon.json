@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/save-template",
+  "family": "action",
+  "title": "Save as Template",
+  "description": "Store this document as a reusable template.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "save",
+    "template",
+    "as"
+  ]
+}

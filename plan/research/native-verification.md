@@ -303,3 +303,40 @@ exports. Live sidebar integration remains separate.
 The [Spotlight browser](https://support.apple.com/en-ie/guide/mac-help/mh35840/27/mac/27)
 and [Settings sidebar](https://support.apple.com/en-in/guide/mac-help/mh15217/27/mac/27)
 informed the visual review. Category names follow the existing Linux map.
+
+## Action expansion
+
+The [coverage table](../../docs/action-plan.md) resolves the 70 groups
+against the 3.0.3 baseline. The six Files references were approved in a
+side-by-side review. Duplicate and Columns had direct Apple comparisons.
+Archive, Servers, Copy and Right Sidebar served as related examples for
+the other four controls. The regular and compact sources match all twelve
+SVG masters from that review.
+
+The next 60 drawings cover distinct stock commands. Compare the lookup
+spellings against [Colloid actions](https://github.com/vinceliuice/Colloid-icon-theme/tree/ceac6608ecd0e40025cbc2ebbd32bf0e0f4ebc6a/src/actions)
+and [aliases](https://github.com/vinceliuice/Colloid-icon-theme/tree/ceac6608ecd0e40025cbc2ebbd32bf0e0f4ebc6a/links/actions).
+The Linux table accepts 67 normalized requests and 28 additional symbolic
+spellings. Both extraction requests share one drawing. No Tilanux key
+was inferred from a menu label. Run, Colour Picker and Print Preview
+retain their application mappings.
+
+Reviewed each new action in Default and Dark at 10, 12, 14, 16, 20
+and 28 px with a 44 px detail view. The small PNGs came from the exporter.
+The 20, 28 and 44 px views used the exported SVGs. Checked the reversed
+controls alongside their originals. Preview Pane follows the trailing
+edge. Numbered List stays fixed to preserve the figures. For dense pairs
+such as Encrypt and Decrypt, prefer 16 px or larger with a label.
+
+The first pass put the layer arrows too close to the stack and crowded
+the open shackle against the document fold. The revised drawings leave
+space at both joins. Compact calendar views drop the binding tabs and
+use bars, dots or four blocks to separate week, month and year. The
+compact folder, selection, scan and document controls retain their
+primary cue with fewer internal edges.
+
+The 66 additions include 16 compact masters and eight directional icons.
+Preview Pane has both variants. The full action export contains 584 SVGs
+and 1,632 PNGs. Compared all 402 SVGs and 1,118 PNGs from the previous
+action build byte for byte. All were unchanged. This was an export review.
+Live placement remains a separate desktop integration check.

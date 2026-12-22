@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/invert-selection",
+  "family": "action",
+  "title": "Invert Selection",
+  "description": "Select the previously unselected items and clear the others.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "invert",
+    "selection"
+  ]
+}

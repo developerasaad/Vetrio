@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/view-month",
+  "family": "action",
+  "title": "Month View",
+  "description": "Show a single month.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "view",
+    "month"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

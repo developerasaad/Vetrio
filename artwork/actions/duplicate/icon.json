@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "action/duplicate",
+  "family": "action",
+  "title": "Duplicate",
+  "description": "Create a copy of the selected item.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "duplicate"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/watch-thread",
+  "family": "action",
+  "title": "Watch Thread",
+  "description": "Receive notifications for replies in this thread.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "watch",
+    "thread"
+  ]
+}

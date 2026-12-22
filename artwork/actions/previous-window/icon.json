@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/previous-window",
+  "family": "action",
+  "title": "Previous Window",
+  "description": "Switch to the previous window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "previous",
+    "window"
+  ],
+  "directional": true
+}

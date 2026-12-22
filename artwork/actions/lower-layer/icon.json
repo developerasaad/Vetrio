@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/lower-layer",
+  "family": "action",
+  "title": "Lower Layer",
+  "description": "Move the selection one layer down.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "lower",
+    "layer"
+  ]
+}

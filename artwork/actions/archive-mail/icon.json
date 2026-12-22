@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/archive-mail",
+  "family": "action",
+  "title": "Archive Message",
+  "description": "Move the selected messages to the archive.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "archive",
+    "mail",
+    "message"
+  ]
+}

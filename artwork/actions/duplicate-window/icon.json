@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/duplicate-window",
+  "family": "action",
+  "title": "Duplicate Window",
+  "description": "Open a copy of the current window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "duplicate",
+    "window"
+  ]
+}

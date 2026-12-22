@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "action/group",
+  "family": "action",
+  "title": "Group",
+  "description": "Treat the selected objects as one unit.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "group"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/detach-tab",
+  "family": "action",
+  "title": "Detach Tab",
+  "description": "Move the current tab to a separate window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "detach",
+    "tab"
+  ]
+}

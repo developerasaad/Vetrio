@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/bookmark-remove",
+  "family": "action",
+  "title": "Remove Bookmark",
+  "description": "Remove a bookmark for this location.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "bookmark",
+    "remove"
+  ]
+}

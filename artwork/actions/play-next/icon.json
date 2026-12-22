@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/play-next",
+  "family": "action",
+  "title": "Play Next",
+  "description": "Play this item immediately after the current one.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "play",
+    "next"
+  ]
+}

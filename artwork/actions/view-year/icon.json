@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/view-year",
+  "family": "action",
+  "title": "Year View",
+  "description": "Show the months of a year.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "view",
+    "year"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

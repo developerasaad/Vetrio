@@ -727,3 +727,28 @@ def test_contextual_glyph_names():
     for direction in ("up", "down", "left", "right"):
         key = names[f"ui/chevron-{direction}-small"]
         assert "compact" in icons[key].optical_sizes
+
+
+def test_action_expansion_lookup_and_direction():
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    names = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    for key in ("archive-extract", "extract-archive"):
+        assert names[key] == names[key + "-symbolic"] == "action/extract"
+    assert names["edit-copy-path"] == "action/copy-path"
+    assert names["edit-duplicate"] == "action/duplicate"
+    assert names["network-connect"] == "action/connect-server"
+    assert names["view-preview"] == "action/preview-pane"
+    assert names["view-file-columns"] == "action/view-columns"
+    assert names["calendar-week-symbolic"] == "action/view-week"
+    assert names["media-view-subtitles-symbolic"] == "action/subtitles"
+    assert names["system-run"] == "application/terminal"
+    assert names["document-print-preview"] == "application/preview"
+    assert names["color-picker"] == "application/color-picker"
+    for key in ("preview-pane", "next-window", "previous-window", "list-bulleted"):
+        assert icons["action/" + key].directional
+    for key in ("list-numbered", "split-left-right", "play-next", "auto-rotate"):
+        assert not icons["action/" + key].directional
+    for key in ("extract", "duplicate", "copy-path", "connect-server", "preview-pane",
+                "view-columns", "view-week", "view-month", "view-year"):
+        assert "compact" in icons["action/" + key].optical_sizes

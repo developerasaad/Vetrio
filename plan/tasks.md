@@ -5,9 +5,6 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Native migration
 
-The [action coverage plan](../docs/action-plan.md) proposes the next reference review.
-The 3.0.3 artwork remains the baseline.
-
 The original foundation was approved at c25a33d. The Design 2.0 tree at 42ae704
 contains the completed stock baseline and one optional Chromium integration.
 See [implementation](implementation.md) for the governing sequence.
@@ -36,6 +33,7 @@ on Tilanux before publication. Release and OS integration remain separate.
 - [x] Preserve the 20 approved toolbar references and redraw the other 138 actions in both appearances.
 - [x] Integrate the 12 approved references and [review 41 Settings tiles and 16 emblems](research/native-verification.md#settings-and-file-emblems).
 - [x] Redraw [13 categories and cover 36 Settings pages](research/native-verification.md#categories-and-settings-coverage).
+- [x] Integrate the six Files references and [review 60 more actions](research/native-verification.md#action-expansion).
 - [ ] Check live panel placement separately during Tilanux integration.
 
 See the [coverage audit](research/coverage-audit.md#document-and-device-update).

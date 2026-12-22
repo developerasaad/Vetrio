@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/list-numbered",
+  "family": "action",
+  "title": "Numbered List",
+  "description": "Format paragraphs as a numbered list.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "list",
+    "numbered"
+  ]
+}

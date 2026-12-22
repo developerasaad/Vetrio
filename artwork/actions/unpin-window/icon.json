@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/unpin-window",
+  "family": "action",
+  "title": "Unpin Window",
+  "description": "Release a pinned window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "unpin",
+    "window"
+  ]
+}

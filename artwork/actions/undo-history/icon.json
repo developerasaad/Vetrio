@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/undo-history",
+  "family": "action",
+  "title": "Undo History",
+  "description": "Choose a previous edit to return to.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "undo",
+    "history"
+  ],
+  "directional": true
+}

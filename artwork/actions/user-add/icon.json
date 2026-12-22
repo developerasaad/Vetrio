@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/user-add",
+  "family": "action",
+  "title": "Add User",
+  "description": "Add a user account.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "user",
+    "add"
+  ]
+}

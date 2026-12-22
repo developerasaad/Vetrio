@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/decrypt",
+  "family": "action",
+  "title": "Decrypt Document",
+  "description": "Decrypt the contents of a document.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "decrypt",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

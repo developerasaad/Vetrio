@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/raise-layer",
+  "family": "action",
+  "title": "Raise Layer",
+  "description": "Move the selection one layer up.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "raise",
+    "layer"
+  ]
+}

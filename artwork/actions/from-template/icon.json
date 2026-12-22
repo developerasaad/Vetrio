@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/from-template",
+  "family": "action",
+  "title": "New from Template",
+  "description": "Create a document using a template.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "from",
+    "template",
+    "new"
+  ]
+}

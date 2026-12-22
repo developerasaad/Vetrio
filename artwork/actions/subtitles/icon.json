@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/subtitles",
+  "family": "action",
+  "title": "Subtitles",
+  "description": "Show or hide subtitles during playback.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "subtitles"
+  ]
+}

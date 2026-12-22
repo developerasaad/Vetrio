@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "action/view-columns",
+  "family": "action",
+  "title": "Column View",
+  "description": "Browse successive folder levels in columns.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "view",
+    "columns",
+    "column"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

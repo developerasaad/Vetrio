@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/scan-document",
+  "family": "action",
+  "title": "Scan Document",
+  "description": "Capture a document with a scanner.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "scan",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}
