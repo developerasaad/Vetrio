@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "settings/hotspot",
+  "family": "settings",
+  "title": "Hotspot",
+  "description": "Two interlocking links for connection sharing.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "hotspot",
+    "tethering",
+    "sharing"
+  ]
+}

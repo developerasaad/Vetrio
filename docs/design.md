@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 413 canonical concepts. Each family is defined in
+Ten families cover the 418 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -200,6 +200,15 @@ the symbol at 24 px as well as 128 px on both backgrounds.
 
 Use `svg/folder/music.svg` for Default and `svg/folder/music--dark.svg`
 for Dark. The same suffix works for every folder.
+
+## Application categories
+
+Use the shared 208-unit enclosure and a single clear mark. Keep small details
+inside the silhouette. The paperclip identifies Accessories, the compass
+identifies Engineering and the wrench identifies Utilities. Keep the
+Internet globe simpler than the Network tile. In Dark, change the plate
+colour while preserving the foreground geometry and its optical centre.
+Review at 16 and 20 px before inspecting the larger exports.
 
 ## Settings
 

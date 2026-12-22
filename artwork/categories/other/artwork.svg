@@ -5,15 +5,23 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#8795AD" data-dark-stop-color="#59677B"/>
+      <stop offset="0.5" stop-color="#52627B" data-dark-stop-color="#343E54"/>
+      <stop offset="1.0" stop-color="#344056" data-dark-stop-color="#161D2B"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
   </g>
-  <g filter="url(#touch)">
-    <circle cx="72" cy="128" r="16" fill="url(#opal)"/>
-    <circle cx="128" cy="128" r="16" fill="url(#opal)"/>
-    <circle cx="184" cy="128" r="16" fill="url(#opal)"/>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
+  <g id="symbol">
+    <circle cx="77" cy="128" r="14" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    <circle cx="128" cy="128" r="14" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    <circle cx="179" cy="128" r="14" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
   </g>
 </svg>

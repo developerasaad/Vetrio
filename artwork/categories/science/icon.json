@@ -3,18 +3,9 @@
   "id": "category/science",
   "family": "category",
   "title": "Science",
-  "description": "Sage-teal laboratory badge featuring a precision conical Erlenmeyer flask.",
+  "description": "Flask with a single curved liquid surface.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "sage",
-      "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "science",

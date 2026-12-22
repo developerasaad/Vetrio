@@ -288,3 +288,18 @@ gaps, fingerprint ridges and firewall silhouette after the first review.
 
 The SVG and PNG subset build passed all 525 checksum entries. The 114
 SVG selections retain the existing IDs and compatibility keys.
+
+## Categories and Settings coverage
+
+Compared the [Tilanux page registry](https://github.com/Tilanux/tilanux/blob/e7227a5360f09e67612bfbb1134fd78e4e2fefac/System/Applications/SystemSettings/src/window/PageList.cpp)
+with the scoped map. Eight additions cover the gaps. Five have new tiles
+and three reuse Wi-Fi, Wallpaper and VPN. The two legacy keys remain valid.
+
+Reviewed 13 categories and five new Settings tiles in both appearances
+at 16, 20, 24, 32, 48, 64 and 128 px, plus 22 px for Settings.
+All 170 subset checksum entries passed. These checks used rendered
+exports. Live sidebar integration remains separate.
+
+The [Spotlight browser](https://support.apple.com/en-ie/guide/mac-help/mh35840/27/mac/27)
+and [Settings sidebar](https://support.apple.com/en-in/guide/mac-help/mh15217/27/mac/27)
+informed the visual review. Category names follow the existing Linux map.

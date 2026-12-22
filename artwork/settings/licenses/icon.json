@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "settings/licenses",
+  "family": "settings",
+  "title": "Open-Source Licenses",
+  "description": "Folded page with a copyright symbol.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "licenses",
+    "copyright",
+    "open source"
+  ]
+}

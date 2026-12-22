@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "settings/keyboard-layout",
+  "family": "settings",
+  "title": "Keyboard Layout",
+  "description": "Letter key and three rows for keyboard layout.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "keyboard-layout",
+    "keyboard",
+    "layout",
+    "input source"
+  ]
+}

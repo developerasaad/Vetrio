@@ -3,15 +3,9 @@
   "id": "category/development",
   "family": "category",
   "title": "Development",
-  "description": "Mint and opal code brackets.",
+  "description": "Paired code brackets with an aqua slash.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "smoked-glass",
-      "palette": "graphite",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "development",

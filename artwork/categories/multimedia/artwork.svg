@@ -5,21 +5,22 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FF84A1" data-dark-stop-color="#E7557A"/>
+      <stop offset="0.5" stop-color="#FA385B" data-dark-stop-color="#C3284B"/>
+      <stop offset="1.0" stop-color="#D71342" data-dark-stop-color="#890F37"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
   </g>
-  <g clip-path="url(#field)">
-    <circle cx="128" cy="128" r="80" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
-    <g filter="url(#lift)">
-      <path d="M103 86Q103 75 114 81L178 119Q192 128 178 137L114 175Q103 181 103 170Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
-    </g>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
+  <g id="symbol">
+    <circle cx="128" cy="128" r="71" stroke="#FFFFFF" stroke-width="11" fill="none" data-dark-stroke="#FFFFFF"/>
+    <path d="M108 93Q108 85 116 90L172 123Q180 128 172 133L116 166Q108 171 108 163Z" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
   </g>
 </svg>

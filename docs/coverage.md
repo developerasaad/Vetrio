@@ -53,7 +53,7 @@ example, a PDA uses the phone drawing. The Linux map also contains
 desktop-specific names and symbolic aliases. The 800 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 413.
+The collection preserves the original 335 IDs and now contains 418.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
@@ -173,14 +173,42 @@ exports include `svg/device/headset--compact.svg` and
 `svg/device/headset--compact--dark.svg`. Compact PNGs are available
 at 16, 22, 24 and 32 px in both appearances.
 
+## Application categories
+
+The 13 category drawings retain their Linux lookup names. For example,
+`applications-development` resolves to `category/development`. Load
+`svg/category/development.svg` or `svg/category/development--dark.svg`.
+Use the application ID when displaying an individual app.
+
 ## Settings
 
-Use the 41 Settings tiles for preference pages. A launcher uses
+Use the 46 Settings tiles for preference pages. A launcher uses
 `application/system-settings`. A sidebar uses the page ID, for example
 `svg/settings/display.svg` or `svg/settings/display--dark.svg`.
 Use `settings/dock` for Desktop & Dock, `settings/menubar` for Menu Bar and
 `settings/touchpad` for Trackpad. Each tile has a Default and a Dark SVG.
-The 30 Tilanux page mappings remain unchanged.
+
+Use the page ID from [Tilanux’s registry](https://github.com/Tilanux/tilanux/blob/e7227a5360f09e67612bfbb1134fd78e4e2fefac/System/Applications/SystemSettings/src/window/PageList.cpp)
+with the `settings-page/` prefix in `compatibility/tilanux-names.json`.
+All 36 registered IDs resolve. The older `input` and `wallpaper` keys
+are also available.
+
+| Page key | Vetrio tile |
+| --- | --- |
+| `settings-page/ethernet` | `settings/ethernet` |
+| `settings-page/proxy` | `settings/proxy` |
+| `settings-page/hotspot` | `settings/hotspot` |
+| `settings-page/keyboardlayout` | `settings/keyboard-layout` |
+| `settings-page/licenses` | `settings/licenses` |
+| `settings-page/wlan` | `settings/wifi` |
+| `settings-page/background` | `settings/wallpaper` |
+| `settings-page/vpn` | `settings/vpn` |
+
+Each Settings SVG includes its background. Tilanux’s
+[RowIcon](https://github.com/Tilanux/tilanux/blob/e7227a5360f09e67612bfbb1134fd78e4e2fefac/System/Applications/SystemSettings/src/widgets/RowIcon.cpp)
+draws a gradient and tints the glyph white. When integrating these
+tiles, draw the full SVG once without the host gradient or tint.
+Panel lookups such as `network-vpn` remain status symbols.
 
 | Linux name | Page |
 | --- | --- |

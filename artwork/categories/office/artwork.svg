@@ -5,41 +5,26 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="off-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge>
-        <feMergeNode in="sh"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#41CAFF" data-dark-stop-color="#288BEB"/>
+      <stop offset="0.5" stop-color="#127BFA" data-dark-stop-color="#1453C1"/>
+      <stop offset="1.0" stop-color="#1949D8" data-dark-stop-color="#0D2978"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
     </filter>
-    <linearGradient id="off-sheet" x1="0.15" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.6" stop-color="#F2F6FA"/>
-      <stop offset="1" stop-color="#D4DEE9"/>
-    </linearGradient>
-    <linearGradient id="off-sheet2" x1="0.15" y1="0" x2="0.85" y2="1">
-      <stop offset="0" stop-color="#F0F4F8"/>
-      <stop offset="1" stop-color="#C4D0DD"/>
-    </linearGradient>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
   </g>
-  <g id="subject" filter="url(#off-sh)" transform="translate(129 99) scale(1.09) translate(-128 -128)">
-    <!-- Stack: back sheets -->
-    <rect x="82" y="102" width="100" height="112" rx="9" fill="url(#off-sheet2)" transform="rotate(-5 132 158)"/>
-    <rect x="76" y="98" width="100" height="112" rx="9" fill="url(#off-sheet2)" transform="rotate(-2.5 126 154)"/>
-    <!-- Top sheet with content -->
-    <rect x="70" y="92" width="104" height="116" rx="9" fill="url(#off-sheet)"/>
-    <rect x="70" y="92" width="104" height="116" rx="9" fill="none" stroke="#AAB8C8" stroke-width="1.2"/>
-    <rect x="86" y="112" width="58" height="8" rx="4" fill="#C0392B" fill-opacity="0.75"/>
-    <rect x="86" y="130" width="72" height="5.5" rx="2.75" fill="#9AA8BA"/>
-    <rect x="86" y="144" width="72" height="5.5" rx="2.75" fill="#9AA8BA"/>
-    <rect x="86" y="158" width="54" height="5.5" rx="2.75" fill="#9AA8BA"/>
-    <!-- Top-light on the sheet edge -->
-    <path d="M 78 94 L 166 94" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-opacity="0.9"/>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
+  <g id="symbol">
+    <g opacity=".45">
+      <rect x="58" y="75" width="119" height="122" rx="16" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <rect x="80" y="55" width="118" height="126" rx="16" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    <rect x="98" y="80" width="55" height="12" rx="6" fill="#2066D9" data-dark-fill="#2066D9"/>
+    <path d="M104 115H174M104 140H160" fill="none" stroke="#3985E5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#3985E5"/>
   </g>
 </svg>

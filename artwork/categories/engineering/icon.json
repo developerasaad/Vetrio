@@ -3,18 +3,9 @@
   "id": "category/engineering",
   "family": "category",
   "title": "Engineering",
-  "description": "Slate-cobalt technical drafting badge with compass divider.",
+  "description": "Drafting compass with a single swept arc.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "matte",
-      "palette": "slate",
-      "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "engineering",

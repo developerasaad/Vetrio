@@ -3,18 +3,9 @@
   "id": "category/accessories",
   "family": "category",
   "title": "Accessories",
-  "description": "Teal rounded badge with precision Swiss drafting scissors mark.",
+  "description": "A continuous paperclip for everyday tools.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "teal",
-      "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "accessories",

@@ -1,0 +1,27 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#489AFF" data-dark-stop-color="#358CFF"/>
+      <stop offset="0.5" stop-color="#1877FA" data-dark-stop-color="#1168EF"/>
+      <stop offset="1.0" stop-color="#1169F7" data-dark-stop-color="#0851CE"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
+  </g>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
+  <g id="symbol">
+    <circle cx="69" cy="79" r="16" stroke="#FFFFFF" stroke-width="12" fill="none" data-dark-stroke="#FFFFFF"/>
+    <circle cx="187" cy="177" r="16" stroke="#FFFFFF" stroke-width="12" fill="none" data-dark-stroke="#FFFFFF"/>
+    <path d="M85 79H162Q190 79 190 104Q190 128 162 128H94Q66 128 66 152Q66 177 94 177H171" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#FFFFFF"/>
+  </g>
+</svg>

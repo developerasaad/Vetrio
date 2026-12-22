@@ -5,23 +5,24 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <linearGradient id="ice" data-ref="geometry/optics.svg#ice"/>
-    <filter id="lift" data-ref="geometry/optics.svg#lift"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#41CAFF" data-dark-stop-color="#288BEB"/>
+      <stop offset="0.5" stop-color="#127BFA" data-dark-stop-color="#1453C1"/>
+      <stop offset="1.0" stop-color="#1949D8" data-dark-stop-color="#0D2978"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
   </g>
-  <g clip-path="url(#field)">
-    <g filter="url(#lift)">
-      <path d="M73 126V165Q128 197 183 165V126Z" fill="url(#ice)" stroke="url(#rim)" stroke-width="2.6"/>
-      <path d="M34 108L128 65L222 108L128 151Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2.6"/>
-    </g>
-    <path d="M128 108L197 131V175" fill="none" stroke="#FFD853" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="197" cy="176" r="7" fill="#FFF2A1"/>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
+  <g id="symbol">
+    <path d="M41 104L124 65Q128 63 132 65L215 104L128 146Z" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    <path d="M74 133L128 159L182 133V163Q128 199 74 163Z" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    <path d="M204 110V158" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#FFFFFF"/>
+    <circle cx="204" cy="164" r="8" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
   </g>
 </svg>

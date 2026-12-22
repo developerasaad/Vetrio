@@ -5,17 +5,24 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#C48CFF" data-dark-stop-color="#925DE9"/>
+      <stop offset="0.5" stop-color="#9451ED" data-dark-stop-color="#652ABA"/>
+      <stop offset="1.0" stop-color="#6431CD" data-dark-stop-color="#3E1588"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
   </g>
-  <g filter="url(#touch)">
-    <path d="M57 102Q67 78 93 83Q128 94 163 83Q189 78 199 102C229 184 207 199 173 165H83C49 199 27 184 57 102Z" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
+  <g id="symbol">
+    <path d="M128 83C152 83 167 65 188 86C203 100 216 167 201 180C182 196 167 158 152 158H104C89 158 74 196 55 180C40 167 53 100 68 86C89 65 104 83 128 83Z" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    <path d="M74 120H108M91 103V137" fill="none" stroke="#8346CF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#8346CF"/>
+    <circle cx="157" cy="129" r="8" fill="#8346CF" data-dark-fill="#8346CF"/>
+    <circle cx="176" cy="110" r="8" fill="#8346CF" data-dark-fill="#8346CF"/>
   </g>
-  <path d="M72 125H108M90 107V143" fill="none" stroke="#382359" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="157" cy="134" r="9" fill="#9956D1"/>
-  <circle cx="179" cy="114" r="9" fill="#4A3088"/>
 </svg>

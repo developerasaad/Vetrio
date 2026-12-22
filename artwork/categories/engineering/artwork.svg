@@ -5,46 +5,24 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="catengin-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
-      <feOffset in="b" dx="0" dy="3" result="ob"/>
-      <feFlood flood-color="#0A121E" flood-opacity="0.30" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge>
-        <feMergeNode in="sh"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#8795AD" data-dark-stop-color="#59677B"/>
+      <stop offset="0.5" stop-color="#52627B" data-dark-stop-color="#343E54"/>
+      <stop offset="1.0" stop-color="#344056" data-dark-stop-color="#161D2B"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
     </filter>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
   </g>
-  <g id="subject" filter="url(#catengin-sh)" transform="translate(127 127) scale(1.22) translate(-128 -128)">
-    <!-- Cast shadow of the instrument -->
-    <g fill="none" stroke="#1B2530" stroke-opacity="0.35" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" transform="translate(3,4)">
-      <line x1="120" y1="95" x2="88" y2="178"/>
-      <line x1="136" y1="95" x2="168" y2="178"/>
-    </g>
-    <!-- Steel legs with directional split shading -->
-    <defs>
-      <linearGradient id="eng-leg" x1="0" y1="0" x2="1" y2="0.3">
-        <stop offset="0" stop-color="#F4F7FA"/>
-        <stop offset="0.5" stop-color="#C4CEDA"/>
-        <stop offset="1" stop-color="#8C99AB"/>
-      </linearGradient>
-    </defs>
-    <line x1="120" y1="95" x2="88" y2="178" stroke="url(#eng-leg)" stroke-width="11" stroke-linecap="round"/>
-    <line x1="136" y1="95" x2="168" y2="178" stroke="url(#eng-leg)" stroke-width="11" stroke-linecap="round"/>
-    <line x1="121" y1="96" x2="90" y2="176" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="138" y1="96" x2="166" y2="176" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
-    <!-- Hinge block -->
-    <circle cx="128" cy="86" r="14" fill="url(#eng-leg)" stroke="#5E6B7E" stroke-width="1.6"/>
-    <circle cx="128" cy="86" r="5.5" fill="#39434F"/>
-    <circle cx="126" cy="84" r="2" fill="#FFFFFF" fill-opacity="0.8"/>
-    <!-- Scribing arc arm -->
-    <path d="M 96 144 C 116 154 140 154 160 144" fill="none" stroke="#C4CEDA" stroke-width="5" stroke-linecap="round"/>
-    <!-- Needle points -->
-    <path d="M 88 178 L 85 186 L 91 180 Z" fill="#39434F"/>
-    <path d="M 168 178 L 171 186 L 165 180 Z" fill="#39434F"/>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
+  <g id="symbol">
+    <path d="M68 192L128 64L188 192" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#FFFFFF"/>
+    <path d="M69 138Q128 180 187 138" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#FFFFFF"/>
+    <circle cx="128" cy="76" r="21" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    <circle cx="128" cy="76" r="8" fill="#506077" data-dark-fill="#506077"/>
   </g>
 </svg>

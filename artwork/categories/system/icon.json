@@ -3,15 +3,9 @@
   "id": "category/system",
   "family": "category",
   "title": "System",
-  "description": "A calibrated wheel with a cyan index.",
+  "description": "Three offset adjustment controls.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "smoked-glass",
-      "palette": "graphite",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "system",

@@ -3,15 +3,9 @@
   "id": "category/education",
   "family": "category",
   "title": "Education",
-  "description": "An ivory mortarboard and gold tassel.",
+  "description": "Graduation cap with a short tassel.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "education",

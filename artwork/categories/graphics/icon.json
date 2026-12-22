@@ -3,15 +3,9 @@
   "id": "category/graphics",
   "family": "category",
   "title": "Graphics",
-  "description": "Three translucent printer primaries overlapping in a rosette.",
+  "description": "Overlapping image layers with a mountain and sun.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "graphics",

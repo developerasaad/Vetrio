@@ -3,15 +3,9 @@
   "id": "category/internet",
   "family": "category",
   "title": "Internet",
-  "description": "An illuminated ocean globe with tilted meridians.",
+  "description": "Tilted globe with a single equator.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cobalt",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "internet",

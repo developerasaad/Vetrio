@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "settings/ethernet",
+  "family": "settings",
+  "title": "Ethernet",
+  "description": "Ethernet chevrons surrounding three contacts.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "ethernet",
+    "wired",
+    "lan"
+  ]
+}

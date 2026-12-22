@@ -5,7 +5,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a collection of 413 original icons for Linux desktops, available
+Vetrio is a collection of 418 original icons for Linux desktops, available
 in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
@@ -61,7 +61,7 @@ disconnected network and show charging and power saver at the same time.
 
 [Launcher](artwork/applications/launcher/) combines the app grid and search lens. Use `start-here` for the Dock and `start-here-symbolic` for a monochrome panel button.
 
-The [41 Settings tiles](docs/coverage.md#settings) cover all 30 mapped Tilanux pages and 11 additional preferences.
+The [46 Settings tiles](docs/coverage.md#settings) cover all 36 registered Tilanux pages and 10 additional preferences.
 The [16 emblems](docs/coverage.md#file-emblems) mark file states such as locked, shared and synced.
 
 <picture>
@@ -69,8 +69,14 @@ The [16 emblems](docs/coverage.md#file-emblems) mark file states such as locked,
   <img src="docs/images/settings-default.png" width="100%" alt="Settings sidebar tiles and file emblems over folders and PDF documents">
 </picture>
 
-Version 3.0.2 includes all 41 redesigned Settings tiles and 16 file emblems
-in Default and Dark. Existing icon IDs and compatibility mappings still work.
+[Build from source](#building-and-using-vetrio) for the 13 redesigned [application categories](docs/coverage.md#application-categories)
+and five new Settings tiles shown below. Ethernet, Proxy, Hotspot, Keyboard Layout
+and Open-Source Licenses were added after v3.0.2.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/categories-dark.png">
+  <img src="docs/images/categories-default.png" width="100%" alt="The 13 application categories followed by five additional Settings tiles">
+</picture>
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
@@ -78,14 +84,14 @@ The [19 folders](docs/design.md#folders) share a blue front panel. Special folde
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
-| Applications | 38 | Settings | 41 |
+| Applications | 38 | Settings | 46 |
 | Folders | 19 | System objects | 3 |
 | Documents | 37 | Devices | 43 |
 | Categories | 13 | Actions | 158 |
 | Status indicators | 45 | Emblems | 16 |
 
-A full build produces 1,327 selections and three emblem compositions. The
-6,359 assets include 1,330 standalone SVGs, 4,469 PNGs, 140 ICO files, 140
+A full build produces 1,337 selections and three emblem compositions. The
+6,409 assets include 1,340 standalone SVGs, 4,509 PNGs, 140 ICO files, 140
 ICNS files and 280 lossless WebP images. Vector exports use portable effects.
 The raster profile uses native optics where artwork declares a surface.
 
@@ -161,7 +167,7 @@ byte sizes for every artifact.
 - `integrations/` — Python bindings and a standalone C consumer.
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — SVG sources and descriptors (413 concepts).
+- `artwork/` — SVG sources and descriptors (418 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,

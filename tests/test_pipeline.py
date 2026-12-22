@@ -641,6 +641,23 @@ def test_settings_lookup_boundaries():
         assert linux["preferences-" + name] == "settings/" + subject
 
 
+def test_tilanux_settings_page_aliases_and_status_names():
+    icons = discover_icons(REPO_ROOT, load_design_system(REPO_ROOT))
+    maps = load_compatibility_maps(REPO_ROOT, icons)
+    pages = maps["tilanux-names.json"]["mappings"]
+    for page, tile in {
+        "wlan": "wifi", "background": "wallpaper", "vpn": "vpn",
+        "ethernet": "ethernet", "proxy": "proxy", "hotspot": "hotspot",
+        "keyboardlayout": "keyboard-layout", "licenses": "licenses",
+        "input": "input", "wallpaper": "wallpaper",
+    }.items():
+        assert pages["settings-page/" + page] == "settings/" + tile
+    linux = maps["linux-names.json"]["mappings"]
+    assert linux["network-vpn"] == "status/vpn"
+    assert linux["network-wireless-hotspot"] == "status/hotspot"
+    assert linux["keyboard-layout"] == "status/keyboard-layout"
+
+
 def test_settings_dial_has_two_hands_meeting_at_center():
     doc = etree.parse(str(REPO_ROOT / "artwork/settings/datetime/artwork.svg"))
     symbol = doc.xpath('//*[@id="symbol"]')[0]

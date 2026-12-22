@@ -3,18 +3,9 @@
   "id": "category/office",
   "family": "category",
   "title": "Office",
-  "description": "Cobalt productivity badge presenting layered structured report folios.",
+  "description": "Two offset pages with a heading and two lines.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cobalt",
-      "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "office",

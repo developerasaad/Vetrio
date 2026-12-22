@@ -3,15 +3,9 @@
   "id": "category/multimedia",
   "family": "category",
   "title": "Multimedia",
-  "description": "Clear playback disc with a floating play triangle.",
+  "description": "Play triangle inside a fine ring.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "crimson",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "multimedia",

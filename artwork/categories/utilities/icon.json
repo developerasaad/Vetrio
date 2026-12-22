@@ -3,12 +3,14 @@
   "id": "category/utilities",
   "family": "category",
   "title": "Utilities Category",
-  "description": "Terracotta category tile featuring crossed precision satin-metal wrench and ergonomic screwdriver.",
+  "description": "A single open wrench with a pierced handle.",
   "source": "artwork.svg",
-  "layers": {
-    "body": { "material": "matte", "palette": "terracotta", "shadow": "ground" },
-    "tools": { "preserveGeometryPaint": true }
-  },
+  "layers": {},
   "provenance": "original",
-  "keywords": ["utilities", "tools", "system", "category"]
+  "keywords": [
+    "utilities",
+    "tools",
+    "system",
+    "category"
+  ]
 }

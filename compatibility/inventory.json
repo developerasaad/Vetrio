@@ -2,7 +2,7 @@
   "schema": 1,
   "phase": 3,
   "designVersion": "3.0.0",
-  "canonicalIconCount": 413,
+  "canonicalIconCount": 418,
   "familyCounts": {
     "action": 158,
     "application": 38,
@@ -11,14 +11,15 @@
     "document": 37,
     "emblem": 16,
     "folder": 19,
-    "settings": 41,
+    "settings": 46,
     "status": 45,
     "system-object": 3
   },
   "referenceSources": {
     "tilanux": {
       "sha": "e8e86a5709300282815a9ba53d6a1563fb55a9a3",
-      "date": "2026-12-15T20:57:27Z"
+      "date": "2026-12-15T20:57:27Z",
+      "settingsPageRegistry": "https://github.com/Tilanux/tilanux/blob/e7227a5360f09e67612bfbb1134fd78e4e2fefac/System/Applications/SystemSettings/src/window/PageList.cpp"
     },
     "yaru": {
       "sha": "2ed3bd875f4e9ff1b56e0c795ee15dd89f39ed49",
@@ -368,11 +369,11 @@
       "tilanuxScalableAppsTree": "611e625e960a1149af349e68703302bd169c178e"
     }
   },
-  "provenanceRule": "Non-visual functional metadata only. Zero Linux theme SVG/PNG artwork or Apple proprietary assets inspected, copied, or traced.",
+  "provenanceRule": "Use functional metadata for coverage. Public interface screenshots inform visual review. All stock drawings are original. No upstream artwork is copied or traced.",
   "dispositions": {
     "REQUIRED_COVERED": {
       "tilanuxNativeApps": 14,
-      "tilanuxSettingsPages": 30,
+      "tilanuxSettingsPages": 36,
       "sharedMimeGenericIconClasses": 23,
       "fdoCategories": 12,
       "fdoEmblems": 13
@@ -721,15 +722,19 @@
     "settings/default-apps",
     "settings/display",
     "settings/dock",
+    "settings/ethernet",
     "settings/fingerprint",
     "settings/firewall",
     "settings/fonts",
     "settings/general",
     "settings/hotcorners",
+    "settings/hotspot",
     "settings/icon-theme",
     "settings/input",
     "settings/keyboard",
+    "settings/keyboard-layout",
     "settings/language",
+    "settings/licenses",
     "settings/location",
     "settings/menubar",
     "settings/mouse",
@@ -738,6 +743,7 @@
     "settings/power",
     "settings/printers",
     "settings/privacy",
+    "settings/proxy",
     "settings/screensaver",
     "settings/security",
     "settings/sharing",

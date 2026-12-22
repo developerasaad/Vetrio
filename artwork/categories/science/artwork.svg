@@ -5,42 +5,22 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="sci-sh" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="3.5" result="b"/>
-      <feOffset in="b" dx="0" dy="4" result="ob"/>
-      <feFlood flood-color="#08131F" flood-opacity="0.32" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge>
-        <feMergeNode in="sh"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#71DEB1" data-dark-stop-color="#33B491"/>
+      <stop offset="0.5" stop-color="#16B68D" data-dark-stop-color="#058269"/>
+      <stop offset="1.0" stop-color="#008264" data-dark-stop-color="#004A40"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
     </filter>
-    <linearGradient id="sci-glass" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
-      <stop offset="0.5" stop-color="#DDEBF0" stop-opacity="0.3"/>
-      <stop offset="1" stop-color="#A8C4CE" stop-opacity="0.4"/>
-    </linearGradient>
-    <linearGradient id="sci-liquid" x1="0.2" y1="0" x2="0.8" y2="1">
-      <stop offset="0" stop-color="#7FD8A8"/>
-      <stop offset="1" stop-color="#2E8F63"/>
-    </linearGradient>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
   </g>
-  <g id="subject" filter="url(#sci-sh)" transform="translate(128 125) scale(0.99) translate(-128 -128)">
-    <!-- Flask glass -->
-    <path d="M 106 64 L 106 108 L 66 178 C 60 190 68 204 82 204 L 174 204 C 188 204 196 190 190 178 L 150 108 L 150 64 Z" fill="url(#sci-glass)" stroke="#C9DBE4" stroke-width="2.4"/>
-    <!-- Liquid with meniscus -->
-    <path d="M 84 152 L 62 192 C 58 200 64 204 74 204 L 182 204 C 192 204 198 200 194 192 L 172 152 Z" fill="url(#sci-liquid)"/>
-    <ellipse cx="128" cy="152" rx="44" ry="7" fill="#A6E8C6" fill-opacity="0.9"/>
-    <!-- Bubbles -->
-    <circle cx="112" cy="176" r="5" fill="#DFF6EA" fill-opacity="0.8"/>
-    <circle cx="140" cy="186" r="3.4" fill="#DFF6EA" fill-opacity="0.7"/>
-    <!-- Rim and highlights -->
-    <rect x="100" y="58" width="56" height="10" rx="5" fill="#E4EFF4" stroke="#B8CCD6" stroke-width="1.4"/>
-    <path d="M 104 72 L 104 106 L 76 158" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2.6" stroke-linecap="round"/>
-    <!-- Specular on bulb -->
-    <path d="M 88 176 C 84 184 84 192 88 198" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2.4" stroke-linecap="round"/>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
+  <g id="symbol">
+    <path d="M96 58H160M107 59V109L63 180Q55 196 76 196H180Q201 196 193 180L149 109V59" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#FFFFFF"/>
+    <path d="M84 177L103 145Q120 138 136 146Q146 151 156 149L172 177Z" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
   </g>
 </svg>

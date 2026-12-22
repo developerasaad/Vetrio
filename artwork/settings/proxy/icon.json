@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "settings/proxy",
+  "family": "settings",
+  "title": "Proxy",
+  "description": "Two network endpoints joined by an indirect route.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "proxy",
+    "network",
+    "relay"
+  ]
+}

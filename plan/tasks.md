@@ -32,6 +32,7 @@ on Tilanux before publication. Release and OS integration remain separate.
 - [x] Review [158 actions](research/native-verification.md#toolbar-actions) and add the keyboard backlight indicator.
 - [x] Preserve the 20 approved toolbar references and redraw the other 138 actions in both appearances.
 - [x] Integrate the 12 approved references and [review 41 Settings tiles and 16 emblems](research/native-verification.md#settings-and-file-emblems).
+- [x] Redraw [13 categories and cover 36 Settings pages](research/native-verification.md#categories-and-settings-coverage).
 - [ ] Check live panel placement separately during Tilanux integration.
 
 See the [coverage audit](research/coverage-audit.md#document-and-device-update).

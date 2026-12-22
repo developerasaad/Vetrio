@@ -3,15 +3,9 @@
   "id": "category/other",
   "family": "category",
   "title": "Other",
-  "description": "Three aligned dots indicating more applications.",
+  "description": "Three evenly spaced dots for unclassified applications.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "slate",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "other",
