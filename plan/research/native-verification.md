@@ -197,3 +197,10 @@ retains the approved silhouette, with limited finger separation at 16 px.
 Validated 363 concepts, 1,022 selections and four compatibility maps.
 All 64 Python tests passed. The Settings subset passed checksum verification
 for 82 SVGs and 328 PNGs. Full native CI and live Tilanux review are separate.
+
+## Launcher
+
+Reviewed the eight tiles and search lens in Default and Dark at 128 px
+alongside File Manager and Browser. Checked the compact drawing at 16,
+22, 24 and 32 px. The full-color Linux name selects the application.
+The symbolic name still selects the panel action.

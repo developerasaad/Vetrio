@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "application/launcher",
+  "family": "application",
+  "title": "Launcher",
+  "description": "Eight luminous app tiles and a search lens on frosted silver.",
+  "source": "artwork.svg",
+  "layers": {
+    "body": {
+      "palette": "graphite",
+      "shadow": "ground",
+      "material": "clear-glass"
+    }
+  },
+  "provenance": "original",
+  "keywords": [
+    "start",
+    "search",
+    "launcher",
+    "apps",
+    "grid"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

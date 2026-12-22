@@ -5,13 +5,13 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a collection of 363 original icons for Linux desktops, available
+Vetrio is a collection of 364 original icons for Linux desktops, available
 in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/vetrio-dark.png?rc=3">
-  <img src="docs/images/vetrio-default.png?rc=3" width="100%" alt="Vetrio icons for applications, folders, documents, devices and Settings, including Wi-Fi, Battery, Privacy and Firewall">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/vetrio-dark.png?v=launcher">
+  <img src="docs/images/vetrio-default.png?v=launcher" width="100%" alt="Vetrio icons for applications, folders, documents, devices and Settings, with Launcher first in the top row">
 </picture>
 
 [Browse the artwork](artwork/) · [Look up an icon](docs/coverage.md) · [Build the collection](#building-and-using-vetrio) · [License](#license-and-contribution)
@@ -37,6 +37,8 @@ while preserving their original artwork.
 
 ## The collection
 
+[Launcher](artwork/applications/launcher/) combines the app grid and search lens. Use `start-here` for the Dock and `start-here-symbolic` for a monochrome panel button. Launcher is available in builds after RC 3.
+
 The [41 Settings icons](docs/coverage.md#settings) cover all 30 Tilanux pages and additional Linux preferences.
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
@@ -45,15 +47,15 @@ The [19 folders](docs/design.md#folders) share a blue front panel. Special folde
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
-| Applications | 37 | Settings | 41 |
+| Applications | 38 | Settings | 41 |
 | Folders | 19 | System objects | 3 |
 | Documents | 37 | Devices | 43 |
 | Categories | 13 | Actions | 121 |
 | Status indicators | 33 | Emblems | 16 |
 
-A full build produces 1,022 selections and three emblem compositions. The
-5,175 assets include 1,025 standalone SVGs, 3,594 PNGs, 139 ICO files, 139
-ICNS files and 278 lossless WebP images. Vector exports use portable effects.
+A full build produces 1,025 selections and three emblem compositions. The
+5,195 assets include 1,028 standalone SVGs, 3,607 PNGs, 140 ICO files, 140
+ICNS files and 280 lossless WebP images. Vector exports use portable effects.
 The raster profile uses native optics where artwork declares a surface.
 
 For installed applications, supply the original artwork to the [adaptive
@@ -127,7 +129,7 @@ byte sizes for every artifact.
 - `integrations/` — Python bindings and a standalone C consumer.
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — SVG sources and descriptors (363 concepts).
+- `artwork/` — SVG sources and descriptors (364 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,

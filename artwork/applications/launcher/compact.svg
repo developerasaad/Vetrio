@@ -1,0 +1,125 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="light" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".77"/>
+      <stop offset="0.2500" stop-color="#FFFFFF" stop-opacity=".24"/>
+      <stop offset="0.5000" stop-color="#F6FCFF" stop-opacity=".02"/>
+      <stop offset="0.7500" stop-color="#FFFFFF" stop-opacity=".07"/>
+      <stop offset="1.0000" stop-color="#E8F7FF" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="soft" data-role="veil" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".38"/>
+      <stop offset="0.3333" stop-color="#FFFFFF" stop-opacity=".09"/>
+      <stop offset="0.6667" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1.0000" stop-color="#CDF3FF" stop-opacity=".23"/>
+    </linearGradient>
+    <filter id="float" x="-60%" y="-65%" width="220%" height="240%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dy="4" result="cast"/>
+      <feFlood flood-color="#073D96" flood-opacity="0.37"/>
+      <feComposite in2="cast" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="base" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#FCFEFF" data-dark-stop-color="#565C6B"/>
+      <stop offset="0.5" stop-color="#E4E9F1" data-dark-stop-color="#323746"/>
+      <stop offset="1.0" stop-color="#B8C0D1" data-dark-stop-color="#171B26"/>
+    </linearGradient>
+    <linearGradient id="tile0" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#FF9E72" data-dark-stop-color="#FF9E72"/>
+      <stop offset="0.5" stop-color="#FF5948" data-dark-stop-color="#FF5948"/>
+      <stop offset="1.0" stop-color="#ED2449" data-dark-stop-color="#ED2449"/>
+    </linearGradient>
+    <linearGradient id="tile1" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#FFDD53" data-dark-stop-color="#FFDD53"/>
+      <stop offset="0.5" stop-color="#FFA50C" data-dark-stop-color="#FFA50C"/>
+      <stop offset="1.0" stop-color="#F47A00" data-dark-stop-color="#F47A00"/>
+    </linearGradient>
+    <linearGradient id="tile2" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#B8F981" data-dark-stop-color="#B8F981"/>
+      <stop offset="0.5" stop-color="#50D875" data-dark-stop-color="#50D875"/>
+      <stop offset="1.0" stop-color="#10AC75" data-dark-stop-color="#10AC75"/>
+    </linearGradient>
+    <linearGradient id="tile3" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#65E6FF" data-dark-stop-color="#65E6FF"/>
+      <stop offset="0.5" stop-color="#0AB9FA" data-dark-stop-color="#0AB9FA"/>
+      <stop offset="1.0" stop-color="#087BFA" data-dark-stop-color="#087BFA"/>
+    </linearGradient>
+    <linearGradient id="tile4" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#73AEFF" data-dark-stop-color="#73AEFF"/>
+      <stop offset="0.5" stop-color="#3A72FE" data-dark-stop-color="#3A72FE"/>
+      <stop offset="1.0" stop-color="#3044DF" data-dark-stop-color="#3044DF"/>
+    </linearGradient>
+    <linearGradient id="tile5" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#CB94FF" data-dark-stop-color="#CB94FF"/>
+      <stop offset="0.5" stop-color="#945BFA" data-dark-stop-color="#945BFA"/>
+      <stop offset="1.0" stop-color="#6730D9" data-dark-stop-color="#6730D9"/>
+    </linearGradient>
+    <linearGradient id="tile6" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#FF94C1" data-dark-stop-color="#FF94C1"/>
+      <stop offset="0.5" stop-color="#FF4389" data-dark-stop-color="#FF4389"/>
+      <stop offset="1.0" stop-color="#DB145F" data-dark-stop-color="#DB145F"/>
+    </linearGradient>
+    <linearGradient id="tile7" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#80E9D7" data-dark-stop-color="#80E9D7"/>
+      <stop offset="0.5" stop-color="#1ACAB7" data-dark-stop-color="#1ACAB7"/>
+      <stop offset="1.0" stop-color="#009BA5" data-dark-stop-color="#009BA5"/>
+    </linearGradient>
+    <linearGradient id="ink" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#485A79" data-dark-stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#223653" data-dark-stop-color="#E7F2FF"/>
+      <stop offset="1.0" stop-color="#0A1A35" data-dark-stop-color="#BEDAFF"/>
+    </linearGradient>
+    <linearGradient id="lens" x1=".33" y1="0" x2=".67" y2="1">
+      <stop offset="0.0" stop-color="#F7FFFF" data-dark-stop-color="#668BB2"/>
+      <stop offset="0.5" stop-color="#BEE9FF" data-dark-stop-color="#346297"/>
+      <stop offset="1.0" stop-color="#77B9FC" data-dark-stop-color="#123466"/>
+    </linearGradient>
+  </defs>
+  <g id="body">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#base)"/>
+  <g>
+    <g transform="translate(76 76) rotate(0) scale(0.21) translate(-128 -128)">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#tile0)" stroke="url(#light)" stroke-width="6"/>
+    </g>
+    <g transform="translate(128 76) rotate(0) scale(0.21) translate(-128 -128)">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#tile1)" stroke="url(#light)" stroke-width="6"/>
+    </g>
+    <g transform="translate(180 76) rotate(0) scale(0.21) translate(-128 -128)">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#tile2)" stroke="url(#light)" stroke-width="6"/>
+    </g>
+    <g transform="translate(76 128) rotate(0) scale(0.21) translate(-128 -128)">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#tile3)" stroke="url(#light)" stroke-width="6"/>
+    </g>
+    <g transform="translate(128 128) rotate(0) scale(0.21) translate(-128 -128)">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#tile4)" stroke="url(#light)" stroke-width="6"/>
+    </g>
+    <g transform="translate(180 128) rotate(0) scale(0.21) translate(-128 -128)">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#tile5)" stroke="url(#light)" stroke-width="6"/>
+    </g>
+    <g transform="translate(76 180) rotate(0) scale(0.21) translate(-128 -128)">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#tile6)" stroke="url(#light)" stroke-width="6"/>
+    </g>
+    <g transform="translate(128 180) rotate(0) scale(0.21) translate(-128 -128)">
+      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#tile7)" stroke="url(#light)" stroke-width="6"/>
+    </g>
+  </g>
+  <g id="search">
+    <path d="M189 189L207 207" fill="none" stroke="url(#ink)" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="176" cy="176" r="20" fill="url(#lens)" stroke="url(#ink)" stroke-width="11"/>
+  </g>
+  <g opacity=".67">
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" transform="translate(128 128) rotate(0) scale(0.985) translate(-128 -128)" stroke="url(#soft)" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="none" transform="translate(128 128) rotate(0) scale(0.994) translate(-128 -128)" stroke="url(#light)" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

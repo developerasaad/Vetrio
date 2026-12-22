@@ -92,6 +92,9 @@ def test_design_system_and_catalogue_load_cleanly() -> None:
     assert "system-object/trash" in icons
     assert set(icons["system-object/trash"].states) == {"empty", "full"}
     assert "linux-names.json" in compat
+    names = compat["linux-names.json"]["mappings"]
+    assert names["start-here"] == "application/launcher"
+    assert names["start-here-symbolic"] == "action/launcher"
     assert "mime-types.json" in compat
     assert "tilanux-names.json" in compat
 

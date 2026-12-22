@@ -736,7 +736,7 @@
       "state": "urgent"
     },
     "sound-recorder": "application/sound-recorder",
-    "start-here": "action/launcher",
+    "start-here": "application/launcher",
     "start-here-symbolic": "action/launcher",
     "sync-error": {
       "id": "status/sync",

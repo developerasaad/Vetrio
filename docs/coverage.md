@@ -53,9 +53,18 @@ example, a PDA uses the phone drawing. The Linux map also contains
 desktop-specific names and symbolic aliases. The 631 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 363.
+The collection preserves the original 335 IDs and now contains 364.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
+
+## Launcher
+
+| Linux name | Vetrio ID | Use |
+| --- | --- | --- |
+| `start-here` | `application/launcher` | Full-color Dock or Start button in Default or Dark |
+| `start-here-symbolic` | `action/launcher` | Monochrome panel button |
+
+The search lens occupies the ninth grid position. The compact drawing uses a thicker rim at 16, 22, 24 and 32 px.
 
 ## File lookup
 
