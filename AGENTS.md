@@ -11,6 +11,10 @@ Read [the current checkpoint](plan/tasks.md), [rules](plan/rules.md),
 branch, pending changes, source and tests. Resume the recorded work without
 repeating completed batches. Use English and preserve authentic notices.
 
+For stock icon work use the [repository skill](.agents/skills/vetrio-icons/SKILL.md).
+For toolbar work apply [the action guide](docs/actions.md) and check
+[the expansion plan](docs/action-plan.md) for pending decisions.
+
 Follow [CONTRIBUTING.md](CONTRIBUTING.md) for all changes. Stock icons are
 original. For application brands read [licensing](docs/licensing.md) and
 [the integration guide](docs/third-party.md) before acquiring artwork.

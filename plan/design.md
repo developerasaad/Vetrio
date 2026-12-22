@@ -5,6 +5,8 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio visual direction
 
+Use [the toolbar guide](../docs/actions.md) for action drawings and review.
+
 Start with the silhouette at 32 pixels. Every subject needs a recognizable shape before
 adding colour, depth or a highlight. Balance perceived mass and margins against neighbours.
 Inspect on both backgrounds. The target is an original collection informed by the

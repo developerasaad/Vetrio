@@ -36,6 +36,11 @@ permission before submitting files.
 
 ## Choose the right workflow
 
+For toolbar changes, start with [Drawing toolbar actions](docs/actions.md).
+Check [the action plan](docs/action-plan.md) before adding a name.
+The [repository skill](.agents/skills/vetrio-icons/SKILL.md) points coding
+agents to the same instructions. Contributors can use the guides directly.
+
 - For stock icons, draw original artwork using the [family rules](docs/design.md).
   Do not trace or import artwork from reference sets.
 - For installed applications improve [adaptation](docs/third-party.md) with

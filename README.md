@@ -147,7 +147,7 @@ vetrio preview --out dist/previews             # contact sheets only
 
 `vetrio new action/pin --family action` scaffolds an empty editable
 canvas and descriptor for authoring a new icon. Author the vector geometry in
-the artwork file, bind layers to approved materials from `design/tokens/`,
+the artwork file using a single recolourable ink without material layers,
 then update the canonical IDs and counts in `compatibility/inventory.json`.
 Add any relevant mappings and run the checks above. Changing a shared token or geometry
 fragment requires a full build with the preview sheets regenerated and
@@ -180,6 +180,11 @@ Generated files go to `dist/`. Reproduce them locally with
 `vetrio build --out dist` or take it from the CI artifacts.
 
 ## Documentation
+
+For toolbar work, read [Drawing toolbar actions](docs/actions.md) and
+[the action coverage plan](docs/action-plan.md). The
+[Vetrio repository skill](.agents/skills/vetrio-icons/SKILL.md) directs
+coding agents to these same guides.
 
 - [docs/licensing.md](docs/licensing.md) — ownership and redistribution.
 - [docs/third-party.md](docs/third-party.md) — adaptive image processing.

@@ -89,7 +89,7 @@ their descriptor, pointing at a dedicated compact drawing (`compact.svg`).
 Illustrative masters supply small PNG and native frames through 32 px.
 For actions, 20 drawings have a separate compact master at 10, 12 and
 14 px. Select it explicitly for small controls. Keep the standard master
-at 16 px and above. Preserve the same center in both appearances.
+above 14 px. Preserve the same center in both appearances.
 
 Use filled silhouettes for transport controls, open frames for windows and
 a clear gap around badges. Draw a slash through the subject with negative
@@ -250,6 +250,9 @@ their own colors. Supply a text alternative for the current state.
 
 ## Toolbar actions
 
+See [Drawing toolbar actions](actions.md) for the twenty approved
+references, optical corrections and export review.
+
 Use the paired chevrons for physical directions. Use the directional
 Back and Forward controls for history navigation. They mirror in RTL.
 Copy shows two sheets. Paste places a sheet against a solid clipboard.
@@ -270,7 +273,7 @@ the drive, Mount points out, and Save As adds a pencil. A clock inside a
 returning arrow identifies a disk restore. Window restore uses two panes
 and restoring a deleted file uses the trash can.
 
-Mirror only the control's reading direction. The ten-second seek pair
-changes the direction of the arrow while keeping the numeral upright.
+Mirror only the control's reading direction. Each ten-second seek control
+has its own fixed arrow and an upright numeral.
 The play triangle keeps its orientation. Reply and Forward Message use
 filled arrows, while Undo and Redo use open strokes.

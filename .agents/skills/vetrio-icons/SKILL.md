@@ -1,0 +1,33 @@
+---
+name: vetrio-icons
+description: Use for planning, drawing, mapping or reviewing Vetrio stock icons, especially toolbar actions, compact masters, RTL behaviour and Default and Dark exports.
+---
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+
+# Work on Vetrio icons
+
+1. Start at the repository root. Follow [AGENTS.md](../../../AGENTS.md)
+   and [Contributing](../../../CONTRIBUTING.md). Identify the requested
+   family and whether the task is analysis, a reference study, integration
+   or review. Stay within that scope.
+2. Read [the visual system](../../../docs/design.md) and the relevant
+   section of [coverage](../../../docs/coverage.md). Inspect current
+   descriptors, source drawings and mappings before proposing a new ID.
+   For actions, apply [the drawing guide](../../../docs/actions.md).
+   Use [the action plan](../../../docs/action-plan.md) to find open
+   questions. A study entry grants no approval to draw or ship it.
+3. For analysis, return the consumer, existing alternatives and unresolved
+   decisions. Stop before changing artwork. For a reference study, show
+   the requested comparisons and wait at the agreed checkpoint.
+4. For implementation, follow [the pipeline](../../../docs/pipeline.md)
+   and the relevant family guide. For review, inspect actual exports
+   against the documented peers. Report failed comparisons by ID, size,
+   appearance and direction. Distinguish measured results from judgement.
+5. Report what changed, checks run, skipped checks and outstanding
+   decisions. If a reference conflicts with the written rule, identify
+   both before extending that pattern. Update the contributor guide when
+   a design decision changes. Keep design rules in the docs.

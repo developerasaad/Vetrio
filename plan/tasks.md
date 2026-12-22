@@ -5,6 +5,9 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Native migration
 
+The [action coverage plan](../docs/action-plan.md) proposes the next reference review.
+The 3.0.3 artwork remains the baseline.
+
 The original foundation was approved at c25a33d. The Design 2.0 tree at 42ae704
 contains the completed stock baseline and one optional Chromium integration.
 See [implementation](implementation.md) for the governing sequence.
