@@ -259,65 +259,30 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-  release:
-    name: Publish Vetrio v0.2
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == '2b990cd78b46f3b55761f05f8db2d267b51e956c' && github.event.head_commit.message == 'Publish Vetrio v0.2 after validation'
-    needs: build
+  rename:
+    if: github.event_name == 'push' && github.event.before == 'dec06f2f9900e281149f4372b8a8feb00fa7b14e'
     runs-on: ubuntu-24.04
     permissions:
       contents: write
-      actions: read
     steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: vetrio-build-artifacts
-          path: assets
-      - uses: actions/download-artifact@v4
-        with:
-          name: vetrio-linux-x86_64
-      - name: Package and publish
+      - name: Retag the existing stable releases and verify their assets
         env:
           GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-0.2-assets.zip .)
-          test "$(find assets/svg/folder -name '*.svg' | wc -l)" -eq 38
-          test "$(find assets/svg/settings -name '*.svg' | wc -l)" -eq 82
-          test "$(find assets/png -path '*/settings/*.png' | wc -l)" -eq 328
-          for variant in launcher launcher--dark launcher--compact; do
-            test -s "assets/svg/application/$variant.svg"
-          done
-          test -s assets/png/128/application/launcher--dark.png
-          test -s assets/png/16/application/launcher--compact.png
-          test "$(find assets/svg/status -name '*.svg' | wc -l)" -eq 326
-          test "$(find assets/png -path '*/status/*.png' | wc -l)" -eq 978
-          test "$(find assets/svg/action -name '*.svg' | wc -l)" -eq 402
-          test -s assets/svg/action/sidebar--compact--dark--rtl.svg
-          test -s assets/svg/action/seek-backward-10.svg
-          test -s assets/svg/status/keyboard-brightness--dark.svg
-          jq -e '.counts.canonicalConcepts == 413 and .counts.totalArtifacts == 6359' assets/catalogue.json
-          jq -e '[.mappings | keys[] | select(startswith("battery-level-"))] | length == 42' assets/compatibility/linux-names.json
-          tar -tzf vetrio-linux-x86_64.tar.gz > /dev/null
-          sha256sum Vetrio-0.2-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
-          cat > notes.md <<'EOF'
-          Vetrio v0.2 brings redesigned toolbar controls to the stable collection. It includes 413 icons in Default and Dark.
-
-          - All 158 actions have updated artwork, including 37 additions for file management, disk operations, screen capture, playback and other controls.
-          - 20 actions have compact drawings for 10–14 px controls. Directional variants now include Dark artwork.
-          - Keyboard brightness joins the 44 existing status indicators.
-
-          Replace the artwork and compatibility maps together. Playback keeps its direction in right-to-left layouts. Replace direct references to `play--rtl.svg` with `play.svg` or `play--dark.svg`.
-
-          ## Downloads
-          - **Vetrio-0.2-assets.zip** contains 6,359 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
-          - **vetrio-linux-x86_64.tar.gz** contains the optional native library and development headers for Linux x86-64.
-          - **SHA256SUMS** verifies both downloads.
-
-          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v0.2/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v0.2/LICENSE) before distribution. Commercial use requires written authorization.
-          EOF
-          gh release create v0.2 --target "$GITHUB_SHA" --latest --title "Vetrio v0.2" --notes-file notes.md Vetrio-0.2-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
-          gh release view v0.2 --json isDraft,isPrerelease,assets,url | jq -e '
-            select(.isDraft == false and .isPrerelease == false)
-            | select((.assets | length) == 3 and all(.assets[]; .size > 0))
-            | .url'
+          repo="repos/$GITHUB_REPOSITORY"
+          while read -r id old new sha latest; do
+            before=$(gh api "$repo/releases/$id")
+            jq -e --arg old "$old" --arg sha "$sha" '.tag_name==$old and .target_commitish==$sha and (.assets|length)==3 and (.draft or .prerelease or .immutable|not)' <<<"$before"
+            test "$(gh api "$repo/git/ref/tags/$old" --jq .object.sha)" = "$sha"
+            gh api "$repo/git/refs" -f ref="refs/tags/$new" -f sha="$sha"
+            body=$(jq -r '.body' <<<"$before" | sed 's/v0\.1/v3.0.0/g;s/v0\.2/v3.0.1/g')
+            after=$(gh api -X PATCH "$repo/releases/$id" -f tag_name="$new" -f name="Vetrio $new" -f body="$body" -f make_latest="$latest")
+            jq -e --arg new "$new" '.tag_name==$new and .name==("Vetrio "+$new)' <<<"$after"
+            diff <(jq '[.id,.published_at,.target_commitish,.assets[]|if type=="object" then [.id,.digest,.size] else . end]' <<<"$before") <(jq '[.id,.published_at,.target_commitish,.assets[]|if type=="object" then [.id,.digest,.size] else . end]' <<<"$after")
+            gh api "$repo/releases/tags/$new" --jq '[.id,.html_url,.assets[].browser_download_url]'
+          done <<'TAGS'
+          492641283 v0.1 v3.0.0 16125823bd425e729b657e81b05f653b7f6a24b6 false
+          492821773 v0.2 v3.0.1 ecf24a7eabd4fa2035c2100925ab2b04d7250e4a true
+          TAGS
+          test "$(gh api "$repo/releases/latest" --jq .tag_name)" = v3.0.1
