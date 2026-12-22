@@ -3,7 +3,7 @@
   "id": "emblem/executable",
   "family": "emblem",
   "title": "Executable Emblem",
-  "description": "Graphite gear badge marking runnable files.",
+  "description": "Run triangle for executable files.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [

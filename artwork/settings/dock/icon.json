@@ -3,7 +3,7 @@
   "id": "settings/dock",
   "family": "settings",
   "title": "Dock",
-  "description": "A window above a three-item translucent dock.",
+  "description": "A slim dock inside the desktop outline.",
   "source": "artwork.svg",
   "layers": {},
   "provenance": "original",

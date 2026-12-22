@@ -9,6 +9,6 @@
     "firewall",
     "settings"
   ],
-  "description": "Firewall on a rounded settings tile.",
+  "description": "A flame for firewall controls.",
   "layers": {}
 }

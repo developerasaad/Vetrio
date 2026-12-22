@@ -3,7 +3,7 @@
   "id": "settings/touchpad",
   "family": "settings",
   "title": "Touchpad",
-  "description": "Trackpad on a rounded settings tile.",
+  "description": "A fingertip touching a trackpad.",
   "source": "artwork.svg",
   "layers": {},
   "provenance": "original",

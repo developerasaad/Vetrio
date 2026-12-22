@@ -75,6 +75,7 @@ module and check the display, laptop, tablet and television together.
 ## Settings review
 
 Follow the [sidebar guidelines](../docs/design.md#settings). Preserve
-the approved General, Wi-Fi, Bluetooth, Appearance, Display, Battery,
-Notifications, Privacy, Software Update and Dock drawings. Keep the
+the approved Network, Sharing, Dock, Menu Bar, Software Update and
+Trackpad references. For emblems, preserve Symlink, Default, Synced,
+Error, Unreadable and Shared. Check each overlay on folders and PDFs. Keep the
 application launcher and hardware illustrations independent.

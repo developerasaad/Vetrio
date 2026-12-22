@@ -3,7 +3,7 @@
   "id": "settings/wifi",
   "family": "settings",
   "title": "Wi-Fi Settings",
-  "description": "Three concentric bands above a circular emitter.",
+  "description": "Three filled bands forming a wireless signal.",
   "source": "artwork.svg",
   "layers": {},
   "provenance": "original",

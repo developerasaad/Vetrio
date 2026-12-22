@@ -3,7 +3,7 @@
   "id": "emblem/readonly",
   "family": "emblem",
   "title": "Read-Only Emblem",
-  "description": "Slash-ring emblem indicating read-only permissions.",
+  "description": "Eye indicating view-only access.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [

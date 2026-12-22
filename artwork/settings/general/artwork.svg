@@ -5,74 +5,95 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#B2B9C5" data-dark-stop-color="#838C9C" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#8E96A5" data-dark-stop-color="#646F81" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#656F80" data-dark-stop-color="#424A59" stop-opacity="1"/>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#ABAEB7" data-dark-stop-color="#797D87"/>
+      <stop offset="0.5" stop-color="#85878F" data-dark-stop-color="#525660"/>
+      <stop offset="1.0" stop-color="#787A83" data-dark-stop-color="#434651"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".72"/>
-      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity=".09"/>
-      <stop offset="1.0000" stop-color="#06172D" stop-opacity=".18"/>
-    </linearGradient>
-    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#E0EFFF" stop-opacity="1"/>
-    </linearGradient>
-    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#EAF1FB" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#CDD8E9" stop-opacity="1"/>
-    </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
-      <feGaussianBlur stdDeviation="3.5"/>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
     </filter>
   </defs>
-  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" transform="translate(0 3)" filter="url(#shadow)" fill="#10213D" opacity=".2"/>
-  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
+  </g>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
   <g id="symbol">
-    <circle cx="128" cy="128" r="84" fill="#465060" opacity="1"/>
-    <circle cx="128" cy="128" r="79" fill="#242E40" opacity="1"/>
     <g transform="rotate(0 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(15 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(30 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(45 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(60 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(75 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(90 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(105 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(120 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(135 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(150 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(165 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(180 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(195 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(210 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(225 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(240 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(255 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(270 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(285 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(300 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <g transform="rotate(315 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
     <g transform="rotate(330 128 128)">
-      <rect x="120" y="56" width="16" height="24" rx="4" fill="url(#metal)" opacity="1"/>
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
     </g>
-    <circle cx="128" cy="128" r="58" fill="url(#metal)" opacity="1"/>
-    <circle cx="128" cy="128" r="40" fill="#435069" opacity="1"/>
-    <circle cx="128" cy="128" r="34" fill="#222C3E" opacity="1"/>
-    <circle cx="128" cy="128" r="22" fill="url(#metal)" opacity="1"/>
+    <g transform="rotate(345 128 128)">
+      <rect x="123" y="47" width="10" height="20" rx="3" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+    </g>
+    <circle cx="128" cy="128" r="64" stroke="#FFFFFF" stroke-width="11" fill="none" data-dark-stroke="#FFFFFF"/>
+    <path d="M128 128L94 74M128 128H191M128 128L94 182" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#FFFFFF"/>
+    <circle cx="128" cy="128" r="11" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
   </g>
 </svg>

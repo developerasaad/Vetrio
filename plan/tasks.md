@@ -31,6 +31,7 @@ on Tilanux before publication. Release and OS integration remain separate.
 - [x] Integrate the ten status references and [review all 162 states](research/native-verification.md#menu-bar-status) in Default and Dark.
 - [x] Review [158 actions](research/native-verification.md#toolbar-actions) and add the keyboard backlight indicator.
 - [x] Preserve the 20 approved toolbar references and redraw the other 138 actions in both appearances.
+- [x] Integrate the 12 approved references and [review 41 Settings tiles and 16 emblems](research/native-verification.md#settings-and-file-emblems).
 - [ ] Check live panel placement separately during Tilanux integration.
 
 See the [coverage audit](research/coverage-audit.md#document-and-device-update).

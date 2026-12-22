@@ -3,7 +3,7 @@
   "id": "emblem/warning",
   "family": "emblem",
   "title": "Warning Emblem",
-  "description": "Independent contrast-backed triangle emblem indicating caution or warning.",
+  "description": "Amber triangle with an exclamation point for a warning.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": ["warning", "caution", "alert", "emblem"]

@@ -3,7 +3,7 @@
   "id": "settings/network",
   "family": "settings",
   "title": "Network",
-  "description": "Connected network on a rounded settings tile.",
+  "description": "A tilted globe with curved latitude and longitude lines.",
   "source": "artwork.svg",
   "layers": {},
   "provenance": "original",

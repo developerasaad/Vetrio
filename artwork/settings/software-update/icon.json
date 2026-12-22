@@ -3,7 +3,7 @@
   "id": "settings/software-update",
   "family": "settings",
   "title": "Software Update",
-  "description": "An upward installation arrow within a circular progress ring.",
+  "description": "A downward arrow inside a gear.",
   "source": "artwork.svg",
   "layers": {},
   "provenance": "original",

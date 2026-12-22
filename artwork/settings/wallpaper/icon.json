@@ -3,7 +3,7 @@
   "id": "settings/wallpaper",
   "family": "settings",
   "title": "Wallpaper",
-  "description": "Layered horizon on a rounded settings tile.",
+  "description": "An eight-petal rosette for the desktop background.",
   "source": "artwork.svg",
   "layers": {},
   "provenance": "original",

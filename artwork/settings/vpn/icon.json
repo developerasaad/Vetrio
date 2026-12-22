@@ -3,7 +3,7 @@
   "id": "settings/vpn",
   "family": "settings",
   "title": "VPN",
-  "description": "Private tunnel on a rounded settings tile.",
+  "description": "A globe connected to a private network.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [

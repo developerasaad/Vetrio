@@ -178,6 +178,8 @@ at 16, 22, 24 and 32 px in both appearances.
 Use the 41 Settings tiles for preference pages. A launcher uses
 `application/system-settings`. A sidebar uses the page ID, for example
 `svg/settings/display.svg` or `svg/settings/display--dark.svg`.
+Use `settings/dock` for Desktop & Dock, `settings/menubar` for Menu Bar and
+`settings/touchpad` for Trackpad. Each tile has a Default and a Dark SVG.
 The 30 Tilanux page mappings remain unchanged.
 
 | Linux name | Page |
@@ -191,5 +193,20 @@ The 30 Tilanux page mappings remain unchanged.
 | `preferences-desktop-gestures-screenedges` | `settings/hotcorners` |
 
 Refresh the Linux name map with the assets. Older versions mapped
-Screen Saver to Wallpaper. Privacy retains the open hand, while Security
-uses a checked shield and VPN uses a lock.
+Screen Saver to Wallpaper. Privacy uses an open hand, Security a checked
+shield and VPN a globe on a network line.
+
+## File emblems
+
+The 16 emblems are independent overlays. For example, resolve
+`emblem-symbolic-link` to `emblem/symlink` and use `svg/emblem/symlink.svg`
+or `svg/emblem/symlink--dark.svg`. Tilanux Files requests 12 px in list
+views and 16 px in the icon grid. Each SVG includes its own backing.
+
+| State | Emblem |
+| --- | --- |
+| Default selection, completed sync | `default` (check), `synced` (cloud with check) |
+| Locked, view only, access denied | `lock`, `readonly` (eye), `unreadable` (bar) |
+| Error, warning, important | `error` (red circle), `warning` (amber triangle), `important` (flag) |
+| Favourite, shared, symbolic link | `favorite`, `shared`, `symlink` |
+| Content and operation markers | `documents`, `downloads`, `executable`, `mail`, `photos` |

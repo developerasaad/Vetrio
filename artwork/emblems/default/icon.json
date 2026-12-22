@@ -3,7 +3,7 @@
   "id": "emblem/default",
   "family": "emblem",
   "title": "Default Emblem",
-  "description": "Sage check badge marking default selection.",
+  "description": "Blue checkmark for the default item.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [

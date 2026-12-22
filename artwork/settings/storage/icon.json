@@ -3,7 +3,7 @@
   "id": "settings/storage",
   "family": "settings",
   "title": "Storage",
-  "description": "Storage drive on a rounded settings tile.",
+  "description": "Two stacked storage volumes.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [

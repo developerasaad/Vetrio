@@ -206,12 +206,22 @@ for Dark. The same suffix works for every folder.
 Settings tiles use the shared 208-unit enclosure. Centre a single
 recognisable symbol on the 256-unit canvas. Keep the foreground bright
 and use the background colour to group related functions. Reserve detail
-for features that survive at sidebar size, such as the stand on Displays
-or the keys on Keyboard. Date & Time has two hands and an unmarked dial.
+for features that survive at sidebar size. Displays uses a sun, Menu Bar
+uses two switches and Desktop & Dock uses a single inset bar. Keep
+Network’s tilted globe distinct from the wired globe on VPN. Date & Time has two hands and an unmarked dial.
 
 Check both appearances at 22 px alongside neighbouring pages. Compare
 Sharing with Network, Software Update with General, and Dock with Menu
 Bar. Verify the full drawing at 128 px before exporting.
+
+## File emblems
+
+Work on the 24-unit grid. Give the mark a circular backing to separate it
+from a folder, document or thumbnail. Keep its silhouette readable at 12
+and 16 px in both appearances. Use shape to distinguish related states.
+For example, an exclamation point signals an error and a horizontal bar
+signals denied access. Keep the backing inside the SVG so the host only
+needs to place the overlay.
 
 ## Menu bar symbols
 

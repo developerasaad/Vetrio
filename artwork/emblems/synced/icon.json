@@ -3,7 +3,7 @@
   "id": "emblem/synced",
   "family": "emblem",
   "title": "Synced Emblem",
-  "description": "Independent contrast-backed check emblem indicating synchronized state.",
+  "description": "Cloud with a checkmark for completed synchronisation.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": ["synced", "ok", "verified", "emblem"]

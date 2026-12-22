@@ -5,29 +5,76 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#B2B9C5" data-dark-stop-color="#838C9C" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#8E96A5" data-dark-stop-color="#646F81" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#656F80" data-dark-stop-color="#424A59" stop-opacity="1"/>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#ABAEB7" data-dark-stop-color="#797D87"/>
+      <stop offset="0.5" stop-color="#85878F" data-dark-stop-color="#525660"/>
+      <stop offset="1.0" stop-color="#787A83" data-dark-stop-color="#434651"/>
     </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".72"/>
-      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity=".09"/>
-      <stop offset="1.0000" stop-color="#06172D" stop-opacity=".18"/>
-    </linearGradient>
-    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
-      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity="1"/>
-      <stop offset="1.0000" stop-color="#E0EFFF" stop-opacity="1"/>
-    </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
-      <feGaussianBlur stdDeviation="3.5"/>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
     </filter>
   </defs>
-  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" transform="translate(0 3)" filter="url(#shadow)" fill="#10213D" opacity=".2"/>
-  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
+  </g>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
   <g id="symbol">
-    <path d="M128 54A74 74 0 1 0 183 78" fill="none" stroke="url(#white)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
-    <path d="M128 168V91M94 125L128 91L162 125" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <g transform="rotate(0 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(20 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(40 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(60 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(80 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(100 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(120 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(140 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(160 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(180 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(200 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(220 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(240 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(260 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(280 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(300 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(320 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <g transform="rotate(340 128 128)">
+      <rect x="123" y="51" width="10" height="20" rx="3" fill="#F9FBFF" data-dark-fill="#F9FBFF"/>
+    </g>
+    <circle cx="128" cy="128" r="60" stroke="#FFFFFF" stroke-width="11" fill="none" data-dark-stroke="#FFFFFF"/>
+    <path d="M128 89V161M100 134L128 162L156 134" fill="none" stroke="#F9FBFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#F9FBFF"/>
   </g>
 </svg>

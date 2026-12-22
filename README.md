@@ -61,7 +61,16 @@ disconnected network and show charging and power saver at the same time.
 
 [Launcher](artwork/applications/launcher/) combines the app grid and search lens. Use `start-here` for the Dock and `start-here-symbolic` for a monochrome panel button.
 
-The [41 Settings icons](docs/coverage.md#settings) cover all 30 Tilanux pages and additional Linux preferences.
+The [41 Settings tiles](docs/coverage.md#settings) cover all 30 mapped Tilanux pages and 11 additional preferences.
+The [16 emblems](docs/coverage.md#file-emblems) mark file states such as locked, shared and synced.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/settings-dark.png">
+  <img src="docs/images/settings-default.png" width="100%" alt="Settings sidebar tiles and file emblems over folders and PDF documents">
+</picture>
+
+[Build from source](#building-and-using-vetrio) for these revised tiles and emblems.
+The v3.0.1 downloads contain the earlier artwork.
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 

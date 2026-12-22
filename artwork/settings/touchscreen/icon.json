@@ -3,7 +3,7 @@
   "id": "settings/touchscreen",
   "family": "settings",
   "title": "Touchscreen",
-  "description": "Touch target on a rounded settings tile.",
+  "description": "Concentric rings around a touch point.",
   "source": "artwork.svg",
   "layers": {},
   "provenance": "original",

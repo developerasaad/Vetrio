@@ -272,3 +272,19 @@ distinguishes the ten-second jump from continuous seeking. The two
 timed controls share a numeral and reverse only the outer arrow.
 Use the preceding toolbar study for source references and comparison
 limits. The review covered rendered assets, without a live Tilanux session.
+
+## Settings and file emblems
+
+Reviewed all 41 Settings tiles at 16, 22, 32, 48 and 128 px in Default
+and Dark. Reviewed all 16 emblems separately at 54 px and over folders
+at 12 px and PDFs at 16 px. These are rendered checks. Live Tilanux
+placement remains untested.
+
+The approved six tiles and six badges were compared with their original
+SVG renders at 128 and 48 px respectively. The largest permitted difference
+was one level per premultiplied channel. Explicit Dark paints prevent the
+illustrative pass from tinting the foreground twice. Refined the keyboard
+gaps, fingerprint ridges and firewall silhouette after the first review.
+
+The SVG and PNG subset build passed all 525 checksum entries. The 114
+SVG selections retain the existing IDs and compatibility keys.

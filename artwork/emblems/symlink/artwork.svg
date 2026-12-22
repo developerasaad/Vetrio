@@ -4,12 +4,7 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <defs>
-    <linearGradient id="embsymli-bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#6773CC"/>
-      <stop offset="1" stop-color="#37408C"/>
-    </linearGradient>
-  </defs>
-  <circle cx="12" cy="12" r="10.2" fill="url(#embsymli-bg)" stroke="#FFFFFF" stroke-width="1.8"/>
-  <path d="M 8 15.5 C 8 11.2 10.8 9.2 14.5 9.2 L 15.6 9.2 M 13 6.8 L 15.8 9.2 L 13 11.8" fill="none" stroke="#FFFFFF" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="12.35" r="11.35" fill="#111522" fill-opacity="0.2"/>
+  <circle cx="12" cy="12" r="11" fill="#FFFFFF" data-dark-fill="#303137"/>
+  <path d="M4.7 18.3C4.7 11.5 7.4 8 13 8V4L20 10.1L13 16.2V12.2Q7.6 12.2 4.7 18.3Z" fill="#24262D" data-dark-fill="#F9FAFF"/>
 </svg>

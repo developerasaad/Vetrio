@@ -3,7 +3,7 @@
   "id": "settings/default-apps",
   "family": "settings",
   "title": "Default Apps",
-  "description": "Selected application on a rounded settings tile.",
+  "description": "A checkmark crossing the edge of an app tile.",
   "source": "artwork.svg",
   "layers": {},
   "provenance": "original",

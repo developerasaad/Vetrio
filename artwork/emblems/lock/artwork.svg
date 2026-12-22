@@ -4,14 +4,8 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <defs>
-    <linearGradient id="emb-lock-bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4A5568"/>
-      <stop offset="1" stop-color="#28303D"/>
-    </linearGradient>
-  </defs>
-  <circle cx="12" cy="12" r="10.2" fill="url(#emb-lock-bg)" stroke="#FFFFFF" stroke-width="1.8"/>
-  <path d="M 9.2 10.6 L 9.2 8.7 C 9.2 7.1 10.4 5.9 12 5.9 C 13.6 5.9 14.8 7.1 14.8 8.7 L 14.8 10.6" fill="none" stroke="#FFFFFF" stroke-width="1.65" stroke-linecap="round"/>
-  <rect x="7.5" y="10.5" width="9" height="7.1" rx="1.9" fill="#FFFFFF"/>
-  <circle cx="12" cy="13.8" r="1.1" fill="#2D3542"/>
+  <circle cx="12" cy="12.35" r="11.35" fill="#111522" fill-opacity="0.2"/>
+  <circle cx="12" cy="12" r="11" fill="#FFFFFF" data-dark-fill="#303137"/>
+  <path d="M8.5 11V8A3.5 3.5 0 0 1 15.5 8V11" fill="none" stroke="#24262D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#F9FAFF"/>
+  <rect x="5.8" y="10" width="12.4" height="9.6" rx="2" fill="#24262D" data-dark-fill="#F9FAFF"/>
 </svg>

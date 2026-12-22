@@ -3,7 +3,7 @@
   "id": "settings/menubar",
   "family": "settings",
   "title": "Menu Bar",
-  "description": "Menu bar on a rounded settings tile.",
+  "description": "Two switches in opposite positions.",
   "source": "artwork.svg",
   "layers": {},
   "provenance": "original",
