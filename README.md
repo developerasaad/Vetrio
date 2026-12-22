@@ -18,7 +18,7 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Start with the [build artifacts](https://github.com/developerasaad/Vetrio/actions/workflows/build.yml) or
+Start with the [RC 4 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.0-rc.4/Vetrio-3.0.0-rc.4-assets.zip) or
 build locally. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -37,13 +37,13 @@ while preserving their original artwork.
 
 ## The collection
 
-[Launcher](artwork/applications/launcher/) combines the app grid and search lens. Use `start-here` for the Dock and `start-here-symbolic` for a monochrome panel button. Launcher is available in builds after RC 3.
+[Launcher](artwork/applications/launcher/) combines the app grid and search lens. Use `start-here` for the Dock and `start-here-symbolic` for a monochrome panel button.
 
 The [41 Settings icons](docs/coverage.md#settings) cover all 30 Tilanux pages and additional Linux preferences.
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
-[Download Vetrio 3.0.0 RC 3](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.0-rc.3) for the redesigned Settings collection.
+[Download Vetrio 3.0.0 RC 4](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.0-rc.4) for Launcher, the updated Linux lookup map and all 364 icons.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |

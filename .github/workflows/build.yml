@@ -260,8 +260,8 @@ jobs:
           retention-days: 30
 
   release:
-    name: Publish Vetrio 3.0.0 RC 3
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == 'b0fb1d7a873118eda276943754e4e7966e3936af' && github.event.head_commit.message == 'Publish Vetrio 3.0.0 RC 3 after validation'
+    name: Publish Vetrio 3.0.0 RC 4
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == '34138511ca44f89cbdf8e47a08ac451d7927ded3' && github.event.head_commit.message == 'Publish Vetrio 3.0.0 RC 4 after validation'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -281,20 +281,25 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.0-rc.3-assets.zip .)
+          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.0-rc.4-assets.zip .)
           test "$(find assets/svg/folder -name '*.svg' | wc -l)" -eq 38
           test "$(find assets/svg/settings -name '*.svg' | wc -l)" -eq 82
           test "$(find assets/png -path '*/settings/*.png' | wc -l)" -eq 328
+          for variant in launcher launcher--dark launcher--compact; do
+            test -s "assets/svg/application/$variant.svg"
+          done
+          test -s assets/png/128/application/launcher--dark.png
+          test -s assets/png/16/application/launcher--compact.png
           tar -tzf vetrio-linux-x86_64.tar.gz > /dev/null
-          sha256sum Vetrio-3.0.0-rc.3-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
+          sha256sum Vetrio-3.0.0-rc.4-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
           cat > notes.md <<'EOF'
-          RC 3 redesigns the 37 existing Settings icons and adds Screen Saver, Security, Firewall and Window Management. All 41 tiles ship in Default and Dark. Update the compatibility maps alongside the artwork so Screen Saver resolves separately from Wallpaper.
+          RC 4 adds Launcher to the collection of 364 icons. Eight app tiles and a search lens share a single grid. Use `start-here` for the full-color Launcher in Default or Dark. For monochrome panels, `start-here-symbolic` still selects the existing action. Update the Linux lookup map with the artwork.
 
           ## Downloads
-          - **Vetrio-3.0.0-rc.3-assets.zip** contains 5,175 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
+          - **Vetrio-3.0.0-rc.4-assets.zip** contains 5,195 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
           - **vetrio-linux-x86_64.tar.gz** contains the optional native library and development headers for Linux x86-64.
           - **SHA256SUMS** verifies both downloads.
 
-          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.0-rc.3/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.0-rc.3/LICENSE) before distribution. Commercial use requires written authorization.
+          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.0-rc.4/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.0-rc.4/LICENSE) before distribution. Commercial use requires written authorization.
           EOF
-          gh release create v3.0.0-rc.3 --target "$GITHUB_SHA" --prerelease --title "Vetrio 3.0.0 RC 3" --notes-file notes.md Vetrio-3.0.0-rc.3-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
+          gh release create v3.0.0-rc.4 --target "$GITHUB_SHA" --prerelease --title "Vetrio 3.0.0 RC 4" --notes-file notes.md Vetrio-3.0.0-rc.4-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
