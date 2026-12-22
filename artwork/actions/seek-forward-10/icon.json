@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/seek-forward-10",
+  "family": "action",
+  "title": "Forward 10 Seconds",
+  "description": "Forward 10 Seconds.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "seek",
+    "forward",
+    "10"
+  ]
+}

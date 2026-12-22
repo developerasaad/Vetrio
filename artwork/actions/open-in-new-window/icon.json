@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/open-in-new-window",
+  "family": "action",
+  "title": "Open in New Window",
+  "description": "Open in New Window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "open",
+    "in",
+    "new",
+    "window"
+  ]
+}

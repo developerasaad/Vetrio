@@ -7,5 +7,15 @@
   "source": "artwork.svg",
   "recolorable": true,
   "provenance": "original",
-  "keywords": ["close", "dismiss", "cancel", "remove"]
+  "keywords": [
+    "close",
+    "dismiss",
+    "cancel",
+    "remove"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

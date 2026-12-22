@@ -11,5 +11,10 @@
     "new",
     "folder",
     "create"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

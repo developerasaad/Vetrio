@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/clear-field",
+  "family": "action",
+  "title": "Clear Text Field",
+  "description": "Clear Text Field.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "clear",
+    "field"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

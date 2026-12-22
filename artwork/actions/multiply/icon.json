@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/multiply",
+  "family": "action",
+  "title": "Multiply",
+  "description": "Multiply.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "multiply"
+  ]
+}

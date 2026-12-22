@@ -103,6 +103,14 @@ def default_selections(icon: IconDescriptor) -> list[dict[str, Any]]:
         for state in states:
             selections.append({"appearance": appearance, "state": state, "optical_size": None, "rtl": False})
     primary_state = icon.default_state if icon.states else None
+    if icon.family == "action":
+        for appearance in icon.appearances:
+            for opt in [None, *sorted(icon.optical_sizes)]:
+                if opt:
+                    selections.append(dict(appearance=appearance, state=primary_state, optical_size=opt, rtl=False))
+                if icon.directional:
+                    selections.append(dict(appearance=appearance, state=primary_state, optical_size=opt, rtl=True))
+        return selections
     for opt in sorted(icon.optical_sizes):
         selections.append({"appearance": "default", "state": primary_state, "optical_size": opt, "rtl": False})
         if icon.family in {"document", "device"} and "dark" in icon.appearances:

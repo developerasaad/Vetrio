@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/chevron-left",
+  "family": "action",
+  "title": "Chevron Left",
+  "description": "Chevron Left.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "chevron",
+    "left"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

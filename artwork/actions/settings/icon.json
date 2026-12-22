@@ -11,5 +11,10 @@
     "settings",
     "gear",
     "preferences"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

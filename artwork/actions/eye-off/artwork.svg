@@ -4,7 +4,15 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <g fill="none" stroke="#1F2630" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 3.5 12 C 5.8 7.8 8.8 5.8 12 5.8 C 15.2 5.8 18.2 7.8 20.5 12"/><path d="M 9.8 15.5 C 10.5 15.8 11.2 16 12 16 C 15.2 16 18.2 14 20.5 12"/><line x1="4" y1="4" x2="20" y2="20"/>
+  <defs>
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <path d="M3 3 21 21" fill="none" stroke="black" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <g mask="url(#gap)">
+    <path d="M1.6 12Q12 -3.7 22.4 12Q12 27.7 1.6 12Z" fill="none" stroke="#1F2630" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12" cy="12" r="3.7" fill="#1F2630"/>
   </g>
+  <path d="M3 3 21 21" fill="none" stroke="#1F2630" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

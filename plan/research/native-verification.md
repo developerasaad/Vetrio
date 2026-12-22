@@ -215,3 +215,28 @@ against Tilanux [Battery.cpp](https://github.com/Tilanux/tilanux/blob/main/Syste
 [StatusIcon.cpp](https://github.com/Tilanux/tilanux/blob/main/System/Library/CoreServices/WindowServer/SystemUIServer/shell/menubar/StatusIcon.cpp)
 and [WifiUtils.cpp](https://github.com/Tilanux/tilanux/blob/main/System/Library/Frameworks/SystemServices/SystemConfiguration/networkmanager/WifiUtils.cpp).
 The review used rendered assets. Live shell behavior remains untested.
+
+## Toolbar actions
+
+The working baseline is Vetrio 16125823bd425e729b657e81b05f653b7f6a24b6.
+The [toolbar guidance](https://developer.apple.com/design/human-interface-guidelines/toolbars)
+and [symbol guidance](https://developer.apple.com/design/human-interface-guidelines/sf-symbols)
+informed scale and visual grouping. All artwork uses original paths.
+
+Checked the Tilanux [icon loader](https://github.com/Tilanux/tilanux/blob/511799ebafe6d51220dd2df517a031205d39d815/System/Library/Frameworks/TilanuxUI/src/ui/IconLoader.cpp),
+[player](https://github.com/Tilanux/tilanux/blob/511799ebafe6d51220dd2df517a031205d39d815/System/Applications/VideoPlayer/src/views/ControlBar.cpp)
+and [OSD](https://github.com/Tilanux/tilanux/blob/511799ebafe6d51220dd2df517a031205d39d815/System/Library/CoreServices/WindowServer/SystemUIServer/shell/osd/OSD.cpp)
+for names, dimensions and behavior. The player jumps by ten seconds. The
+keyboard backlight has its own resource. Reviewed the 158 actions and new
+indicator in both appearances at 12, 16, 20 and 28 px, including mirrored and
+compact variants. Rechecked the paperclip, seek controls and small grid.
+Existing status descriptors and SVGs match the baseline byte for byte.
+Live application integration is a separate check.
+
+The 20 approved reference symbols set the proportions for the remaining
+controls. Finder and Mail screenshots in the [Golden Gate preview](https://www.macstories.net/stories/macos-27-golden-gate-the-macstories-public-beta-preview/)
+informed toolbar spacing and badge placement. No screenshot artwork ships
+in the collection. Review on 2026-12-22 covered the 20 compact masters,
+both directions of the sidebar, the ten-second playback pair and the six
+capture modes. The camera uses a transparent lens and recording uses a
+solid disc so the distinction survives a foreground color change.

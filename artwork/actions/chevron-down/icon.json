@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/chevron-down",
+  "family": "action",
+  "title": "Chevron Down",
+  "description": "Chevron Down.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "chevron",
+    "down"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

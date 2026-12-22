@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/set-wallpaper",
+  "family": "action",
+  "title": "Set as Wallpaper",
+  "description": "Set as Wallpaper.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "set",
+    "wallpaper"
+  ]
+}

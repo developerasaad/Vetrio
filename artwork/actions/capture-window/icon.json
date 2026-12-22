@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/capture-window",
+  "family": "action",
+  "title": "Capture Selected Window",
+  "description": "Capture Selected Window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "capture",
+    "window"
+  ]
+}

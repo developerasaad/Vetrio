@@ -11,5 +11,10 @@
     "grid",
     "icons",
     "view"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "status/keyboard-brightness",
+  "family": "status",
+  "title": "Keyboard Brightness",
+  "description": "Keyboard Brightness.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "keyboard",
+    "brightness"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/capture-selection",
+  "family": "action",
+  "title": "Capture Selected Region",
+  "description": "Capture Selected Region.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "capture",
+    "selection"
+  ]
+}

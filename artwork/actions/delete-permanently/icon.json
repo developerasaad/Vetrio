@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/delete-permanently",
+  "family": "action",
+  "title": "Delete Permanently",
+  "description": "Delete Permanently.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "delete",
+    "permanently"
+  ]
+}

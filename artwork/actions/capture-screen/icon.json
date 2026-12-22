@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/capture-screen",
+  "family": "action",
+  "title": "Capture Entire Screen",
+  "description": "Capture Entire Screen.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "capture",
+    "screen"
+  ]
+}

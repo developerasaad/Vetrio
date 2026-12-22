@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/record-screen",
+  "family": "action",
+  "title": "Record Entire Screen",
+  "description": "Record Entire Screen.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "record",
+    "screen"
+  ]
+}

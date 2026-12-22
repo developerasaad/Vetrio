@@ -1,0 +1,20 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <circle cx="17.2" cy="17.2" r="7.1" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#gap)">
+    <path d="M2 7Q2 4 5 4H8Q9 4 10 5L11.6 6.6H19Q22 6.6 22 9.6V17.4Q22 20.3 19 20.3H5Q2 20.3 2 17.4ZM2.6 9.7H21.4" fill="none" stroke="#1F2630" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(10.7 10.7) scale(0.54)">
+    <circle cx="10" cy="10" r="6.7" fill="none" stroke="#1F2630" stroke-width="3.6"/>
+    <path d="M15 15 21 21" fill="none" stroke="#1F2630" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

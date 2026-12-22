@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/disk-erase",
+  "family": "action",
+  "title": "Disk Erase",
+  "description": "Disk Erase.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "disk",
+    "erase"
+  ]
+}

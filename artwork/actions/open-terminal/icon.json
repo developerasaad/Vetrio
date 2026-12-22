@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/open-terminal",
+  "family": "action",
+  "title": "Open in Terminal",
+  "description": "Open in Terminal.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "open",
+    "terminal"
+  ]
+}

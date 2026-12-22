@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/record-window",
+  "family": "action",
+  "title": "Record Selected Window",
+  "description": "Record Selected Window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "record",
+    "window"
+  ]
+}

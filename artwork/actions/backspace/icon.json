@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/backspace",
+  "family": "action",
+  "title": "Backspace",
+  "description": "Backspace.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "backspace"
+  ],
+  "directional": true
+}

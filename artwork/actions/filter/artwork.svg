@@ -4,7 +4,6 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <g fill="none" stroke="#1F2630" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 4 5.5 L 20 5.5 L 14 12.5 L 14 18 L 10 20 L 10 12.5 Z"/>
-  </g>
+  <circle cx="12" cy="12" r="9.45" fill="none" stroke="#1F2630" stroke-width="2.05"/>
+  <path d="M6.4 9H17.6M8.4 12.6H15.6M10.6 16.2H13.4" fill="none" stroke="#1F2630" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/open-with",
+  "family": "action",
+  "title": "Open With",
+  "description": "Open With.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "open",
+    "with"
+  ]
+}

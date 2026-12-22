@@ -676,3 +676,37 @@ def test_menu_bar_names_and_battery_combinations() -> None:
     assert names["notifications-symbolic"]["state"] == "none"
     assert names["control"] == "status/control-center"
     assert names["recording-stop"] == {"id": "status/recording", "state": "stop"}
+
+
+def test_action_appearances_and_direction():
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    for icon in icons.values():
+        if icon.family != "action":
+            continue
+        selections = default_selections(icon)
+        expected = {(appearance, size, rtl)
+                    for appearance in icon.appearances
+                    for size in [None, *icon.optical_sizes]
+                    for rtl in ([False, True] if icon.directional else [False])}
+        assert len(selections) == len(expected)
+        assert {(s["appearance"], s["optical_size"], s["rtl"]) for s in selections} == expected
+    for key in ("play", "seek-backward-10", "text-rtl", "rotate-left", "chevron-left"):
+        assert not icons["action/" + key].directional
+    assert icons["action/backspace"].directional
+
+
+def test_contextual_glyph_names():
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    names = load_compatibility_maps(REPO_ROOT, icons)["tilanux-names.json"]["mappings"]
+    assert names["files/restore"] == "action/restore-from-trash"
+    assert names["disk-utility/restore"] == "action/disk-restore"
+    assert names["ui/window-restore"] == "action/restore"
+    assert names["video-player/vp-skip-back"] == "action/seek-backward-10"
+    assert names["video-player/vp-skip-forward"] == "action/seek-forward-10"
+    assert names["ui/clear"] == "action/clear-field"
+    assert names["osd/keyboard-brightness"] == "status/keyboard-brightness"
+    for direction in ("up", "down", "left", "right"):
+        key = names[f"ui/chevron-{direction}-small"]
+        assert "compact" in icons[key].optical_sizes

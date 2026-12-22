@@ -11,5 +11,10 @@
     "delete",
     "trash",
     "remove"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

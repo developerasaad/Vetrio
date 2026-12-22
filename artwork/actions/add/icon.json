@@ -7,5 +7,15 @@
   "source": "artwork.svg",
   "recolorable": true,
   "provenance": "original",
-  "keywords": ["add", "plus", "new", "create"]
+  "keywords": [
+    "add",
+    "plus",
+    "new",
+    "create"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

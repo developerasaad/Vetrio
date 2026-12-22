@@ -12,5 +12,10 @@
     "pane",
     "drawer"
   ],
-  "directional": true
+  "directional": true,
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

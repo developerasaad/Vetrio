@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/chevron-right",
+  "family": "action",
+  "title": "Chevron Right",
+  "description": "Chevron Right.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "chevron",
+    "right"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

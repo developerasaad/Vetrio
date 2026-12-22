@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/new-tab",
+  "family": "action",
+  "title": "New Tab",
+  "description": "New Tab.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "new",
+    "tab"
+  ]
+}

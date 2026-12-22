@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/terminate-process",
+  "family": "action",
+  "title": "End Process",
+  "description": "End Process.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "terminate",
+    "process"
+  ]
+}

@@ -11,5 +11,10 @@
     "more",
     "ellipsis",
     "overflow"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/repeat-one",
+  "family": "action",
+  "title": "Repeat One",
+  "description": "Repeat One.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "repeat",
+    "one"
+  ]
+}

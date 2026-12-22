@@ -29,6 +29,7 @@ on Tilanux before publication. Release and OS integration remain separate.
 - [x] Extend the ten approved Settings tiles to [41 pages](research/native-verification.md#settings-artwork) and verify Linux lookups.
 - [x] Add [Launcher](research/native-verification.md#launcher) and preserve the symbolic panel action.
 - [x] Integrate the ten status references and [review all 162 states](research/native-verification.md#menu-bar-status) in Default and Dark.
+- [x] Review [158 actions](research/native-verification.md#toolbar-actions) and add the keyboard backlight indicator.
 - [ ] Check live panel placement separately during Tilanux integration.
 
 See the [coverage audit](research/coverage-audit.md#document-and-device-update).

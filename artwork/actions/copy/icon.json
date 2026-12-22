@@ -11,5 +11,10 @@
     "copy",
     "duplicate",
     "clipboard"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

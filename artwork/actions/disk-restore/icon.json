@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/disk-restore",
+  "family": "action",
+  "title": "Disk Restore",
+  "description": "Disk Restore.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "disk",
+    "restore"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/rename",
+  "family": "action",
+  "title": "Rename",
+  "description": "Rename.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "rename"
+  ]
+}

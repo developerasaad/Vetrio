@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/record-selection",
+  "family": "action",
+  "title": "Record Selected Region",
+  "description": "Record Selected Region.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "record",
+    "selection"
+  ]
+}

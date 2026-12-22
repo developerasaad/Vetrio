@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/divide",
+  "family": "action",
+  "title": "Divide",
+  "description": "Divide.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "divide"
+  ]
+}

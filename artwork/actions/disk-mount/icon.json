@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/disk-mount",
+  "family": "action",
+  "title": "Disk Mount",
+  "description": "Disk Mount.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "disk",
+    "mount"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/equals",
+  "family": "action",
+  "title": "Equals",
+  "description": "Equals.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "equals"
+  ]
+}

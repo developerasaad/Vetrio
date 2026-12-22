@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/open-in-new-tab",
+  "family": "action",
+  "title": "Open in New Tab",
+  "description": "Open in New Tab.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "open",
+    "in",
+    "new",
+    "tab"
+  ]
+}

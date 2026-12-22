@@ -11,5 +11,10 @@
     "check",
     "done",
     "ok"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

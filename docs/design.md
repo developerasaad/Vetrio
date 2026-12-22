@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 375 canonical concepts. Each family is defined in
+Ten families cover the 413 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -86,13 +86,17 @@ appearances fail validation. States such as `weather-clear-night` still work.
 
 Icons that need legibility at small sizes declare `opticalSizes.compact` in
 their descriptor, pointing at a dedicated compact drawing (`compact.svg`).
-The build uses the compact drawing for default PNG, ICO and ICNS frames up
-to 32 px, while the default SVG remains the full drawing; SVG consumers can
-choose the `--compact` variant at small sizes. Ninety-six icons currently
-declare compact masters — all documents and devices plus a set of applications
-including Clock, Calendar, System Settings, Disk Utility and Terminal. When
-authoring a new optical master, check the actual 16, 24 and 32 px exports
-against the 48 px version, with the light and dark sheets inspected together.
+Illustrative masters supply small PNG and native frames through 32 px.
+For actions, 20 drawings have a separate compact master at 10, 12 and
+14 px. Select it explicitly for small controls. Keep the standard master
+at 16 px and above. Preserve the same center in both appearances.
+
+Use filled silhouettes for transport controls, open frames for windows and
+a clear gap around badges. Draw a slash through the subject with negative
+space on both sides. Keep button fills, hover effects and glass in the host.
+Compare controls together at their intended size. For example, check the
+six screen capture actions in one row and distinguish a 10-second jump
+from a track change without relying on the surrounding text.
 
 ## State and direction
 

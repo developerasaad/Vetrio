@@ -1,0 +1,40 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white"/>
+      <circle cx="12" cy="12" r="3.5" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#gap)">
+    <g transform="rotate(0 12 12)">
+      <rect x="10.35" y="1.1" width="3.3" height="4.9" rx="1" fill="#1F2630"/>
+    </g>
+    <g transform="rotate(45 12 12)">
+      <rect x="10.35" y="1.1" width="3.3" height="4.9" rx="1" fill="#1F2630"/>
+    </g>
+    <g transform="rotate(90 12 12)">
+      <rect x="10.35" y="1.1" width="3.3" height="4.9" rx="1" fill="#1F2630"/>
+    </g>
+    <g transform="rotate(135 12 12)">
+      <rect x="10.35" y="1.1" width="3.3" height="4.9" rx="1" fill="#1F2630"/>
+    </g>
+    <g transform="rotate(180 12 12)">
+      <rect x="10.35" y="1.1" width="3.3" height="4.9" rx="1" fill="#1F2630"/>
+    </g>
+    <g transform="rotate(225 12 12)">
+      <rect x="10.35" y="1.1" width="3.3" height="4.9" rx="1" fill="#1F2630"/>
+    </g>
+    <g transform="rotate(270 12 12)">
+      <rect x="10.35" y="1.1" width="3.3" height="4.9" rx="1" fill="#1F2630"/>
+    </g>
+    <g transform="rotate(315 12 12)">
+      <rect x="10.35" y="1.1" width="3.3" height="4.9" rx="1" fill="#1F2630"/>
+    </g>
+    <circle cx="12" cy="12" r="8.4" fill="#1F2630"/>
+  </g>
+</svg>

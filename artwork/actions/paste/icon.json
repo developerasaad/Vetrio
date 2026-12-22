@@ -10,5 +10,10 @@
   "keywords": [
     "paste",
     "clipboard"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

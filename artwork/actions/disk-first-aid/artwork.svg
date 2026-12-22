@@ -1,0 +1,9 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M2 10.6 4.35 5.8q.6-1.2 2.2-1.2h10.9q1.6 0 2.2 1.2L22 10.6M6.1 9.3H4.8q-3 0-3 3v4.1q0 3 3 3h14.4q3 0 3-3v-4.1q0-3-3-3h-1.6" fill="none" stroke="#1F2630" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.1 13.5h3l2.1-5.8 3.25 8.8 1.8-4h3.6" fill="none" stroke="#1F2630" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -11,5 +11,10 @@
     "remove",
     "minus",
     "subtract"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

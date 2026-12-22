@@ -50,17 +50,42 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 766 keys therefore
+desktop-specific names and symbolic aliases. The 800 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 375.
+The collection preserves the original 335 IDs and now contains 413.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
+
+## Toolbar actions
+
+Use a scoped key in `compatibility/tilanux-names.json` when the same word
+has different meanings in different controls. Strip the SVG extension first.
+For a shared widget use `ui/<name>`. A consumer still has to load the
+corresponding asset or embed it in its own resources.
+
+| Tilanux request | Vetrio target |
+| --- | --- |
+| `ui/clear` | `action/clear-field` |
+| `ui/chevron-right-small` | `action/chevron-right` with compact artwork |
+| `files/restore` | `action/restore-from-trash` |
+| `disk-utility/restore` | `action/disk-restore` |
+| `ui/window-restore` | `action/restore` |
+| `activity-monitor/quit` | `action/terminate-process` |
+| `video-player/vp-skip-back` | `action/seek-backward-10` |
+| `video-player/vp-skip-forward` | `action/seek-forward-10` |
+| `osd/keyboard-brightness` | `status/keyboard-brightness` |
+
+For actions, select compact at up to 14 px when available. For example,
+`svg/action/sidebar--compact--dark--rtl.svg` places the compact sidebar
+on the right. Above 14 px use the standard artwork. The playback triangle
+keeps its direction in every locale. Replace old `play--rtl.svg` requests
+with `play.svg` or `play--dark.svg`.
 
 ## Menu bar status
 
 Use the Linux name without its `.svg` suffix in `compatibility/linux-names.json`.
-The 44 status IDs select 162 states, each with a Default and Dark SVG.
+The 45 status IDs select 163 states, each with a Default and Dark SVG.
 Use the catalogue to find paths. For example, VPN now has separate states.
 Replace direct links to `vpn.svg` with the connected state or resolve `network-vpn`.
 

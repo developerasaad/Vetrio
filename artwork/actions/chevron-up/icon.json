@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/chevron-up",
+  "family": "action",
+  "title": "Chevron Up",
+  "description": "Chevron Up.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "chevron",
+    "up"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

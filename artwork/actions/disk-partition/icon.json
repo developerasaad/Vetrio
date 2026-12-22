@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/disk-partition",
+  "family": "action",
+  "title": "Disk Partition",
+  "description": "Disk Partition.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "disk",
+    "partition"
+  ]
+}

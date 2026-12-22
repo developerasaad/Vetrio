@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/replay",
+  "family": "action",
+  "title": "Replay",
+  "description": "Replay.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "replay"
+  ]
+}

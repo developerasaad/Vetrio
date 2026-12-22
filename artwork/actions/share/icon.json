@@ -11,5 +11,10 @@
     "share",
     "send",
     "export"
-  ]
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
 }

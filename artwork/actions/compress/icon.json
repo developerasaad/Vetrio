@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/compress",
+  "family": "action",
+  "title": "Compress",
+  "description": "Compress.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "compress"
+  ]
+}

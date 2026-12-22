@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/reveal-in-folder",
+  "family": "action",
+  "title": "Show in Enclosing Folder",
+  "description": "Show in Enclosing Folder.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "reveal",
+    "in",
+    "folder"
+  ]
+}
