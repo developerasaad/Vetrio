@@ -4,18 +4,6 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-  </defs>
-  <g id="back">
-    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
-  </g>
-  <g id="sheet">
-    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
-  </g>
-  <g id="front">
-    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
-  </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
 </svg>

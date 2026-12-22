@@ -4,24 +4,24 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-  </defs>
-  <g id="back">
-    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
-  </g>
-  <g id="sheet">
-    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
-  </g>
-  <g id="front">
-    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
-  </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" opacity=".78" transform="translate(-2 1)" fill="#0B3358" data-role="paper-ink">
-    <circle cx="116" cy="138" r="10"/>
-    <path d="M96 175C96 161 105 152 116 152S136 161 136 175Z"/>
-    <circle cx="149" cy="142" r="8"/>
-    <path d="M136 162C139 158 144 154 149 154C158 154 165 162 165 175H141Q141 168 136 162Z"/>
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g transform="translate(128 148) scale(1.06) translate(-128 -154)" id="mark">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity=".78" transform="translate(-2 1)" fill="#D6F4FF" data-dark-fill="#D6F4FF">
+        <circle cx="116" cy="138" r="10"/>
+        <path d="M96 175C96 161 105 152 116 152S136 161 136 175Z"/>
+        <circle cx="149" cy="142" r="8"/>
+        <path d="M136 162C139 158 144 154 149 154C158 154 165 162 165 175H141Q141 168 136 162Z"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity=".78" transform="translate(-2 1)" fill="#004A99" data-dark-fill="#001C51">
+        <circle cx="116" cy="138" r="10"/>
+        <path d="M96 175C96 161 105 152 116 152S136 161 136 175Z"/>
+        <circle cx="149" cy="142" r="8"/>
+        <path d="M136 162C139 158 144 154 149 154C158 154 165 162 165 175H141Q141 168 136 162Z"/>
+      </g>
+    </g>
   </g>
 </svg>

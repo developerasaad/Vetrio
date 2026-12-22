@@ -27,7 +27,7 @@ Inspect on both backgrounds. The target is an original collection informed by th
 Mail, Calendar, Music and Text Editor are the comparison set. Preserve approved artwork.
 Maintain the shared 208-unit enclosure in a 256-unit application canvas. Respect family
 geometry in [the design guide](../docs/design.md) and machine-readable family definitions.
-Keep folder marks centered on the front panel. Review disk, removable media and external
+Centre folder marks at (128, 148) on the [shared front panel](../docs/design.md#folders). Review disk, removable media and external
 storage silhouettes as siblings. Preserve the 24-unit action, status and emblem grid,
 semantic states, currentColor and RTL. Do not coat functional glyphs.
 

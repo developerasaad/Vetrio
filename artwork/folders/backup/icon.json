@@ -10,19 +10,5 @@
     "backup",
     "folder"
   ],
-  "layers": {
-    "back": {
-      "material": "matte",
-      "palette": "teal",
-      "shadow": "ground"
-    },
-    "sheet": {
-      "material": "paper",
-      "palette": "paper"
-    },
-    "front": {
-      "material": "frosted-glass",
-      "palette": "teal"
-    }
-  }
+  "layers": {}
 }

@@ -4,21 +4,18 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-  </defs>
-  <g id="back">
-    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
-  </g>
-  <g id="sheet">
-    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
-  </g>
-  <g id="front">
-    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
-  </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" transform="translate(129 154) scale(0.95) translate(-128 -154)" opacity="0.72">
-    <path d="M 106 122 L 138 122 L 154 138 L 154 180 C 154 183.3 151.3 186 148 186 L 106 186 C 102.7 186 100 183.3 100 180 L 100 128 C 100 124.7 102.7 122 106 122 Z M 136 128 L 136 140 L 148 140 Z M 112 150 L 142 150 L 142 155 L 112 155 Z M 112 162 L 142 162 L 142 167 L 112 167 Z M 112 174 L 132 174 L 132 179 L 112 179 Z" fill="#102D54" fill-rule="evenodd" data-role="paper-ink"/>
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g transform="translate(128 148) scale(1.06) translate(-128 -154)" id="mark">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g transform="translate(129 154) scale(0.95) translate(-128 -154)" opacity="0.72">
+        <path d="M 106 122 L 138 122 L 154 138 L 154 180 C 154 183.3 151.3 186 148 186 L 106 186 C 102.7 186 100 183.3 100 180 L 100 128 C 100 124.7 102.7 122 106 122 Z M 136 128 L 136 140 L 148 140 Z M 112 150 L 142 150 L 142 155 L 112 155 Z M 112 162 L 142 162 L 142 167 L 112 167 Z M 112 174 L 132 174 L 132 179 L 112 179 Z" fill="#D6F4FF" fill-rule="evenodd" data-dark-fill="#D6F4FF"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g transform="translate(129 154) scale(0.95) translate(-128 -154)" opacity="0.72">
+        <path d="M 106 122 L 138 122 L 154 138 L 154 180 C 154 183.3 151.3 186 148 186 L 106 186 C 102.7 186 100 183.3 100 180 L 100 128 C 100 124.7 102.7 122 106 122 Z M 136 128 L 136 140 L 148 140 Z M 112 150 L 142 150 L 142 155 L 112 155 Z M 112 162 L 142 162 L 142 167 L 112 167 Z M 112 174 L 132 174 L 132 179 L 112 179 Z" fill="#004A99" fill-rule="evenodd" data-dark-fill="#001C51"/>
+      </g>
+    </g>
   </g>
 </svg>

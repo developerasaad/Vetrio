@@ -3,23 +3,9 @@
   "id": "folder/pictures",
   "family": "folder",
   "title": "Pictures Folder",
-  "description": "Indigo folder with debossed tonal landscape frame emblem on the front leaf.",
+  "description": "Blue folder with debossed tonal landscape frame emblem on the front leaf.",
   "source": "artwork.svg",
-  "layers": {
-    "back": {
-      "material": "matte",
-      "palette": "indigo",
-      "shadow": "ground"
-    },
-    "sheet": {
-      "material": "paper",
-      "palette": "paper"
-    },
-    "front": {
-      "material": "frosted-glass",
-      "palette": "indigo"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "pictures",

@@ -4,26 +4,28 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-  </defs>
-  <g id="back">
-    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
-  </g>
-  <g id="sheet">
-    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
-  </g>
-  <g id="front">
-    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
-  </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" transform="translate(128 154) scale(1.04) translate(-128 -154)" opacity=".78">
-    <g fill="none" stroke="#102859" stroke-width="5.2" stroke-linejoin="round" data-role="paper-ink">
-      <path d="M 108 128 L 138 128 L 148 138 L 148 180 L 108 180 Z"/>
-      <line x1="117" y1="149" x2="139" y2="149"/>
-      <line x1="117" y1="160" x2="139" y2="160"/>
-      <line x1="117" y1="170" x2="131" y2="170"/>
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g transform="translate(128 148) scale(1.06) translate(-128 -154)" id="mark">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g transform="translate(128 154) scale(1.04) translate(-128 -154)" opacity=".78">
+        <g fill="none" stroke="#D6F4FF" stroke-width="5.2" stroke-linejoin="round" data-dark-stroke="#D6F4FF">
+          <path d="M 108 128 L 138 128 L 148 138 L 148 180 L 108 180 Z"/>
+          <line x1="117" y1="149" x2="139" y2="149"/>
+          <line x1="117" y1="160" x2="139" y2="160"/>
+          <line x1="117" y1="170" x2="131" y2="170"/>
+        </g>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g transform="translate(128 154) scale(1.04) translate(-128 -154)" opacity=".78">
+        <g fill="none" stroke="#004A99" stroke-width="5.2" stroke-linejoin="round" data-dark-stroke="#001C51">
+          <path d="M 108 128 L 138 128 L 148 138 L 148 180 L 108 180 Z"/>
+          <line x1="117" y1="149" x2="139" y2="149"/>
+          <line x1="117" y1="160" x2="139" y2="160"/>
+          <line x1="117" y1="170" x2="131" y2="170"/>
+        </g>
+      </g>
     </g>
   </g>
 </svg>

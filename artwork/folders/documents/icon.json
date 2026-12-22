@@ -3,23 +3,9 @@
   "id": "folder/documents",
   "family": "folder",
   "title": "Documents Folder",
-  "description": "Cobalt folder with debossed tonal page imprint indicating text and document storage.",
+  "description": "Blue folder with debossed tonal page imprint indicating text and document storage.",
   "source": "artwork.svg",
-  "layers": {
-    "back": {
-      "material": "matte",
-      "palette": "cerulean",
-      "shadow": "ground"
-    },
-    "sheet": {
-      "material": "paper",
-      "palette": "paper"
-    },
-    "front": {
-      "material": "frosted-glass",
-      "palette": "cerulean"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "documents",

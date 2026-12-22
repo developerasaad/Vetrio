@@ -4,7 +4,36 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <path d="M20 194V68Q20 46 43 46H86C109 46 106 65 130 65H214Q236 65 236 88V194Q236 216 213 216H43Q20 216 20 194Z" fill="none" id="folder-back-shape"/>
-  <path d="M28 100V92Q28 77 43 77L212 72Q228 72 228 87V106H138C118 106 114 96 94 96H28Z" fill="none" id="folder-sheet-shape"/>
-  <path d="M20 111Q20 89 42 89H94C114 89 118 99 138 99H214Q236 99 236 121V193Q236 216 213 216H43Q20 216 20 193Z" fill="none" id="folder-front-shape"/>
+  <defs id="folder-paints">
+    <linearGradient id="back" x2="0" y2="1">
+      <stop offset="0" stop-color="#3199FC" data-dark-stop-color="#308CD8"/>
+      <stop offset="0.5" stop-color="#1879CE" data-dark-stop-color="#104689"/>
+      <stop offset="1" stop-color="#126AB3" data-dark-stop-color="#163657"/>
+    </linearGradient>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop offset="0" stop-color="#90D6FF" data-dark-stop-color="#53A3EA"/>
+      <stop offset="0.5" stop-color="#59B9FF" data-dark-stop-color="#297ADB"/>
+      <stop offset="1" stop-color="#378EF2" data-dark-stop-color="#1557B3"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop offset="0" stop-color="#EDFBFF" data-dark-stop-color="#9AD8FF"/>
+      <stop offset="0.5" stop-color="#76C7FC" data-dark-stop-color="#3978B6"/>
+      <stop offset="1" stop-color="#3486D3" data-dark-stop-color="#215185"/>
+    </linearGradient>
+    <filter id="lift" x="-20%" y="-25%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <radialGradient id="glow" cx=".42" cy="0" r=".96">
+      <stop stop-color="#FFFFFF" stop-opacity=".23" data-dark-stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" data-dark-stop-color="#FFFFFF"/>
+    </radialGradient>
+  </defs>
+  <g id="folder-panel">
+    <path d="M19 101Q19 78 42 78H214Q237 78 237 101V195Q237 219 213 219H43Q19 219 19 195Z" transform="translate(0 6)" fill="#0B345F" opacity=".24" filter="url(#lift)" data-dark-fill="#0B345F"/>
+    <path d="M22 190V59Q22 37 44 37H91C110 37 109 56 128 56H212Q234 56 234 78V190Z" fill="url(#back)" stroke="#318EDA" data-dark-stroke="#357CC1"/>
+    <rect x="29" y="69" width="198" height="66" rx="14" fill="#E1F6FF" data-dark-fill="#93BEDD"/>
+    <rect x="26" y="73" width="204" height="66" rx="15" fill="#B3DFF9" data-dark-fill="#558FC7"/>
+    <path d="M19 101Q19 78 42 78H214Q237 78 237 101V195Q237 219 213 219H43Q19 219 19 195Z" fill="url(#face)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M19 101Q19 78 42 78H214Q237 78 237 101V195Q237 219 213 219H43Q19 219 19 195Z" fill="url(#glow)"/>
+  </g>
 </svg>

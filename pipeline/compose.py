@@ -619,6 +619,17 @@ def compose_svg(selection: ResolvedSelection, design: DesignSystem, *, planes=No
                 if val.startswith("#") and len(val) == 7:
                     el.set(attr, dark_artwork_paint(val, role))
 
+    # Explicit appearance paints take precedence over automatic darkening.
+    for el in out_root.iter():
+        for attr in ("fill", "stroke", "stop-color"):
+            paint = el.attrib.pop("data-dark-" + attr, None)
+            if paint is None:
+                continue
+            if not re.fullmatch(r"#[0-9a-fA-F]{6}", paint):
+                raise VetrioError(f"{selection.icon.id}: invalid Dark {attr}")
+            if selection.appearance == "dark":
+                el.set(attr, paint)
+
     # Apply declared layer material/palette/color bindings.
     for layer_id, binding in selection.effective_layers.items():
         if layer_id in selection.hidden_layers:

@@ -55,18 +55,18 @@
         256
       ],
       "nominalBody": [
-        20,
-        46,
-        216,
-        170
+        19,
+        37,
+        218,
+        182
       ],
       "safeContent": [
         44,
-        106,
+        100,
         168,
         96
       ],
-      "cornerStyle": "soft-tab-18",
+      "cornerStyle": "soft-tab-22",
       "defaultAppearances": [
         "default",
         "dark"

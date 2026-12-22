@@ -4,25 +4,26 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-  </defs>
-  <g id="back">
-    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
-  </g>
-  <g id="sheet">
-    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
-  </g>
-  <g id="front">
-    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
-  </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" opacity=".78">
-    <g fill="none" stroke="#0B3358" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" data-role="paper-ink">
-      <rect x="98" y="130" width="60" height="38" rx="6"/>
-      <line x1="128" y1="168" x2="128" y2="178"/>
-      <line x1="112" y1="179" x2="144" y2="179"/>
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g transform="translate(128 148) scale(1.06) translate(-128 -154)" id="mark">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity=".78">
+        <g fill="none" stroke="#D6F4FF" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" data-dark-stroke="#D6F4FF">
+          <rect x="98" y="130" width="60" height="38" rx="6"/>
+          <line x1="128" y1="168" x2="128" y2="178"/>
+          <line x1="112" y1="179" x2="144" y2="179"/>
+        </g>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity=".78">
+        <g fill="none" stroke="#004A99" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" data-dark-stroke="#001C51">
+          <rect x="98" y="130" width="60" height="38" rx="6"/>
+          <line x1="128" y1="168" x2="128" y2="178"/>
+          <line x1="112" y1="179" x2="144" y2="179"/>
+        </g>
+      </g>
     </g>
   </g>
 </svg>

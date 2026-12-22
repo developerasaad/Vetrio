@@ -133,3 +133,12 @@ same pinned dependency versions (`requirements.txt`), rebuilds to identical
 bytes. The catalogue records the optional librsvg comparison against resvg.
 QtSvg checks run separately. Historical reviews are archived
 under `plan/research/`.
+
+### Authored Dark paints
+
+A stock SVG can pair a literal paint with `data-dark-fill`,
+`data-dark-stroke` or `data-dark-stop-color`. Supply a six-digit hex
+colour including the leading #. The composer applies these overrides
+after automatic darkening and before material bindings. Both appearances
+strip the authoring attributes. Folders use this for the blue panel,
+recessed ink and fixed highlight colours.

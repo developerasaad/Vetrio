@@ -10,19 +10,5 @@
     "code",
     "folder"
   ],
-  "layers": {
-    "back": {
-      "material": "matte",
-      "palette": "indigo",
-      "shadow": "ground"
-    },
-    "sheet": {
-      "material": "paper",
-      "palette": "paper"
-    },
-    "front": {
-      "material": "frosted-glass",
-      "palette": "indigo"
-    }
-  }
+  "layers": {}
 }

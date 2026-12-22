@@ -3,23 +3,9 @@
   "id": "folder/music",
   "family": "folder",
   "title": "Music Folder",
-  "description": "Indigo audio library folder with a connected pair of beamed notes.",
+  "description": "Blue audio library folder with a connected pair of beamed notes.",
   "source": "artwork.svg",
-  "layers": {
-    "back": {
-      "material": "matte",
-      "palette": "indigo",
-      "shadow": "ground"
-    },
-    "sheet": {
-      "material": "paper",
-      "palette": "paper"
-    },
-    "front": {
-      "material": "frosted-glass",
-      "palette": "indigo"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "music",

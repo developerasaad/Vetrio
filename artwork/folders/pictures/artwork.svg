@@ -4,21 +4,18 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-  </defs>
-  <g id="back">
-    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
-  </g>
-  <g id="sheet">
-    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
-  </g>
-  <g id="front">
-    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
-  </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" opacity="0.72">
-    <path d="M 105 128 L 151 128 C 155.97 128 160 132.03 160 137 L 160 171 C 160 175.97 155.97 180 151 180 L 105 180 C 100.03 180 96 175.97 96 171 L 96 137 C 96 132.03 100.03 128 105 128 Z M 106 136 L 106 168 L 122 151 L 135 163 L 142 156 L 150 165 L 150 136 Z M 114 140 A 5.5 5.5 0 1 1 113.99 140 Z" fill="#191F52" fill-rule="evenodd" data-role="paper-ink"/>
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g transform="translate(128 148) scale(1.06) translate(-128 -154)" id="mark">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity="0.72">
+        <path d="M 105 128 L 151 128 C 155.97 128 160 132.03 160 137 L 160 171 C 160 175.97 155.97 180 151 180 L 105 180 C 100.03 180 96 175.97 96 171 L 96 137 C 96 132.03 100.03 128 105 128 Z M 106 136 L 106 168 L 122 151 L 135 163 L 142 156 L 150 165 L 150 136 Z M 114 140 A 5.5 5.5 0 1 1 113.99 140 Z" fill="#D6F4FF" fill-rule="evenodd" data-dark-fill="#D6F4FF"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity="0.72">
+        <path d="M 105 128 L 151 128 C 155.97 128 160 132.03 160 137 L 160 171 C 160 175.97 155.97 180 151 180 L 105 180 C 100.03 180 96 175.97 96 171 L 96 137 C 96 132.03 100.03 128 105 128 Z M 106 136 L 106 168 L 122 151 L 135 163 L 142 156 L 150 165 L 150 136 Z M 114 140 A 5.5 5.5 0 1 1 113.99 140 Z" fill="#004A99" fill-rule="evenodd" data-dark-fill="#001C51"/>
+      </g>
+    </g>
   </g>
 </svg>

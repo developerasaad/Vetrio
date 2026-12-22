@@ -37,6 +37,10 @@ while preserving their original artwork.
 
 ## The collection
 
+The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
+
+The gallery shows the current branch. Tagged downloads retain their original artwork.
+
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
 | Applications | 37 | Settings | 37 |

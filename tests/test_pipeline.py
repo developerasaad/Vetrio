@@ -150,7 +150,7 @@ def test_shared_palette_update_regenerates_affected_outputs() -> None:
         shutil.copy(REPO_ROOT / "THIRD_PARTY_NOTICES.md", ws)
         design_a = load_design_system(ws)
         icons_a = discover_icons(ws, design_a)
-        svg_a = optimize_svg(compose_svg(resolve_selection(icons_a["folder/folder"], design_a), design_a))
+        svg_a = optimize_svg(compose_svg(resolve_selection(icons_a["application/mail"], design_a), design_a))
 
         # Mutate shared cerulean palette mid color.
         pal_path = ws / "design" / "tokens" / "palette.json"
@@ -160,7 +160,7 @@ def test_shared_palette_update_regenerates_affected_outputs() -> None:
 
         design_b = load_design_system(ws)
         icons_b = discover_icons(ws, design_b)
-        svg_b = optimize_svg(compose_svg(resolve_selection(icons_b["folder/folder"], design_b), design_b))
+        svg_b = optimize_svg(compose_svg(resolve_selection(icons_b["application/mail"], design_b), design_b))
         assert svg_a != svg_b
         assert b"#AA4477" in svg_b.upper()
 
@@ -287,13 +287,25 @@ def test_dark_appearance_ink_stays_light() -> None:
 
     design = load_design_system(REPO_ROOT)
     icons = discover_icons(REPO_ROOT, design)
-    for name, suffix, attribute in (("folder/home", "-mark", "fill"),
-                                    ("folder/pictures", "-mark", "fill"),
-                                    ("document/pdf", "-label-ink", "stop-color")):
-        selected = resolve_selection(icons[name], design, appearance="dark")
-        root = etree.fromstring(compose_svg(selected, design))
-        surface = next(e for e in root.iter() if e.get("id", "").endswith(suffix))
-        assert all(luminance(e.get(attribute)) > 0.4 for e in surface)
+    selected = resolve_selection(icons["document/pdf"], design, appearance="dark")
+    root = etree.fromstring(compose_svg(selected, design))
+    ink = next(e for e in root.iter() if e.get("id", "").endswith("-label-ink"))
+    assert all(luminance(e.get("stop-color")) > 0.4 for e in ink)
+
+
+def test_folder_appearance_paints():
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    for icon in icons.values():
+        if icon.family != "folder":
+            continue
+        for mode, face, mark in (("default", "#59B9FF", "#004A99"),
+                                 ("dark", "#297ADB", "#001C51")):
+            svg = compose_svg(resolve_selection(icon, design, appearance=mode), design)
+            assert b"data-dark-" not in svg
+            assert face.encode() in svg
+            if icon.id != "folder/folder":
+                assert mark.encode() in svg, icon.id
 
 
 def test_family_appearance_contract() -> None:
@@ -426,7 +438,7 @@ def test_folder_marks_align_with_the_front_panel() -> None:
         mask = Image.open(io.BytesIO(png)).getchannel("A").point(lambda a: 255 if a > 115 else 0)
         left, top, right, bottom = mask.getbbox()
         assert abs((left + right) / 2 - 128) <= 1.5, icon.id
-        assert abs((top + bottom) / 2 - 154) <= 3, icon.id
+        assert abs((top + bottom) / 2 - 148) <= 3, icon.id
         if icon.id == "folder/music":
             # Both heads must connect to the beam through their stems.
             ImageDraw.floodfill(mask, (110, 173), 0)

@@ -5,21 +5,7 @@
   "title": "Videos Folder",
   "description": "Video library folder with debossed widescreen cinema play frame.",
   "source": "artwork.svg",
-  "layers": {
-    "back": {
-      "material": "matte",
-      "palette": "indigo",
-      "shadow": "ground"
-    },
-    "sheet": {
-      "material": "paper",
-      "palette": "paper"
-    },
-    "front": {
-      "material": "frosted-glass",
-      "palette": "indigo"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "videos",

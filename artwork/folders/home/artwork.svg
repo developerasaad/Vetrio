@@ -4,21 +4,18 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <radialGradient id="shine" data-ref="geometry/optics.svg#shine"/>
-  </defs>
-  <g id="back">
-    <path data-ref="geometry/folder-body.svg#folder-back-shape"/>
-  </g>
-  <g id="sheet">
-    <path data-ref="geometry/folder-body.svg#folder-sheet-shape"/>
-  </g>
-  <g id="front">
-    <path data-ref="geometry/folder-body.svg#folder-front-shape"/>
-  </g>
-  <path data-ref="geometry/folder-body.svg#folder-front-shape" fill="url(#shine)" opacity=".64" stroke="url(#rim)" stroke-width="2.6"/>
-  <g id="mark" opacity=".78" transform="translate(128 155) scale(1.02) translate(-128 -154)">
-    <path d="M 128 124 L 96 150 L 106 150 L 106 180 L 122 180 L 122 162 L 134 162 L 134 180 L 150 180 L 150 150 L 160 150 Z" fill="#0B3358" stroke="none" data-role="paper-ink"/>
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g transform="translate(128 148) scale(1.06) translate(-128 -154)" id="mark">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity=".78" transform="translate(128 155) scale(1.02) translate(-128 -154)">
+        <path d="M 128 124 L 96 150 L 106 150 L 106 180 L 122 180 L 122 162 L 134 162 L 134 180 L 150 180 L 150 150 L 160 150 Z" fill="#D6F4FF" stroke="none" data-dark-fill="#D6F4FF"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity=".78" transform="translate(128 155) scale(1.02) translate(-128 -154)">
+        <path d="M 128 124 L 96 150 L 106 150 L 106 180 L 122 180 L 122 162 L 134 162 L 134 180 L 150 180 L 150 150 L 160 150 Z" fill="#004A99" stroke="none" data-dark-fill="#001C51"/>
+      </g>
+    </g>
   </g>
 </svg>

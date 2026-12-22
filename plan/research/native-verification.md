@@ -178,3 +178,10 @@ all 4,102 assets outside the device family and its SSD warning composition
 matched byte for byte. The 1,032 device exports include 688 PNG, 172 SVG,
 86 WebP, 43 ICO and 43 ICNS files. The installed native tests and C consumer
 passed. CMake and CTest were unavailable locally. Desktop review remains open.
+
+## Folder artwork
+
+Compared each of the 38 exported folder SVGs with the approved drawings
+using librsvg. All 76 rendered PNGs matched byte for byte at 24 and 128 px.
+Verified the checksums of the 266 folder assets and reviewed both README
+galleries using the new Home, Downloads, Music and Pictures exports.

@@ -25,7 +25,7 @@ pipeline:
   continuous-curvature enclosure — a 208×208 rounded square centered in the
   canvas, defined once in `design/geometry/app-enclosure.svg` and referenced
   by every tile icon; the family `nominalBody` values must not drift from it.
-  Folders are a 216×170 body with the family mark placed around (128, 154).
+  Folders are a 218×182 body with the family mark placed around (128, 148).
   Documents use a 168×216 sheet with a 44-unit fold.
 - **Symbolic families** (`action`, `status`, `emblem`) are compact 24×24
   recolorable drawings, one clear silhouette per concept, with states and RTL
@@ -130,7 +130,7 @@ follows document order. The portable SVG omits these authoring attributes.
 
 ## Alignment
 
-On the 256-unit grid, centre the folder mark near (128, 154) on the
+On the 256-unit grid, centre the folder mark near (128, 148) on the
 front panel. Inspect the mark separately from the tab and back sheet.
 Allow for the weight of asymmetric shapes such as the Music noteheads.
 
@@ -181,3 +181,18 @@ For compact artwork reduce key rows, contacts and vents where needed.
 Preserve the distinction between the headset boom and the earcups, and
 between a laptop lip and a display foot. Use the approved SSD, M.2 SSD,
 Laptop, Display, Keyboard, Headphones, Camera and Printer as references.
+
+## Folders
+
+All 19 folders share the blue tab, two narrow sheet edges, front panel
+and shadow in [folder-body.svg](../design/geometry/folder-body.svg).
+Keep these surfaces together when changing the family. The plain folder
+has no mark. Special folders use a recessed symbol on the same blue face.
+
+Centre the symbol on the panel at (128, 148). The lower highlight is
+offset by 1.8 units before the mark group scales. Keep the highlight
+and ink paths aligned when editing a symbol. Review the opening and
+the symbol at 24 px as well as 128 px on both backgrounds.
+
+Use `svg/folder/music.svg` for Default and `svg/folder/music--dark.svg`
+for Dark. The same suffix works for every folder.

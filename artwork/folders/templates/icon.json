@@ -5,21 +5,7 @@
   "title": "Templates Folder",
   "description": "Document templates folder with debossed drafting square and sheet mark.",
   "source": "artwork.svg",
-  "layers": {
-    "back": {
-      "material": "matte",
-      "palette": "slate",
-      "shadow": "ground"
-    },
-    "sheet": {
-      "material": "paper",
-      "palette": "paper"
-    },
-    "front": {
-      "material": "frosted-glass",
-      "palette": "slate"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "templates",
