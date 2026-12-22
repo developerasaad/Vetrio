@@ -18,8 +18,8 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Build locally for the latest actions. The [v0.1 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v0.1/Vetrio-0.1-assets.zip)
-contains the previous artwork. Use `catalogue.json` to find the file for a given icon,
+Download the [v0.2 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v0.2/Vetrio-0.2-assets.zip)
+and extract it into a clean directory. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
 | Appearance | Regular | 32 px and smaller |
@@ -37,9 +37,14 @@ while preserving their original artwork.
 
 ## The collection
 
+Vetrio v0.2 redesigns the toolbar icons and adds 37 actions.
 The [158 actions](docs/coverage.md#toolbar-actions) include separate controls
 for capturing and recording a screen, window or selection. Small buttons
 can use compact artwork at 10–14 px. The host draws the button surface.
+
+When upgrading from v0.1, replace the compatibility maps with the artwork.
+Use `play.svg` or `play--dark.svg` in either reading direction. Use
+`clear-field` for a search field and `clear` for the eraser.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/actions-dark.png">
@@ -61,7 +66,7 @@ The [41 Settings icons](docs/coverage.md#settings) cover all 30 Tilanux pages an
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
-[Download Vetrio v0.1](https://github.com/developerasaad/Vetrio/releases/tag/v0.1) for the previous stable collection, native library and checksums.
+[Download Vetrio v0.2](https://github.com/developerasaad/Vetrio/releases/tag/v0.2) for the stable collection, native library and checksums.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -94,7 +99,7 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The stable v0.1 artwork release uses Design 3.0.0. The Python pipeline
+The stable v0.2 artwork release uses Design 3.0.0. The Python pipeline
 has its own version (0.2.0), and the native library uses ABI 1.
 
 On Debian 13 with Python 3.11 or later, build the native library before
