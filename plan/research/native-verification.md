@@ -240,3 +240,35 @@ in the collection. Review on 2026-12-22 covered the 20 compact masters,
 both directions of the sidebar, the ten-second playback pair and the six
 capture modes. The camera uses a transparent lens and recording uses a
 solid disc so the distinction survives a foreground color change.
+
+### Second toolbar reference study
+
+Reviewed on 2026-12-22 against v0.2. The 20 references cover navigation,
+file operations, search, playback and First Aid. Only Vetrio artwork is
+included. Apple's [toolbar examples](https://developer.apple.com/design/human-interface-guidelines/toolbars)
+show different proportions for the Finder and Notes buttons. The
+[icon guide](https://developer.apple.com/design/human-interface-guidelines/icons)
+distinguishes two sheets from a sheet in front of a clipboard. The
+[Disk Utility guide](https://support.apple.com/guide/disk-utility/repair-a-storage-device-dskutl1040/mac)
+uses a stethoscope for First Aid. The [Golden Gate preview](https://www.macstories.net/stories/macos-27-golden-gate-the-macstories-public-beta-preview/)
+shows toolbar spacing in Finder, Mail and Shortcuts. The guides do not
+establish that every example comes from the same OS build.
+
+Inspected both appearances at 12, 16, 20 and 24 px, using the compact
+master at 12 px when present. The 10-second numeral needs room. Prefer
+20 px or larger for that control. No live Tilanux test was performed.
+
+### Complete action family
+
+On 2026-12-22 the remaining 138 actions were redrawn on the 24-unit
+grid. The 20 reference directories match the approved source package.
+All 158 regular drawings, compact masters and directional variants were
+reviewed at 12, 16, 20 and 28 px in both appearances. A second pass
+checked the paperclip center, open shackle, Mount, Save and Save As.
+The existing status collection and compatibility tables are unchanged.
+
+The [Apple TV playback guide](https://support.apple.com/en-hk/guide/tvapp-mac/atv31d6caa7/mac)
+distinguishes the ten-second jump from continuous seeking. The two
+timed controls share a numeral and reverse only the outer arrow.
+Use the preceding toolbar study for source references and comparison
+limits. The review covered rendered assets, without a live Tilanux session.

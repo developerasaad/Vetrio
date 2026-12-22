@@ -228,3 +228,30 @@ need distinct shapes or signal bands. The shell supplies the background.
 Default symbols follow the host foreground where marked recolorable.
 Warnings, unread dots, privacy indicators and power states preserve
 their own colors. Supply a text alternative for the current state.
+
+## Toolbar actions
+
+Use the paired chevrons for physical directions. Use the directional
+Back and Forward controls for history navigation. They mirror in RTL.
+Copy shows two sheets. Paste places a sheet against a solid clipboard.
+The stethoscope is the First Aid action in Disk Utility. The storage
+device icon still represents the volume itself.
+
+Keep the clear button inside the search field visually distinct from
+Close. Use the compact source through 14 px where available. Give the
+ten-second playback control at least 20 px when space allows.
+
+Pair a shared outline with one distinguishing detail. Capture and Record
+use a display, a window with a title bar, or a broken selection boundary.
+A camera marks a still image. A solid disc marks a recording. The host
+provides the button background and selected state.
+
+Use the tray for transfers and the drive for storage. Save points into
+the drive, Mount points out, and Save As adds a pencil. A clock inside a
+returning arrow identifies a disk restore. Window restore uses two panes
+and restoring a deleted file uses the trash can.
+
+Mirror only the control's reading direction. The ten-second seek pair
+changes the direction of the arrow while keeping the numeral upright.
+The play triangle keeps its orientation. Reply and Forward Message use
+filled arrows, while Undo and Redo use open strokes.

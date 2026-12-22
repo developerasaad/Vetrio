@@ -3,14 +3,14 @@
   "id": "action/disk-first-aid",
   "family": "action",
   "title": "Disk First Aid",
-  "description": "Disk First Aid.",
+  "description": "Check and repair a volume with Disk Utility First Aid.",
   "source": "artwork.svg",
   "recolorable": true,
   "provenance": "original",
   "keywords": [
     "disk",
     "first",
-    "aid"
+    "aid", "stethoscope"
   ],
   "opticalSizes": {
     "compact": {

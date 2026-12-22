@@ -59,6 +59,11 @@ the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
 ## Toolbar actions
 
+The source collection has 158 actions. The 20 compact masters and the
+directional variants are alternate drawings of those actions. Together
+they produce 402 SVGs across Default and Dark. All v0.2 action IDs and
+lookup keys remain valid.
+
 Use a scoped key in `compatibility/tilanux-names.json` when the same word
 has different meanings in different controls. Strip the SVG extension first.
 For a shared widget use `ui/<name>`. A consumer still has to load the

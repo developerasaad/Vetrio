@@ -37,7 +37,9 @@ while preserving their original artwork.
 
 ## The collection
 
-Vetrio v0.2 redesigns the toolbar icons and adds 37 actions.
+The toolbar previews show the current source. [Build from source](#building-and-using-vetrio)
+for these drawings. The v0.2 archive contains the previous designs.
+
 The [158 actions](docs/coverage.md#toolbar-actions) include separate controls
 for capturing and recording a screen, window or selection. Small buttons
 can use compact artwork at 10–14 px. The host draws the button surface.

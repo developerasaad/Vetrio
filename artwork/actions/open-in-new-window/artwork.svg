@@ -4,6 +4,5 @@ Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <path d="M8 4H5.8Q3 4 3 6.8V18Q3 21 6 21H17.2Q20 21 20 18V15.8" fill="none" stroke="#1F2630" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M9.7 14.3 21 3M12.9 3H21V11.1" fill="none" stroke="#1F2630" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11 4.45H5.3Q2.5 4.45 2.5 7.3v10.1q0 2.8 2.8 2.8h13.4q2.8 0 2.8-2.8v-5.65M2.7 8.7h7.15M12 13l9.4-9.4M14.8 3.6h6.6v6.6" fill="none" stroke="#1F2630" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
