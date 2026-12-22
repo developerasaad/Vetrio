@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/run-command",
+  "family": "action",
+  "title": "Run Command",
+  "description": "Execute a command from a prompt.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "run",
+    "command"
+  ]
+}

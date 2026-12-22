@@ -5,7 +5,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a collection of 484 original icons for Linux desktops, available
+Vetrio is a collection of 503 original icons for Linux desktops, available
 in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
@@ -18,7 +18,7 @@ directly in your desktop or application.
 
 ## Using the icons
 
-The source tree includes [66 additional toolbar actions](docs/action-plan.md).
+The source tree includes [85 additional toolbar actions](docs/action-plan.md).
 Build from this branch to use them. The stable 3.0.3 archive contains the
 previous 158 actions.
 
@@ -41,7 +41,7 @@ while preserving their original artwork.
 
 ## The collection
 
-The [224 actions](docs/coverage.md#toolbar-actions) include separate controls
+The [243 actions](docs/coverage.md#toolbar-actions) include separate controls
 for capturing and recording a screen, window or selection. Small buttons
 can use compact artwork at 10–14 px. The host draws the button surface.
 
@@ -91,11 +91,11 @@ The [19 folders](docs/design.md#folders) share a blue front panel. Special folde
 | Applications | 38 | Settings | 46 |
 | Folders | 19 | System objects | 3 |
 | Documents | 37 | Devices | 43 |
-| Categories | 13 | Actions | 224 |
+| Categories | 13 | Actions | 243 |
 | Status indicators | 45 | Emblems | 16 |
 
-A full build produces 1,519 selections and three emblem compositions. The
-7,105 assets include 1,522 standalone SVGs, 5,023 PNGs, 140 ICO files, 140
+A full build produces 1,575 selections and three emblem compositions. The
+7,321 assets include 1,578 standalone SVGs, 5,183 PNGs, 140 ICO files, 140
 ICNS files and 280 lossless WebP images. Vector exports use portable effects.
 The raster profile uses native optics where artwork declares a surface.
 
@@ -104,7 +104,7 @@ API](docs/third-party.md). Replace old output directories when upgrading.
 The bundled Chromium wrapper and its two lookups were withdrawn in 3.0.
 
 Three compatibility maps resolve external names to Vetrio IDs. The maps
-include `compatibility/linux-names.json` (895 keys),
+include `compatibility/linux-names.json` (924 keys),
 `compatibility/mime-types.json` (714 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (142 keys).
 See `compatibility/inventory.json` for the pinned upstream reference sources
@@ -171,7 +171,7 @@ byte sizes for every artifact.
 - `integrations/` — Python bindings and a standalone C consumer.
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — SVG sources and descriptors (484 concepts).
+- `artwork/` — SVG sources and descriptors (503 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,

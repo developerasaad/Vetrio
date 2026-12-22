@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/archive-mount",
+  "family": "action",
+  "title": "Mount Archive",
+  "description": "Expose an archive as a volume without unpacking it.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "archive",
+    "mount"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

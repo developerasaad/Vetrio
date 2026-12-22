@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/sidebar-expand-left",
+  "family": "action",
+  "title": "Expand Left Sidebar",
+  "description": "Expand the sidebar at the physical left edge.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "sidebar",
+    "expand",
+    "left"
+  ]
+}

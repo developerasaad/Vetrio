@@ -340,3 +340,26 @@ Preview Pane has both variants. The full action export contains 584 SVGs
 and 1,632 PNGs. Compared all 402 SVGs and 1,118 PNGs from the previous
 action build byte for byte. All were unchanged. This was an export review.
 Live placement remains a separate desktop integration check.
+
+## Final action review
+
+The [action audit](../../docs/action-plan.md) added 19 more drawings
+after the first 66. Compared the normalized keys with the source and
+symbolic filenames at the same Colloid revision. Three symbolic names
+resolve toolbar commands while the original application names stay
+intact. The sidebar tree and metadata requests reuse Tree View and Info.
+The 29 additional keys include 11 symbolic spellings.
+
+Reviewed all 19 exports in both appearances at 10, 12, 14, 16, 20 and
+28 px, with a 44 px detail view. The first Mount Archive study resembled
+Eject. The revised drawing places the archive above a drive. Simplified
+the signature and paste target in compact artwork. Checked both edges
+of the sidebar controls and the mirrored Compact List and Reply to List.
+The sign command uses a handwriting cue. The host must identify the
+signing method and the exact power mode in text.
+
+Compared the full action build against the previous 224 actions.
+All 584 SVGs and 1,632 PNGs matched byte for byte. The 19 additions
+contribute 56 SVGs and 160 PNGs, including six compact masters and two
+directional controls. The catalogue describes stock commands. Desktop
+placement and actual Tilanux menu bindings remain outside this review.

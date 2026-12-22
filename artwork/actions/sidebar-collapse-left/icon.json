@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/sidebar-collapse-left",
+  "family": "action",
+  "title": "Collapse Left Sidebar",
+  "description": "Collapse the sidebar at the physical left edge.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "sidebar",
+    "collapse",
+    "left"
+  ]
+}

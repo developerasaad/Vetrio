@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "action/view-compact",
+  "family": "action",
+  "title": "Compact List",
+  "description": "Show more rows in the available space.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "view",
+    "compact",
+    "list"
+  ],
+  "directional": true,
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

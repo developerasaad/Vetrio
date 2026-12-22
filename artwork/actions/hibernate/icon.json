@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "action/hibernate",
+  "family": "action",
+  "title": "Hibernate",
+  "description": "Save the session to disk and power down.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "hibernate"
+  ]
+}

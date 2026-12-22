@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/disconnect-server",
+  "family": "action",
+  "title": "Disconnect Server",
+  "description": "End the connection to a remote server.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "disconnect",
+    "server"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

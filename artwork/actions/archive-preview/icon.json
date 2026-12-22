@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/archive-preview",
+  "family": "action",
+  "title": "Preview Archive",
+  "description": "Inspect the contents of an archive without extracting them.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "archive",
+    "preview"
+  ]
+}

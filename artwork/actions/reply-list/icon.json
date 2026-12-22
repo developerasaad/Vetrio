@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/reply-list",
+  "family": "action",
+  "title": "Reply to List",
+  "description": "Address a reply to the mailing list.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "reply",
+    "list",
+    "to"
+  ],
+  "directional": true
+}

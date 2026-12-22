@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/print-preview",
+  "family": "action",
+  "title": "Print Preview",
+  "description": "Inspect the page layout before printing.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "print",
+    "preview"
+  ]
+}

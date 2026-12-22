@@ -34,6 +34,8 @@ on Tilanux before publication. Release and OS integration remain separate.
 - [x] Integrate the 12 approved references and [review 41 Settings tiles and 16 emblems](research/native-verification.md#settings-and-file-emblems).
 - [x] Redraw [13 categories and cover 36 Settings pages](research/native-verification.md#categories-and-settings-coverage).
 - [x] Integrate the six Files references and [review 60 more actions](research/native-verification.md#action-expansion).
+- [x] Finish the [action audit](research/native-verification.md#final-action-review) with 19 controls and preserve the three launcher keys.
+
 - [ ] Check live panel placement separately during Tilanux integration.
 
 See the [coverage audit](research/coverage-audit.md#document-and-device-update).

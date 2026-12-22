@@ -72,6 +72,22 @@ commands that share a container. Compare the original masters at 16 px.
 | [Preview Pane](../artwork/actions/preview-pane/artwork.svg) | The larger pane carries the image. Retain the small peak when the rows disappear. |
 | [Column View](../artwork/actions/view-columns/artwork.svg) | The narrow dividers give three equal columns. A single centred divider means Split. |
 
+## Similar commands
+
+For an explicit left or right sidebar, keep the divider on the named
+edge in both reading directions. An expanding chevron points into the
+content. A collapsing chevron points back towards the edge. Use the
+directional Sidebar drawing when the host only offers a leading toggle.
+
+For archives, keep the lid visible. Extract sends an arrow through it.
+Mount places the archive above a drive. Preview opens a lens beside it.
+A triangle above a bar already means Eject.
+
+Use the prompt alone for Run Command and a framed prompt for Open
+Terminal. Keep the mailing list rows beside the Reply arrow so the
+recipient choice remains distinct from Reply All. At small sizes label
+the power options explicitly, especially Hibernate and Hybrid Sleep.
+
 ## Draw at toolbar scale
 
 1. Start in [the action family](../design/families/families.json) on a

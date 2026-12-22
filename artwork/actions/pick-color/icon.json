@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "action/pick-color",
+  "family": "action",
+  "title": "Colour Picker",
+  "description": "Sample a colour from the screen.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "pick",
+    "color",
+    "colour",
+    "picker"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/pop-out",
+  "family": "action",
+  "title": "Pop Out",
+  "description": "Move embedded content to a floating window.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "pop",
+    "out"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/save-session",
+  "family": "action",
+  "title": "Save Session",
+  "description": "Save the current desktop session for later use.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "save",
+    "session"
+  ]
+}

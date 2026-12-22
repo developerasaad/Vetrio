@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "action/hybrid-sleep",
+  "family": "action",
+  "title": "Hybrid Sleep",
+  "description": "Keep the session in memory with a saved copy on disk.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "hybrid",
+    "sleep"
+  ]
+}

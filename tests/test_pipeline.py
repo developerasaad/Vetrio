@@ -752,3 +752,27 @@ def test_action_expansion_lookup_and_direction():
     for key in ("extract", "duplicate", "copy-path", "connect-server", "preview-pane",
                 "view-columns", "view-week", "view-month", "view-year"):
         assert "compact" in icons["action/" + key].optical_sizes
+
+
+def test_toolbar_aliases_and_physical_sidebars():
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    names = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    for name, app, action in (
+        ("system-run", "terminal", "run-command"),
+        ("color-picker", "color-picker", "pick-color"),
+        ("document-print-preview", "preview", "print-preview"),
+    ):
+        assert names[name] == "application/" + app
+        assert names[name + "-symbolic"] == "action/" + action
+    for edge in ("left", "right"):
+        for verb in ("expand", "collapse"):
+            key = f"sidebar-{verb}-{edge}"
+            assert names[key] == "action/" + key
+            assert not icons[names[key]].directional
+    assert names["sidebar-tree-symbolic"] == "action/view-tree"
+    assert names["document-metadata"] == "action/info"
+    assert names["network-disconnect"] == "action/disconnect-server"
+    assert icons["action/reply-list"].directional
+    assert icons["action/view-compact"].directional
+    assert "compact" in icons["action/archive-mount"].optical_sizes

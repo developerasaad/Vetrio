@@ -5,14 +5,14 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Action coverage after 3.0.3
 
-Version 3.0.3 shipped **158 actions**. The source tree has **224**. The
+Version 3.0.3 shipped **158 actions**. The source tree has **243**. The
 [Colloid action inventory](https://github.com/vinceliuice/Colloid-icon-theme/tree/ceac6608ecd0e40025cbc2ebbd32bf0e0f4ebc6a/src/actions)
 raised **70 questions** about coverage. Several names can mean one
 operation. A single group can also contain two opposing commands. Counting
 the rows as new drawings would overstate some needs and miss others.
 
-The expansion adds 18 Files actions, 15 desktop controls, 23 editing
-commands, three media controls, two mail actions and five calendar actions.
+The expansion adds 27 Files actions, 21 desktop controls, 26 editing
+commands, three media controls, three mail actions and five calendar actions.
 The [drawing guide](actions.md) covers the reference artwork. All 158
 previous actions keep their original IDs and drawings.
 
@@ -47,8 +47,10 @@ for exact spellings, including symbolic forms. The lookup names establish
 a desktop compatibility target. They do not establish a Tilanux button.
 
 **Reuse** means the existing command already serves that purpose.
-**Hold** marks a question about a consumer, semantics or an occupied name.
-For example, a mailbox destination cannot stand in for sending a message.
+Of the 93 normalized names in the audit, 88 resolve directly. The four
+mailbox destinations belong to navigation. The remaining combined
+playback key depends on the player state. None of these five names has
+a fixed action mapping.
 
 ### Files
 
@@ -61,20 +63,20 @@ For example, a mailbox destination cannot stand in for sending a message.
 | Deselect all | `edit-select-none` | [deselect-all](../artwork/actions/deselect-all/) |
 | Clear history | `edit-clear-history` | [clear-history](../artwork/actions/clear-history/) |
 | Synchronize folder | `folder-sync` | [sync-folder](../artwork/actions/sync-folder/) |
-| Connect and disconnect | `network-connect`, `network-disconnect` | [connect-server](../artwork/actions/connect-server/) Disconnect remains open. |
-| Open remote file | `document-open-remote` | Hold `open-remote` until Open and Connect to Server appear as distinct commands. |
+| Connect and disconnect | `network-connect`, `network-disconnect` | [connect-server](../artwork/actions/connect-server/), [disconnect-server](../artwork/actions/disconnect-server/) |
+| Open remote file | `document-open-remote` | [open-remote](../artwork/actions/open-remote/) |
 | Preview pane | `view-preview` | [preview-pane](../artwork/actions/preview-pane/) |
 | Column browser | `view-file-columns` | [view-columns](../artwork/actions/view-columns/) |
-| Compact list | `view-list-compact` | Hold `view-compact` for a separate density control. Reuse `view-list` for ordinary lists. |
-| Tree view | `view-list-tree`, `sidebar-tree` | [view-tree](../artwork/actions/view-tree/) The sidebar request remains open. |
+| Compact list | `view-list-compact` | [view-compact](../artwork/actions/view-compact/) |
+| Tree view | `view-list-tree`, `sidebar-tree` | Reuse [view-tree](../artwork/actions/view-tree/) for the same hierarchy in the sidebar. |
 | Split view in both directions | `view-split-left-right`, `view-split-top-bottom` | [split-left-right](../artwork/actions/split-left-right/), [split-top-bottom](../artwork/actions/split-top-bottom/) |
-| Expand and collapse sidebar | `sidebar-collapse-left`, `sidebar-expand-left`, `sidebar-collapse-right`, `sidebar-expand-right` | Reuse `sidebar` for a leading toggle. Hold physical edge commands until the side and state are explicit. |
+| Expand and collapse sidebar | `sidebar-collapse-left`, `sidebar-expand-left`, `sidebar-collapse-right`, `sidebar-expand-right` | [sidebar-expand-left](../artwork/actions/sidebar-expand-left/), [sidebar-collapse-left](../artwork/actions/sidebar-collapse-left/), [sidebar-expand-right](../artwork/actions/sidebar-expand-right/), [sidebar-collapse-right](../artwork/actions/sidebar-collapse-right/) |
 | Create and remove bookmarks | `bookmark-new`, `bookmark-remove` | [bookmark-add](../artwork/actions/bookmark-add/), [bookmark-remove](../artwork/actions/bookmark-remove/) |
 | Extract archive | `archive-extract`, `extract-archive` | [extract](../artwork/actions/extract/) Both spellings select the same drawing. |
 | Add and remove archive entries | `archive-insert`, `archive-remove` | [archive-insert](../artwork/actions/archive-insert/), [archive-remove](../artwork/actions/archive-remove/) |
-| Mount archive | `mount-archive` | Hold `archive-mount` until mounting is distinct from extracting or opening. |
-| Preview archive | `document-preview-archive` | Hold `archive-preview` for a viewer that lists contents without extraction. |
-| File metadata | `document-metadata` | Reuse `info` for Properties. Hold a separate metadata editor. |
+| Mount archive | `mount-archive` | [archive-mount](../artwork/actions/archive-mount/) |
+| Preview archive | `document-preview-archive` | [archive-preview](../artwork/actions/archive-preview/) |
+| File metadata | `document-metadata` | Reuse [info](../artwork/actions/info/) for document properties. |
 
 ### Desktop
 
@@ -84,32 +86,32 @@ For example, a mailbox destination cannot stand in for sending a message.
 | Detach tab | `tab-detach` | [detach-tab](../artwork/actions/detach-tab/) |
 | Duplicate tab | `tab-duplicate` | [duplicate-tab](../artwork/actions/duplicate-tab/) |
 | Open background tab | `tab-new-background` | [new-background-tab](../artwork/actions/new-background-tab/) |
-| Pop out window | `window-pop-out` | Hold `pop-out` until the content differs from Open in New Window or Detach Tab. |
+| Pop out window | `window-pop-out` | [pop-out](../artwork/actions/pop-out/) |
 | Switch windows | `window-next`, `window-previous` | [next-window](../artwork/actions/next-window/), [previous-window](../artwork/actions/previous-window/) |
 | Duplicate window | `window-duplicate` | [duplicate-window](../artwork/actions/duplicate-window/) |
 | Window list | `window-list` | [window-list](../artwork/actions/window-list/) |
-| Hibernate | `system-hibernate` | Hold `hibernate` for a separate power option. Compare with Suspend. |
-| Hybrid sleep | `system-suspend-hibernate` | Hold hybrid sleep until the host exposes both modes. Prefer a clear label to stacked power symbols. |
+| Hibernate | `system-hibernate` | [hibernate](../artwork/actions/hibernate/) |
+| Hybrid sleep | `system-suspend-hibernate` | [hybrid-sleep](../artwork/actions/hybrid-sleep/) |
 | Restart and install updates | `system-reboot-update` | [restart-update](../artwork/actions/restart-update/) |
-| Save session | `system-save-session` | Hold `save-session` until the host identifies what will reopen. |
-| Run command | `system-run` | Hold `run-command`. Preserve the existing `application/terminal` lookup. |
+| Save session | `system-save-session` | [save-session](../artwork/actions/save-session/) |
+| Run command | `system-run` | [run-command](../artwork/actions/run-command/) via `system-run-symbolic`. The unsuffixed name keeps its application mapping. |
 | Include pointer in capture | `screenshot-ui-show-pointer` | [capture-pointer](../artwork/actions/capture-pointer/) |
 | Automatic screen rotation | `screen-rotate-auto-on`, `screen-rotate-auto-off` | [auto-rotate](../artwork/actions/auto-rotate/), [auto-rotate-off](../artwork/actions/auto-rotate-off/) Off cancels rotation without implying a lock. |
 | Create and remove users | `list-add-user`, `list-remove-user` | [user-add](../artwork/actions/user-add/), [user-remove](../artwork/actions/user-remove/) |
-| Colour picker | `color-picker` | Hold `pick-color`. Preserve the existing `application/color-picker` lookup. |
+| Colour picker | `color-picker` | [pick-color](../artwork/actions/pick-color/) via `color-picker-symbolic`. The unsuffixed name keeps its application mapping. |
 
 ### Editing
 
 | Command | Lookup names | Coverage |
 | --- | --- | --- |
 | Save all | `document-save-all` | [save-all](../artwork/actions/save-all/) |
-| Print preview | `document-print-preview` | Hold `print-preview`. Preserve the existing `application/preview` lookup. |
+| Print preview | `document-print-preview` | [print-preview](../artwork/actions/print-preview/) via `document-print-preview-symbolic`. The unsuffixed name keeps its application mapping. |
 | Scan document | `document-scan` | [scan-document](../artwork/actions/scan-document/) |
 | Create from template | `document-new-from-template` | [from-template](../artwork/actions/from-template/) |
 | Save as template | `document-save-as-template` | [save-template](../artwork/actions/save-template/) |
 | Encrypt and decrypt document | `document-edit-encrypt`, `document-decrypt` | [encrypt](../artwork/actions/encrypt/), [decrypt](../artwork/actions/decrypt/) |
-| Sign document | `document-edit-sign` | Hold `sign-document` until handwritten and digital signatures are distinguished. |
-| Paste in place | `edit-paste-in-place` | Hold `paste-in-place` for a spatial editor. Compare a placement point with ordinary Paste. |
+| Sign document | `document-edit-sign` | [sign-document](../artwork/actions/sign-document/) |
+| Paste in place | `edit-paste-in-place` | [paste-in-place](../artwork/actions/paste-in-place/) |
 | Undo history | `edit-undo-history` | [undo-history](../artwork/actions/undo-history/) |
 | Bulleted and numbered lists | `format-list-unordered`, `format-list-ordered` | [list-bulleted](../artwork/actions/list-bulleted/), [list-numbered](../artwork/actions/list-numbered/) |
 | Clear formatting | `format-text-clear-formatting` | [clear-formatting](../artwork/actions/clear-formatting/) |
@@ -129,17 +131,17 @@ For example, a mailbox destination cannot stand in for sending a message.
 | --- | --- | --- |
 | Subtitles | `media-view-subtitles` | [subtitles](../artwork/actions/subtitles/) |
 | Add to queue or play next | `media-playlist-append`, `media-playlist-append-next` | [queue-append](../artwork/actions/queue-append/), [play-next](../artwork/actions/play-next/) |
-| Combined play and pause | `media-playback-play-pause` | Reuse `play` and `pause` according to state. Hold a combined mark for a fixed transport key. |
+| Combined play and pause | `media-playback-play-pause` | Choose `play` while paused and `pause` while playing. |
 
 ### Mail
 
 | Command | Lookup names | Coverage |
 | --- | --- | --- |
 | Archive mail | `mail-archive` | [archive-mail](../artwork/actions/archive-mail/) |
-| Drafts | `mail-drafts` | Hold Drafts as a mailbox destination. Use `compose` only for creating mail. |
-| Inbox and outbox | `mail-inbox`, `mail-outbox` | Hold both mailbox destinations. Check whether the command is actually `send-receive`. |
-| Sent mail | `mail-sent` | Hold Sent as a destination. Reserve `send` for the outgoing command. |
-| Reply to list | `mail-reply-list` | Hold `reply-list` until the recipient choice differs from Reply All in the same menu. |
+| Drafts | `mail-drafts` | Mailbox navigation only. |
+| Inbox and outbox | `mail-inbox`, `mail-outbox` | Mailbox navigation only. |
+| Sent mail | `mail-sent` | Mailbox navigation only. |
+| Reply to list | `mail-reply-list` | [reply-list](../artwork/actions/reply-list/) |
 | Watch thread | `mail-thread-watch` | [watch-thread](../artwork/actions/watch-thread/) |
 
 ### Calendar

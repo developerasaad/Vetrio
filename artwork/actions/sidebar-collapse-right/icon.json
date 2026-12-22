@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "action/sidebar-collapse-right",
+  "family": "action",
+  "title": "Collapse Right Sidebar",
+  "description": "Collapse the sidebar at the physical right edge.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "sidebar",
+    "collapse",
+    "right"
+  ]
+}

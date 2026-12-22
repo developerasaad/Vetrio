@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "action/sign-document",
+  "family": "action",
+  "title": "Sign Document",
+  "description": "Apply a signature to a document.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "sign",
+    "document"
+  ],
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

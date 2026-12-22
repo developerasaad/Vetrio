@@ -1,0 +1,19 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g fill="none" stroke="#1F2630" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="3.75" cy="4" r="1.08" fill="#1F2630" stroke="none"/>
+    <path d="M7.9 4H21" stroke-width="1.62"/>
+    <circle cx="3.75" cy="8" r="1.08" fill="#1F2630" stroke="none"/>
+    <path d="M7.9 8H21" stroke-width="1.62"/>
+    <circle cx="3.75" cy="12" r="1.08" fill="#1F2630" stroke="none"/>
+    <path d="M7.9 12H21" stroke-width="1.62"/>
+    <circle cx="3.75" cy="16" r="1.08" fill="#1F2630" stroke="none"/>
+    <path d="M7.9 16H21" stroke-width="1.62"/>
+    <circle cx="3.75" cy="20" r="1.08" fill="#1F2630" stroke="none"/>
+    <path d="M7.9 20H21" stroke-width="1.62"/>
+  </g>
+</svg>
