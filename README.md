@@ -18,11 +18,21 @@ directly in your desktop or application.
 
 ## Using the icons
 
-The source tree includes [85 additional toolbar actions](docs/action-plan.md).
-Build from this branch to use them. The stable 3.0.3 archive contains the
-previous 158 actions.
+Vetrio v3.0.4 adds [85 toolbar actions](docs/action-plan.md) in Default
+and Dark, bringing the collection to 243 actions. The additions cover
+file management, desktop controls, editing, playback, mail and calendars.
+All 158 previous actions retain their IDs and artwork.
 
-Download the [v3.0.3 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.3/Vetrio-3.0.3-assets.zip)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/action-expansion-dark.png">
+  <img src="docs/images/action-expansion-default.png" width="100%" alt="The 85 toolbar actions added in Vetrio 3.0.4, including Extract Archive, Preview Pane and Reply to List">
+</picture>
+
+Update the compatibility maps with the artwork to use all 124 new Linux
+lookup names. Preserve the [symbolic suffix](docs/coverage.md#toolbar-actions)
+for Run Command, Colour Picker and Print Preview.
+
+Download the [v3.0.4 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.4/Vetrio-3.0.4-assets.zip)
 and extract it into a clean directory. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -73,9 +83,9 @@ The [16 emblems](docs/coverage.md#file-emblems) mark file states such as locked,
   <img src="docs/images/settings-default.png" width="100%" alt="Settings sidebar tiles and file emblems over folders and PDF documents">
 </picture>
 
-Vetrio v3.0.3 includes all 13 redesigned [application categories](docs/coverage.md#application-categories)
-and five new Settings tiles for Ethernet, Proxy, Hotspot, Keyboard Layout
-and Open-Source Licenses. Update the compatibility maps alongside the artwork.
+The [13 application categories](docs/coverage.md#application-categories)
+sit alongside 46 Settings tiles, including Ethernet, Proxy, Hotspot,
+Keyboard Layout and Open-Source Licenses.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/categories-dark.png">
@@ -84,7 +94,7 @@ and Open-Source Licenses. Update the compatibility maps alongside the artwork.
 
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
-[Download Vetrio v3.0.3](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.3) for the stable collection, native library and checksums.
+[Download Vetrio v3.0.4](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.4) for the stable collection, native library and checksums.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -117,7 +127,7 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The stable v3.0.3 artwork release uses Design 3.0.0. The Python pipeline
+The stable v3.0.4 artwork release uses Design 3.0.0. The Python pipeline
 has its own version (0.2.0), and the native library uses ABI 1.
 
 On Debian 13 with Python 3.11 or later, build the native library before
