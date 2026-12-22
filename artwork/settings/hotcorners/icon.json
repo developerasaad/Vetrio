@@ -3,15 +3,9 @@
   "id": "settings/hotcorners",
   "family": "settings",
   "title": "Hot Corners",
-  "description": "A window with two active corner targets.",
+  "description": "Hot corners on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "hotcorners",

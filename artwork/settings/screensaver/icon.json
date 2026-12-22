@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "settings/screensaver",
+  "family": "settings",
+  "title": "Screen Saver",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "screensaver",
+    "settings"
+  ],
+  "description": "Screen Saver on a rounded settings tile.",
+  "layers": {}
+}

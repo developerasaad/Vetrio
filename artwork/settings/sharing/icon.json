@@ -3,7 +3,7 @@
   "id": "settings/sharing",
   "family": "settings",
   "title": "Sharing",
-  "description": "An outgoing arrow over an open sharing tray.",
+  "description": "Shared connection on a rounded settings tile.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -11,11 +11,5 @@
     "preferences",
     "system"
   ],
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cobalt",
-      "shadow": "ground"
-    }
-  }
+  "layers": {}
 }

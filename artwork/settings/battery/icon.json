@@ -3,18 +3,9 @@
   "id": "settings/battery",
   "family": "settings",
   "title": "Battery",
-  "description": "Sage-emerald glass tile showing a precision cell enclosure and glowing charge level.",
+  "description": "A charged horizontal cell with a separate terminal.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "teal",
-      "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "battery",

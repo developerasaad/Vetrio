@@ -71,3 +71,10 @@ Use the [family guide](../docs/design.md#files-and-physical-objects).
 Follow the [device references](../docs/design.md#device-construction)
 for materials and viewing angles. Compare the M.2 drive with the memory
 module and check the display, laptop, tablet and television together.
+
+## Settings review
+
+Follow the [sidebar guidelines](../docs/design.md#settings). Preserve
+the approved General, Wi-Fi, Bluetooth, Appearance, Display, Battery,
+Notifications, Privacy, Software Update and Dock drawings. Keep the
+application launcher and hardware illustrations independent.

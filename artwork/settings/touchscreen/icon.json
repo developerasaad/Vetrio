@@ -3,15 +3,9 @@
   "id": "settings/touchscreen",
   "family": "settings",
   "title": "Touchscreen",
-  "description": "A touch target inside a translucent display.",
+  "description": "Touch target on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "touchscreen",

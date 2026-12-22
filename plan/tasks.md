@@ -26,6 +26,7 @@ on Tilanux before publication. Release and OS integration remain separate.
 - [x] Extend the six paper references to all 37 documents and [review both appearances](research/native-verification.md#document-artwork).
 - [x] Extend the eight approved hardware drawings to [43 devices](research/native-verification.md#device-artwork) and export both compact appearances.
 - [x] Apply the approved blue folder design and [verify both appearances](research/native-verification.md#folder-artwork).
+- [x] Extend the ten approved Settings tiles to [41 pages](research/native-verification.md#settings-artwork) and verify Linux lookups.
 - [ ] Review the exported collection in Tilanux before release.
 
 See the [coverage audit](research/coverage-audit.md#document-and-device-update).

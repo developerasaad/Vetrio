@@ -5,7 +5,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a collection of 359 original icons for Linux desktops, available
+Vetrio is a collection of 363 original icons for Linux desktops, available
 in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
@@ -37,20 +37,22 @@ while preserving their original artwork.
 
 ## The collection
 
+The [41 Settings icons](docs/coverage.md#settings) cover all 30 Tilanux pages and additional Linux preferences.
+
 The [19 folders](docs/design.md#folders) share a blue front panel. Special folders use recessed symbols. Use the same folder IDs for Default and Dark.
 
 [Download Vetrio 3.0.0 RC 2](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.0-rc.2) for the updated folder collection.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
-| Applications | 37 | Settings | 37 |
+| Applications | 37 | Settings | 41 |
 | Folders | 19 | System objects | 3 |
 | Documents | 37 | Devices | 43 |
 | Categories | 13 | Actions | 121 |
 | Status indicators | 33 | Emblems | 16 |
 
-A full build produces 1,014 selections and three emblem compositions. The
-5,135 assets include 1,017 standalone SVGs, 3,562 PNGs, 139 ICO files, 139
+A full build produces 1,022 selections and three emblem compositions. The
+5,175 assets include 1,025 standalone SVGs, 3,594 PNGs, 139 ICO files, 139
 ICNS files and 278 lossless WebP images. Vector exports use portable effects.
 The raster profile uses native optics where artwork declares a surface.
 
@@ -59,7 +61,7 @@ API](docs/third-party.md). Replace old output directories when upgrading.
 The bundled Chromium wrapper and its two lookups were withdrawn in 3.0.
 
 Three compatibility maps resolve external names to Vetrio IDs. The maps
-include `compatibility/linux-names.json` (625 keys),
+include `compatibility/linux-names.json` (631 keys),
 `compatibility/mime-types.json` (714 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (45 keys).
 See `compatibility/inventory.json` for the pinned upstream reference sources
@@ -125,7 +127,7 @@ byte sizes for every artifact.
 - `integrations/` — Python bindings and a standalone C consumer.
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — SVG sources and descriptors (359 concepts).
+- `artwork/` — SVG sources and descriptors (363 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,

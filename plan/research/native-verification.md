@@ -185,3 +185,15 @@ Compared each of the 38 exported folder SVGs with the approved drawings
 using librsvg. All 76 rendered PNGs matched byte for byte at 24 and 128 px.
 Verified the checksums of the 266 folder assets and reviewed both README
 galleries using the new Home, Downloads, Music and Pictures exports.
+
+## Settings artwork
+
+All ten approved source sets matched byte for byte. Reviewed 41 tiles
+in Default and Dark at 128 px and rendered sidebar rows at 16, 22, 32
+and 48 px with librsvg. Adjusted fingerprint spacing, inset the power
+bolt and cursor, and centred the Date & Time hands. The privacy hand
+retains the approved silhouette, with limited finger separation at 16 px.
+
+Validated 363 concepts, 1,022 selections and four compatibility maps.
+All 64 Python tests passed. The Settings subset passed checksum verification
+for 82 SVGs and 328 PNGs. Full native CI and live Tilanux review are separate.

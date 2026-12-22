@@ -3,15 +3,9 @@
   "id": "settings/touchpad",
   "family": "settings",
   "title": "Touchpad",
-  "description": "Two chevrons indicate gestures on the trackpad.",
+  "description": "Trackpad on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "slate",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "touchpad",

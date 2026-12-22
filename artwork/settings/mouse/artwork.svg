@@ -5,21 +5,29 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <linearGradient id="well" x1=".48" y1="0" x2=".52" y2="1">
-      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
-      <stop offset="1" stop-color="#2D394F" stop-opacity="1"/>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#B2B9C5" data-dark-stop-color="#838C9C" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#8E96A5" data-dark-stop-color="#646F81" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#656F80" data-dark-stop-color="#424A59" stop-opacity="1"/>
     </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".72"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity=".09"/>
+      <stop offset="1.0000" stop-color="#06172D" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#E0EFFF" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" transform="translate(0 3)" filter="url(#shadow)" fill="#10213D" opacity=".2"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+  <g id="symbol">
+    <rect x="80" y="53" width="96" height="150" rx="48" fill="url(#white)" opacity="1"/>
+    <rect x="121" y="73" width="14" height="38" rx="7" fill="#182337" opacity="1"/>
   </g>
-  <g filter="url(#touch)">
-    <rect x="80" y="46" width="96" height="164" rx="48" fill="url(#opal)" stroke="url(#rim)" stroke-width="2"/>
-  </g>
-  <path d="M128 48V112" fill="none" stroke="#93A6C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="118" y="66" width="20" height="34" rx="10" fill="url(#well)"/>
-  <path d="M127 72V83" fill="none" stroke="#AFCBE9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

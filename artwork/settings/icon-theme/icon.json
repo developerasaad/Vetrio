@@ -3,15 +3,9 @@
   "id": "settings/icon-theme",
   "family": "settings",
   "title": "Icon Theme",
-  "description": "Four distinct silhouettes on a warm tile.",
+  "description": "Icon grid on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "terracotta",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "icons",

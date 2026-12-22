@@ -5,17 +5,31 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="rim" data-ref="geometry/optics.svg#rim"/>
-    <linearGradient id="opal" data-role="face" data-ref="geometry/optics.svg#opal"/>
-    <linearGradient id="ice" data-role="pane" data-ref="geometry/optics.svg#ice"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#AB88FF" data-dark-stop-color="#9161DF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#8054F3" data-dark-stop-color="#6738CD" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#5736DB" data-dark-stop-color="#4129B0" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".72"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity=".09"/>
+      <stop offset="1.0000" stop-color="#06172D" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#E0EFFF" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-  </g>
-  <g filter="url(#touch)">
-    <path d="M128 43L199 69V115Q199 174 128 211Q57 174 57 115V69Z" fill="url(#ice)" stroke="url(#rim)" stroke-width="2"/>
-    <circle cx="128" cy="112" r="21" fill="url(#opal)"/>
-    <rect x="120" y="120" width="16" height="40" rx="8" fill="url(#opal)"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" transform="translate(0 3)" filter="url(#shadow)" fill="#10213D" opacity=".2"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+  <g id="symbol">
+    <path d="M92 113V97A36 36 0 0 1 164 97V113" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <rect x="69" y="108" width="118" height="87" rx="17" fill="url(#white)" opacity="1"/>
+    <circle cx="128" cy="142" r="12" fill="#182337" opacity="1"/>
+    <path d="M128 144V167" fill="none" stroke="#182337" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
   </g>
 </svg>

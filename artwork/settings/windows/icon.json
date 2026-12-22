@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "settings/windows",
+  "family": "settings",
+  "title": "Window Management",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "windows",
+    "settings"
+  ],
+  "description": "Window Management on a rounded settings tile.",
+  "layers": {}
+}

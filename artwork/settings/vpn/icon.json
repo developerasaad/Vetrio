@@ -3,7 +3,7 @@
   "id": "settings/vpn",
   "family": "settings",
   "title": "VPN",
-  "description": "A keyhole inside a translucent shield.",
+  "description": "Private tunnel on a rounded settings tile.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -11,11 +11,5 @@
     "preferences",
     "system"
   ],
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "teal",
-      "shadow": "ground"
-    }
-  }
+  "layers": {}
 }

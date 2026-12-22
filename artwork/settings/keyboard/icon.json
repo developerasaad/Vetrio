@@ -3,15 +3,9 @@
   "id": "settings/keyboard",
   "family": "settings",
   "title": "Keyboard",
-  "description": "A compact keyboard with luminous staggered keys.",
+  "description": "Keyboard on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "slate",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "keyboard",

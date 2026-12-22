@@ -5,20 +5,28 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FF8176" data-dark-stop-color="#F15B69" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FF4757" data-dark-stop-color="#DA254C" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#EC1849" data-dark-stop-color="#AC1538" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".72"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity=".09"/>
+      <stop offset="1.0000" stop-color="#06172D" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#E0EFFF" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-  </g>
-  <g clip-path="url(#field)">
-    <g filter="url(#touch)">
-      <path d="M57 122C57 25 199 25 199 122Q199 150 186 180" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M61 158Q76 150 76 122C76 52 179 52 179 122Q179 161 157 197" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M76 179Q96 158 96 121C96 79 159 79 159 122Q159 163 133 200" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M96 193Q118 165 117 122C117 108 138 108 138 122Q138 160 116 197" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" transform="translate(0 3)" filter="url(#shadow)" fill="#10213D" opacity=".2"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+  <g id="symbol">
+    <path d="M62 104C88 29 191 52 195 123M61 144C60 58 169 57 173 124Q174 152 185 158M76 173C89 144 74 114 111 102C132 95 152 110 152 132Q153 167 166 179M96 190C119 154 91 126 124 122Q132 122 132 142Q132 175 145 195M116 199L122 184" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
   </g>
 </svg>

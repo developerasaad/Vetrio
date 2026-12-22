@@ -3,15 +3,9 @@
   "id": "settings/general",
   "family": "settings",
   "title": "General",
-  "description": "A single beveled adjustment gear.",
+  "description": "Machined silver gear with a recessed central bearing.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "slate",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "general",

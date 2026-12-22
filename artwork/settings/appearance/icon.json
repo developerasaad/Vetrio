@@ -3,11 +3,14 @@
   "id": "settings/appearance",
   "family": "settings",
   "title": "Appearance Settings",
-  "description": "Split daylight and midnight tile representing light, dark, and adaptive desktop appearance modes.",
+  "description": "A light and dark split disc with a fine rim.",
   "source": "artwork.svg",
-  "layers": {
-    "body": { "preserveGeometryPaint": true }
-  },
+  "layers": {},
   "provenance": "original",
-  "keywords": ["appearance", "theme", "dark-mode", "light-mode"]
+  "keywords": [
+    "appearance",
+    "theme",
+    "dark-mode",
+    "light-mode"
+  ]
 }

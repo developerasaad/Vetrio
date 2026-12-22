@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 359 canonical concepts. Each family is defined in
+Ten families cover the 363 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -196,3 +196,15 @@ the symbol at 24 px as well as 128 px on both backgrounds.
 
 Use `svg/folder/music.svg` for Default and `svg/folder/music--dark.svg`
 for Dark. The same suffix works for every folder.
+
+## Settings
+
+Settings tiles use the shared 208-unit enclosure. Centre a single
+recognisable symbol on the 256-unit canvas. Keep the foreground bright
+and use the background colour to group related functions. Reserve detail
+for features that survive at sidebar size, such as the stand on Displays
+or the keys on Keyboard. Date & Time has two hands and an unmarked dial.
+
+Check both appearances at 22 px alongside neighbouring pages. Compare
+Sharing with Network, Software Update with General, and Dock with Menu
+Bar. Verify the full drawing at 128 px before exporting.

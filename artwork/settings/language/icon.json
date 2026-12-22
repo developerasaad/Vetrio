@@ -3,15 +3,9 @@
   "id": "settings/language",
   "family": "settings",
   "title": "Language & Region",
-  "description": "A globe of translucent latitude and longitude lines.",
+  "description": "Language globe on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cobalt",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "language",

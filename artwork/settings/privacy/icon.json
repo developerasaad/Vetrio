@@ -3,15 +3,9 @@
   "id": "settings/privacy",
   "family": "settings",
   "title": "Privacy & Security",
-  "description": "Keyhole cut into a translucent shield.",
+  "description": "An open palm signalling a permission boundary.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "privacy",

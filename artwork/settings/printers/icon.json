@@ -3,7 +3,7 @@
   "id": "settings/printers",
   "family": "settings",
   "title": "Printers",
-  "description": "Output sheet between a printer and a paper tray.",
+  "description": "Printer on a rounded settings tile.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -11,11 +11,5 @@
     "preferences",
     "system"
   ],
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "slate",
-      "shadow": "ground"
-    }
-  }
+  "layers": {}
 }

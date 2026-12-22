@@ -3,15 +3,9 @@
   "id": "settings/fingerprint",
   "family": "settings",
   "title": "Fingerprint",
-  "description": "Interleaved biometric ridges.",
+  "description": "Fingerprint on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "plum",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "fingerprint",

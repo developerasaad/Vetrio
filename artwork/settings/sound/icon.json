@@ -3,15 +3,9 @@
   "id": "settings/sound",
   "family": "settings",
   "title": "Sound",
-  "description": "A luminous audio waveform of rounded glass bars.",
+  "description": "Speaker and sound waves on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "crimson",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "sound",

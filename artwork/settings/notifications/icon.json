@@ -3,15 +3,9 @@
   "id": "settings/notifications",
   "family": "settings",
   "title": "Notifications",
-  "description": "A porcelain bell with a gold indicator.",
+  "description": "A white bell with a separate clapper.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "crimson",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "notifications",

@@ -93,3 +93,12 @@ are unchanged.
 Defer additional enclosure variants, wearables, earbuds, GPU, security
 key, microSD, dock and network switch until a consumer identifies them.
 Review encrypted and system volumes as roles separately from hardware.
+
+## Settings coverage
+
+The Tilanux SystemSettings source tree contained 30 page directories
+on 22 December 2026. All have existing mappings. The local Breeze
+inventory supplied Linux names for Screen Saver, Security, Firewall and
+Window Management. Screen Saver previously shared Wallpaper. Six new
+aliases and one corrected target bring the Linux map to 631 names.
+The four new tiles do not imply new pages in Tilanux.

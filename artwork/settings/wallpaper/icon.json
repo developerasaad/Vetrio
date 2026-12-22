@@ -3,18 +3,9 @@
   "id": "settings/wallpaper",
   "family": "settings",
   "title": "Wallpaper",
-  "description": "Landscape dusk tile framing layered mountain ridges and glowing horizon.",
+  "description": "Layered horizon on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
-    },
-    "subject": {
-      "preserveGeometryPaint": true
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "wallpaper",

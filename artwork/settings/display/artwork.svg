@@ -5,27 +5,39 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="opal" data-ref="geometry/optics.svg#opal"/>
-    <linearGradient id="alloy" data-ref="geometry/optics.svg#alloy"/>
-    <filter id="touch" data-ref="geometry/optics.svg#touch"/>
-    <clipPath id="field">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    <clipPath id="screen">
-      <rect x="48" y="67" width="160" height="102" rx="8" fill="#FFFFFF"/>
-    </clipPath>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#87D9FF" data-dark-stop-color="#54BAFC" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#4199FC" data-dark-stop-color="#2979D7" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#2B63E4" data-dark-stop-color="#194EB6" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".72"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity=".09"/>
+      <stop offset="1.0000" stop-color="#06172D" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#E0EFFF" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0.0000" stop-color="#163EB0" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#2694FF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#93EDFF" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
   </defs>
-  <g id="body">
-    <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-  </g>
-  <g clip-path="url(#field)">
-    <rect x="115" y="160" width="26" height="30" rx="3" fill="url(#alloy)"/>
-    <rect x="83" y="186" width="90" height="9" rx="4" fill="url(#opal)"/>
-    <g filter="url(#touch)">
-      <rect x="42" y="61" width="172" height="115" rx="13" fill="#111A2D"/>
-    </g>
-    <g clip-path="url(#screen)">
-      <g data-ref="geometry/horizon.svg#landscape" transform="translate(48 67) scale(.8 .85)"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" transform="translate(0 3)" filter="url(#shadow)" fill="#10213D" opacity=".2"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+  <g id="symbol">
+    <g transform="translate(128 128) scale(0.91) translate(-128 -128)">
+      <rect x="103" y="162" width="50" height="28" rx="4" fill="url(#white)" opacity="1"/>
+      <rect x="82" y="185" width="92" height="11" rx="5" fill="#FFFFFF" opacity="1"/>
+      <rect x="44" y="62" width="168" height="112" rx="15" fill="url(#white)" opacity="1"/>
+      <rect x="53" y="71" width="150" height="90" rx="8" fill="url(#sky)" opacity="1"/>
+      <path d="M53 145Q80 109 125 116T203 92V153Q203 161 195 161H61Q53 161 53 153Z" fill="#1242B9" opacity="0.67"/>
     </g>
   </g>
 </svg>

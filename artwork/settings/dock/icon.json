@@ -3,15 +3,9 @@
   "id": "settings/dock",
   "family": "settings",
   "title": "Dock",
-  "description": "An application shelf set against a blue desktop.",
+  "description": "A window above a three-item translucent dock.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "teal",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "dock",

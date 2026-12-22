@@ -50,10 +50,10 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 625 keys therefore
+desktop-specific names and symbolic aliases. The 631 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 359.
+The collection preserves the original 335 IDs and now contains 363.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
@@ -104,3 +104,24 @@ Select `opticalSize=compact` up to 32 px. For example, the headset
 exports include `svg/device/headset--compact.svg` and
 `svg/device/headset--compact--dark.svg`. Compact PNGs are available
 at 16, 22, 24 and 32 px in both appearances.
+
+## Settings
+
+Use the 41 Settings tiles for preference pages. A launcher uses
+`application/system-settings`. A sidebar uses the page ID, for example
+`svg/settings/display.svg` or `svg/settings/display--dark.svg`.
+The 30 Tilanux page mappings remain unchanged.
+
+| Linux name | Page |
+| --- | --- |
+| `preferences-desktop-screensaver` | `settings/screensaver` |
+| `preferences-desktop-wallpaper` | `settings/wallpaper` |
+| `preferences-security` | `settings/security` |
+| `preferences-security-firewall` | `settings/firewall` |
+| `preferences-system-windows`, `preferences-system-windows-behavior` | `settings/windows` |
+| `preferences-desktop-touchscreen` | `settings/touchscreen` |
+| `preferences-desktop-gestures-screenedges` | `settings/hotcorners` |
+
+Refresh the Linux name map with the assets. Older versions mapped
+Screen Saver to Wallpaper. Privacy retains the open hand, while Security
+uses a checked shield and VPN uses a lock.

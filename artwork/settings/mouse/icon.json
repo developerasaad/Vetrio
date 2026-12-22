@@ -3,15 +3,9 @@
   "id": "settings/mouse",
   "family": "settings",
   "title": "Mouse",
-  "description": "A porcelain mouse with a recessed scroll wheel.",
+  "description": "Mouse on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "slate",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "mouse",

@@ -3,15 +3,9 @@
   "id": "settings/software-update",
   "family": "settings",
   "title": "Software Update",
-  "description": "Two curved arrows in continuous rotation.",
+  "description": "An upward installation arrow within a circular progress ring.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "teal",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "update",

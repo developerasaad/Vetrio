@@ -3,15 +3,9 @@
   "id": "settings/about",
   "family": "settings",
   "title": "About Settings",
-  "description": "Information in a slim glass roundel.",
+  "description": "Information on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cobalt",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "about",

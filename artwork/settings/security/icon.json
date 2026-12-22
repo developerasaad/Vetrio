@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "settings/security",
+  "family": "settings",
+  "title": "Security",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "security",
+    "settings"
+  ],
+  "description": "Security on a rounded settings tile.",
+  "layers": {}
+}

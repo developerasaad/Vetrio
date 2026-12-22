@@ -3,15 +3,9 @@
   "id": "settings/cursor",
   "family": "settings",
   "title": "Cursor Theme",
-  "description": "A sharply cut pointer with a cyan reflection.",
+  "description": "Pointer on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "smoked-glass",
-      "palette": "graphite",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "cursor",

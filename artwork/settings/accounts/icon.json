@@ -3,15 +3,9 @@
   "id": "settings/accounts",
   "family": "settings",
   "title": "Accounts",
-  "description": "A profile on a translucent account card.",
+  "description": "User profile on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cobalt",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "accounts",

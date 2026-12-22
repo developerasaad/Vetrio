@@ -3,15 +3,9 @@
   "id": "settings/menubar",
   "family": "settings",
   "title": "Menu Bar",
-  "description": "An open menu beneath a white menu bar.",
+  "description": "Menu bar on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cerulean",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "menubar",

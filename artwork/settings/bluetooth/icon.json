@@ -3,15 +3,9 @@
   "id": "settings/bluetooth",
   "family": "settings",
   "title": "Bluetooth",
-  "description": "A folded Bluetooth rune with a translucent blue return.",
+  "description": "A continuous white Bluetooth rune.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cobalt",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "bluetooth",

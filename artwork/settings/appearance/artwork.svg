@@ -5,57 +5,29 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="app-day" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#EAF3FC"/>
-      <stop offset="0.6" stop-color="#D2E4F7"/>
-      <stop offset="1" stop-color="#A8CBEB"/>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#808EA8" data-dark-stop-color="#66738F" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#586886" data-dark-stop-color="#44526A" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#39496B" data-dark-stop-color="#303C53" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="app-night" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1E2845"/>
-      <stop offset="0.6" stop-color="#172038"/>
-      <stop offset="1" stop-color="#0E1426"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity=".72"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity=".09"/>
+      <stop offset="1.0000" stop-color="#06172D" stop-opacity=".18"/>
     </linearGradient>
-    <linearGradient id="app-sun" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFE084"/>
-      <stop offset="1" stop-color="#EBA134"/>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5000" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#E0EFFF" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="app-moon" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F7FAFF"/>
-      <stop offset="1" stop-color="#C4D4EE"/>
-    </linearGradient>
-    <clipPath id="app-tile-clip">
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
-    </clipPath>
-    <filter id="app-sh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
-      <feOffset in="b" dx="0" dy="5.5" result="ob"/>
-      <feFlood flood-color="#0A101A" flood-opacity="0.18" result="c"/>
-      <feComposite in="c" in2="ob" operator="in" result="sh"/>
-      <feMerge>
-        <feMergeNode in="sh"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="3.5"/>
     </filter>
   </defs>
-  <!-- Split daylight/midnight architectural tile -->
-  <g id="body" filter="url(#app-sh)">
-    <g clip-path="url(#app-tile-clip)">
-      <!-- Left luminous daylight hemisphere -->
-      <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#app-day)"/>
-      <path d="M 24.358,166.011 C 63.227,149.352 93.209,155.284 120,166 L 231.224,174.827 C 229.917,195.425 226.41,207.59 217,217 C 202,232 180,232 128,232 C 76,232 54,232 39,217 C 28.32,206.32 25.244,192.091 24.358,166.011 Z" fill="#89B6E0" fill-opacity="0.62"/>
-      <!-- Sculpted golden sun with crisp halo -->
-      <circle cx="76" cy="106" r="30" fill="#FFD970" fill-opacity="0.34"/>
-      <circle cx="76" cy="106" r="20" fill="url(#app-sun)"/>
-      <!-- Right serene midnight hemisphere -->
-      <path d="M128 24C180 24 202 24 217 39C232 54 232 76 232 128C232 180 232 202 217 217C202 232 180 232 128 232Z" fill="url(#app-night)"/>
-      <path d="M128 166C158 154 192 148 230.9 168C229.8 191 227 207 217 217C202 232 180 232 128 232Z" fill="#0B1020" fill-opacity="0.65"/>
-      <!-- Crisp crescent moon & subtle pinpoint stars -->
-      <path d="M 187 90 A 20 20 0 1 0 202 120 A 16 16 0 1 1 187 90 Z" fill="url(#app-moon)"/>
-      <circle cx="162" cy="76" r="2.6" fill="#E8F0FF" fill-opacity="0.9"/>
-      <circle cx="202" cy="70" r="2" fill="#E8F0FF" fill-opacity="0.68"/>
-      <circle cx="156" cy="132" r="1.8" fill="#E8F0FF" fill-opacity="0.52"/>
-      <!-- Crisp center split seam -->
-      <line x1="128" y1="24" x2="128" y2="232" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5"/>
-    </g>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" transform="translate(0 3)" filter="url(#shadow)" fill="#10213D" opacity=".2"/>
+  <path data-ref="geometry/app-enclosure.svg#app-enclosure-shape" fill="url(#face)" stroke="url(#edge)" stroke-width="2"/>
+  <g id="symbol">
+    <circle cx="128" cy="128" r="77" fill="#FFFFFF" opacity="1"/>
+    <path d="M128 56A72 72 0 0 1 128 200Z" fill="#182337" opacity="1"/>
   </g>
 </svg>

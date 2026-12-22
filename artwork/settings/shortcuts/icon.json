@@ -3,15 +3,9 @@
   "id": "settings/shortcuts",
   "family": "settings",
   "title": "Keyboard Shortcuts",
-  "description": "Two linked rows of rounded keyboard loops.",
+  "description": "Keyboard command on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "shortcuts",

@@ -3,15 +3,9 @@
   "id": "settings/power",
   "family": "settings",
   "title": "Power",
-  "description": "A folded ivory lightning bolt.",
+  "description": "Power bolt on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "amber",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "power",

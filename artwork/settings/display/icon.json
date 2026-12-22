@@ -3,15 +3,9 @@
   "id": "settings/display",
   "family": "settings",
   "title": "Displays",
-  "description": "A thin silver stand supports a full spectrum display.",
+  "description": "A silver monitor with a blue swept screen.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "slate",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "display",

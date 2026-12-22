@@ -3,7 +3,7 @@
   "id": "settings/storage",
   "family": "settings",
   "title": "Storage",
-  "description": "Three volume levels with a highlighted upper surface.",
+  "description": "Storage drive on a rounded settings tile.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -11,11 +11,5 @@
     "preferences",
     "system"
   ],
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
-    }
-  }
+  "layers": {}
 }

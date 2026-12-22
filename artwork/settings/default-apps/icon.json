@@ -3,15 +3,9 @@
   "id": "settings/default-apps",
   "family": "settings",
   "title": "Default Apps",
-  "description": "Overlapping application cards with a selection mark.",
+  "description": "Selected application on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "indigo",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "default",

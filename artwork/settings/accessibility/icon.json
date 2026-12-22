@@ -3,15 +3,9 @@
   "id": "settings/accessibility",
   "family": "settings",
   "title": "Accessibility",
-  "description": "A figure with open arms inside a fine accessibility ring.",
+  "description": "Universal access on a rounded settings tile.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cerulean",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "accessibility",

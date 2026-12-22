@@ -250,8 +250,7 @@ def test_optimizer_keeps_gradient_stop_precision() -> None:
 def test_dial_index_spacing() -> None:
     from lxml import etree
 
-    for source in ("applications/clock/artwork.svg", "applications/clock/compact.svg",
-                   "settings/datetime/artwork.svg"):
+    for source in ("applications/clock/artwork.svg", "applications/clock/compact.svg"):
         doc = etree.parse(str(REPO_ROOT / "artwork" / source))
         hours = doc.xpath('//*[@id="hour-indices"]/*')
         assert [e.get("transform") for e in hours] == [
@@ -619,3 +618,29 @@ def test_device_aliases_and_storage_form_factor():
     assert names["display-projector"] == "device/projector"
     assert names["drive-harddisk-solidstate"] == "device/ssd"
     assert "device/m2-ssd" in icons
+
+
+def test_settings_lookup_boundaries():
+    icons = discover_icons(REPO_ROOT, load_design_system(REPO_ROOT))
+    maps = load_compatibility_maps(REPO_ROOT, icons)
+    linux = maps["linux-names.json"]["mappings"]
+    for name, subject in {
+        "desktop-screensaver": "screensaver",
+        "desktop-wallpaper": "wallpaper",
+        "security": "security",
+        "security-firewall": "firewall",
+        "system-privacy": "privacy",
+        "system-windows": "windows",
+        "system-windows-behavior": "windows",
+        "desktop-touchscreen": "touchscreen",
+        "desktop-gestures-screenedges": "hotcorners",
+    }.items():
+        assert linux["preferences-" + name] == "settings/" + subject
+
+
+def test_settings_dial_has_two_hands_meeting_at_center():
+    doc = etree.parse(str(REPO_ROOT / "artwork/settings/datetime/artwork.svg"))
+    symbol = doc.xpath('//*[@id="symbol"]')[0]
+    dial = symbol.find("{*}circle")
+    assert (dial.get("cx"), dial.get("cy")) == ("128", "128")
+    assert [path.get("d") for path in symbol.findall("{*}path")] == ["M128 82V128L163 148"]

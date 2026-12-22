@@ -3,7 +3,7 @@
   "id": "settings/location",
   "family": "settings",
   "title": "Location Services",
-  "description": "A north-east navigation arrow.",
+  "description": "Location arrow on a rounded settings tile.",
   "source": "artwork.svg",
   "provenance": "original",
   "keywords": [
@@ -11,11 +11,5 @@
     "preferences",
     "system"
   ],
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cerulean",
-      "shadow": "ground"
-    }
-  }
+  "layers": {}
 }

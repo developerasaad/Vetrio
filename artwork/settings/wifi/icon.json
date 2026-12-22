@@ -3,15 +3,9 @@
   "id": "settings/wifi",
   "family": "settings",
   "title": "Wi-Fi Settings",
-  "description": "Three translucent wireless arcs and a bright central emitter.",
+  "description": "Three concentric bands above a circular emitter.",
   "source": "artwork.svg",
-  "layers": {
-    "body": {
-      "material": "clear-glass",
-      "palette": "cerulean",
-      "shadow": "ground"
-    }
-  },
+  "layers": {},
   "provenance": "original",
   "keywords": [
     "wifi",
