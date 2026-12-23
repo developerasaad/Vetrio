@@ -161,6 +161,9 @@ python3 -m venv .venv
 .venv/bin/pip install --no-build-isolation --no-deps -e .
 ```
 
+If you installed Vetrio before the move to `engine/`, rerun the CMake steps
+and the editable install command above to refresh the source paths.
+
 Optional external tools: `rsvg-convert` (librsvg, cross-renderer comparison)
 and `webpinfo` (libwebp, WebP verification); the pipeline skips those checks
 when the tools are absent.
@@ -194,15 +197,14 @@ byte sizes for every artifact.
 
 ## Layout
 
-- `core/` — C++20 compositor used only during [raster export](docs/pipeline.md#native-composition).
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
 - `artwork/` — SVG sources and descriptors (592 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
-- `pipeline/` — the offline production pipeline (composition, optimization,
-  exporters, validation, previews, CLI).
-- `tests/` — integration and invariant tests.
+- `engine/core/` — C++20 compositor for [offline raster export](docs/pipeline.md#native-composition).
+- `engine/pipeline/` — Python CLI, composition, optimization, export and validation.
+- `engine/tests/` — native CTest cases and Python integration tests.
 - `docs/` — public technical documentation.
 - `.github/workflows/build.yml` — CI build, validation and artifact upload.
 

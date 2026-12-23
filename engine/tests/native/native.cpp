@@ -1,7 +1,7 @@
 // Copyright (c) 2026 Asaad Khan
 // Author: Asaad Khan
 // SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
-#include "../src/export.hpp"
+#include "export.hpp"
 #include <vector>
 #include <cstring>
 #include <future>

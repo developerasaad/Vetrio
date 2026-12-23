@@ -30,8 +30,10 @@ dev = [
 vetrio = "pipeline.cli:main"
 
 [tool.setuptools.packages.find]
+where = ["engine"]
 include = ["pipeline*"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["engine/tests/python"]
+pythonpath = ["engine"]
 addopts = "-q"

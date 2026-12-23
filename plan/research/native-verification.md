@@ -454,3 +454,11 @@ After consolidating catalogue records and PNG cache handling, rebuilt 11 icons
 across all ten families. All 167 files and their catalogue records matched the
 previous export across SVG, PNG, ICO, ICNS and WebP. Checked Activity Monitor
 and Notes at 128 px in both appearances. The Python and native suites passed.
+
+### Engine directory move
+
+Built the compositor and installed the editable CLI from the repository root.
+CTest and 58 Python tests passed. Validation covered 592 icons, 2,015 selections
+and three lookup maps. Re-exported the eight icons in the Default and Dark
+review sheet. All 167 files and their catalogue records matched the pre-move
+export across SVG, PNG, ICO, ICNS and WebP.

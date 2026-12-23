@@ -10,7 +10,7 @@ from PIL import Image
 from pipeline._native import compose
 from pipeline.build import build_all
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 
 
 @pytest.mark.parametrize("material", ["glass", "satin", "frost"])

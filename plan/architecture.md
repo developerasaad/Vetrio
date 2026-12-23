@@ -15,8 +15,8 @@ records the first two phases. The following contracts govern subsequent work.
 | --- | --- |
 | artwork | Original SVG and descriptors. Choose silhouette, depth order, palette, state and optical variants. |
 | design | Versioned geometry, palette, light direction and material recipes. Keep values out of adapters. |
-| core | Composite authored RGBA8 layers for offline raster exports. |
-| pipeline | Resolve aliases, appearances, states, optical size and direction. Assemble vector geometry and drive exports, staging, integrity checks and previews. |
+| `engine/core/` | Composite authored RGBA8 layers for offline raster exports. |
+| `engine/pipeline/` | Resolve aliases, appearances, states, optical size and direction. Assemble vector geometry and drive exports, staging, integrity checks and previews. |
 | host | Load stock exports and lay out original application icons independently. |
 
 ## Offline composition

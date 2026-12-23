@@ -13,7 +13,11 @@ architecture, the exports and the validation it performs.
 
 ## Modules
 
-The `pipeline` package is organized by responsibility:
+The Python package lives in `engine/pipeline/`. Its import name remains `pipeline`.
+CMake builds the compositor in `engine/core/` from the repository root.
+CTest runs `engine/tests/native/` and pytest discovers `engine/tests/python/`.
+
+The Python modules have the following responsibilities.
 
 - `catalogue.py` — loads and validates the design system (families,
   appearances, materials, palettes, lighting), discovers icon descriptors,
@@ -100,7 +104,7 @@ document and its checksum. The external checksum covers the ZIP itself.
 Build the private compositor with CMake before the full collection. The composer
 resolves local resources and appearance once and emits standalone vectors.
 For a sampled surface it also supplies ordered planes with local definitions.
-resvg rasterizes the geometry. `pipeline/_native.py` passes tightly packed RGBA8 layers to
+resvg rasterizes the geometry. `engine/pipeline/_native.py` passes tightly packed RGBA8 layers to
 `build/libvetrio_export.so`. This module has no installation target. The core computes transmission, contact shading,
 frost and directional edges. Unmarked illustrations and symbols use the
 portable master directly. Folders use the shared authored panel and export the full PNG size

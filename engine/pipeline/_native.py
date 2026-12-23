@@ -14,7 +14,7 @@ class _Layer(c.Structure):
 
 @lru_cache(maxsize=1)
 def library():
-    path = Path(__file__).resolve().parents[1] / "build/libvetrio_export.so"
+    path = Path(__file__).resolve().parents[2] / "build/libvetrio_export.so"
     lib = c.CDLL(str(path))
     lib.vetrio_get_design_hash.restype = c.c_char_p
     lib.vetrio_compose.argtypes = [c.POINTER(_Layer), c.c_uint32, c.c_uint32, c.c_uint32, c.c_void_p]
