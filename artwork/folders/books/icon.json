@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/books",
+  "family": "folder",
+  "title": "Books Folder",
+  "description": "Two open pages with a clear central gutter.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "books",
+    "folder"
+  ]
+}

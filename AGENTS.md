@@ -12,6 +12,8 @@ branch, pending changes, source and tests. Resume the recorded work without
 repeating completed batches. Use English and preserve authentic notices.
 
 For stock icon work use the [repository skill](.agents/skills/vetrio-icons/SKILL.md).
+For folders, use the [drawing guide](docs/folders.md) and
+[lookup decisions](docs/folder-plan.md).
 For devices, read [Drawing devices](docs/devices.md) and the
 [device lookup decisions](docs/device-plan.md).
 For menu bar work, read [Drawing status symbols](docs/status.md) and

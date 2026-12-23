@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/saved-search",
+  "family": "folder",
+  "title": "Saved Search Folder",
+  "description": "A magnifying glass for a saved query.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "saved-search",
+    "folder"
+  ]
+}

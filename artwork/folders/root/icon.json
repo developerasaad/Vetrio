@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/root",
+  "family": "folder",
+  "title": "Root Folder",
+  "description": "A single parent above a branched directory tree.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "root",
+    "folder"
+  ]
+}

@@ -10,5 +10,20 @@
     "locked",
     "folder"
   ],
-  "layers": {}
+  "layers": {},
+  "defaultState": "default",
+  "states": {
+    "default": {
+      "description": "Closed shackle.",
+      "hideLayers": [
+        "unlocked"
+      ]
+    },
+    "unlocked": {
+      "description": "Open shackle.",
+      "hideLayers": [
+        "mark"
+      ]
+    }
+  }
 }

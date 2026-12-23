@@ -50,10 +50,10 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 1,277 keys therefore
+desktop-specific names and symbolic aliases. The 1,303 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 538.
+The collection preserves the original 335 IDs and now contains 550.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
@@ -174,6 +174,15 @@ For small Dark documents select `opticalSize=compact` with
 Regular captions describe the family. For example, `SHEET` covers multiple
 spreadsheet formats. Use the filename or MIME data for the exact extension.
 Compact drawings omit the caption in both appearances.
+
+## Folders and places
+
+Use `folder/folder` for ordinary directories. The `open`, `drag-accept` and
+`important` states share that ID. Use `folder/locked` with `unlocked` for
+an open shackle. The original paths remain `folder.svg` and `locked.svg`.
+For example, the Dark drop target is `svg/folder/folder--drag-accept--dark.svg`.
+Both appearances have PNGs at 16, 24, 32, 48, 64, 128 and 256 px.
+See [folder lookups](folder-plan.md) for all 12 additions.
 
 ## Device lookup
 

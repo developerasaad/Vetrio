@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/database",
+  "family": "folder",
+  "title": "Database Folder",
+  "description": "Three layers of a cylindrical database.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "database",
+    "folder"
+  ]
+}

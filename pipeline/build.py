@@ -159,9 +159,11 @@ def _process_icon(
                 needed.update((128, 256))
         if "png" in formats:
             png_sizes = icon.png_sizes or family.default_png_sizes
-            # Emit all configured sizes for default base; 128/24 for alternate appearances to stay purposeful.
+            # Folder grids use the same sizes in both appearances.
             if resolved.optical_size == "compact":
                 target_sizes = (10, 12, 14) if icon.family == "action" else (16, 22, 24, 32)
+            elif icon.family == "folder":
+                target_sizes = png_sizes
             elif resolved.appearance != "default" or resolved.rtl:
                 target_sizes = (128,) if family.kind == "illustrative" else (24,)
             else:

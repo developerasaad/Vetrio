@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/design",
+  "family": "folder",
+  "title": "Design Folder",
+  "description": "A fountain pen nib with an open ink channel.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "design",
+    "folder"
+  ]
+}

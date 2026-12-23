@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 538 canonical concepts. Each family is defined in
+Ten families cover the 550 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -181,7 +181,7 @@ the compact master and keep supports visible in both appearances.
 
 ## Folders
 
-All 19 folders share the blue tab, two narrow sheet edges, front panel
+All 31 closed folders share the blue tab, two narrow sheet edges, front panel
 and shadow in [folder-body.svg](../design/geometry/folder-body.svg).
 Keep these surfaces together when changing the family. The plain folder
 has no mark. Special folders use a recessed symbol on the same blue face.
@@ -192,7 +192,8 @@ and ink paths aligned when editing a symbol. Review the opening and
 the symbol at 24 px as well as 128 px on both backgrounds.
 
 Use `svg/folder/music.svg` for Default and `svg/folder/music--dark.svg`
-for Dark. The same suffix works for every folder.
+for Dark. The same suffix works for every folder. See the
+[folder guide](folders.md) for open geometry and review sizes.
 
 ## Application categories
 

@@ -1,0 +1,21 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g id="mark" transform="translate(128 148) scale(1.06)">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity=".76" fill="#D6F4FF" data-dark-fill="#D6F4FF">
+        <path fill-rule="evenodd" d="M-29 -22H29L0 0ZM-33 -16L-4 6Q0 9 4 6L33 -16V15Q33 22 26 22H-26Q-33 22 -33 15Z"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity=".76" fill="#004A99" data-dark-fill="#001C51">
+        <path fill-rule="evenodd" d="M-29 -22H29L0 0ZM-33 -16L-4 6Q0 9 4 6L33 -16V15Q33 22 26 22H-26Q-33 22 -33 15Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

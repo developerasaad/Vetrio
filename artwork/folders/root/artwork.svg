@@ -1,0 +1,29 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g id="mark" transform="translate(128 148) scale(1.06)">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity=".76" fill="#D6F4FF" data-dark-fill="#D6F4FF">
+        <path fill="none" stroke="#D6F4FF" data-dark-stroke="#D6F4FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" d="M0 -14V14M-24 14V0H24V14"/>
+        <rect x="-11" y="-29" width="22" height="17" rx="4"/>
+        <rect x="-33" y="12" width="18" height="16" rx="4"/>
+        <rect x="-9" y="12" width="18" height="16" rx="4"/>
+        <rect x="15" y="12" width="18" height="16" rx="4"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity=".76" fill="#004A99" data-dark-fill="#001C51">
+        <path fill="none" stroke="#004A99" data-dark-stroke="#001C51" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" d="M0 -14V14M-24 14V0H24V14"/>
+        <rect x="-11" y="-29" width="22" height="17" rx="4"/>
+        <rect x="-33" y="12" width="18" height="16" rx="4"/>
+        <rect x="-9" y="12" width="18" height="16" rx="4"/>
+        <rect x="15" y="12" width="18" height="16" rx="4"/>
+      </g>
+    </g>
+  </g>
+</svg>

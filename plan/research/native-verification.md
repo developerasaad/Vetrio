@@ -383,3 +383,12 @@ contrast on supports and replaced the wireless printer badge with a
 network diagram. Compared the ten integrated studies with their approved
 SVGs using resvg at 48, 128 and 256 px and compact 16, 22, 24 and 32 px.
 All 140 comparisons matched. Live Tilanux verification remains pending.
+
+## Folder expansion after v3.0.6
+
+Compared the 19 original folders against c11fac6. All 152 existing PNGs
+and 36 of 38 SVGs matched byte for byte. Both plain folder SVGs gained
+a layer ID for state selection. Their renders matched at 16, 24, 32, 128
+and 256 px. Inspected all 35 drawings in both appearances at 128, 32, 24
+and 16 px. Verified checksums for 70 SVGs and 490 PNGs. This review used
+exported assets. Live file manager verification remains pending.

@@ -99,7 +99,8 @@ For a sampled surface it also supplies ordered planes with local definitions.
 resvg rasterizes the geometry. The Python binding passes those layers to
 `vetrio_render_layers`. The core computes transmission, contact shading,
 frost and directional edges. Unmarked illustrations and symbols use the
-portable master directly. Folder fronts inherit frost from their binding.
+portable master directly. Folders use the shared authored panel and export the full PNG size
+range in both appearances.
 Standalone SVGs and vector preview sheets omit sampled optics.
 
 The production cache supplies native PNGs to all requested container sizes,

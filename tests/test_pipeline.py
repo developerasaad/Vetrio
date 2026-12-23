@@ -828,3 +828,25 @@ def test_device_variants_keep_base_paths_and_compact_exports(tmp_path, name, sta
                 assert (directory / f"{compact}.png").read_bytes() == expected
                 if not suffix and size in design.families["device"].default_png_sizes:
                     assert (directory / f"{stem}.png").read_bytes() == expected
+
+
+def test_folder_states_and_dark_sizes(tmp_path):
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    names = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    assert names["folder-saved-search"] == "folder/saved-search"
+    assert names["folder-bookmark"] == "folder/favorites"
+    assert names["folder-private"] == "folder/locked"
+    states = {"folder": ("open", "drag-accept", "important"), "locked": ("unlocked",)}
+    out = tmp_path / "folders"
+    build_all(REPO_ROOT, out, icon_ids=[f"folder/{k}" for k in states],
+              formats=("svg", "png"), with_previews=False)
+    for name, variants in states.items():
+        for state in variants:
+            assert names[f"folder-{state}"] == {"id": f"folder/{name}", "state": state}
+        for stem in [name, *(f"{name}--{v}" for v in variants)]:
+            for suffix in ("", "--dark"):
+                svg = (out / "svg/folder" / f"{stem}{suffix}.svg").read_bytes()
+                for size in design.families["folder"].default_png_sizes:
+                    png = out / "png" / str(size) / "folder" / f"{stem}{suffix}.png"
+                    assert png.read_bytes() == render_png_bytes(svg, size)

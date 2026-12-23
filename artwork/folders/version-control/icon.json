@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/version-control",
+  "family": "folder",
+  "title": "Version Control Folder",
+  "description": "Two branches with three connected commits.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "version-control",
+    "folder"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/temporary",
+  "family": "folder",
+  "title": "Temporary Folder",
+  "description": "An hourglass with a narrow waist.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "temporary",
+    "folder"
+  ]
+}

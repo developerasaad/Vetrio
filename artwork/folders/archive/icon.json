@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/archive",
+  "family": "folder",
+  "title": "Archive Folder",
+  "description": "A lidded archive box with a label slot.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "archive",
+    "folder"
+  ]
+}

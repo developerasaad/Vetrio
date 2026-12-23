@@ -1,0 +1,23 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs data-ref="geometry/folder-body.svg#folder-paints"/>
+  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g id="mark" transform="translate(128 148) scale(1.06)">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity=".76" fill="#D6F4FF" data-dark-fill="#D6F4FF">
+        <path fill="none" stroke="#D6F4FF" data-dark-stroke="#D6F4FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M-12 -15V-21Q-12 -25 -8 -25H8Q12 -25 12 -21V-15"/>
+        <path fill-rule="evenodd" d="M-32 2V-9Q-32 -16 -25 -16H25Q32 -16 32 -9V2H6V-2H-6V2ZM-32 8H-6V13H6V8H32V19Q32 26 25 26H-25Q-32 26 -32 19Z"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity=".76" fill="#004A99" data-dark-fill="#001C51">
+        <path fill="none" stroke="#004A99" data-dark-stroke="#001C51" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M-12 -15V-21Q-12 -25 -8 -25H8Q12 -25 12 -21V-15"/>
+        <path fill-rule="evenodd" d="M-32 2V-9Q-32 -16 -25 -16H25Q32 -16 32 -9V2H6V-2H-6V2ZM-32 8H-6V13H6V8H32V19Q32 26 25 26H-25Q-32 26 -32 19Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

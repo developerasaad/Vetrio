@@ -11,5 +11,38 @@
     "folder",
     "directory",
     "place"
-  ]
+  ],
+  "defaultState": "default",
+  "states": {
+    "default": {
+      "description": "Closed folder.",
+      "hideLayers": [
+        "opened",
+        "drop",
+        "flag"
+      ]
+    },
+    "open": {
+      "description": "Open folder.",
+      "hideLayers": [
+        "closed",
+        "drop",
+        "flag"
+      ]
+    },
+    "drag-accept": {
+      "description": "Available drop target.",
+      "hideLayers": [
+        "closed",
+        "flag"
+      ]
+    },
+    "important": {
+      "description": "Flagged folder.",
+      "hideLayers": [
+        "opened",
+        "drop"
+      ]
+    }
+  }
 }

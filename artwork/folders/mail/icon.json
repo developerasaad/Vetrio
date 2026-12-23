@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/mail",
+  "family": "folder",
+  "title": "Mail Folder",
+  "description": "A closed envelope with a recessed flap.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "mail",
+    "folder"
+  ]
+}

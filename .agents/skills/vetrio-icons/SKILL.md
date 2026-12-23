@@ -17,6 +17,10 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 2. Read [the visual system](../../../docs/design.md) and the relevant
    section of [coverage](../../../docs/coverage.md). Inspect current
    descriptors, source drawings and mappings before proposing a new ID.
+   For folders, read the [drawing guide](../../../docs/folders.md) and
+   [lookup decisions](../../../docs/folder-plan.md). Compare ordinary
+   requests with the previous exports and review each new state in both
+   appearances at grid and list sizes.
    For devices, use the [ten references](../../../docs/devices.md) and
    [lookup decisions](../../../docs/device-plan.md). Identify the nearest
    competing silhouette. Compare each state in Default and Dark at regular

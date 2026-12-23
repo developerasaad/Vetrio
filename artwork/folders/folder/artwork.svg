@@ -5,5 +5,39 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs data-ref="geometry/folder-body.svg#folder-paints"/>
-  <g data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g id="closed" data-ref="geometry/folder-body.svg#folder-panel"/>
+  <g id="opened">
+    <path d="M12 129Q9 107 32 107H224Q247 107 244 129L232 198Q229 219 208 219H48Q27 219 24 198Z" transform="translate(0 6)" fill="#0B345F" opacity=".24" filter="url(#lift)" data-dark-fill="#0B345F"/>
+    <path d="M22 190V59Q22 37 44 37H91C110 37 109 56 128 56H212Q234 56 234 78V190Z" fill="url(#back)" stroke="#318EDA" data-dark-stroke="#357CC1"/>
+    <rect x="29" y="69" width="198" height="66" rx="14" fill="#E1F6FF" data-dark-fill="#93BEDD"/>
+    <rect x="26" y="85" width="204" height="66" rx="15" fill="#B3DFF9" data-dark-fill="#558FC7"/>
+    <path d="M12 129Q9 107 32 107H224Q247 107 244 129L232 198Q229 219 208 219H48Q27 219 24 198Z" fill="url(#face)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M12 129Q9 107 32 107H224Q247 107 244 129L232 198Q229 219 208 219H48Q27 219 24 198Z" fill="url(#glow)"/>
+  </g>
+  <g id="drop" transform="translate(128 162) scale(1.06)">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity=".76" fill="#D6F4FF" data-dark-fill="#D6F4FF">
+        <path fill="none" stroke="#D6F4FF" data-dark-stroke="#D6F4FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M0 -25V9M-15 -6L0 9L15 -6M-26 7V21H26V7"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity=".76" fill="#004A99" data-dark-fill="#001C51">
+        <path fill="none" stroke="#004A99" data-dark-stroke="#001C51" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M0 -25V9M-15 -6L0 9L15 -6M-26 7V21H26V7"/>
+      </g>
+    </g>
+  </g>
+  <g id="flag" transform="translate(128 148) scale(1.06)">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity=".76" fill="#D6F4FF" data-dark-fill="#D6F4FF">
+        <path fill="none" stroke="#D6F4FF" data-dark-stroke="#D6F4FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M-20 -25V27"/>
+        <path fill-rule="evenodd" d="M-20 -23Q-9 -31 4 -24Q15 -18 27 -25V5Q15 12 4 6Q-9 0 -20 8Z"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity=".76" fill="#004A99" data-dark-fill="#001C51">
+        <path fill="none" stroke="#004A99" data-dark-stroke="#001C51" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M-20 -25V27"/>
+        <path fill-rule="evenodd" d="M-20 -23Q-9 -31 4 -24Q15 -18 27 -25V5Q15 12 4 6Q-9 0 -20 8Z"/>
+      </g>
+    </g>
+  </g>
 </svg>

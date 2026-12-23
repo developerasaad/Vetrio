@@ -20,4 +20,18 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
       </g>
     </g>
   </g>
+  <g transform="translate(128 151) scale(1.06) translate(-128 -154)" id="unlocked">
+    <g transform="translate(0 1.8)" opacity=".49">
+      <g opacity=".76">
+        <path d="M112 151V136A16 16 0 0 1 144 136" fill="none" stroke="#D6F4FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#D6F4FF"/>
+        <path d="M106 148H150Q156 148 156 154V176Q156 182 150 182H106Q100 182 100 176V154Q100 148 106 148ZM128 155A7 7 0 0 0 124 168V175H132V168A7 7 0 0 0 128 155Z" fill="#D6F4FF" fill-rule="evenodd" data-dark-fill="#D6F4FF"/>
+      </g>
+    </g>
+    <g opacity=".92">
+      <g opacity=".76">
+        <path d="M112 151V136A16 16 0 0 1 144 136" fill="none" stroke="#004A99" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-dark-stroke="#001C51"/>
+        <path d="M106 148H150Q156 148 156 154V176Q156 182 150 182H106Q100 182 100 176V154Q100 148 106 148ZM128 155A7 7 0 0 0 124 168V175H132V168A7 7 0 0 0 128 155Z" fill="#004A99" fill-rule="evenodd" data-dark-fill="#001C51"/>
+      </g>
+    </g>
+  </g>
 </svg>

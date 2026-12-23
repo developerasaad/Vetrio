@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/games",
+  "family": "folder",
+  "title": "Games Folder",
+  "description": "A game controller with a cross and two buttons.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "games",
+    "folder"
+  ]
+}

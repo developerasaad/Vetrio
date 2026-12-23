@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/notes",
+  "family": "folder",
+  "title": "Notes Folder",
+  "description": "A square note with a turned lower corner.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "notes",
+    "folder"
+  ]
+}

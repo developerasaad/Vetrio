@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "folder/projects",
+  "family": "folder",
+  "title": "Projects Folder",
+  "description": "A briefcase with a raised handle and central clasp.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "projects",
+    "folder"
+  ]
+}
