@@ -239,14 +239,23 @@ raster appearance matters, use the PNG exports.
 
 ## License and contribution
 
-The [community license](LICENSE) permits non-commercial use of covered
-material subject to its terms. Commercial use requires written authorization
-from Asaad Khan. Upstream artwork retains its own terms. Keep the
-[third-party notices](THIRD_PARTY_NOTICES.md) and applicable licenses
-with distributions. Names and marks belong to their respective owners.
-No endorsement or trademark license is implied. Contributions are
-accepted under the terms in [CONTRIBUTING.md](CONTRIBUTING.md), which grant
-the project rights to distribute and commercially license accepted work
-without taking contributors' copyright. The pipeline's build-time
-dependencies (lxml, Pillow, icnsutil, resvg-py) remain under their own
-licenses, itemized in [NOTICE](NOTICE).
+Vetrio is source-available. The [Community License](LICENSE) permits
+personal and non-commercial use under its terms. Commercial use requires
+prior written authorization from Asaad Khan.
+
+Contributors who make [substantive improvements](CONTRIBUTING.md#qualifying-contributions)
+can earn a [royalty-free commercial grant](CONTRIBUTOR_GRANT.md) for
+qualifying open-source end products only. **Proprietary commercial use
+requires a separate written agreement and royalties, even for contributors.**
+Publishing source alone does not grant commercial rights.
+
+A single significant fix can qualify. Documentation-only edits and routine
+maintenance do not. Commercial rights under the grant begin on its
+effective date. For other commercial uses, see [commercial licensing](COMMERCIAL_LICENSE.md).
+
+Contributors retain their copyright and give the project permission to
+distribute and commercially license their work under the
+[contribution terms](CONTRIBUTING.md#contribution-terms). Keep the
+[third-party notices](THIRD_PARTY_NOTICES.md) and applicable licenses with
+distributions. Dependencies retain their own terms as listed in [NOTICE](NOTICE).
+No trademark rights or endorsement are implied.

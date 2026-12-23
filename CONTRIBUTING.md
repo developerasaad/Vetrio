@@ -15,8 +15,8 @@ once accepted, and the licensing terms that apply.
 Original Vetrio work is distributed under the Vetrio Community License 1.0
 (`LicenseRef-Vetrio-Community-1.0`). The license permits personal and
 non-commercial use, study, modification and non-commercial redistribution of
-that work. Commercial use requires separate written
-authorization from the copyright holder; see `COMMERCIAL_LICENSE.md`.
+that work. See [commercial licensing](COMMERCIAL_LICENSE.md) before
+using Vetrio commercially.
 
 ### Contribution terms
 
@@ -33,6 +33,58 @@ copyright ownership of your contribution.
 You must have authority to grant these rights for your own work. Identify
 any material owned by others separately. Preserve its notices and document
 permission before submitting files.
+
+The rights you grant on submission are independent of any commercial
+rights you later receive. If you worked for an employer or client, confirm
+who owns the work and whether you have permission to submit it.
+
+## Qualifying contributions
+
+A contributor who materially improves Vetrio can earn a
+[royalty-free commercial grant](CONTRIBUTOR_GRANT.md) for qualifying
+open-source end products only. Proprietary commercial use still requires
+a separate written agreement and royalties. This distinction concerns
+your use of Vetrio in an end product. It does not change the contribution
+terms above.
+
+Asaad Khan decides eligibility after merge. A merge alone never grants
+commercial rights.
+
+The test is what changed for users or maintainers. One well-targeted fix
+can qualify. For example, a short change that prevents clipping across an
+entire family of exported icons may have more value than hundreds of
+regenerated files. Related contributions can be assessed together.
+
+Work that can qualify includes original artwork that meets the design
+standard, substantial optical or accessibility improvements, reproducible
+bug fixes, native rendering or export features, meaningful compatibility
+work, measured performance improvements, regression tests that expose
+real failures and significant improvements to build reliability.
+
+README or documentation-only edits, comments, formatting, spelling,
+cosmetic refactors, mechanical renames, routine dependency updates,
+trivial aliases and generated output alone do not qualify. Neither do
+issues, suggestions, stars, forks, donations or promotion. Repetition,
+duplication or splitting a change into several requests earns no extra
+credit. Deliberately introducing a problem and then fixing it does not
+qualify. Documentation that accompanies substantive work is welcome.
+
+AI-assisted work is assessed on the same basis. You must understand and
+verify the result and have authority to grant the required rights.
+
+### Requesting a grant
+
+1. Link the merged work and explain the improvement. A before-and-after
+   image, failing test or benchmark can make the result clear. You may
+   request review on the pull request or through the
+   [licensing contact](COMMERCIAL_LICENSE.md#contact).
+2. Asaad Khan reviews the work. If he confirms eligibility,
+   the standard grant is available without further price negotiation.
+   Identify the intended licensee privately. An employer or sponsor seeking
+   organizational rights requires a separate assessment.
+3. Complete and sign the private record with Asaad Khan. Keep the signed
+   record and a copy of its terms. A merge, label or eligibility decision
+   alone does not authorize commercial use.
 
 ## Choose the right workflow
 

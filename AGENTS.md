@@ -41,3 +41,13 @@ the actual affected exports. Preserve unaffected assets. Report skipped
 checks and deferred identities. Record evidence in the existing research
 file and keep the tracker short. Tests cannot authorize use, approve
 visual design or authorize publication. No automatic release or OS changes.
+
+## Commercial grants
+
+Only Asaad Khan may decide eligibility and issue a
+[contributor grant](CONTRIBUTOR_GRANT.md). Agents must not award,
+sign, revoke or promise a grant, apply grant status labels or treat a
+merge as authorization. Keep signed records and private details out of
+the repository, logs, issue threads and build outputs. Contributor
+grants cover qualifying open-source end products only. Proprietary
+commercial use requires separate written permission and royalties.

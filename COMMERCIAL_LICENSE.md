@@ -5,65 +5,63 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio Commercial Licensing
 
-Vetrio is a source-available icon design system and asset library by Asaad
-Khan. Original Vetrio material is distributed under the Vetrio Community License 1.0
-(`LicenseRef-Vetrio-Community-1.0`), which permits personal, non-commercial
-use, study, modification and non-commercial redistribution of the collection
-and pipeline. Commercial rights are not granted by that license.
+Vetrio is source-available. The [Vetrio Community License 1.0](LICENSE)
+permits personal and non-commercial use under its terms. Before using
+Vetrio commercially, obtain written authorization from Asaad Khan.
 
-## When a commercial license is required
+## Contributor grants
 
-A prior written authorization from the copyright holder is required before
-any of the following:
+If your [merged contribution qualifies](CONTRIBUTING.md#qualifying-contributions),
+you may obtain a [Contributor Commercial Grant](CONTRIBUTOR_GRANT.md)
+without a fee or royalty. The signed grant covers the named licensees
+and specified material, including later public releases within its scope.
+It allows any number of [qualifying open-source products](CONTRIBUTOR_GRANT.md#which-products-qualify).
 
-- Using the Vetrio pipeline in support of commercial activity.
-- Using Vetrio icons, artwork, design definitions or generated assets in a
-  commercial product, service or offering.
-- Integrating Vetrio assets into software, hardware, documentation or media
-  that is sold, licensed for a fee or used for commercial advantage.
-- Redistributing original or modified Vetrio assets commercially, including
-  bundling them with paid products or offering them in a marketplace.
-- Selling original or derivative Vetrio assets, or licensing them to third
-  parties for a fee.
+You may charge for those products, hosting and support. The grant does
+not cover a proprietary edition, even if it shares code with a qualifying
+edition. Making source public alone does not authorize commercial use.
 
-Study, evaluation, teaching and research must meet the non-commercial
-conditions in [LICENSE](LICENSE). Internal use can still be commercial.
+## Negotiated licenses
 
-## Scope of commercial terms
+**Proprietary commercial use requires a separate signed agreement and
+royalties, even for contributors.** This includes using the pipeline to
+develop a proprietary product. Agree on the royalty rate, calculation
+basis, reporting and payment schedule before commercial use begins.
+There is no published rate. Payment alone does not confer permission.
 
-Commercial licenses are granted individually. Each agreement is negotiated
-for the licensee's specific situation and may cover:
+For other commercial uses outside an effective grant, request a license
+for the specific use. Fees or royalties may apply. The agreement identifies
+the licensee, material, permitted uses, distribution channels, territory,
+duration and notice requirements. Standalone commercial resale and broader
+sublicensing require express permission.
 
-- The licensed material (for example the complete collection, a family or a
-  subset of icons).
-- The field of use and distribution channel.
-- Territory and term.
-- Attribution, modification and redistribution terms applicable to the
-  licensed material, which may differ from the community license.
+## When to request permission
 
-No standard pricing schedule is published. Terms are agreed case by case
-between the licensee and the copyright holder.
+Obtain authorization before using Vetrio commercially in a product,
+service, hardware interface, document or media production. This includes
+internal use in revenue-generating operations, commercial redistribution
+of modified assets and commercial use of the pipeline. If you already
+hold an agreement, check its scope before starting a new use. Existing
+signed agreements remain subject to their own terms.
 
 ## Not covered
 
 Asaad Khan can license only the Vetrio rights he holds or can sublicense.
-The following remain outside that grant.
+The following remain outside Vetrio’s licensing terms.
 
 - Upstream artwork, trademarks and endorsements. Check the
   [asset notices](THIRD_PARTY_NOTICES.md) and [licensing guide](docs/licensing.md)
   separately, including when the mark appears inside a Vetrio enclosure.
-
 - Independently created artwork produced with the Vetrio pipeline. Such work
-  belongs to its author, and using the pipeline commercially is the only
-  aspect that falls under licensing.
+  belongs to its author. Commercial use of the pipeline itself still
+  requires permission under section 6 of the Community License.
 - Third-party dependencies used to build Vetrio, which remain governed by
   their own licenses and copyright notices. See `NOTICE` for the list.
 
 ## Contact
 
-Commercial licensing inquiries can be raised through the public channels of
-the Vetrio repository (https://github.com/developerasaad/Vetrio), such as a
-repository issue or another contact route the copyright holder makes
-available there. Use a subject line that identifies the inquiry as a
-licensing matter and describes the intended use, so the request can be
-routed appropriately.
+Open a [licensing inquiry](https://github.com/developerasaad/Vetrio/issues)
+or use a private contact route published by Asaad Khan. Give a short
+description of the intended use or link to the relevant contribution.
+Request a private channel before sharing legal names, signatures,
+contract terms or confidential product information.

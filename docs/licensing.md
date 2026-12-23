@@ -22,6 +22,53 @@ pipeline, needs [written authorization](../COMMERCIAL_LICENSE.md). Sections
 trademarks. A Vetrio agreement grants no additional rights over upstream work.
 A standalone SVG renders on its own. Redistribution can require other files.
 
+## Applying a contributor grant
+
+Check the licensee, covered revisions and effective date in the signed
+[grant](../CONTRIBUTOR_GRANT.md). The public form is a template. Keep
+the signed record out of repositories, release archives and issue threads.
+
+| Intended use | How the standard grant applies |
+| --- | --- |
+| Sell a qualifying open-source application or Linux distribution | Include the assets needed by the product and retain notices. |
+| Deliver a qualifying open-source product to a client | Pass on the product permissions and limits in section 3. The client must publish source changes to keep using Vetrio commercially in a modified version. |
+| Use Vetrio at a startup | Both the named licensee and the open-source product conditions must be satisfied. |
+| Run an unchanged qualifying release on a private network | Private hosting is allowed. Keep the corresponding source public. |
+| Supply the same code under both open and proprietary terms | Copies supplied on proprietary terms require a separate royalty-bearing agreement. |
+| Sell a closed add-on as part of a paid edition | The edition requires a royalty-bearing agreement even if the add-on downloads separately. |
+| Ship an open community edition and a closed enterprise edition | Only the qualifying open edition can use the grant. The closed edition requires a separate royalty-bearing agreement. |
+| Publish a client while keeping the product’s server private | The hosted service does not qualify. Commercial use requires a royalty-bearing agreement. |
+| Build a proprietary product with the pipeline | Negotiate royalties and obtain written permission before using the pipeline commercially. |
+| Sell a downloadable icon pack or provide a reusable asset marketplace | Seek separate written permission before distribution. |
+| Include a third-party brand mark | Check the upstream rights separately, even with an issued grant. |
+
+Check the [product conditions](../CONTRIBUTOR_GRANT.md#which-products-qualify)
+for each version. Give users the public source URL, matching revision, license
+and build instructions. A public repository without an open-source license
+does not qualify. An open-source project without an effective grant still
+needs commercial authorization.
+
+Vetrio remains source-available. Describe its terms separately from those
+of the surrounding software. Preserve the Vetrio notices and
+Community License with distributed assets, mark modifications and
+distinguish product permissions from independent asset reuse.
+
+## Recording a decision
+
+Asaad Khan reviews the [contribution](../CONTRIBUTING.md#qualifying-contributions)
+and records the reason for approval privately. Assign a unique ID such
+as `VET-CG-2026-0001`. Verify identity, authority and any organization
+to be covered. Record the PR, full commit SHA, covered works and releases,
+effective date and terms version. Each party keeps the signed record, attached terms and
+Community License 1.0. Keep subsequent notices with that record.
+
+With the contributor’s consent, the maintainer may publish a handle,
+grant ID and contribution link or use the optional GitHub labels
+`commercial-grant:eligible` and `commercial-grant:issued`. The first
+records an eligibility decision and the second an effective signed grant.
+Neither serves as authorization. Do not publish personal or contractual
+details. No automated check can award or withdraw rights.
+
 ## Before accepting artwork
 
 Verify the precise file, source revision and artwork-specific terms. Check
