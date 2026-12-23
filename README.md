@@ -40,9 +40,10 @@ All four files live in `svg/document/`. Every document and device has
 compact artwork. For recolorable toolbar and status symbols, set
 `currentColor` on the Default SVG. Dark exports have their own light ink.
 
-The optional [libvetrio library](docs/api.md) provides a C interface to
-the C++20 compositor. It can also [adapt installed application icons](docs/third-party.md)
-while preserving their original artwork.
+Vetrio supplies system artwork, including icons for native Tilanux apps.
+Other applications provide their own icons. The desktop controls their
+size, spacing and alignment. Using the exported files requires no Vetrio
+runtime or background service.
 
 ## The collection
 
@@ -109,7 +110,7 @@ The [51 documents](docs/documents.md) include 14 new illustrations for
 file types such as playlists, patches and virtual appliances. See the
 [file lookup changes](docs/document-plan.md) for MIME and Linux names.
 
-[Download Vetrio v3.0.9](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.9) for the stable collection, native library and checksums.
+[Download Vetrio v3.0.9](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.9) for the stable artwork ZIP and checksums. The separate library in that release is a legacy download.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -124,9 +125,10 @@ A full build produces 2,015 selections and three emblem compositions. The
 ICNS files and 366 lossless WebP images. Vector exports use portable effects.
 The raster profile uses native optics where artwork declares a surface.
 
-For installed applications, supply the original artwork to the [adaptive
-API](docs/third-party.md). Replace old output directories when upgrading.
-The bundled Chromium wrapper and its two lookups were withdrawn in 3.0.
+When upgrading from a version that processed application icons, drop the
+old integration and clear its processed-icon cache. The host should resolve
+the application's original icon and any app-provided Dark variant. See
+[application lookups](docs/internet.md).
 
 Three compatibility maps resolve external names to Vetrio IDs. The maps
 include `compatibility/linux-names.json` (1,379 keys),
@@ -143,13 +145,13 @@ the construction rules, appearances and optical sizes.
 ## Building and using Vetrio
 
 The stable v3.0.9 artwork release uses Design 3.0.0. The Python pipeline
-has its own version (0.2.0), and the native library uses ABI 1.
+has its own version (0.2.0).
 
-On Debian 13 with Python 3.11 or later, build the native library before
+On Debian 13 with Python 3.11 or later, build the private compositor before
 running the full pipeline. The tools work offline once installed.
 
 ```bash
-sudo apt install build-essential cmake pkg-config librsvg2-dev libxml2-dev libpng-dev liblcms2-dev libopencv-core-dev libopencv-imgproc-dev python3-venv
+sudo apt install build-essential cmake libopencv-core-dev libopencv-imgproc-dev python3-venv
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --parallel
 ctest --test-dir build --output-on-failure
@@ -192,8 +194,7 @@ byte sizes for every artifact.
 
 ## Layout
 
-- `core/` — C++ implementation and [public C interface](docs/api.md).
-- `integrations/` — Python bindings and a standalone C consumer.
+- `core/` — C++20 compositor used only during [raster export](docs/pipeline.md#native-composition).
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
 - `artwork/` — SVG sources and descriptors (592 concepts).
@@ -206,7 +207,7 @@ byte sizes for every artifact.
 - `.github/workflows/build.yml` — CI build, validation and artifact upload.
 
 Generated files go to `dist/`. Reproduce them locally with
-`vetrio build --out dist` or take it from the CI artifacts.
+`vetrio build --out dist` or extract the verified artwork ZIP from CI.
 
 ## Documentation
 
@@ -216,8 +217,6 @@ For toolbar work, read [Drawing toolbar actions](docs/actions.md) and
 coding agents to these same guides.
 
 - [docs/licensing.md](docs/licensing.md) — ownership and redistribution.
-- [docs/third-party.md](docs/third-party.md) — adaptive image processing.
-
 - [docs/internet.md](docs/internet.md) — upgrading older application mappings.
 - [docs/coverage.md](docs/coverage.md) — stock icon coverage and lookup examples.
 - [docs/design.md](docs/design.md) — the visual language, families, materials

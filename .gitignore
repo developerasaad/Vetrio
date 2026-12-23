@@ -14,7 +14,7 @@ build/
 research/_tmp_*/
 .staging/
 tmp/
-dist/.staging/
+.dist.staging/
 dist/
 
 # Editor and OS files

@@ -3,26 +3,17 @@ Copyright (c) 2026 Asaad Khan
 Author: Asaad Khan
 SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
-# Native dependencies
+# Build dependencies
 
-The Linux package installs Vetrio's library, headers and documentation. It uses
-dynamically linked distribution libraries. Install the distribution runtime
-packages for the target system. Check the actual linked versions with
-`ldd build/libvetrio.so` on a trusted build. A binary built for one distribution
-can require a different OpenCV SONAME on another. Build for the target.
+The artwork ZIP contains standalone files. None of these tools needs
+to be installed on the desktop that displays them.
 
-| Component | Use | Principal notices in Debian 13 |
-| --- | --- | --- |
-| OpenCV core and imgproc | Distance fields, blur, derivatives and resizing | Apache-2.0 and BSD-3-Clause |
-| libpng | Bounded PNG decoding | libpng |
-| Little CMS 2 | RGB ICC conversion | MIT |
-| libxml2 | XML input checks | MIT |
-| librsvg | Static SVG input | LGPL-2.1-or-later |
-| Cairo | Image surfaces | LGPL-2.1 or MPL-1.1 |
-| GLib and GObject | Object lifetime | LGPL-2.1-or-later |
+CMake builds the private C++20 compositor using OpenCV core and imgproc
+for distance fields, gradients and filtering. OpenCV carries Apache-2.0
+and BSD notices. Consult the distribution copyright files for the
+versions in your build environment.
 
-The table identifies the libraries used directly. See the installed package
-copyright files under `/usr/share/doc` for component-specific exceptions and
-transitive dependencies. Recheck notices before bundling any runtime libraries.
-The offline Python tools are listed in NOTICE. The Chromium test fixture has
-its own [record](https://github.com/developerasaad/Vetrio/blob/0cee6e7ebbd9fac70a6af1542f0c131cf6a3941c/tests/fixtures/THIRD_PARTY_NOTICES.md) and [license](https://github.com/developerasaad/Vetrio/blob/0cee6e7ebbd9fac70a6af1542f0c131cf6a3941c/licenses/Chromium-BSD-3-Clause.txt).
+The offline Python pipeline uses lxml for XML, resvg-py for rasterization,
+Pillow for pixel access and lossless WebP, and icnsutil for ICNS.
+CI uses pytest, librsvg’s `rsvg-convert` for comparison and libwebp’s
+`webpinfo` for verification. See [NOTICE](../NOTICE) for licenses.

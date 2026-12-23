@@ -49,15 +49,12 @@ Record changes prompted by the review, along with unresolved defects.
 
 ## Installed artwork
 
-Start with the actual source, including its background. Respect original transparency,
-proportions, negative space, colours and internal marks. Protect small strokes and
-typography. A geometric boundary gives no authority to replace either side. Let ambiguous
-and already reflective images pass through. Both appearances may be identical.
-No per-brand rendering branches, redraws, registration batches or mandatory enclosure.
+The desktop lays out the original application icons. Only native system
+applications use Vetrio drawings. Preserve this boundary when adding aliases.
 
 The [previous design record](https://github.com/developerasaad/Vetrio/blob/42ae704/plan/design.md)
 retains commissioning studies and family construction history. Current tokens and the
-contracts above govern the migration.
+contracts above govern new work.
 
 ## Document and device review
 

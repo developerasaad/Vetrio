@@ -8,14 +8,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "vetrio"
 version = "0.2.0"
-description = "Vetrio stock artwork, native optical processing and offline exports."
+description = "Vetrio stock artwork and offline exports."
 readme = "README.md"
 license = "LicenseRef-Vetrio-Community-1.0"
 license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Asaad Khan" }]
 requires-python = ">=3.11"
 dependencies = [
-    "packaging==26.4",
     "lxml==6.2.1",
     "pillow==13.0.0",
     "icnsutil==1.1.0",
@@ -31,7 +30,7 @@ dev = [
 vetrio = "pipeline.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["pipeline*", "integrations.python"]
+include = ["pipeline*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

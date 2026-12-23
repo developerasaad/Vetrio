@@ -83,8 +83,7 @@ output directory is swapped into place only after everything validates. If
 any step fails, the previous good output is untouched. Use a separate clean directory for a subset. Its
 `subset-manifest.json` and `SUBSET-SHA256SUMS` cover the requested files.
 A full build emits `SHA256SUMS`. Each manifest covers all licensing
-documents and the distribution README. The artwork notice is generated
-from the selected icons so a subset never inherits unrelated credits.
+documents and the distribution README. The stock notice ships with every export.
 
 The build writes `dist/catalogue.json` containing the full inventory,
 selections, artifact paths with SHA-256 hashes and byte sizes, the
@@ -93,30 +92,24 @@ receives copies of the validated compatibility maps, the preview contact
 sheets and the [distribution documents](licensing.md#distribution).
 
 The exporter stages those documents before calculating checksums.
-CMake installs the same set in `CMAKE_INSTALL_DOCDIR` alongside the native
-API reference. The release job packages the installed tree. CI checks the
-actual ZIP and tarball against the checkout and checks every document’s
-entry in the artwork manifest. The release job repeats the check before
-hashing the two downloads. Update both installation paths and the archive
-check together when the list of required files changes.
+CI verifies the actual ZIP against the checkout, including each required
+document and its checksum. The external checksum covers the ZIP itself.
 
 ## Native composition
 
-Build the [native core](api.md) before the full collection. The composer
+Build the private compositor with CMake before the full collection. The composer
 resolves local resources and appearance once and emits standalone vectors.
 For a sampled surface it also supplies ordered planes with local definitions.
-resvg rasterizes the geometry. The Python binding passes those layers to
-`vetrio_render_layers`. The core computes transmission, contact shading,
+resvg rasterizes the geometry. `pipeline/_native.py` passes tightly packed RGBA8 layers to
+`build/libvetrio_export.so`. This module has no installation target. The core computes transmission, contact shading,
 frost and directional edges. Unmarked illustrations and symbols use the
 portable master directly. Folders use the shared authored panel and export the full PNG size
 range in both appearances.
 Standalone SVGs and vector preview sheets omit sampled optics.
 
 The production cache supplies native PNGs to all requested container sizes,
-including compact drawings through 32 px. Rebuild the library after changing
-lighting tokens. The pipeline checks their hash. [Installed applications](third-party.md)
-use a separate API. The legacy provenance validators still protect the isolated
-regression fixture.
+including compact drawings through 32 px. Rebuild the compositor after changing
+lighting tokens. The exporter checks their hash before rendering.
 
 ## Checking an extension
 
@@ -131,10 +124,11 @@ labels determine the minimum column width.
 
 `.github/workflows/build.yml` runs on pushes to `main`, pull requests and
 manual dispatch on an `ubuntu-24.04` runner with Python 3.11, `librsvg2-bin`
-and `webp`. It also builds the native library, runs CTest and sanitizer checks, verifies an installed C consumer and archives the Linux library. It executes the same commands used locally — `pytest`,
+and `webp`. It builds and tests the compositor with CTest and sanitizers.
+It executes the same commands used locally — `pytest`,
 `vetrio validate`, `vetrio build --out dist` — then verifies every
 artifact's SHA-256 and byte size against the manifest, runs `webpinfo` over
-all WebP exports, and uploads the whole `dist/` tree as a workflow artifact.
+all WebP exports, and uploads the verified artwork ZIP and its checksum.
 A green run means the build is technically sound; it is not a visual
 approval or a release authorization.
 

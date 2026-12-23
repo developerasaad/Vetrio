@@ -13,7 +13,6 @@ from typing import Any
 from lxml import etree
 
 from .color import parse_hex
-from .provenance import validate_origin
 from .model import (
     DesignSystem,
     FamilyPolicy,
@@ -316,21 +315,21 @@ def discover_icons(root: Path, design: DesignSystem) -> dict[str, IconDescriptor
             emblem_demo_parent=data.get("emblemDemoParent"),
             raw=data,
         )
-        validate_origin(root, icons[icon_id])
+        icon = icons[icon_id]
+        if (icon.provenance != "original" or "third-party" in icon.keywords
+                or (icon.descriptor_path.parent / "upstream.svg").exists()):
+            raise VetrioError(f"{icon_id}: only original stock artwork is supported")
 
     return dict(sorted(icons.items()))
 
 
 def load_compatibility_maps(root: Path, icons: dict[str, IconDescriptor]) -> dict[str, dict[str, Any]]:
-    """Validate stock lookups separately from opt-in application names."""
+    """Validate stock lookup maps."""
     compat_dir = root / "compatibility"
     results: dict[str, dict[str, Any]] = {}
-    optional = {uid for uid, icon in icons.items() if "third-party" in icon.keywords}
-    for fname in ("linux-names.json", "mime-types.json", "tilanux-names.json", "third-party.json"):
+    for fname in ("linux-names.json", "mime-types.json", "tilanux-names.json"):
         path = compat_dir / fname
         if not path.is_file():
-            if fname == "third-party.json" and optional and compat_dir.exists():
-                raise VetrioError(f"Missing {fname} for third-party applications")
             continue
         data = _load_json(path, fname)
         mappings = data.get("mappings", {})
@@ -342,7 +341,7 @@ def load_compatibility_maps(root: Path, icons: dict[str, IconDescriptor]) -> dic
                 if not isinstance(group, dict) or (field == "fallbacks" and "*" not in group):
                     raise VetrioError(f"{fname}: invalid {field}")
                 for key, target in group.items():
-                    if not isinstance(target, str) or target not in icons or target in optional:
+                    if not isinstance(target, str) or target not in icons:
                         raise VetrioError(f"{fname}: invalid {field} target for {key!r}")
             for key, target in mappings.items():
                 if not isinstance(target, str) or target.startswith("device/") or mappings.get(key.lower()) != target:
@@ -353,14 +352,6 @@ def load_compatibility_maps(root: Path, icons: dict[str, IconDescriptor]) -> dic
             target_id = target if isinstance(target, str) else target.get("id")
             if not isinstance(target_id, str):
                 raise VetrioError(f"{fname}: invalid ID for {key!r}")
-            if fname == "third-party.json":
-                if (not isinstance(target, str) or target_id not in optional
-                        or icons[target_id].family != "application"):
-                    raise VetrioError(f"{fname}: {key!r} must identify a third-party application")
-                if any(key in source.get("mappings", {}) for source in results.values()):
-                    raise VetrioError(f"{fname}: {key!r} conflicts with a stock name")
-            elif target_id in optional:
-                raise VetrioError(f"{fname}: {key!r} belongs in third-party.json")
             if target_id not in icons:
                 raise VetrioError(f"{fname}: mapping {key!r} points to unknown canonical icon {target_id!r}")
             if isinstance(target, dict):
@@ -369,9 +360,5 @@ def load_compatibility_maps(root: Path, icons: dict[str, IconDescriptor]) -> dic
                     raise VetrioError(
                         f"{fname}: mapping {key!r} references unknown state {state!r} on {target_id!r}"
                     )
-        if fname == "third-party.json":
-            missing = optional - set(mappings.values())
-            if missing:
-                raise VetrioError(f"{fname}: unmapped applications {sorted(missing)}")
         results[fname] = data
     return results

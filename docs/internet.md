@@ -5,13 +5,19 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Upgrading application lookups
 
-Remove the old Chromium files and both keys `chromium` and
-`org.chromium.Chromium` from deployed overrides. Install into a clean
-directory. Resolve the installed application's icon through the host and
-follow [adaptive processing](third-party.md). This applies to all browsers
-and internet applications. Generic `web-browser` still selects the original
-Vetrio `application/browser`.
+Use the stock lookup maps for system functions. For example,
+`web-browser` resolves to `application/browser`. A launcher for an installed
+browser should use the icon named by that application.
 
-The [Design 2.0 review](../plan/research/internet.md) records the earlier
-rights decisions. The preserved Chromium files now exercise regression
-tests only. See [fixture notices](../tests/fixtures/THIRD_PARTY_NOTICES.md).
+The desktop decides how to fit the original into a slot. It can measure
+visible bounds to compensate for transparent padding, scale uniformly
+and align the result with neighbouring icons. Preserve the aspect ratio,
+transparency and any background the application supplies.
+
+## Migrating an older desktop integration
+
+Remove calls to the old Vetrio runtime and invalidate cached processed
+images. Replace old mapping directories instead of overlaying new files.
+Remove obsolete Chromium overrides for `chromium` and
+`org.chromium.Chromium`. The current export contains only the Linux,
+MIME and Tilanux system maps.

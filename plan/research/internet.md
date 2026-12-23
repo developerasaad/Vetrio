@@ -30,15 +30,15 @@ given machine. Keep beta, development and nightly icons upstream.
 
 ## Artwork review on 2026-12-20
 
-Include Chromium using the exact public product SVG and accompanying BSD terms.
-See the [pinned record](../../artwork/applications/chromium/icon.json) and
-[notices](../../THIRD_PARTY_NOTICES.md). Apply the separate enclosure behind
-the unmodified foreground. Keep the two exact identifiers.
+This historical review covered a Chromium enclosure. The
+[archived descriptor](https://github.com/developerasaad/Vetrio/blob/0541f103ef1cf2c152ea8227283929b01e89f28e/tests/fixtures/chromium/icon.json)
+and [notices](https://github.com/developerasaad/Vetrio/blob/0541f103ef1cf2c152ea8227283929b01e89f28e/tests/fixtures/THIRD_PARTY_NOTICES.md)
+document the former fixture. It has been retired along with the wrapper.
 
-The following 15 integrations are deferred. These are limits of the evidence
+The following 15 integrations were deferred. These are limits of the evidence
 reviewed for this distribution. They do not imply that all uses are forbidden.
 Keep native lookup until the source, scope of permission and treatment are
-verified. Repeat the [review](../../docs/third-party.md) before restoring a key.
+verified. For current policy see [application lookups](../../docs/internet.md).
 
 | Application | Evidence | Outstanding question or constraint |
 | --- | --- | --- |

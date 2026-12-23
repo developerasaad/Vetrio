@@ -11,7 +11,7 @@ from pathlib import Path
 
 import resvg_py
 
-from ..licenses import PNG_TEXT_FIELDS, asset_rights
+from ..licenses import PNG_TEXT_FIELDS
 from ..model import VetrioError
 
 PNG_SIG = b"\x89PNG\r\n\x1a\n"
@@ -22,7 +22,7 @@ def _text_chunk(key: str, value: str) -> bytes:
     return struct.pack(">I", len(payload)) + b"tEXt" + payload + struct.pack(">I", zlib.crc32(b"tEXt" + payload) & 0xFFFFFFFF)
 
 
-def splice_license_text(png: bytes, rights: str | None = None) -> bytes:
+def splice_license_text(png: bytes) -> bytes:
     """Insert license tEXt chunks after IHDR without touching image data."""
     if not png.startswith(PNG_SIG):
         raise VetrioError("renderer produced a stream without a PNG signature")
@@ -37,13 +37,7 @@ def splice_license_text(png: bytes, rights: str | None = None) -> bytes:
         pos += 12 + length
     if insert_at < 0:
         raise VetrioError("PNG stream has no IHDR chunk")
-    if rights:
-        payload = b"Copyright\0\0\0\0\0" + rights.encode()
-        chunks = struct.pack(">I", len(payload)) + b"iTXt" + payload
-        chunks += struct.pack(">I", zlib.crc32(b"iTXt" + payload) & 0xFFFFFFFF)
-        chunks += _text_chunk("License", "See Copyright and THIRD_PARTY_NOTICES.md")
-    else:
-        chunks = b"".join(_text_chunk(k, v) for k, v in PNG_TEXT_FIELDS)
+    chunks = b"".join(_text_chunk(k, v) for k, v in PNG_TEXT_FIELDS)
     return png[:insert_at] + chunks + png[insert_at:]
 
 
@@ -64,7 +58,7 @@ def render_png_bytes(svg_bytes: bytes, width: int, height: int | None = None) ->
         )
     except Exception as exc:
         raise VetrioError(f"resvg failed to rasterize {width}x{h} PNG: {exc}") from exc
-    return splice_license_text(raw, asset_rights(svg_bytes))
+    return splice_license_text(raw)
 
 
 def write_png(svg_bytes: bytes, out_path: Path, size: int) -> bytes:
@@ -75,16 +69,19 @@ def write_png(svg_bytes: bytes, out_path: Path, size: int) -> bytes:
 
 
 def render_planes(planes, size: int, appearance: str) -> bytes:
-    """Rasterize authored geometry and delegate all sampled optics to libvetrio."""
+    """Rasterize authored geometry and delegate all sampled optics to the offline compositor."""
     import io
     from PIL import Image
-    from integrations.python import compose
+    from .._native import compose
 
     try:
-        layers = [(role, render_png_bytes(svg, size)) for role, svg in planes]
+        layers = []
+        for role, svg in planes:
+            with Image.open(io.BytesIO(render_png_bytes(svg, size))) as image:
+                layers.append((role, image.convert("RGBA").tobytes()))
         rgba = compose(layers, size, appearance)
     except (OSError, RuntimeError, ValueError) as exc:
-        raise VetrioError(f"Native composition failed. Build libvetrio first. {exc}") from exc
+        raise VetrioError(f"Native composition failed. Build the offline compositor first. {exc}") from exc
     output = io.BytesIO()
     Image.frombytes("RGBA", (size, size), rgba).save(output, "PNG")
     return splice_license_text(output.getvalue())

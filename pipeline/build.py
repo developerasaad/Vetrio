@@ -21,7 +21,7 @@ from .exports.ico import DEFAULT_ICO_SIZES, write_ico
 from .exports.png import render_png_bytes, write_png, render_planes
 from .exports.svg import write_svg
 from .exports.webp import write_webp
-from .provenance import check_notices, package_notices
+from .provenance import package_notices
 from .licenses import AUTHOR, COPYRIGHT, LICENSE_ID, LICENSE_NAME, PRODUCT
 from .model import ExportArtifact, IconDescriptor, VetrioError
 from .optimize import optimize_svg
@@ -170,13 +170,13 @@ def _process_icon(
                 target_sizes = png_sizes
             needed.update(target_sizes)
         if needed and (planes or compact_planes):
-            from integrations.python import library
+            from ._native import library
             try:
                 digest = library().vetrio_get_design_hash().decode()
             except (OSError, AttributeError, RuntimeError) as exc:
-                raise VetrioError("Build libvetrio with CMake before exporting optical layers") from exc
+                raise VetrioError("Build the offline compositor with CMake before exporting optical layers") from exc
             if digest != _sha256_file(design.root / "design/tokens/lighting.json"):
-                raise VetrioError("The lighting tokens have changed. Rebuild libvetrio.")
+                raise VetrioError("The lighting tokens have changed. Rebuild the offline compositor.")
         for size in sorted(needed):
             small = compact_svg is not None and size <= 32
             surfaces = compact_planes if small else planes
@@ -306,7 +306,6 @@ def build_all(
     design = load_design_system(root)
     all_icons = discover_icons(root, design)
     compat_maps = load_compatibility_maps(root, all_icons)
-    check_notices(root, all_icons)
 
     if icon_ids:
         unknown = [i for i in icon_ids if i not in all_icons]
@@ -397,7 +396,7 @@ def build_all(
                     encoding="utf-8",
                 )
 
-        package_notices(root, staging, selected_icons)
+        package_notices(root, staging)
 
         # Demonstrate real combined parent + emblem SVG export if requested in full build.
         if not is_subset and "svg" in formats:
@@ -448,7 +447,7 @@ def build_all(
             "profiles": {"svg": "portable-vector", "raster": "authored-surfaces-v1"},
             "buildScope": "subset" if is_subset else "full",
             "license": {
-                "scope": "Vetrio contributions only. See icon provenance for upstream terms.",
+                "scope": "Original Vetrio artwork only.",
                 "name": LICENSE_NAME,
                 "id": LICENSE_ID,
                 "copyright": COPYRIGHT,

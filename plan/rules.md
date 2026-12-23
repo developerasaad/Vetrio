@@ -24,14 +24,10 @@ Read these files in full before beginning or resuming implementation:
 
 Read the relevant existing source, research records, design definitions, approved reference artwork and verification evidence. The documents complement one another; the tracker, a previous conversation, a shortened instruction, an agent summary, a third-party reference or a successful test cannot replace the governing contract. Do not silently resolve a genuine contradiction in favor of whichever requirement is easier. Identify the specific conflict, investigate and obtain a decision if necessary.
 
-The stock collection remains independently consumable. The native core owns optical
-processing for layered artwork and supplied images. Use the public C ABI for integrations.
-Keep the two input policies separate. Never substitute a wrapper, logo redraw, generated
-background or per-brand exception. Keep functional symbols free of material processing.
-
-The initial two phases established the stock baseline. Follow implementation.md for the
-native migration, verification and handoff. No release, Tilanux edits or history rewrite
-are part of this work.
+The offline compositor processes only authored stock layers during export.
+Keep functional symbols free of material processing. The desktop owns layout
+and sizing of third-party icons. Do not add wrappers, artwork substitutions
+or runtime image processing. Release and OS integration are separate tasks.
 
 ## 2. Research discipline and evidence
 
@@ -138,7 +134,7 @@ Do not optimize for contact sheets alone. A visually attractive enlarged image d
 
 ## 5. Coverage, naming and production integrity
 
-Keep stock lookups separate from host application artwork. The third-party map is empty for compatibility. Use the supplied source and adaptive API for installed applications.
+Keep application identities outside the stock lookup maps.
 
 For stock coverage distinguish:
 

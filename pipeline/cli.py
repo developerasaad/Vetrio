@@ -15,7 +15,6 @@ from .catalogue import ID_RE, discover_icons, load_compatibility_maps, load_desi
 from .compose import compose_svg
 from .model import VetrioError
 from .optimize import optimize_svg
-from .provenance import check_notices, notices
 from .preview import generate_reference_previews
 from .resolve import default_selections, resolve_selection
 from .validation import validate_svg_bytes
@@ -95,19 +94,11 @@ def _cmd_list(args: argparse.Namespace) -> int:
     return 0
 
 
-def _cmd_notices(args: argparse.Namespace) -> int:
-    root = Path(args.root).resolve()
-    icons = discover_icons(root, load_design_system(root))
-    (root / "THIRD_PARTY_NOTICES.md").write_bytes(notices(icons).encode())
-    return 0
-
-
 def _cmd_validate(args: argparse.Namespace) -> int:
     root = Path(args.root).resolve()
     design = load_design_system(root)
     icons = discover_icons(root, design)
     compat = load_compatibility_maps(root, icons)
-    check_notices(root, icons)
     targets = [args.id] if args.id else list(icons.keys())
     checked = 0
     for iid in targets:
@@ -189,7 +180,6 @@ def main(argv: list[str] | None = None) -> int:
     p_list.add_argument("--family", default=None, help="Filter by family id")
     p_list.set_defaults(func=_cmd_list)
 
-    sub.add_parser("notices", help="Refresh third-party notices from reviewed descriptors").set_defaults(func=_cmd_notices)
 
     p_val = sub.add_parser("validate", help="Validate design definitions, descriptors, and composed SVGs")
     p_val.add_argument("id", nargs="?", default=None, help="Optional single icon id")

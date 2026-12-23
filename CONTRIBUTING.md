@@ -107,9 +107,8 @@ agents to the same instructions. Contributors can use the guides directly.
 
 - For stock icons, draw original artwork using the [family rules](https://github.com/developerasaad/Vetrio/blob/main/docs/design.md).
   Do not trace or import artwork from reference sets.
-- For installed applications improve [adaptation](https://github.com/developerasaad/Vetrio/blob/main/docs/third-party.md) with
-  reproducible input classes. Avoid app-specific code. Review [rights](docs/licensing.md)
-  before submitting any external fixture.
+- Leave installed application icons to the desktop. Do not submit
+  brand wrappers, application overrides or external logo fixtures.
 - For production code, use the existing offline build and shared tokens.
   Read [the current checkpoint](https://github.com/developerasaad/Vetrio/blob/main/plan/tasks.md) and [rules](https://github.com/developerasaad/Vetrio/blob/main/plan/rules.md).
   Automated contributors follow [AGENTS.md](https://github.com/developerasaad/Vetrio/blob/main/AGENTS.md) as well.
@@ -120,19 +119,15 @@ Keep the existing copyright and author lines. For new first-party files
 use the actual author, holder and year, followed by
 `SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0` in a comment.
 For Asaad Khan's work use the header in the pipeline. Keep JSON valid.
-Record upstream credits and any permitted modifications in the descriptor.
-Leave upstream files and license texts intact.
+Leave dependency notices and license texts intact.
 
 ## Pull request checklist
 
 - Explain the change, affected IDs, aliases and any withdrawals.
-- For imports, include pinned evidence, terms, trademark review and the
-  generated notice diff. Identify the scope and author of each modification.
 - Run `vetrio validate` and `python -m pytest`. Build affected IDs in a clean
-  directory. Run a full `vetrio build --out dist` for shared or imported
+  directory. Run a full `vetrio build --out dist` for shared
   changes and verify the checksums from inside the output directory.
-- Include actual-size comparisons for Default and Dark, plus the official
-  source for brand work. Note renderer differences and any checks skipped.
+- Include actual-size comparisons for Default and Dark. Note renderer differences and any checks skipped.
 
 Submit a focused pull request against `main`. Discuss changes to scope,
 licensing or shared design foundations with the maintainer first.

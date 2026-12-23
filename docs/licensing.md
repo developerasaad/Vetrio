@@ -85,28 +85,17 @@ an original enclosure. Changes to Vetrio material remain subject to section
 3, including marking modifications. Never insert a Vetrio header into a
 preserved upstream source or replace the upstream author.
 
-The adaptive API consumes caller-supplied images locally. Keep source ownership
-and processing permission separate. The former Chromium enclosure remains
-only in the [test fixtures](https://github.com/developerasaad/Vetrio/blob/0cee6e7ebbd9fac70a6af1542f0c131cf6a3941c/tests/fixtures/THIRD_PARTY_NOTICES.md). Stock
-builds exclude it. [Native dependencies](dependencies.md) retain their own terms.
+The catalogue accepts original system artwork only. Installed application
+icons remain with their providers. [Build dependencies](dependencies.md)
+retain their own terms.
 
 ## Distribution
 
-The artwork ZIP carries the licensing documents at its root. In the
-Linux archive, start at `share/doc/Vetrio/`. Both packages include
-`LICENSE`, `NOTICE`, `COMMERCIAL_LICENSE.md`, `CONTRIBUTOR_GRANT.md`,
-`CONTRIBUTING.md`, `THIRD_PARTY_NOTICES.md`, `docs/licensing.md`,
-`docs/dependencies.md` and a distribution `README.md`. Only the blank
-grant template belongs in a public package. The artwork notice in the
-native package is for reference. The library includes no stock drawings.
+The artwork ZIP includes `LICENSE`, `NOTICE`, `COMMERCIAL_LICENSE.md`,
+`CONTRIBUTOR_GRANT.md`, `CONTRIBUTING.md`, `THIRD_PARTY_NOTICES.md`,
+`docs/licensing.md`, `docs/dependencies.md` and a distribution `README.md`.
+Only the blank grant template belongs in a public package.
 
-Keep LICENSE and NOTICE with exports. For imported marks include the relevant
-THIRD_PARTY_NOTICES.md, license texts, source files and catalogue entry.
-Copy any additional required material before distribution. For a single
-application, use a fresh subset build. ICO and ICNS consumers must carry
-the accompanying documents even if their tools strip embedded metadata.
-The SHA-256 list verifies file integrity only.
-
-For an upstream update repeat the review, pin the new bytes and regenerate
-notices. When terms become unclear, withdraw the active entry and aliases
-together. Preserve the decision and its evidence in the research record.
+Keep the documents with full and subset exports, including ICO and ICNS
+files whose metadata may be stripped by other tools. The SHA-256 list
+verifies file integrity only.

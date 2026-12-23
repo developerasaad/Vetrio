@@ -5,10 +5,13 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Linux native migration review
 
+The original migration results below are historical. The current build
+uses the [offline compositor](../../docs/pipeline.md#native-composition).
+
 Source baseline 42ae704, tree c4443dc513fd136ec6f45620275d0577eee042f6.
 The original 42 Python cases passed before migration. The stock baseline
-contained 335 concepts plus an optional Chromium wrapper. Preserve its
-original bytes, terms, map and legacy regression cases under tests/fixtures.
+contained 335 concepts plus an optional Chromium wrapper. That revision retained its
+original bytes and terms. The fixtures have since been removed.
 The new stock build has no Chromium exports.
 
 ## Build evidence
@@ -428,3 +431,19 @@ previous SVG and PNG files byte for byte. The 17 new Linux names include
 the [Dock’s empty Trash lookup](../../docs/coverage.md#system-objects).
 The category additions provide general desktop coverage. Live Tilanux
 rendering remains untested.
+
+## Offline-only stock export
+
+Rebuilt the 592 stock icons from 0541f10 and from the private compositor
+with the same tools. All 9,633 artwork paths and SHA-256 digests matched.
+All 16 preview sheets matched byte for byte. The Default and Dark application
+sheets were also checked visually.
+
+The 58 Python tests and the native composition test passed. AddressSanitizer
+and UndefinedBehaviorSanitizer passed with leak detection disabled locally
+because the process tracer prevents LeakSanitizer from running. CI retains
+leak detection.
+
+The full export passed the workflow's catalogue, renderer and WebP checks.
+The distribution checksums, artwork ZIP licensing check and archive checksum
+also passed.

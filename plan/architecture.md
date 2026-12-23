@@ -5,7 +5,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio architecture
 
-The stock collection and the optional native library can be consumed independently.
+The exported artwork is self-contained. The compositor runs only during generation.
 The [2.0 design baseline](https://github.com/developerasaad/Vetrio/tree/42ae704/plan)
 records the first two phases. The following contracts govern subsequent work.
 
@@ -15,18 +15,16 @@ records the first two phases. The following contracts govern subsequent work.
 | --- | --- |
 | artwork | Original SVG and descriptors. Choose silhouette, depth order, palette, state and optical variants. |
 | design | Versioned geometry, palette, light direction and material recipes. Keep values out of adapters. |
-| core | C++20 CPU processing. Accept caller buffers or bounded encoded inputs. Return straight sRGB RGBA8 through a versioned C ABI. |
-| integrations | Python binding and an independent C consumer. Use public headers and the installed library. |
+| core | Composite authored RGBA8 layers for offline raster exports. |
 | pipeline | Resolve aliases, appearances, states, optical size and direction. Assemble vector geometry and drive exports, staging, integrity checks and previews. |
-| host | Locate installed icons, choose appearance and device pixels, schedule asynchronous work and cache finished results. |
+| host | Load stock exports and lay out original application icons independently. |
 
-The core has no Python, Qt, desktop, GPU, model, repository or network requirement at runtime.
-Compile optical constants from design tokens. Keep the public ABI independent of internal types.
-The library owns returned buffers and releases them through its API. Inputs are borrowed
-for the duration of the call. Bound dimensions, strides, bytes, layer count and parser work.
-Catch all exceptions at the boundary. Independent calls may run concurrently.
+## Offline composition
 
-## Two input paths
+The exporter rasterizes bounded stock layers and owns the RGBA8 buffers.
+The private C++20 module checks size, layer count and material selection.
+Its lighting constants come from the design tokens. Workers check the token
+digest before rendering. Neither the module nor its headers ship with artwork.
 
 Authored layers have a known order, surface and opacity. Composite in linear light with
 premultiplied alpha. Estimate edge normals from inside distances. Restrict highlights to
@@ -49,10 +47,6 @@ pixel masters to PNG, ICO, ICNS and lossless WebP. Document differences between
 portable vector effects and sampled optics. Never embed a bitmap to claim vector fidelity.
 Keep staged output, subset isolation, deterministic order and checksums.
 
-Tilanux can load stock exports directly. For installed applications it should show
-the original while a worker adapts a cache miss. Deduplicate concurrent requests.
-Key cached entries by content digest, pixel dimensions, appearance, processing and
-design versions. Bound cache storage and replace files atomically. No per-frame work.
-Tilanux integration and release publication remain separate operations.
-
-See [implementation](implementation.md), [visual rules](design.md) and [API](../docs/api.md).
+Tilanux loads the stock files directly. Application lookups and layout
+belong to the host. See [application lookups](../docs/internet.md),
+[implementation](implementation.md) and [visual rules](design.md).

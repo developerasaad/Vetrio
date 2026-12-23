@@ -1,3 +1,3 @@
 # Third-party artwork
 
-Generated from icon descriptors. Keep these notices and the linked license texts with the assets.
+The stock collection contains only original artwork. Build dependencies retain their own licenses. See [dependencies](docs/dependencies.md).

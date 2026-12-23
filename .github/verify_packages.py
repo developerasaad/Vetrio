@@ -5,18 +5,17 @@
 
 import hashlib
 import sys
-import tarfile
 import zipfile
 from pathlib import Path
 
 
-def verify(artwork, native):
+def verify(artwork):
     required = {
         "LICENSE", "NOTICE", "COMMERCIAL_LICENSE.md", "CONTRIBUTOR_GRANT.md",
         "CONTRIBUTING.md", "THIRD_PARTY_NOTICES.md", "docs/licensing.md",
         "docs/dependencies.md", "README.md",
     }
-    with zipfile.ZipFile(artwork) as files, tarfile.open(native, "r:gz") as library:
+    with zipfile.ZipFile(artwork) as files:
         sums = files.read("SHA256SUMS").decode().splitlines()
         for name in sorted(required):
             source = Path("DISTRIBUTION.md" if name == "README.md" else name)
@@ -25,9 +24,9 @@ def verify(artwork, native):
                 raise SystemExit(f"Missing or stale artwork document: {name}")
             if sums.count(f"{hashlib.sha256(expected).hexdigest()}  {name}") != 1:
                 raise SystemExit(f"Missing or stale checksum for {name}")
-            member = library.getmember(f"./share/doc/Vetrio/{name}")
-            if not member.isfile() or library.extractfile(member).read() != expected:
-                raise SystemExit(f"Missing or stale native document: {name}")
+        if any(name.endswith((".so", ".h")) or name.startswith(("lib/", "include/"))
+               for name in files.namelist()):
+            raise SystemExit("Build components found in artwork ZIP")
 
 
 if __name__ == "__main__":

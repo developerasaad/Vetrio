@@ -125,8 +125,7 @@ validator checks that every mapping target exists in the catalogue.
 
 ## Application identity
 
-For installed artwork preserve the full canvas and original geometry. See
-[adaptive processing](third-party.md). For original illustrations mark a
+The desktop lays out installed icons independently. For original illustrations mark a
 top-level painted SVG group or shape with `data-surface="glass"`, `"frost"`
 or `"satin"` to request sampled optics in raster exports. Leave type,
 small marks and foreground details on separate flat planes. The layer order

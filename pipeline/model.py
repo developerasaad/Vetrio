@@ -107,7 +107,7 @@ class IconDescriptor:
     optical_sizes: dict[str, Path] = field(default_factory=dict)
     directional: bool = False
     recolorable: bool = False
-    provenance: str | dict[str, Any] = "original"
+    provenance: str = "original"
     keywords: tuple[str, ...] = ()
     schema: int = 1
     export_native_containers: bool | None = None

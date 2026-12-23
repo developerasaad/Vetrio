@@ -30,10 +30,6 @@ appearance and size. A partial export uses `subset-manifest.json`.
 Verify the extracted files from the archive root with
 `sha256sum -c SHA256SUMS` or `sha256sum -c SUBSET-SHA256SUMS` as applicable.
 
-In the native package, headers and libraries live under `include/` and
-`lib/`. This guide and the API reference are in `share/doc/Vetrio/`.
-The library ships without the artwork collection.
-
-To verify both downloads, place the original archives and the release
-`SHA256SUMS` together in a separate directory and run `sha256sum -c SHA256SUMS`
-there. The checksum list inside the artwork ZIP covers the extracted files.
+The build tools stay in the source repository. To check the ZIP itself,
+place it beside its external checksum list and run `sha256sum -c SHA256SUMS`
+before extracting it.

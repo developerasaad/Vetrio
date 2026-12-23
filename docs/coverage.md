@@ -54,8 +54,7 @@ desktop-specific names and symbolic aliases. The 1,379 keys therefore
 measure lookup coverage, not the number of drawings.
 
 The collection preserves the original 335 IDs and now contains 592.
-The optional application table is empty. Resolve installed identities through
-the [host](third-party.md). Generic `web-browser` selects `application/browser`.
+Resolve installed applications through the [host](internet.md). Generic `web-browser` selects `application/browser`.
 
 ## Toolbar actions
 

@@ -14,20 +14,14 @@ the Vetrio Community License:
 - Pillow (MIT-CMU / HPND) — https://pillow.readthedocs.io/
 - icnsutil (MIT) — https://github.com/relikd/icnsutil
 - resvg / resvg-py (MPL-2.0 / MIT) — https://github.com/linebender/resvg
-- librsvg / rsvg-convert (LGPL-2.1-or-later, native SVG decoder and comparison renderer)
+- librsvg / rsvg-convert (LGPL-2.1-or-later, comparison renderer)
 - libwebp / webpinfo (BSD-3-Clause, optional verification tool)
 - pytest (MIT, development test runner)
-- OpenCV core and imgproc (Apache-2.0 and BSD notices), libpng (libpng),
-  Little CMS 2 (MIT), libxml2 (MIT), GLib (LGPL-2.1-or-later), Cairo
-  (LGPL-2.1 or MPL-1.1). See docs/dependencies.md in the source tree.
+- OpenCV core and imgproc (Apache-2.0 and BSD notices).
 
-The Vetrio Community License covers Vetrio contributions only. When a
-bundle includes third-party artwork, keep THIRD_PARTY_NOTICES.md and the
-referenced license files with those assets. Consult the icon descriptor
-for source, author notices and modifications. Product names and marks
-belong to their respective owners. No endorsement or trademark grant is
-implied. Commercial authorization from Asaad Khan covers only the rights
-he can grant.
+Product names and marks belong to their respective owners. No endorsement
+or trademark grant is implied. Commercial authorization from Asaad Khan
+covers only the rights he can grant.
 
 The artwork does not include Apple design-kit assets, SF Symbols or icons
 from Linux themes.

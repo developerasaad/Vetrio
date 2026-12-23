@@ -383,7 +383,7 @@
       "fdoFlags": "flag-aa placeholder flag excluded"
     },
     "DEFERRED": {
-      "thirdPartyBrands": "Applications outside the reviewed list in third-party.json retain their upstream icons."
+      "thirdPartyBrands": "Installed applications supply their own artwork outside this catalogue."
     }
   },
   "canonicalIds": [
