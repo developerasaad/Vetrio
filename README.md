@@ -18,15 +18,15 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Vetrio v3.0.7 adds 12 folders, four folder states and 14 document icons
-in Default and Dark. The original 19 folders and 37 documents retain
-their designs.
+Vetrio v3.0.8 adds five Settings tiles and twelve file emblems in Default
+and Dark. The new tiles cover Parental Controls, Search, Color Management,
+Passwords and Login Items.
 
-Update the compatibility maps alongside the artwork. Open folders and
-saved searches now have distinct drawings. File managers can also show
-dedicated icons for playlists, patches and incomplete downloads.
+Install the updated compatibility maps alongside the artwork to use the
+31 new Linux names. For example, `emblem-synchronizing` shows a transfer
+in progress and `emblem-synchronized` keeps the checked cloud.
 
-Download the [v3.0.7 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.7/Vetrio-3.0.7-assets.zip)
+Download the [v3.0.8 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.8/Vetrio-3.0.8-assets.zip)
 and extract it into a clean directory. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -74,8 +74,7 @@ disconnected network and show charging and power saver at the same time.
 
 [Launcher](artwork/applications/launcher/) combines the app grid and search lens. Use `start-here` for the Dock and `start-here-symbolic` for a monochrome panel button.
 
-The five new Settings tiles and twelve new file emblems are on `main`
-after v3.0.7. See the [drawing and lookup guide](docs/settings-emblems.md)
+See the [drawing and lookup guide](docs/settings-emblems.md)
 for the new names and small-size checks.
 
 The [51 Settings tiles](docs/coverage.md#settings) cover all 36 registered Tilanux pages and 15 additional preferences.
@@ -108,7 +107,7 @@ The [51 documents](docs/documents.md) include 14 new illustrations for
 file types such as playlists, patches and virtual appliances. See the
 [file lookup changes](docs/document-plan.md) for MIME and Linux names.
 
-[Download Vetrio v3.0.7](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.7) for the stable collection, native library and checksums.
+[Download Vetrio v3.0.8](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.8) for the stable collection, native library and checksums.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -141,7 +140,7 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The stable v3.0.7 artwork release uses Design 3.0.0. The Python pipeline
+The stable v3.0.8 artwork release uses Design 3.0.0. The Python pipeline
 has its own version (0.2.0), and the native library uses ABI 1.
 
 On Debian 13 with Python 3.11 or later, build the native library before
