@@ -33,7 +33,11 @@ set_target_properties(vetrio PROPERTIES VERSION ${PROJECT_VERSION} SOVERSION 1
     CXX_VISIBILITY_PRESET hidden VISIBILITY_INLINES_HIDDEN YES)
 install(TARGETS vetrio LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR})
 install(DIRECTORY core/include/ DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
-install(FILES LICENSE NOTICE docs/api.md docs/dependencies.md DESTINATION ${CMAKE_INSTALL_DOCDIR})
+install(FILES LICENSE NOTICE COMMERCIAL_LICENSE.md CONTRIBUTOR_GRANT.md
+    CONTRIBUTING.md THIRD_PARTY_NOTICES.md docs/api.md docs/dependencies.md
+    DESTINATION ${CMAKE_INSTALL_DOCDIR})
+install(FILES docs/licensing.md docs/dependencies.md DESTINATION ${CMAKE_INSTALL_DOCDIR}/docs)
+install(FILES DISTRIBUTION.md DESTINATION ${CMAKE_INSTALL_DOCDIR} RENAME README.md)
 if(BUILD_TESTING)
   add_executable(native_tests core/tests/native.cpp)
   target_compile_features(native_tests PRIVATE cxx_std_20)

@@ -117,12 +117,22 @@ def check_notices(root, icons):
         raise VetrioError("Stale third-party notices. Run vetrio notices and review the changes.")
 
 
+PACKAGE_DOCUMENTS = (
+    "LICENSE", "NOTICE", "COMMERCIAL_LICENSE.md", "CONTRIBUTOR_GRANT.md",
+    "CONTRIBUTING.md", "docs/licensing.md", "docs/dependencies.md",
+)
+
+
 def package_notices(root, staging, icons):
-    for name in ("LICENSE", "NOTICE"):
-        shutil.copyfile(root / name, staging / name)
+    for name in (*PACKAGE_DOCUMENTS, "DISTRIBUTION.md"):
+        source = root / name
+        _require(source.is_file() and not source.is_symlink() and source.stat().st_size,
+                 f"Missing or invalid distribution document: {name}")
+        target = staging / ("README.md" if name == "DISTRIBUTION.md" else name)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, target)
     imported = [i for i in icons.values() if i.provenance != "original"]
-    if imported:
-        (staging / "THIRD_PARTY_NOTICES.md").write_bytes(notices(icons).encode())
+    (staging / "THIRD_PARTY_NOTICES.md").write_bytes(notices(icons).encode())
     for icon in imported:
         u = icon.provenance["upstream"]
         for name in sorted(u["licenseFiles"]):

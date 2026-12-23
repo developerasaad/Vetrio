@@ -239,6 +239,11 @@ raster appearance matters, use the PNG exports.
 
 ## License and contribution
 
+Both downloads include a [distribution guide](DISTRIBUTION.md)
+and the licensing documents. Open `README.md` at the root of the artwork
+ZIP or `share/doc/Vetrio/README.md` in the Linux package. The included
+contributor grant is a blank form.
+
 Vetrio is source-available. The [Community License](LICENSE) permits
 personal and non-commercial use under its terms. Commercial use requires
 prior written authorization from Asaad Khan.

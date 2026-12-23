@@ -82,14 +82,23 @@ Full builds are atomic: work happens in a sibling staging directory, and the
 output directory is swapped into place only after everything validates. If
 any step fails, the previous good output is untouched. Use a separate clean directory for a subset. Its
 `subset-manifest.json` and `SUBSET-SHA256SUMS` cover the requested files.
-A full build emits `SHA256SUMS`. Both include LICENSE and NOTICE.
+A full build emits `SHA256SUMS`. Each manifest covers all licensing
+documents and the distribution README. The artwork notice is generated
+from the selected icons so a subset never inherits unrelated credits.
 
 The build writes `dist/catalogue.json` containing the full inventory,
 selections, artifact paths with SHA-256 hashes and byte sizes, the
 optimization fidelity report and the cross-renderer metrics. `dist/` also
 receives copies of the validated compatibility maps, the preview contact
-sheets, and — for distribution — copies of `LICENSE` and `NOTICE`, so
-generated archives carry complete licensing information.
+sheets and the [distribution documents](licensing.md#distribution).
+
+The exporter stages those documents before calculating checksums.
+CMake installs the same set in `CMAKE_INSTALL_DOCDIR` alongside the native
+API reference. The release job packages the installed tree. CI checks the
+actual ZIP and tarball against the checkout and checks every document’s
+entry in the artwork manifest. The release job repeats the check before
+hashing the two downloads. Update both installation paths and the archive
+check together when the list of required files changes.
 
 ## Native composition
 

@@ -74,7 +74,14 @@ def test_manifest_records_license_and_notices_ship() -> None:
         assert manifest["buildScope"] == "subset"
         assert (out / "LICENSE").read_bytes() == (REPO_ROOT / "LICENSE").read_bytes()
         assert (out / "NOTICE").exists()
-        assert not (out / "THIRD_PARTY_NOTICES.md").exists()
+        assert (out / "THIRD_PARTY_NOTICES.md").read_text().startswith("# Third-party artwork")
+        sums = (out / "SUBSET-SHA256SUMS").read_text().splitlines()
+        for name in ("LICENSE", "NOTICE", "COMMERCIAL_LICENSE.md", "CONTRIBUTOR_GRANT.md",
+                     "CONTRIBUTING.md", "docs/licensing.md", "docs/dependencies.md", "README.md"):
+            source = "DISTRIBUTION.md" if name == "README.md" else name
+            data = (out / name).read_bytes()
+            assert data == (REPO_ROOT / source).read_bytes()
+            assert f"{hashlib.sha256(data).hexdigest()}  {name}" in sums
 
 
 def test_design_system_and_catalogue_load_cleanly() -> None:
@@ -480,8 +487,10 @@ def imported_workspace(tmp_path):
     shutil.copytree(REPO_ROOT / "tests/fixtures/chromium", ws / "artwork/applications/chromium")
     for directory in ("design", "licenses"):
         shutil.copytree(REPO_ROOT / directory, ws / directory)
-    for name in ("LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"):
-        shutil.copy(REPO_ROOT / name, ws)
+    from pipeline.provenance import PACKAGE_DOCUMENTS
+    for name in (*PACKAGE_DOCUMENTS, "DISTRIBUTION.md"):
+        (ws / name).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(REPO_ROOT / name, ws / name)
     shutil.copy(REPO_ROOT / "tests/fixtures/THIRD_PARTY_NOTICES.md", ws)
     return ws
 
@@ -546,6 +555,16 @@ def test_subset_rights_and_integrity(tmp_path, imported_workspace):
     for file in (out / "webp").rglob("*.webp"):
         with Image.open(file) as im:
             assert b"BSD-3-Clause" in im.info["xmp"]
+
+
+@pytest.mark.parametrize("name", ["COMMERCIAL_LICENSE.md", "CONTRIBUTOR_GRANT.md",
+                                  "DISTRIBUTION.md", "docs/licensing.md"])
+def test_missing_distribution_document_blocks_packaging(imported_workspace, tmp_path, name):
+    from pipeline.provenance import package_notices
+
+    (imported_workspace / name).unlink()
+    with pytest.raises(VetrioError, match="Missing or invalid distribution document"):
+        package_notices(imported_workspace, tmp_path / "out", {})
 
 
 def test_stale_or_missing_terms_block_build(imported_workspace, tmp_path):

@@ -243,6 +243,11 @@ jobs:
           cp "$RUNNER_TEMP/vetrio-validation/pytest.xml" dist/validation/pytest.xml
           cp "$RUNNER_TEMP/vetrio-validation/pytest.log" dist/validation/pytest.log
 
+      - name: Verify licensing in both packaged formats
+        run: |
+          (cd dist && zip -q -0 -r "$RUNNER_TEMP/check-assets.zip" .)
+          python .github/verify_packages.py "$RUNNER_TEMP/check-assets.zip" vetrio-linux-x86_64.tar.gz
+
       - name: Upload Linux library and development headers
         uses: actions/upload-artifact@v4
         with:
@@ -268,6 +273,9 @@ jobs:
       contents: write
       actions: read
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
           name: vetrio-build-artifacts
@@ -332,6 +340,7 @@ jobs:
           done
           jq -e '.counts.canonicalConcepts == 592 and .counts.totalArtifacts == 9633' assets/catalogue.json
           jq -e '[.mappings | keys[] | select(startswith("battery-level-"))] | length == 53' assets/compatibility/linux-names.json
+          python3 .github/verify_packages.py Vetrio-3.0.9-assets.zip vetrio-linux-x86_64.tar.gz
           tar -tzf vetrio-linux-x86_64.tar.gz > /dev/null
           sha256sum Vetrio-3.0.9-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
           cat > notes.md <<'EOF'

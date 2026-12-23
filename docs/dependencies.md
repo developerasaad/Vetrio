@@ -25,4 +25,4 @@ The table identifies the libraries used directly. See the installed package
 copyright files under `/usr/share/doc` for component-specific exceptions and
 transitive dependencies. Recheck notices before bundling any runtime libraries.
 The offline Python tools are listed in NOTICE. The Chromium test fixture has
-its own [record](../tests/fixtures/THIRD_PARTY_NOTICES.md) and [license](../licenses/Chromium-BSD-3-Clause.txt).
+its own [record](https://github.com/developerasaad/Vetrio/blob/0cee6e7ebbd9fac70a6af1542f0c131cf6a3941c/tests/fixtures/THIRD_PARTY_NOTICES.md) and [license](https://github.com/developerasaad/Vetrio/blob/0cee6e7ebbd9fac70a6af1542f0c131cf6a3941c/licenses/Chromium-BSD-3-Clause.txt).

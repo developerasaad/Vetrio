@@ -87,10 +87,18 @@ preserved upstream source or replace the upstream author.
 
 The adaptive API consumes caller-supplied images locally. Keep source ownership
 and processing permission separate. The former Chromium enclosure remains
-only in the [test fixtures](../tests/fixtures/THIRD_PARTY_NOTICES.md). Stock
+only in the [test fixtures](https://github.com/developerasaad/Vetrio/blob/0cee6e7ebbd9fac70a6af1542f0c131cf6a3941c/tests/fixtures/THIRD_PARTY_NOTICES.md). Stock
 builds exclude it. [Native dependencies](dependencies.md) retain their own terms.
 
 ## Distribution
+
+The artwork ZIP carries the licensing documents at its root. In the
+Linux archive, start at `share/doc/Vetrio/`. Both packages include
+`LICENSE`, `NOTICE`, `COMMERCIAL_LICENSE.md`, `CONTRIBUTOR_GRANT.md`,
+`CONTRIBUTING.md`, `THIRD_PARTY_NOTICES.md`, `docs/licensing.md`,
+`docs/dependencies.md` and a distribution `README.md`. Only the blank
+grant template belongs in a public package. The artwork notice in the
+native package is for reference. The library includes no stock drawings.
 
 Keep LICENSE and NOTICE with exports. For imported marks include the relevant
 THIRD_PARTY_NOTICES.md, license texts, source files and catalogue entry.

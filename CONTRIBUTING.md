@@ -88,31 +88,31 @@ verify the result and have authority to grant the required rights.
 
 ## Choose the right workflow
 
-For Settings and file emblems, follow the [drawing and lookup guide](docs/settings-emblems.md).
+For Settings and file emblems, follow the [drawing and lookup guide](https://github.com/developerasaad/Vetrio/blob/main/docs/settings-emblems.md).
 Compare tiles at 22 and 128 px and check badges at 12 and 16 px in both
 appearances. Place each overlay on a folder and PDF before approval.
-For documents, read the [drawing guide](docs/documents.md) and
-[lookup table](docs/document-plan.md). Review both appearances at
+For documents, read the [drawing guide](https://github.com/developerasaad/Vetrio/blob/main/docs/documents.md) and
+[lookup table](https://github.com/developerasaad/Vetrio/blob/main/docs/document-plan.md). Review both appearances at
 regular and compact sizes before changing a file association.
-For folders, use the [drawing guide](docs/folders.md) and
-[lookup decisions](docs/folder-plan.md).
-For devices, read [Drawing devices](docs/devices.md) and the
-[device lookup decisions](docs/device-plan.md).
-For menu bar work, read [Drawing status symbols](docs/status.md) and
-check the [status inventory](docs/status-plan.md).
-For toolbar changes, start with [Drawing toolbar actions](docs/actions.md).
-Check [the action plan](docs/action-plan.md) before adding a name.
-The [repository skill](.agents/skills/vetrio-icons/SKILL.md) points coding
+For folders, use the [drawing guide](https://github.com/developerasaad/Vetrio/blob/main/docs/folders.md) and
+[lookup decisions](https://github.com/developerasaad/Vetrio/blob/main/docs/folder-plan.md).
+For devices, read [Drawing devices](https://github.com/developerasaad/Vetrio/blob/main/docs/devices.md) and the
+[device lookup decisions](https://github.com/developerasaad/Vetrio/blob/main/docs/device-plan.md).
+For menu bar work, read [Drawing status symbols](https://github.com/developerasaad/Vetrio/blob/main/docs/status.md) and
+check the [status inventory](https://github.com/developerasaad/Vetrio/blob/main/docs/status-plan.md).
+For toolbar changes, start with [Drawing toolbar actions](https://github.com/developerasaad/Vetrio/blob/main/docs/actions.md).
+Check [the action plan](https://github.com/developerasaad/Vetrio/blob/main/docs/action-plan.md) before adding a name.
+The [repository skill](https://github.com/developerasaad/Vetrio/blob/main/.agents/skills/vetrio-icons/SKILL.md) points coding
 agents to the same instructions. Contributors can use the guides directly.
 
-- For stock icons, draw original artwork using the [family rules](docs/design.md).
+- For stock icons, draw original artwork using the [family rules](https://github.com/developerasaad/Vetrio/blob/main/docs/design.md).
   Do not trace or import artwork from reference sets.
-- For installed applications improve [adaptation](docs/third-party.md) with
+- For installed applications improve [adaptation](https://github.com/developerasaad/Vetrio/blob/main/docs/third-party.md) with
   reproducible input classes. Avoid app-specific code. Review [rights](docs/licensing.md)
   before submitting any external fixture.
 - For production code, use the existing offline build and shared tokens.
-  Read [the current checkpoint](plan/tasks.md) and [rules](plan/rules.md).
-  Automated contributors follow [AGENTS.md](AGENTS.md) as well.
+  Read [the current checkpoint](https://github.com/developerasaad/Vetrio/blob/main/plan/tasks.md) and [rules](https://github.com/developerasaad/Vetrio/blob/main/plan/rules.md).
+  Automated contributors follow [AGENTS.md](https://github.com/developerasaad/Vetrio/blob/main/AGENTS.md) as well.
 
 ## Credits
 
