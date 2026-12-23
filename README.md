@@ -110,7 +110,7 @@ The [51 documents](docs/documents.md) include 14 new illustrations for
 file types such as playlists, patches and virtual appliances. See the
 [file lookup changes](docs/document-plan.md) for MIME and Linux names.
 
-[Download Vetrio v3.0.9](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.9) for the stable artwork ZIP and checksums. The separate library in that release is a legacy download.
+[Download Vetrio v3.0.9](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.9) for the stable artwork ZIP and its SHA256SUMS file.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
