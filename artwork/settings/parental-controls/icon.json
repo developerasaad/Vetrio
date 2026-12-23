@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "settings/parental-controls",
+  "family": "settings",
+  "title": "Parental Controls Settings",
+  "description": "Adult and child on a violet tile.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "parental",
+    "controls",
+    "settings"
+  ]
+}

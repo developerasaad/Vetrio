@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/added",
+  "family": "emblem",
+  "title": "Added Emblem",
+  "description": "White plus on green for an added item.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "added",
+    "emblem"
+  ]
+}

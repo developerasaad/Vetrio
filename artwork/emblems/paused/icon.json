@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/paused",
+  "family": "emblem",
+  "title": "Paused Emblem",
+  "description": "Two upright bars for a paused operation.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "paused",
+    "emblem"
+  ]
+}

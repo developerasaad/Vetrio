@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "settings/passwords",
+  "family": "settings",
+  "title": "Passwords Settings",
+  "description": "White key for account password preferences.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "passwords",
+    "settings"
+  ]
+}

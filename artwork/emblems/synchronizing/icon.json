@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/synchronizing",
+  "family": "emblem",
+  "title": "Synchronizing Emblem",
+  "description": "Two arrows mark a transfer in progress.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "synchronizing",
+    "emblem"
+  ]
+}

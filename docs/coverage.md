@@ -50,10 +50,10 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 1,331 keys therefore
+desktop-specific names and symbolic aliases. The 1,362 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 564.
+The collection preserves the original 335 IDs and now contains 581.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
@@ -228,7 +228,10 @@ Use the application ID when displaying an individual app.
 
 ## Settings
 
-Use the 46 Settings tiles for preference pages. A launcher uses
+See [Settings and file emblems](settings-emblems.md) for the five new
+preference tiles, file states and Linux names.
+
+Use the 51 Settings tiles for preference pages. A launcher uses
 `application/system-settings`. A sidebar uses the page ID, for example
 `svg/settings/display.svg` or `svg/settings/display--dark.svg`.
 Use `settings/dock` for Desktop & Dock, `settings/menubar` for Menu Bar and
@@ -272,7 +275,7 @@ shield and VPN a globe on a network line.
 
 ## File emblems
 
-The 16 emblems are independent overlays. For example, resolve
+The 28 emblems are independent overlays. For example, resolve
 `emblem-symbolic-link` to `emblem/symlink` and use `svg/emblem/symlink.svg`
 or `svg/emblem/symlink--dark.svg`. Tilanux Files requests 12 px in list
 views and 16 px in the icon grid. Each SVG includes its own backing.
@@ -284,3 +287,6 @@ views and 16 px in the icon grid. Each SVG includes its own backing.
 | Error, warning, important | `error` (red circle), `warning` (amber triangle), `important` (flag) |
 | Favourite, shared, symbolic link | `favorite`, `shared`, `symlink` |
 | Content and operation markers | `documents`, `downloads`, `executable`, `mail`, `photos` |
+| Volume and access | `mounted`, `unmounted`, `unlocked`, `unavailable` |
+| Transfer and change | `synchronizing`, `paused`, `added`, `removed` |
+| Information and media | `information`, `question`, `music`, `videos` |

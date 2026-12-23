@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 564 canonical concepts. Each family is defined in
+Ten families cover the 581 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -205,6 +205,9 @@ colour while preserving the foreground geometry and its optical centre.
 Review at 16 and 20 px before inspecting the larger exports.
 
 ## Settings
+
+See [Settings and file emblems](settings-emblems.md) for the five new
+preference tiles, file states and Linux names.
 
 Settings tiles use the shared 208-unit enclosure. Centre a single
 recognisable symbol on the 256-unit canvas. Keep the foreground bright

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/unlocked",
+  "family": "emblem",
+  "title": "Unlocked Emblem",
+  "description": "Open padlock for an unlocked item.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "unlocked",
+    "emblem"
+  ]
+}

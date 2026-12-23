@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/videos",
+  "family": "emblem",
+  "title": "Videos Emblem",
+  "description": "Movie camera for video content.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "videos",
+    "emblem"
+  ]
+}

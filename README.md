@@ -5,7 +5,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a collection of 564 original icons for Linux desktops, available
+Vetrio is a collection of 581 original icons for Linux desktops, available
 in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
@@ -74,8 +74,12 @@ disconnected network and show charging and power saver at the same time.
 
 [Launcher](artwork/applications/launcher/) combines the app grid and search lens. Use `start-here` for the Dock and `start-here-symbolic` for a monochrome panel button.
 
-The [46 Settings tiles](docs/coverage.md#settings) cover all 36 registered Tilanux pages and 10 additional preferences.
-The [16 emblems](docs/coverage.md#file-emblems) mark file states such as locked, shared and synced.
+The five new Settings tiles and twelve new file emblems are on `main`
+after v3.0.7. See the [drawing and lookup guide](docs/settings-emblems.md)
+for the new names and small-size checks.
+
+The [51 Settings tiles](docs/coverage.md#settings) cover all 36 registered Tilanux pages and 15 additional preferences.
+The [28 emblems](docs/coverage.md#file-emblems) mark file states such as locked, shared and synced.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/settings-dark.png">
@@ -83,7 +87,7 @@ The [16 emblems](docs/coverage.md#file-emblems) mark file states such as locked,
 </picture>
 
 The [13 application categories](docs/coverage.md#application-categories)
-sit alongside 46 Settings tiles, including Ethernet, Proxy, Hotspot,
+sit alongside 51 Settings tiles, including Ethernet, Proxy, Hotspot,
 Keyboard Layout and Open-Source Licenses.
 
 <picture>
@@ -108,14 +112,14 @@ file types such as playlists, patches and virtual appliances. See the
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
-| Applications | 38 | Settings | 46 |
+| Applications | 38 | Settings | 51 |
 | Folders | 31 | System objects | 3 |
 | Documents | 51 | Devices | 59 |
 | Categories | 13 | Actions | 243 |
-| Status indicators | 64 | Emblems | 16 |
+| Status indicators | 64 | Emblems | 28 |
 
-A full build produces 1,959 selections and three emblem compositions. The
-9,395 assets include 1,962 standalone SVGs, 6,705 PNGs, 182 ICO files, 182
+A full build produces 1,993 selections and three emblem compositions. The
+9,529 assets include 1,996 standalone SVGs, 6,805 PNGs, 182 ICO files, 182
 ICNS files and 364 lossless WebP images. Vector exports use portable effects.
 The raster profile uses native optics where artwork declares a surface.
 
@@ -124,7 +128,7 @@ API](docs/third-party.md). Replace old output directories when upgrading.
 The bundled Chromium wrapper and its two lookups were withdrawn in 3.0.
 
 Three compatibility maps resolve external names to Vetrio IDs. The maps
-include `compatibility/linux-names.json` (1,331 keys),
+include `compatibility/linux-names.json` (1,362 keys),
 `compatibility/mime-types.json` (748 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (142 keys).
 See `compatibility/inventory.json` for the pinned upstream reference sources
@@ -191,7 +195,7 @@ byte sizes for every artifact.
 - `integrations/` — Python bindings and a standalone C consumer.
 - `design/` — design system: family construction grids, palettes, lighting
   and material token definitions, shared geometry fragments.
-- `artwork/` — SVG sources and descriptors (564 concepts).
+- `artwork/` — SVG sources and descriptors (581 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
 - `pipeline/` — the offline production pipeline (composition, optimization,

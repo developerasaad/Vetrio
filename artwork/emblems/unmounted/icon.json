@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/unmounted",
+  "family": "emblem",
+  "title": "Unmounted Emblem",
+  "description": "Eject symbol for a detached volume.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "unmounted",
+    "emblem"
+  ]
+}

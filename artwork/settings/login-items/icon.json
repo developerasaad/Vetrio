@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "settings/login-items",
+  "family": "settings",
+  "title": "Login Items Settings",
+  "description": "Launch arrow and two rows for session startup items.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "login",
+    "items",
+    "settings"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/music",
+  "family": "emblem",
+  "title": "Music Emblem",
+  "description": "Paired notes mark music content.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "music",
+    "emblem"
+  ]
+}

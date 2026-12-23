@@ -401,3 +401,20 @@ exports for the original 37 documents matched the previous build byte
 for byte. Checked file associations against Shared MIME Info 2.4 and
 tested exact lookup precedence. Live Tilanux file manager verification
 remains open.
+
+## Settings and emblem additions
+
+Reviewed five tiles at 128 and 22 px and twelve badges at 16 and 12 px
+in Default and Dark. Checked all twelve on folders and PDFs. The first
+export dimmed the foreground of the three approved Dark tiles. Explicit
+foreground colours restored the approved renders in both appearances.
+
+The 79-icon subset produced 158 SVG and 548 PNG files. All checksums
+passed. The 572 exports from the original 62 icons matched byte for byte.
+The Linux map adds 31 names and keeps every previous target. Live
+Tilanux review remains open.
+
+The [macOS 27 sidebar](https://support.apple.com/en-in/guide/mac-help/mh15217/27/mac/27)
+informed Search. The [Finder transfer indicator](https://support.apple.com/en-gb/guide/mac-help/mchlc994344b/mac)
+provided context for Synchronizing. Vetrio uses two arrows for an
+indeterminate transfer.

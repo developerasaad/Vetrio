@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/question",
+  "family": "emblem",
+  "title": "Question Emblem",
+  "description": "Question mark for an unknown state.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "question",
+    "emblem"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/unavailable",
+  "family": "emblem",
+  "title": "Unavailable Emblem",
+  "description": "Slashed ring for an unavailable resource.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "unavailable",
+    "emblem"
+  ]
+}

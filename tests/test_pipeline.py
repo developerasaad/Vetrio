@@ -891,3 +891,26 @@ def test_document_formats_override_broad_desktop_hints():
     linux = tables["linux-names.json"]["mappings"]
     assert linux["application-x-firmware"] == "document/firmware"
     assert linux["application-x-pem-key"] == "document/private-key"
+
+
+def test_file_emblem_and_preference_names():
+    icons = discover_icons(REPO_ROOT, load_design_system(REPO_ROOT))
+    linux = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    for name in ("mounted", "unmounted", "added", "information", "question",
+                 "unavailable", "unlocked", "music", "videos", "synchronizing"):
+        assert linux[f"emblem-{name}"] == f"emblem/{name}"
+    for name, target in {
+        "emblem-pause": "emblem/paused",
+        "emblem-remove": "emblem/removed",
+        "emblem-unreadable": "emblem/unreadable",
+        "emblem-synchronized": "emblem/synced",
+        "emblem-encrypted-locked": "emblem/lock",
+        "emblem-encrypted-unlocked": "emblem/unlocked",
+        "emblem-unwriteable": "emblem/readonly",
+        "preferences-color": "settings/color-management",
+        "preferences-system-search": "settings/search",
+        "preferences-system-parental-control": "settings/parental-controls",
+        "preferences-desktop-user-password": "settings/passwords",
+        "preferences-system-session-services": "settings/login-items",
+    }.items():
+        assert linux[name] == target

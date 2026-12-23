@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "settings/color-management",
+  "family": "settings",
+  "title": "Color Management Settings",
+  "description": "Overlapping red, green and blue circles for colour profiles.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "color",
+    "management",
+    "settings"
+  ]
+}

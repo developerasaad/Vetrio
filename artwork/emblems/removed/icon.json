@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/removed",
+  "family": "emblem",
+  "title": "Removed Emblem",
+  "description": "White cross on red for a removed item.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "removed",
+    "emblem"
+  ]
+}

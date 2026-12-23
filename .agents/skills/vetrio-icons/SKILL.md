@@ -17,6 +17,9 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 2. Read [the visual system](../../../docs/design.md) and the relevant
    section of [coverage](../../../docs/coverage.md). Inspect current
    descriptors, source drawings and mappings before proposing a new ID.
+   For Settings and file emblems, follow the [drawing and lookup guide](../../../docs/settings-emblems.md).
+   Compare tiles at 22 and 128 px and check badges at 12 and 16 px in both
+   appearances. Place each overlay on a folder and PDF before approval.
    For documents, read the [drawing guide](../../../docs/documents.md) and
    [lookup table](../../../docs/document-plan.md). Review both appearances at
    regular and compact sizes before changing a file association.

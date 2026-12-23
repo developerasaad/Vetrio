@@ -36,6 +36,9 @@ permission before submitting files.
 
 ## Choose the right workflow
 
+For Settings and file emblems, follow the [drawing and lookup guide](docs/settings-emblems.md).
+Compare tiles at 22 and 128 px and check badges at 12 and 16 px in both
+appearances. Place each overlay on a folder and PDF before approval.
 For documents, read the [drawing guide](docs/documents.md) and
 [lookup table](docs/document-plan.md). Review both appearances at
 regular and compact sizes before changing a file association.

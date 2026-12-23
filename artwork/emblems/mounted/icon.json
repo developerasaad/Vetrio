@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/mounted",
+  "family": "emblem",
+  "title": "Mounted Emblem",
+  "description": "Drive with an indicator for an attached volume.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "mounted",
+    "emblem"
+  ]
+}

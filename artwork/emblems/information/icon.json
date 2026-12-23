@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "emblem/information",
+  "family": "emblem",
+  "title": "Information Emblem",
+  "description": "Lowercase i for additional information.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "information",
+    "emblem"
+  ]
+}
