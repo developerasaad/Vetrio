@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "category/fonts",
+  "family": "category",
+  "title": "Fonts",
+  "description": "An uppercase A and a smaller round lowercase a.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "fonts",
+    "category"
+  ]
+}

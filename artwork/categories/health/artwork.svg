@@ -1,0 +1,25 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="f" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FF84A1" data-dark-stop-color="#E7557A"/>
+      <stop offset="0.5" stop-color="#FA385B" data-dark-stop-color="#C3284B"/>
+      <stop offset="1.0" stop-color="#D71342" data-dark-stop-color="#890F37"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <g transform="translate(0 4)" filter="url(#s)" opacity=".21">
+    <path fill="#080B18" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-fill="#080B18"/>
+  </g>
+  <path fill="url(#f)" data-ref="geometry/app-enclosure.svg#app-enclosure-shape"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.266667" data-ref="geometry/app-enclosure.svg#app-enclosure-shape" data-dark-stroke="#ffffff"/>
+  <g id="symbol">
+    <path d="M55 124C33 68 94 43 128 84C162 43 223 68 201 124H158L148 135L131 95Q126 86 121 96L107 124ZM63 137H110Q115 137 118 131L126 113L141 153Q145 162 152 152L164 137H193Q174 166 135 194Q128 199 121 194Q82 166 63 137Z" fill="#FFFFFF" data-dark-fill="#FFFFFF"/>
+  </g>
+</svg>

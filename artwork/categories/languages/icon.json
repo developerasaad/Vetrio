@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "category/languages",
+  "family": "category",
+  "title": "Languages",
+  "description": "Two writing systems for language learning.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "languages",
+    "category"
+  ]
+}

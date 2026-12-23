@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "category/electronics",
+  "family": "category",
+  "title": "Electronics",
+  "description": "A processor with three pins on each side.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "electronics",
+    "category"
+  ]
+}

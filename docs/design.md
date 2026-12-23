@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 581 canonical concepts. Each family is defined in
+Ten families cover the 592 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -203,6 +203,17 @@ identifies Engineering and the wrench identifies Utilities. Keep the
 Internet globe simpler than the Network tile. In Dark, change the plate
 colour while preserving the foreground geometry and its optical centre.
 Review at 16 and 20 px before inspecting the larger exports.
+
+Keep all nine squares in All Applications equal. The search lens belongs
+to Launcher. Check Web Applications beside Internet at sidebar size so
+the browser frame remains visible around the globe.
+
+## System objects
+
+Use a freestanding silhouette. Compare the circular User Identity
+medallion with the Accounts tile and Home folder. Keep the gap between
+the head and shoulders visible at 16 px in both appearances. Check the
+[lookup names](coverage.md#system-objects) before adding another state.
 
 ## Settings
 

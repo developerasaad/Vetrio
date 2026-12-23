@@ -418,3 +418,13 @@ The [macOS 27 sidebar](https://support.apple.com/en-in/guide/mac-help/mh15217/27
 informed Search. The [Finder transfer indicator](https://support.apple.com/en-gb/guide/mac-help/mchlc994344b/mac)
 provided context for Synchronizing. Vetrio uses two arrows for an
 indeterminate transfer.
+
+## Categories and User Identity
+
+Reviewed ten category additions and User Identity at 16, 20, 24, 32,
+48 and 128 px in Default and Dark. Compared the medallion with Accounts
+and the Home folder. Verified the 273-artifact subset and matched all 157
+previous SVG and PNG files byte for byte. The 17 new Linux names include
+the [Dock’s empty Trash lookup](../../docs/coverage.md#system-objects).
+The category additions provide general desktop coverage. Live Tilanux
+rendering remains untested.

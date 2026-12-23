@@ -914,3 +914,22 @@ def test_file_emblem_and_preference_names():
         "preferences-system-session-services": "settings/login-items",
     }.items():
         assert linux[name] == target
+
+
+def test_category_and_system_object_lookups():
+    icons = discover_icons(REPO_ROOT, load_design_system(REPO_ROOT))
+    linux = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    for group, target in {
+        "all": "all", "featured": "featured", "community": "community",
+        "electronics": "electronics", "health": "health", "webapps": "web-apps",
+        "fonts": "fonts", "education-language": "languages", "languages": "languages",
+        "development-translation": "languages", "education-mathematics": "mathematics",
+        "interfacedesign": "interface-design", "education-science": "science",
+        "network": "internet", "webbrowsers": "internet",
+    }.items():
+        assert linux["applications-" + group] == "category/" + target
+    assert linux["user-identity"] == "system-object/user-identity"
+    assert linux["user-home"] == "system-object/user-home"
+    assert linux["user-trash"] == linux["user-trash-empty"]
+    for state in ("empty", "full"):
+        assert linux["user-trash-" + state] == {"id": "system-object/trash", "state": state}

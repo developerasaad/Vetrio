@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "category/mathematics",
+  "family": "category",
+  "title": "Mathematics",
+  "description": "Four arithmetic operators in a square.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "mathematics",
+    "category"
+  ]
+}

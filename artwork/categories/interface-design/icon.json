@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "category/interface-design",
+  "family": "category",
+  "title": "Interface Design",
+  "description": "A layout with a sidebar and two content areas.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "interface",
+    "design",
+    "category"
+  ]
+}

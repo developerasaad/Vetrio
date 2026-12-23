@@ -59,20 +59,35 @@
     "application-yaml": "document/yaml",
     "application-zip": "document/archive",
     "applications-accessories": "category/accessories",
+    "applications-all": "category/all",
+    "applications-community": "category/community",
     "applications-development": "category/development",
+    "applications-development-translation": "category/languages",
     "applications-education": "category/education",
+    "applications-education-language": "category/languages",
+    "applications-education-mathematics": "category/mathematics",
+    "applications-education-science": "category/science",
+    "applications-electronics": "category/electronics",
     "applications-engineering": "category/engineering",
+    "applications-featured": "category/featured",
+    "applications-fonts": "category/fonts",
     "applications-games": "category/games",
     "applications-graphics": "category/graphics",
+    "applications-health": "category/health",
+    "applications-interfacedesign": "category/interface-design",
     "applications-internet": "category/internet",
+    "applications-languages": "category/languages",
     "applications-maps": "application/maps",
     "applications-multimedia": "category/multimedia",
+    "applications-network": "category/internet",
     "applications-office": "category/office",
     "applications-other": "category/other",
     "applications-science": "category/science",
     "applications-system": "category/system",
     "applications-utilities": "category/utilities",
     "applications-weather": "application/weather",
+    "applications-webapps": "category/web-apps",
+    "applications-webbrowsers": "category/internet",
     "appointment-missed": {
       "id": "status/appointment",
       "state": "missed"
@@ -2582,6 +2597,7 @@
     "user-bookmarks": "folder/favorites",
     "user-desktop": "folder/desktop",
     "user-home": "system-object/user-home",
+    "user-identity": "system-object/user-identity",
     "user-idle": {
       "id": "status/presence",
       "state": "idle"
@@ -2599,6 +2615,10 @@
       "state": "offline"
     },
     "user-trash": {
+      "id": "system-object/trash",
+      "state": "empty"
+    },
+    "user-trash-empty": {
       "id": "system-object/trash",
       "state": "empty"
     },

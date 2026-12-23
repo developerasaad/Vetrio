@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "category/featured",
+  "family": "category",
+  "title": "Featured",
+  "description": "Four-point sparkle for featured applications.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "featured",
+    "category"
+  ]
+}

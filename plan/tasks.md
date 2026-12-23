@@ -41,6 +41,7 @@ on Tilanux before publication. Release and OS integration remain separate.
 - [x] Add 12 folders and four [states](../docs/folder-plan.md) while preserving existing designs.
 - [x] Add 14 document illustrations and verify MIME routing and compact exports.
 - [x] Extend [Settings and file emblems](../docs/settings-emblems.md) by five tiles and twelve overlays.
+- [x] Add ten categories, User Identity and the empty Dock Trash lookup.
 - [ ] Check live panel placement separately during Tilanux integration.
 
 See the [coverage audit](research/coverage-audit.md#document-and-device-update).

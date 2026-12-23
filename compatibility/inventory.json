@@ -2,18 +2,18 @@
   "schema": 1,
   "phase": 3,
   "designVersion": "3.0.0",
-  "canonicalIconCount": 581,
+  "canonicalIconCount": 592,
   "familyCounts": {
     "action": 243,
     "application": 38,
-    "category": 13,
+    "category": 23,
     "device": 59,
     "document": 51,
     "emblem": 28,
     "folder": 31,
     "settings": 51,
     "status": 64,
-    "system-object": 3
+    "system-object": 4
   },
   "referenceSources": {
     "tilanux": {
@@ -669,18 +669,28 @@
     "application/video-player",
     "application/weather",
     "category/accessories",
+    "category/all",
+    "category/community",
     "category/development",
     "category/education",
+    "category/electronics",
     "category/engineering",
+    "category/featured",
+    "category/fonts",
     "category/games",
     "category/graphics",
+    "category/health",
+    "category/interface-design",
     "category/internet",
+    "category/languages",
+    "category/mathematics",
     "category/multimedia",
     "category/office",
     "category/other",
     "category/science",
     "category/system",
     "category/utilities",
+    "category/web-apps",
     "device/ac-adapter",
     "device/audio-interface",
     "device/camera",
@@ -967,6 +977,7 @@
     "status/wifi",
     "system-object/computer",
     "system-object/trash",
-    "system-object/user-home"
+    "system-object/user-home",
+    "system-object/user-identity"
   ]
 }

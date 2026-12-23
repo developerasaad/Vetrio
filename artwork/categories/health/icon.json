@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "category/health",
+  "family": "category",
+  "title": "Health",
+  "description": "A heart interrupted by a pulse trace.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "health",
+    "category"
+  ]
+}

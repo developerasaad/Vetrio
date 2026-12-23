@@ -17,6 +17,10 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 2. Read [the visual system](../../../docs/design.md) and the relevant
    section of [coverage](../../../docs/coverage.md). Inspect current
    descriptors, source drawings and mappings before proposing a new ID.
+   For [categories](../../../docs/design.md#application-categories) and
+   [system objects](../../../docs/design.md#system-objects), check both
+   appearances at 16, 20, 24, 32, 48 and 128 px. Compare categories with
+   their launcher and Settings peers. Verify both Dock Trash states.
    For Settings and file emblems, follow the [drawing and lookup guide](../../../docs/settings-emblems.md).
    Compare tiles at 22 and 128 px and check badges at 12 and 16 px in both
    appearances. Place each overlay on a folder and PDF before approval.

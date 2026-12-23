@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "system-object/user-identity",
+  "family": "system-object",
+  "title": "User Identity",
+  "description": "A neutral profile medallion for an account without a photo.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "user",
+    "identity",
+    "system-object"
+  ]
+}

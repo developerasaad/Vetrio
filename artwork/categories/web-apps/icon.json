@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "category/web-apps",
+  "family": "category",
+  "title": "Web Applications",
+  "description": "A browser frame with a globe below the title bar.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "web",
+    "apps",
+    "category"
+  ]
+}

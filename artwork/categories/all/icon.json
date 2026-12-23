@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "category/all",
+  "family": "category",
+  "title": "All Applications",
+  "description": "Nine equal tiles for the complete application list.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "all",
+    "category"
+  ]
+}

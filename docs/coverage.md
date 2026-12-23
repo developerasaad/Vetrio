@@ -50,10 +50,10 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 1,362 keys therefore
+desktop-specific names and symbolic aliases. The 1,379 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 581.
+The collection preserves the original 335 IDs and now contains 592.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
@@ -221,10 +221,41 @@ at 16, 22, 24 and 32 px in both appearances.
 
 ## Application categories
 
-The 13 category drawings retain their Linux lookup names. For example,
+The 23 category drawings include all 13 original Linux lookups. For example,
 `applications-development` resolves to `category/development`. Load
 `svg/category/development.svg` or `svg/category/development--dark.svg`.
 Use the application ID when displaying an individual app.
+
+| Linux name (prefix each with `applications-`) | Category ID |
+| --- | --- |
+| `all` | `category/all` |
+| `featured` | `category/featured` |
+| `community` | `category/community` |
+| `electronics` | `category/electronics` |
+| `health` | `category/health` |
+| `webapps` | `category/web-apps` |
+| `fonts` | `category/fonts` |
+| `education-language`, `languages`, `development-translation` | `category/languages` |
+| `education-mathematics` | `category/mathematics` |
+| `interfacedesign` | `category/interface-design` |
+| `education-science` | `category/science` |
+| `network`, `webbrowsers` | `category/internet` |
+
+Use All Applications for a collection and Launcher for the control
+that opens it. Web Applications groups browser-hosted apps. Web browsers
+themselves belong to Internet.
+
+## System objects
+
+Use `user-identity` for a generic profile without a photo. The circular
+`system-object/user-identity` stands apart from the Accounts preference
+tile and the Home directory. This mapping leaves Tilanux authentication
+unchanged.
+
+The [Tilanux Dock](https://github.com/Tilanux/tilanux/blob/e8783bbd69a2bd7d8596c5c5b891ff7168497ffd/System/Library/CoreServices/WindowServer/SystemUIServer/shell/dock/DockWindowLayout.cpp#L107)
+requests `user-trash-empty` or `user-trash-full`. Both resolve to
+`system-object/trash` with an explicit state. Files can still use
+`user-trash` for the empty state.
 
 ## Settings
 

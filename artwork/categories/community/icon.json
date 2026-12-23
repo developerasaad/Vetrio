@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "category/community",
+  "family": "category",
+  "title": "Community",
+  "description": "Three people grouped around a central figure.",
+  "source": "artwork.svg",
+  "layers": {},
+  "provenance": "original",
+  "keywords": [
+    "community",
+    "category"
+  ]
+}
