@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "document/object-code",
+  "family": "document",
+  "title": "Compiled Object",
+  "description": "Three interlocking blocks of compiled code.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "object",
+    "code"
+  ],
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.025
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

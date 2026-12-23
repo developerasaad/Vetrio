@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "document/midi",
+  "family": "document",
+  "title": "MIDI Sequence",
+  "description": "Colored note events rise across a piano roll.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "midi"
+  ],
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.025
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

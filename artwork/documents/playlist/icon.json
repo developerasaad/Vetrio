@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "document/playlist",
+  "family": "document",
+  "title": "Playlist",
+  "description": "A music note beside an ordered list.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "playlist"
+  ],
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.025
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

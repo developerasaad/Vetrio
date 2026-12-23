@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "document/partial-download",
+  "family": "document",
+  "title": "Incomplete Download",
+  "description": "A partial blue progress ring surrounds a download arrow.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "partial",
+    "download"
+  ],
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.025
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "document/firmware",
+  "family": "document",
+  "title": "Firmware",
+  "description": "An update arrow on a blue processor.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "firmware"
+  ],
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.025
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

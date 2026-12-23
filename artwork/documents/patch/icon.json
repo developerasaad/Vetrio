@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "document/patch",
+  "family": "document",
+  "title": "Patch",
+  "description": "Paired deletion and insertion lines.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "patch"
+  ],
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.025
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

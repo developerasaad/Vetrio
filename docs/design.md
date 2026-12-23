@@ -13,7 +13,7 @@ the human-readable companion to them.
 
 ## Families
 
-Ten families cover the 550 canonical concepts. Each family is defined in
+Ten families cover the 564 canonical concepts. Each family is defined in
 `design/families/families.json` with a viewBox, nominal body and safe-content
 rectangles, allowed appearances, default PNG export sizes and native
 container support. Two family kinds drive different treatment in the
@@ -149,7 +149,7 @@ Stock drawings declare `original`. Imported application artwork requires
 
 ## Files and physical objects
 
-All 37 documents use the same folded sheet. Place one illustration above
+All 51 [documents](documents.md) use the same folded sheet. Place one illustration above
 a short caption. The picture should distinguish related files on its own.
 For example, CSV uses columns of values, Spreadsheet uses a green chart
 and Database uses a cylinder. A disk image shows a disc inside the page,

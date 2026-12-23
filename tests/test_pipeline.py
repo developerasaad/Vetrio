@@ -850,3 +850,44 @@ def test_folder_states_and_dark_sizes(tmp_path):
                 for size in design.families["folder"].default_png_sizes:
                     png = out / "png" / str(size) / "folder" / f"{stem}{suffix}.png"
                     assert png.read_bytes() == render_png_bytes(svg, size)
+
+
+def test_document_formats_override_broad_desktop_hints():
+    from pipeline.resolve import resolve_mime
+
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    tables = load_compatibility_maps(REPO_ROOT, icons)
+    mime = tables["mime-types.json"]
+    groups = {
+        "object-code": ["application/x-object"],
+        "partial-download": ["application/x-partial-download"],
+        "shared-library": ["application/x-sharedlib"],
+        "torrent": ["application/x-bittorrent"],
+        "patch": ["text/x-patch", "text/x-diff"],
+        "playlist": ["application/xspf+xml", "audio/x-mp3-playlist", "audio/x-scpls",
+                     "application/vnd.ms-wpl", "application/vnd.apple.mpegurl"],
+        "midi": ["audio/midi", "audio/x-midi"],
+        "formula": ["application/vnd.oasis.opendocument.formula", "application/mathml+xml"],
+        "chart": ["application/vnd.oasis.opendocument.chart", "application/x-kchart"],
+        "database": ["application/x-sqlite3", "application/x-berkeley-db", "application/x-lmdb",
+                     "application/vnd.ms-access", "application/vnd.oasis.opendocument.database"],
+        "virtual-appliance": ["application/ovf", "application/x-virtualbox-ova"],
+        "private-key": ["application/pkcs8"],
+        "extension": ["application/x-xpinstall", "application/vnd.openofficeorg.extension"],
+        "remote-connection": ["application/x-vnc", "application/x-remote-connection"],
+        "firmware": ["application/x-ipod-firmware"],
+        "archive": ["application/x-gzip"],
+    }
+    for name, types in groups.items():
+        for value in types:
+            resolved = resolve_mime(mime, value.upper() + "; version=1", "x-office-document")
+            assert resolved == f"document/{name}", value
+    assert resolve_mime(mime, "application/pkcs8-encrypted") == "document/encrypted"
+    assert resolve_mime(mime, "application/x-pem-file") != "document/private-key"
+    assert resolve_mime(mime, "application/json-patch+json") == "document/json"
+    assert resolve_mime(mime, "audio/mpeg") == "document/audio"
+    assert resolve_mime(mime, "application/x-virtualbox-vdi") == "document/virtual-disk"
+    linux = tables["linux-names.json"]["mappings"]
+    assert linux["application-x-firmware"] == "document/firmware"
+    assert linux["application-x-pem-key"] == "document/private-key"

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "document/remote-connection",
+  "family": "document",
+  "title": "Remote Connection",
+  "description": "Two screens joined by opposite corner links.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "remote",
+    "connection"
+  ],
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.025
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

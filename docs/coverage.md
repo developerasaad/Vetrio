@@ -50,10 +50,10 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 1,303 keys therefore
+desktop-specific names and symbolic aliases. The 1,331 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 550.
+The collection preserves the original 335 IDs and now contains 564.
 The optional application table is empty. Resolve installed identities through
 the [host](third-party.md). Generic `web-browser` selects `application/browser`.
 
@@ -155,12 +155,16 @@ The search lens occupies the ninth grid position. The compact drawing uses a thi
 
 ## File lookup
 
+The [document lookup table](document-plan.md) covers the 14 additions.
+For example, object files now resolve to `document/object-code` and
+incomplete downloads to `document/partial-download`.
+
 Pass the exported MIME table, the file type and the optional generic
 icon name to `pipeline.resolve.resolve_mime`. A host can use the same
 lookup directly from JSON. Strip parameters, trim whitespace and
 lowercase the type. Try `mappings`, then the supplied `genericIconClasses`
 key, then the top-level type in `fallbacks`. The final fallback is
-`fallbacks["*"]`. The 714 exact keys include compatibility spellings.
+`fallbacks["*"]`. The 748 exact keys include compatibility spellings.
 
 Use the Linux name table for actual devices. For example, `drive-optical`
 selects the reader and `media-optical` selects the disc. Consumers that

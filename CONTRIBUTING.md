@@ -36,6 +36,9 @@ permission before submitting files.
 
 ## Choose the right workflow
 
+For documents, read the [drawing guide](docs/documents.md) and
+[lookup table](docs/document-plan.md). Review both appearances at
+regular and compact sizes before changing a file association.
 For folders, use the [drawing guide](docs/folders.md) and
 [lookup decisions](docs/folder-plan.md).
 For devices, read [Drawing devices](docs/devices.md) and the

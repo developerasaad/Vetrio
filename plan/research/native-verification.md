@@ -392,3 +392,12 @@ a layer ID for state selection. Their renders matched at 16, 24, 32, 128
 and 256 px. Inspected all 35 drawings in both appearances at 128, 32, 24
 and 16 px. Verified checksums for 70 SVGs and 490 PNGs. This review used
 exported assets. Live file manager verification remains pending.
+
+## Document additions
+
+Reviewed the 14 additions in Default and Dark at 128, 32, 24, 22 and
+16 px. Verified checksums for 204 SVG and 816 PNG exports. All 740
+exports for the original 37 documents matched the previous build byte
+for byte. Checked file associations against Shared MIME Info 2.4 and
+tested exact lookup precedence. Live Tilanux file manager verification
+remains open.

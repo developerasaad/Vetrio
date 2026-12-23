@@ -1,0 +1,71 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <clipPath id="page">
+      <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+    </clipPath>
+    <linearGradient id="crease" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#182138" stop-opacity="0.31"/>
+      <stop offset="1.0000" stop-color="#192238" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tip" x1="0" y1="1" x2=".67" y2=".33">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="0.5000" stop-color="#F5F8FF" stop-opacity="0.77"/>
+      <stop offset="1.0000" stop-color="#B3C0D4" stop-opacity="0.34"/>
+    </linearGradient>
+    <filter id="lift" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3.4" result="blur"/>
+      <feOffset in="blur" dy="4" result="down"/>
+      <feFlood flood-color="#0F2039" flood-opacity=".22" result="tone"/>
+      <feComposite in="tone" in2="down" operator="in" result="shade"/>
+      <feMerge>
+        <feMergeNode in="shade"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="label-ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="20" data-role="paper-ink">
+      <stop offset="0.0000" stop-color="#727881" stop-opacity="1"/>
+      <stop offset="1.0000" stop-color="#646C78" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="navy" x1=".25" y1="0" x2=".7" y2="1" data-role="paper-ink">
+      <stop offset="0.0" stop-color="#51709F"/>
+      <stop offset="0.5" stop-color="#273F6A"/>
+      <stop offset="1.0" stop-color="#142038"/>
+    </linearGradient>
+    <linearGradient id="pink" x1=".25" y1="0" x2=".7" y2="1">
+      <stop offset="0.0" stop-color="#FF93C6"/>
+      <stop offset="0.5" stop-color="#FF477D"/>
+      <stop offset="1.0" stop-color="#C9145F"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g clip-path="url(#page)">
+    <g transform="translate(128 114) scale(.95)" filter="url(#lift)">
+      <rect fill="url(#navy)" x="-53" y="-37" width="62" height="10" rx="5"/>
+      <rect fill="url(#navy)" x="-53" y="-13" width="47" height="10" rx="5"/>
+      <rect fill="url(#navy)" x="-53" y="11" width="29" height="10" rx="5"/>
+      <path fill="url(#pink)" d="M15 -18Q15 -24 21 -25L53 -33V-12L30 -6V27C30 50 -8 55 -8 34Q-8 18 15 18Z" fill-rule="evenodd"/>
+    </g>
+    <g transform="translate(128 185) scale(.86)" stroke="url(#label-ink)" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="square" fill="none">
+      <path transform="translate(-31.5 0)" d="M0 0V20H12"/>
+      <path transform="translate(-12.5 0)" d="M0 0V20"/>
+      <path transform="translate(-5.5 0)" d="M13 5C13 -2 1 -2 1 5C1 12 14 8 14 15C14 22 0 22 0 15"/>
+      <path transform="translate(15.5 0)" d="M0 0H16M8 0V20"/>
+    </g>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <path d="M168 48Q168 64 180 64H212V71H181Q165 71 168 48Z" fill="url(#crease)"/>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <path data-ref="geometry/document-sheet.svg#doc-fold-shape" fill="url(#tip)" opacity=".65"/>
+  <path d="M168 21V53Q168 64 179 64H211" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity=".84"/>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "document/private-key",
+  "family": "document",
+  "title": "Private Key",
+  "description": "A gold key with a circular opening and stepped teeth.",
+  "source": "artwork.svg",
+  "provenance": "original",
+  "keywords": [
+    "private",
+    "key"
+  ],
+  "layers": {
+    "sheet": {
+      "material": "paper",
+      "palette": "paper",
+      "shadow": "ground"
+    },
+    "fold-shadow": {
+      "color": "#263245",
+      "opacity": 0.025
+    },
+    "fold": {
+      "material": "paper",
+      "palette": "alabaster"
+    }
+  },
+  "opticalSizes": {
+    "compact": {
+      "source": "compact.svg"
+    }
+  }
+}

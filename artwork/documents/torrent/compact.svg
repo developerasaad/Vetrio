@@ -1,0 +1,57 @@
+<!--
+Copyright (c) 2026 Asaad Khan
+Author: Asaad Khan
+SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <clipPath id="page">
+      <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+    </clipPath>
+    <linearGradient id="crease" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0000" stop-color="#182138" stop-opacity="0.31"/>
+      <stop offset="1.0000" stop-color="#192238" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tip" x1="0" y1="1" x2=".67" y2=".33">
+      <stop offset="0.0000" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="0.5000" stop-color="#F5F8FF" stop-opacity="0.77"/>
+      <stop offset="1.0000" stop-color="#B3C0D4" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="navy" x1=".25" y1="0" x2=".7" y2="1" data-role="paper-ink">
+      <stop offset="0.0" stop-color="#51709F"/>
+      <stop offset="0.5" stop-color="#273F6A"/>
+      <stop offset="1.0" stop-color="#142038"/>
+    </linearGradient>
+    <linearGradient id="aqua" x1=".25" y1="0" x2=".7" y2="1">
+      <stop offset="0.0" stop-color="#84F6F1"/>
+      <stop offset="0.5" stop-color="#1ACEB9"/>
+      <stop offset="1.0" stop-color="#008C98"/>
+    </linearGradient>
+    <linearGradient id="blue" x1=".25" y1="0" x2=".7" y2="1">
+      <stop offset="0.0" stop-color="#70DEFF"/>
+      <stop offset="0.5" stop-color="#288FFF"/>
+      <stop offset="1.0" stop-color="#1551D5"/>
+    </linearGradient>
+  </defs>
+  <g id="sheet">
+    <path data-ref="geometry/document-sheet.svg#doc-sheet-shape"/>
+  </g>
+  <g clip-path="url(#page)">
+    <g transform="translate(128 134) scale(1.22)">
+      <path fill="none" d="M0 -34L-38 29H38ZM0 -34V6L-38 29M0 6L38 29" stroke="url(#navy)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle fill="url(#aqua)" cx="0" cy="-34" r="17"/>
+      <circle fill="url(#aqua)" cx="-38" cy="29" r="17"/>
+      <circle fill="url(#aqua)" cx="38" cy="29" r="17"/>
+      <circle fill="url(#blue)" cx="0" cy="6" r="12"/>
+    </g>
+  </g>
+  <g id="fold-shadow">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shadow"/>
+  </g>
+  <path d="M168 48Q168 64 180 64H212V71H181Q165 71 168 48Z" fill="url(#crease)"/>
+  <g id="fold">
+    <path data-ref="geometry/document-sheet.svg#doc-fold-shape"/>
+  </g>
+  <path data-ref="geometry/document-sheet.svg#doc-fold-shape" fill="url(#tip)" opacity=".65"/>
+  <path d="M168 21V53Q168 64 179 64H211" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity=".84"/>
+</svg>
