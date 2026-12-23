@@ -175,19 +175,11 @@ def _process_icon(
             else:
                 target_sizes = png_sizes
             needed.update(target_sizes)
-        if needed and (planes or compact_planes):
-            from ._native import library
-            try:
-                digest = library().vetrio_get_design_hash().decode()
-            except (OSError, AttributeError, RuntimeError) as exc:
-                raise VetrioError("Build the offline compositor with CMake before exporting optical layers") from exc
-            if digest != _sha256_file(design.root / "design/tokens/lighting.json"):
-                raise VetrioError("The lighting tokens have changed. Rebuild the offline compositor.")
         for size in sorted(needed):
             small = compact_svg is not None and size <= 32
             surfaces = compact_planes if small else planes
             if surfaces:
-                png_cache[size] = render_planes(surfaces, size, resolved.appearance)
+                png_cache[size] = render_planes(surfaces, size, resolved.appearance, design.lighting)
             elif small:
                 png_cache[size] = render_png_bytes(compact_svg, size)
         if "png" in formats:

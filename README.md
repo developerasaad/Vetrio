@@ -123,7 +123,7 @@ file types such as playlists, patches and virtual appliances. See the
 A full build produces 2,015 selections and three emblem compositions. The
 9,633 assets include 2,018 standalone SVGs, 6,883 PNGs, 183 ICO files, 183
 ICNS files and 366 lossless WebP images. Vector exports use portable effects.
-The raster profile uses native optics where artwork declares a surface.
+The raster profile uses sampled optics where artwork declares a surface.
 
 When upgrading from a version that processed application icons, drop the
 old integration and clear its processed-icon cache. The host should resolve
@@ -147,22 +147,20 @@ the construction rules, appearances and optical sizes.
 The stable v3.0.9 artwork release uses Design 3.0.0. The Python pipeline
 has its own version (0.2.0).
 
-On Debian 13 with Python 3.11 or later, build the private compositor before
-running the full pipeline. The tools work offline once installed.
+Use Python 3.11 or later. The compositor uses prebuilt NumPy and headless
+OpenCV wheels. On Debian 13, run these commands from the repository root.
+Once installed, the pipeline works offline.
 
 ```bash
-sudo apt install build-essential cmake libopencv-core-dev libopencv-imgproc-dev python3-venv
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build --parallel
-ctest --test-dir build --output-on-failure
+sudo apt install python3-venv
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+.venv/bin/pip install --only-binary=:all: -r requirements.txt
 .venv/bin/pip install setuptools wheel
 .venv/bin/pip install --no-build-isolation --no-deps -e .
 ```
 
-If you installed Vetrio before the move to `engine/`, rerun the CMake steps
-and the editable install command above to refresh the source paths.
+For an existing checkout, refresh the dependencies and editable installation
+in your virtual environment. The exporter ignores old CMake build files.
 
 Optional external tools: `rsvg-convert` (librsvg, cross-renderer comparison)
 and `webpinfo` (libwebp, WebP verification); the pipeline skips those checks
@@ -202,9 +200,9 @@ byte sizes for every artifact.
 - `artwork/` — SVG sources and descriptors (592 concepts).
 - `compatibility/` — validated Linux, MIME and Tilanux name maps plus the
   coverage inventory.
-- `engine/core/` — C++20 compositor for [offline raster export](docs/pipeline.md#native-composition).
-- `engine/pipeline/` — Python CLI, composition, optimization, export and validation.
-- `engine/tests/` — native CTest cases and Python integration tests.
+- `engine/pipeline/` — Python CLI, [layer composition](docs/pipeline.md#offline-composition),
+  optimization, export and validation.
+- `engine/tests/` — reference pixels and integration tests.
 - `docs/` — public technical documentation.
 - `.github/workflows/build.yml` — CI build, validation and artifact upload.
 

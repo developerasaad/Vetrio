@@ -1,9 +1,0 @@
-// Copyright (c) 2026 Asaad Khan
-// Author: Asaad Khan
-// SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
-namespace light {
-constexpr auto digest = "@light_digest@";
-constexpr float x = @vectorX@, y = @vectorY@;
-constexpr float width = @width@, strength = @strength@, bounce = @bounce@;
-constexpr float displacement = @displacement@;
-}

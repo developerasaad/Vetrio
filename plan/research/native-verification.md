@@ -6,7 +6,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 # Linux native migration review
 
 The original migration results below are historical. The current build
-uses the [offline compositor](../../docs/pipeline.md#native-composition).
+uses the [offline compositor](../../docs/pipeline.md#offline-composition).
 
 Source baseline 42ae704, tree c4443dc513fd136ec6f45620275d0577eee042f6.
 The original 42 Python cases passed before migration. The stock baseline
@@ -462,3 +462,23 @@ CTest and 58 Python tests passed. Validation covered 592 icons, 2,015 selections
 and three lookup maps. Re-exported the eight icons in the Default and Dark
 review sheet. All 167 files and their catalogue records matched the pre-move
 export across SVG, PNG, ICO, ICNS and WebP.
+
+## Python compositor
+
+Compared the Python export on Debian 13 x86-64 against the stock C++ output
+verified before the engine directory move. The reference renderer at 4f2ee38
+also produced 56 mixed-alpha samples at seven sizes for flat, glass, frost
+and satin. All samples matched in Default and Dark.
+
+All 9,633 artwork files and all 16 preview sheets matched byte for byte.
+The icon and artifact records matched, including sizes and SHA-256 digests.
+A separate check decoded every PNG, WebP and embedded ICO and ICNS frame
+to RGBA8. Across 9,811 frames (8,176 Default and 1,635 Dark), zero of
+329,976,172 pixels differed. All 592 IDs had both appearances. Reviewed
+File Manager, Browser, Notes and System Settings at 128 px in both modes.
+
+Python 3.12, NumPy 2.3.5 and opencv-python-headless 4.10.0.84 passed all
+68 tests in a clean virtual environment. Validation covered 2,015 selections
+and three lookup maps. The archive passed licensing, checksum and WebP checks.
+After removing the native build, all 20 File Manager exports still matched.
+These results describe this toolchain and platform.

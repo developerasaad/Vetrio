@@ -35,7 +35,7 @@ from pipeline.validation import (
 )
 from pipeline.exports.png import render_png_bytes
 
-REPO_ROOT = Path(__file__).resolve().parents[3]
+REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 def test_exported_assets_carry_license_metadata() -> None:

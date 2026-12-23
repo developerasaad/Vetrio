@@ -129,7 +129,7 @@ output directory for each comparison.
 ```sh
 vetrio list --family action
 vetrio validate
-python -m pytest -q engine/tests/python/test_pipeline.py -k 'action or contextual_glyph'
+python -m pytest -q engine/tests/test_pipeline.py -k 'action or contextual_glyph'
 out=$(mktemp -d)
 vetrio build action/sidebar --formats svg,png --out "$out/sidebar"
 (cd "$out/sidebar" && sha256sum -c SUBSET-SHA256SUMS)

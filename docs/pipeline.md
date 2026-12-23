@@ -14,8 +14,8 @@ architecture, the exports and the validation it performs.
 ## Modules
 
 The Python package lives in `engine/pipeline/`. Its import name remains `pipeline`.
-CMake builds the compositor in `engine/core/` from the repository root.
-CTest runs `engine/tests/native/` and pytest discovers `engine/tests/python/`.
+Run `python -m pytest` from the repository root to check the compositor
+and exporters together.
 
 The Python modules have the following responsibilities.
 
@@ -30,6 +30,7 @@ The Python modules have the following responsibilities.
   and validating every binding against the design system.
 - `color.py` — resolves Default and Dark colours while preserving authored
   opacity and gradient coverage.
+- `compositor.py` — blends authored raster layers using the lighting tokens.
 - `compose.py` — composes a standalone, self-contained SVG from the icon's
   authored source plus shared geometry fragments, materials and appearance
   transformations; also combines parent icons with emblems at the family
@@ -99,21 +100,24 @@ The exporter stages those documents before calculating checksums.
 CI verifies the actual ZIP against the checkout, including each required
 document and its checksum. The external checksum covers the ZIP itself.
 
-## Native composition
+## Offline composition
 
-Build the private compositor with CMake before the full collection. The composer
-resolves local resources and appearance once and emits standalone vectors.
-For a sampled surface it also supplies ordered planes with local definitions.
-resvg rasterizes the geometry. `engine/pipeline/_native.py` passes tightly packed RGBA8 layers to
-`build/libvetrio_export.so`. This module has no installation target. The core computes transmission, contact shading,
-frost and directional edges. Unmarked illustrations and symbols use the
-portable master directly. Folders use the shared authored panel and export the full PNG size
-range in both appearances.
+The composer resolves each appearance and emits a standalone SVG. For
+artwork with sampled surfaces, resvg also rasterizes the ordered layers.
+`engine/pipeline/compositor.py` reads the lighting values supplied by the
+loaded design system. Editing `design/tokens/lighting.json` takes effect
+on the next export.
+
+The compositor converts RGBA8 colours to linear light. OpenCV computes
+edge distances, normals and shadows. NumPy samples the underlying layers
+for glass and frost, applies highlights and blends each layer in order.
+The result returns to sRGB after each layer. Workers use single-threaded
+OpenCV filters with IPP disabled to keep the reference rounding behaviour.
+
+The PNG cache supplies matching pixels to ICO, ICNS and WebP, including
+compact drawings through 32 px. Folders use the full PNG size range in
+both appearances. Unmarked artwork uses the portable master directly.
 Standalone SVGs and vector preview sheets omit sampled optics.
-
-The production cache supplies native PNGs to all requested container sizes,
-including compact drawings through 32 px. Rebuild the compositor after changing
-lighting tokens. The exporter checks their hash before rendering.
 
 ## Checking an extension
 
@@ -128,7 +132,7 @@ labels determine the minimum column width.
 
 `.github/workflows/build.yml` runs on pushes to `main`, pull requests and
 manual dispatch on an `ubuntu-24.04` runner with Python 3.11, `librsvg2-bin`
-and `webp`. It builds and tests the compositor with CTest and sanitizers.
+and `webp`.
 It executes the same commands used locally — `pytest`,
 `vetrio validate`, `vetrio build --out dist` — then verifies every
 artifact's SHA-256 and byte size against the manifest, runs `webpinfo` over

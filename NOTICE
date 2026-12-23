@@ -1,7 +1,7 @@
 Vetrio
 Copyright (c) 2026 Asaad Khan
 
-First-party Vetrio core and pipeline source code, design definitions, documentation,
+First-party Vetrio engine source code, design definitions, documentation,
 and original vector artwork are licensed under the Vetrio Community License
 1.0 (see LICENSE, SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0).
 
@@ -17,7 +17,8 @@ the Vetrio Community License:
 - librsvg / rsvg-convert (LGPL-2.1-or-later, comparison renderer)
 - libwebp / webpinfo (BSD-3-Clause, optional verification tool)
 - pytest (MIT, development test runner)
-- OpenCV core and imgproc (Apache-2.0 and BSD notices).
+- NumPy (BSD-3-Clause) — https://numpy.org/
+- opencv-python-headless (MIT packaging, Apache-2.0 OpenCV and bundled notices).
 
 Product names and marks belong to their respective owners. No endorsement
 or trademark grant is implied. Commercial authorization from Asaad Khan

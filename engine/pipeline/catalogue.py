@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 from pathlib import Path
 from typing import Any
@@ -87,6 +88,13 @@ def load_design_system(root: Path) -> DesignSystem:
     design_dir = root / "design"
     pal_data = _load_json(design_dir / "tokens" / "palette.json", "palette tokens")
     lit_data = _load_json(design_dir / "tokens" / "lighting.json", "lighting tokens")
+    for group, fields in (("keyLight", ("vectorX", "vectorY")),
+                          ("optics", ("width", "strength", "bounce", "displacement"))):
+        section = lit_data.get(group)
+        for field in fields:
+            value = section.get(field) if isinstance(section, dict) else None
+            if type(value) not in (int, float) or not math.isfinite(value):
+                raise VetrioError(f"Expected a finite lighting token: {group}.{field}")
     mat_data = _load_json(design_dir / "tokens" / "materials.json", "material recipes")
     fam_data = _load_json(design_dir / "families" / "families.json", "family definitions")
 

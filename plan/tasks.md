@@ -6,7 +6,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 # Stock artwork and offline generation
 
 - [x] Retire installed icon processing, public runtime packaging and external application lookups.
-- [x] Keep the C++ compositor private to the [verified offline export pipeline](research/native-verification.md#offline-only-stock-export).
+- [x] Move offline composition to Python and [verify export parity](research/native-verification.md#python-compositor).
 - [x] Redesign nine applications and review stock families.
 - [x] Verify artwork packaging, distribution integrity and visual results.
 - [x] Refine File Manager and App Store and verify the nine application and storage drawings.

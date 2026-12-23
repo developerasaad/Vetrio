@@ -79,20 +79,20 @@ def write_png(
     return data
 
 
-def render_planes(planes, size: int, appearance: str) -> bytes:
+def render_planes(planes, size: int, appearance: str, lighting: dict) -> bytes:
     """Rasterize authored geometry and delegate all sampled optics to the offline compositor."""
     import io
     from PIL import Image
-    from .._native import compose
+    from ..compositor import compose
 
     try:
         layers = []
         for role, svg in planes:
             with Image.open(io.BytesIO(render_png_bytes(svg, size))) as image:
                 layers.append((role, image.convert("RGBA").tobytes()))
-        rgba = compose(layers, size, appearance)
+        rgba = compose(layers, size, appearance, lighting)
     except (OSError, RuntimeError, ValueError) as exc:
-        raise VetrioError(f"Native composition failed. Build the offline compositor first. {exc}") from exc
+        raise VetrioError(f"Layer composition failed. {exc}") from exc
     output = io.BytesIO()
     Image.frombytes("RGBA", (size, size), rgba).save(output, "PNG")
     return splice_license_text(output.getvalue())

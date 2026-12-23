@@ -15,7 +15,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 4. **Stock review.** Inspect all families, with particular attention to storage, folder marks,
    trash states, settings, document folds and currentColor. Verify catalogue IDs, direction,
    state variants, actual rendered sheets and independent SVG consumption.
-5. **Packaging.** Run CTest, sanitizer builds, pytest, validation and
+5. **Packaging.** Run pytest, validation and
    complete export. Measure cold and repeated CPU calls and memory. Check dependency notices,
    checksums, documentation and CI artifacts. Record untested architectures explicitly.
 6. **Handoff.** Inspect the diff and verify the pushed tree against the tested tree. Record
