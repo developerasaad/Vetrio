@@ -18,15 +18,15 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Vetrio v3.0.6 redraws all 43 existing devices and adds 16 more. Network
-printers and multiple partitions bring the total to 61 drawings. Each
-has regular and compact artwork in Default and Dark.
+Vetrio v3.0.7 adds 12 folders, four folder states and 14 document icons
+in Default and Dark. The original 19 folders and 37 documents retain
+their designs.
 
-Existing device paths are unchanged. Update the compatibility maps with
-the artwork for 62 new Linux lookup names. `multimedia-player` now selects
-the physical player. Use `application/music-player` for the music app.
+Update the compatibility maps alongside the artwork. Open folders and
+saved searches now have distinct drawings. File managers can also show
+dedicated icons for playlists, patches and incomplete downloads.
 
-Download the [v3.0.6 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.6/Vetrio-3.0.6-assets.zip)
+Download the [v3.0.7 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.7/Vetrio-3.0.7-assets.zip)
 and extract it into a clean directory. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -104,9 +104,7 @@ The [51 documents](docs/documents.md) include 14 new illustrations for
 file types such as playlists, patches and virtual appliances. See the
 [file lookup changes](docs/document-plan.md) for MIME and Linux names.
 
-The folder and document additions and counts below postdate v3.0.6.
-
-[Download Vetrio v3.0.6](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.6) for the stable collection, native library and checksums.
+[Download Vetrio v3.0.7](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.7) for the stable collection, native library and checksums.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -139,7 +137,7 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The stable v3.0.6 artwork release uses Design 3.0.0. The Python pipeline
+The stable v3.0.7 artwork release uses Design 3.0.0. The Python pipeline
 has its own version (0.2.0), and the native library uses ABI 1.
 
 On Debian 13 with Python 3.11 or later, build the native library before

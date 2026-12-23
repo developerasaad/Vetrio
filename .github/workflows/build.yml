@@ -260,8 +260,8 @@ jobs:
           retention-days: 30
 
   release:
-    name: Publish Vetrio v3.0.6
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == 'b98eae4c6a615988f54e679adc359121a4cbd76a' && github.event.head_commit.message == 'Publish Vetrio v3.0.6 after validation'
+    name: Publish Vetrio v3.0.7
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == 'dc88298353cca27b91e517ddb95a3d9bc4aab010' && github.event.head_commit.message == 'Publish Vetrio v3.0.7 after validation'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -281,8 +281,11 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.6-assets.zip .)
-          test "$(find assets/svg/folder -name '*.svg' | wc -l)" -eq 38
+          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.7-assets.zip .)
+          test "$(find assets/svg/folder -name '*.svg' | wc -l)" -eq 70
+          test "$(find assets/svg/document -name '*.svg' | wc -l)" -eq 204
+          test "$(find assets/png -path '*/document/*.png' | wc -l)" -eq 816
+          jq -e '.mappings | length == 748' assets/compatibility/mime-types.json
           test "$(find assets/svg/settings -name '*.svg' | wc -l)" -eq 92
           test "$(find assets/png -path '*/settings/*.png' | wc -l)" -eq 368
           test "$(find assets/svg/emblem -name '*.svg' | wc -l)" -eq 32
@@ -301,7 +304,7 @@ jobs:
           test "$(find assets/svg/action -name '*.svg' | wc -l)" -eq 640
           test "$(find assets/png -path '*/action/*.png' | wc -l)" -eq 1792
           jq -e '[.icons[] | select(.family == "action")] | length == 243' assets/catalogue.json
-          jq -e '.mappings | length == 1277' assets/compatibility/linux-names.json
+          jq -e '.mappings | length == 1331' assets/compatibility/linux-names.json
           test -s assets/svg/action/preview-pane--compact--dark--rtl.svg
           test -s assets/svg/action/disconnect-server.svg
           test -s assets/svg/action/reply-list--dark.svg
@@ -320,34 +323,32 @@ jobs:
               test -s "assets/svg/device/$device$suffix.svg"
             done
           done
-          jq -e '.counts.canonicalConcepts == 538 and .counts.totalArtifacts == 8641' assets/catalogue.json
+          jq -e '.counts.canonicalConcepts == 564 and .counts.totalArtifacts == 9395' assets/catalogue.json
           jq -e '[.mappings | keys[] | select(startswith("battery-level-"))] | length == 53' assets/compatibility/linux-names.json
           tar -tzf vetrio-linux-x86_64.tar.gz > /dev/null
-          sha256sum Vetrio-3.0.6-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
+          sha256sum Vetrio-3.0.7-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
           cat > notes.md <<'EOF'
-          Vetrio v3.0.6 redraws all 43 existing devices and adds 16 more, including the GPU, docking station, USB receiver and fingerprint reader.
+          Vetrio v3.0.7 adds 12 folders, four folder states and 14 document icons in Default and Dark. The original 19 folders and 37 documents retain their designs.
 
-          - Network printers and multiple partitions have dedicated variants. All 61 drawings include regular and compact artwork in Default and Dark.
-          - Existing device paths are unchanged. Install the updated compatibility maps for 62 new Linux lookup names.
-          - `multimedia-player` now selects the physical player. Use `application/music-player` for the music app.
-
-          See the [device guide](https://github.com/developerasaad/Vetrio/blob/v3.0.6/docs/devices.md) and [lookup changes](https://github.com/developerasaad/Vetrio/blob/v3.0.6/docs/device-plan.md).
+          - [Folders](https://github.com/developerasaad/Vetrio/blob/v3.0.7/docs/folder-plan.md) now include Projects, Books and Games. Open, drag acceptance, important and unlocked states bring the collection to 35 drawings.
+          - [Documents](https://github.com/developerasaad/Vetrio/blob/v3.0.7/docs/document-plan.md) now cover 51 file types, including playlists, patches, private keys and virtual appliances. Compact artwork omits captions for clarity.
+          - Install the compatibility maps with the artwork to pick up 54 new Linux names, 34 new MIME names and corrected file associations.
 
           ## Downloads
-          - **Vetrio-3.0.6-assets.zip** contains 8,641 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
+          - **Vetrio-3.0.7-assets.zip** contains 9,395 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
           - **vetrio-linux-x86_64.tar.gz** contains the optional native library and development headers for Linux x86-64.
           - **SHA256SUMS** verifies both downloads.
 
-          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.6/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.6/LICENSE) before distribution. Commercial use requires written authorization.
+          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.7/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.7/LICENSE) before distribution. Commercial use requires written authorization.
           EOF
-          gh release create v3.0.6 --target "$GITHUB_SHA" --latest --title "Vetrio v3.0.6" --notes-file notes.md Vetrio-3.0.6-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
-          gh release view v3.0.6 --json isDraft,isPrerelease,assets,url | jq -e '
+          gh release create v3.0.7 --target "$GITHUB_SHA" --latest --title "Vetrio v3.0.7" --notes-file notes.md Vetrio-3.0.7-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
+          gh release view v3.0.7 --json isDraft,isPrerelease,assets,url | jq -e '
             select(.isDraft == false and .isPrerelease == false)
             | select((.assets | length) == 3 and all(.assets[]; .size > 0))
             | .url'
           mkdir verified
-          gh release download v3.0.6 --dir verified
+          gh release download v3.0.7 --dir verified
           cmp SHA256SUMS verified/SHA256SUMS
           (cd verified && sha256sum -c SHA256SUMS)
-          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v3.0.6
-          test "$(gh api "repos/$GH_REPO/git/ref/tags/v3.0.6" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v3.0.7
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v3.0.7" --jq .object.sha)" = "$GITHUB_SHA"
