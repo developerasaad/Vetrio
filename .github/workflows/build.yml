@@ -260,8 +260,8 @@ jobs:
           retention-days: 30
 
   release:
-    name: Publish Vetrio v3.0.8
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == '2d21653b969add1a4aa9ac40be7ef1e55fbed80b' && github.event.head_commit.message == 'Publish Vetrio v3.0.8 after validation'
+    name: Publish Vetrio v3.0.9
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == '041ebacc2702ff1fdacd31c8995d915695b7270b' && github.event.head_commit.message == 'Publish Vetrio v3.0.9 after validation'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -281,7 +281,7 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.8-assets.zip .)
+          (cd assets && sha256sum --quiet -c SHA256SUMS && zip -qr ../Vetrio-3.0.9-assets.zip .)
           test "$(find assets/svg/folder -name '*.svg' | wc -l)" -eq 70
           test "$(find assets/svg/document -name '*.svg' | wc -l)" -eq 204
           test "$(find assets/png -path '*/document/*.png' | wc -l)" -eq 816
@@ -290,7 +290,13 @@ jobs:
           test "$(find assets/png -path '*/settings/*.png' | wc -l)" -eq 408
           test "$(find assets/svg/emblem -name '*.svg' | wc -l)" -eq 56
           test "$(find assets/png -path '*/emblem/*.png' | wc -l)" -eq 140
-          test "$(find assets/svg/category -name '*.svg' | wc -l)" -eq 26
+          test "$(find assets/svg/category -name '*.svg' | wc -l)" -eq 46
+          test "$(find assets/svg/system-object -name '*.svg' | wc -l)" -eq 10
+          for icon in category/{all,featured,community,electronics,health,web-apps,fonts,languages,mathematics,interface-design} system-object/{user-identity,trash--empty,trash--full}; do
+            test -s "assets/svg/$icon.svg"
+            test -s "assets/svg/$icon--dark.svg"
+          done
+          jq -e '.mappings["user-trash-empty"] == {"id":"system-object/trash","state":"empty"}' assets/compatibility/linux-names.json
           for variant in settings/{parental-controls,search,color-management,passwords,login-items} emblem/{mounted,unmounted,unlocked,synchronizing,paused,added,removed,information,question,unavailable,music,videos} settings/ethernet settings/proxy settings/hotspot settings/keyboard-layout settings/licenses settings/network settings/menubar emblem/synced emblem/symlink; do
             test -s "assets/svg/$variant.svg"
             test -s "assets/svg/$variant--dark.svg"
@@ -305,7 +311,7 @@ jobs:
           test "$(find assets/svg/action -name '*.svg' | wc -l)" -eq 640
           test "$(find assets/png -path '*/action/*.png' | wc -l)" -eq 1792
           jq -e '[.icons[] | select(.family == "action")] | length == 243' assets/catalogue.json
-          jq -e '.mappings | length == 1362' assets/compatibility/linux-names.json
+          jq -e '.mappings | length == 1379' assets/compatibility/linux-names.json
           test -s assets/svg/action/preview-pane--compact--dark--rtl.svg
           test -s assets/svg/action/disconnect-server.svg
           test -s assets/svg/action/reply-list--dark.svg
@@ -324,34 +330,32 @@ jobs:
               test -s "assets/svg/device/$device$suffix.svg"
             done
           done
-          jq -e '.counts.canonicalConcepts == 581 and .counts.totalArtifacts == 9529' assets/catalogue.json
+          jq -e '.counts.canonicalConcepts == 592 and .counts.totalArtifacts == 9633' assets/catalogue.json
           jq -e '[.mappings | keys[] | select(startswith("battery-level-"))] | length == 53' assets/compatibility/linux-names.json
           tar -tzf vetrio-linux-x86_64.tar.gz > /dev/null
-          sha256sum Vetrio-3.0.8-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
+          sha256sum Vetrio-3.0.9-assets.zip vetrio-linux-x86_64.tar.gz > SHA256SUMS
           cat > notes.md <<'EOF'
-          Vetrio v3.0.8 adds five Settings tiles and twelve file emblems in Default and Dark. The collection now includes 51 Settings tiles and 28 emblems.
+          Vetrio v3.0.9 adds ten application categories and the User Identity system object. All eleven additions include Default and Dark artwork.
 
-          - Settings adds Parental Controls, Search, Color Management, Passwords and Login Items.
-          - Files gains Mounted, Unmounted, Unlocked, Synchronizing, Paused, Added, Removed, Information, Question, Unavailable, Music and Videos.
-          - Install the updated compatibility maps for 31 new Linux names. Existing mappings are unchanged.
-
-          See the [Settings and file emblem guide](https://github.com/developerasaad/Vetrio/blob/v3.0.8/docs/settings-emblems.md) for lookup names and sizing.
+          - The [23 categories](https://github.com/developerasaad/Vetrio/blob/v3.0.9/docs/coverage.md#application-categories) now include All Applications, Featured, Community, Electronics, Health, Web Applications, Fonts, Languages, Mathematics and Interface Design.
+          - Use the [User Identity medallion](https://github.com/developerasaad/Vetrio/blob/v3.0.9/docs/coverage.md#system-objects) for accounts without a profile photo.
+          - Install the compatibility maps with the artwork for 17 new Linux names. The Dock’s `user-trash-empty` request now selects the existing empty Trash drawing.
 
           ## Downloads
-          - **Vetrio-3.0.8-assets.zip** contains 9,529 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
+          - **Vetrio-3.0.9-assets.zip** contains 9,633 SVG, PNG, WebP, ICO and ICNS assets, the catalogue and compatibility maps. Start with catalogue.json to select a file.
           - **vetrio-linux-x86_64.tar.gz** contains the optional native library and development headers for Linux x86-64.
           - **SHA256SUMS** verifies both downloads.
 
-          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.8/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.8/LICENSE) before distribution. Commercial use requires written authorization.
+          Live desktop review on Tilanux is pending. See the [integration guide](https://github.com/developerasaad/Vetrio/blob/v3.0.9/docs/coverage.md) and [community license](https://github.com/developerasaad/Vetrio/blob/v3.0.9/LICENSE) before distribution. Commercial use requires written authorization.
           EOF
-          gh release create v3.0.8 --target "$GITHUB_SHA" --latest --title "Vetrio v3.0.8" --notes-file notes.md Vetrio-3.0.8-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
-          gh release view v3.0.8 --json isDraft,isPrerelease,assets,url | jq -e '
+          gh release create v3.0.9 --target "$GITHUB_SHA" --latest --title "Vetrio v3.0.9" --notes-file notes.md Vetrio-3.0.9-assets.zip vetrio-linux-x86_64.tar.gz SHA256SUMS
+          gh release view v3.0.9 --json isDraft,isPrerelease,assets,url | jq -e '
             select(.isDraft == false and .isPrerelease == false)
             | select((.assets | length) == 3 and all(.assets[]; .size > 0))
             | .url'
           mkdir verified
-          gh release download v3.0.8 --dir verified
+          gh release download v3.0.9 --dir verified
           cmp SHA256SUMS verified/SHA256SUMS
           (cd verified && sha256sum -c SHA256SUMS)
-          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v3.0.8
-          test "$(gh api "repos/$GH_REPO/git/ref/tags/v3.0.8" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v3.0.9
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v3.0.9" --jq .object.sha)" = "$GITHUB_SHA"

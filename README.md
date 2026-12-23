@@ -18,15 +18,16 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Vetrio v3.0.8 adds five Settings tiles and twelve file emblems in Default
-and Dark. The new tiles cover Parental Controls, Search, Color Management,
-Passwords and Login Items.
+Vetrio v3.0.9 adds ten application categories and a User Identity
+medallion in Default and Dark. The new categories are All Applications,
+Featured, Community, Electronics, Health, Web Applications, Fonts,
+Languages, Mathematics and Interface Design.
 
-Install the updated compatibility maps alongside the artwork to use the
-31 new Linux names. For example, `emblem-synchronizing` shows a transfer
-in progress and `emblem-synchronized` keeps the checked cloud.
+Install the updated compatibility maps alongside the artwork to use
+17 new Linux names. The Tilanux Dock can now request `user-trash-empty`
+and `user-trash-full` to select the corresponding Trash drawing.
 
-Download the [v3.0.8 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.8/Vetrio-3.0.8-assets.zip)
+Download the [v3.0.9 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.9/Vetrio-3.0.9-assets.zip)
 and extract it into a clean directory. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -86,9 +87,9 @@ The [28 emblems](docs/coverage.md#file-emblems) mark file states such as locked,
 </picture>
 
 The [23 application categories](docs/coverage.md#application-categories)
-include ten additions on `main` since v3.0.8. The same update adds a
-User Identity medallion and maps the Dock’s `user-trash-empty` request
-to the existing empty Trash drawing.
+include separate icons for Internet and Web Applications. Use the
+[User Identity medallion](docs/coverage.md#system-objects) for accounts
+without a profile photo.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/categories-dark.png">
@@ -108,7 +109,7 @@ The [51 documents](docs/documents.md) include 14 new illustrations for
 file types such as playlists, patches and virtual appliances. See the
 [file lookup changes](docs/document-plan.md) for MIME and Linux names.
 
-[Download Vetrio v3.0.8](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.8) for the stable collection, native library and checksums.
+[Download Vetrio v3.0.9](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.9) for the stable collection, native library and checksums.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -141,7 +142,7 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The stable v3.0.8 artwork release uses Design 3.0.0. The Python pipeline
+The stable v3.0.9 artwork release uses Design 3.0.0. The Python pipeline
 has its own version (0.2.0), and the native library uses ABI 1.
 
 On Debian 13 with Python 3.11 or later, build the native library before
