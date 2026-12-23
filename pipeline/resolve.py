@@ -8,7 +8,7 @@ from __future__ import annotations
 from dataclasses import replace
 from typing import Any
 
-from .model import DesignSystem, IconDescriptor, LayerBinding, ResolvedSelection, VetrioError
+from .model import DesignSystem, IconDescriptor, ResolvedSelection, VetrioError
 
 
 def resolve_selection(

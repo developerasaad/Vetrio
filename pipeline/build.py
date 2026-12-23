@@ -18,12 +18,12 @@ from .catalogue import discover_icons, load_compatibility_maps, load_design_syst
 from .compose import compose_svg, compose_with_emblem
 from .exports.icns import DEFAULT_ICNS_SLOTS, write_icns
 from .exports.ico import DEFAULT_ICO_SIZES, write_ico
-from .exports.png import render_png_bytes, write_png, render_planes
+from .exports.png import cached_png, render_planes, render_png_bytes, write_png
 from .exports.svg import write_svg
 from .exports.webp import write_webp
 from .provenance import package_notices
 from .licenses import AUTHOR, COPYRIGHT, LICENSE_ID, LICENSE_NAME, PRODUCT
-from .model import ExportArtifact, IconDescriptor, VetrioError
+from .model import ExportArtifact, IconDescriptor, ResolvedSelection, VetrioError
 from .optimize import optimize_svg
 from .preview import generate_reference_previews
 from .resolve import default_selections, resolve_selection
@@ -43,7 +43,29 @@ def _sha256_bytes(data: bytes) -> str:
 
 
 def _sha256_file(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return _sha256_bytes(path.read_bytes())
+
+
+def _artifact(
+    selection: ResolvedSelection, path: str, width: int, height: int, data: bytes,
+    entries: tuple[str, ...] = (),
+) -> ExportArtifact:
+    return ExportArtifact(
+        icon_id=selection.icon.id,
+        selection_key=selection.selection_key,
+        output_stem=selection.output_stem,
+        format=path.rsplit(".", 1)[1],
+        rel_path=path,
+        appearance=selection.appearance,
+        state=selection.state,
+        optical_size=selection.optical_size,
+        rtl=selection.rtl,
+        width=width,
+        height=height,
+        sha256=_sha256_bytes(data),
+        size_bytes=len(data),
+        entries=entries,
+    )
 
 
 def _process_icon(
@@ -55,7 +77,6 @@ def _process_icon(
     check_opt_fidelity: bool,
     check_librsvg: bool,
 ) -> tuple[dict[str, Any], list[ExportArtifact], list[dict[str, Any]], list[dict[str, Any]]]:
-    icon_id = icon.id
     family = design.families[icon.family]
     sels = default_selections(icon)
     entry_selections: list[str] = []
@@ -100,30 +121,15 @@ def _process_icon(
 
         if "svg" in formats:
             rel = f"svg/{resolved.output_stem}.svg"
-            path = staging / rel
-            write_svg(final_svg, path)
-            icon_artifacts.append(ExportArtifact(
-                icon_id=icon_id,
-                selection_key=resolved.selection_key,
-                output_stem=resolved.output_stem,
-                format="svg",
-                rel_path=rel,
-                appearance=resolved.appearance,
-                state=resolved.state,
-                optical_size=resolved.optical_size,
-                rtl=resolved.rtl,
-                width=int(svg_meta["viewBox"][2]),
-                height=int(svg_meta["viewBox"][3]),
-                sha256=_sha256_bytes(final_svg),
-                size_bytes=len(final_svg),
+            write_svg(final_svg, staging / rel)
+            icon_artifacts.append(_artifact(
+                resolved, rel, int(svg_meta["viewBox"][2]), int(svg_meta["viewBox"][3]), final_svg,
             ))
 
         # Cross-renderer check against librsvg on primary default assets.
         if check_librsvg and resolved.appearance == "default" and resolved.optical_size is None and not resolved.rtl:
             chk_sz = 128 if family.kind == "illustrative" else 24
-            if chk_sz not in png_cache:
-                png_cache[chk_sz] = render_png_bytes(final_svg, chk_sz, chk_sz)
-            ref_png = png_cache[chk_sz]
+            ref_png = cached_png(final_svg, chk_sz, png_cache)
             rsvg_metrics = compare_with_librsvg(final_svg, ref_png, chk_sz)
             if rsvg_metrics is not None:
                 icon_renderer.append({
@@ -187,92 +193,31 @@ def _process_icon(
         if "png" in formats:
             for sz in target_sizes:
                 rel = f"png/{sz}/{resolved.output_stem}.png"
-                if sz in png_cache:
-                    png_bytes = png_cache[sz]
-                    out_png = staging / rel
-                    out_png.parent.mkdir(parents=True, exist_ok=True)
-                    out_png.write_bytes(png_bytes)
-                else:
-                    png_bytes = write_png(final_svg, staging / rel, sz)
-                    png_cache[sz] = png_bytes
+                png_bytes = write_png(final_svg, staging / rel, sz, png_cache)
                 validate_rendered_png(png_bytes, (sz, sz), rel)
-                icon_artifacts.append(ExportArtifact(
-                    icon_id=icon_id,
-                    selection_key=resolved.selection_key,
-                    output_stem=resolved.output_stem,
-                    format="png",
-                    rel_path=rel,
-                    appearance=resolved.appearance,
-                    state=resolved.state,
-                    optical_size=resolved.optical_size,
-                    rtl=resolved.rtl,
-                    width=sz,
-                    height=sz,
-                    sha256=_sha256_bytes(png_bytes),
-                    size_bytes=len(png_bytes),
-                ))
+                icon_artifacts.append(_artifact(resolved, rel, sz, sz, png_bytes))
 
         if is_primary and allow_native:
             if "ico" in formats:
                 rel = f"ico/{resolved.output_stem}.ico"
                 ico_sizes = write_ico(final_svg, staging / rel, DEFAULT_ICO_SIZES, png_cache=png_cache)
                 validate_ico_file(staging / rel, ico_sizes)
-                icon_artifacts.append(ExportArtifact(
-                    icon_id=icon_id,
-                    selection_key=resolved.selection_key,
-                    output_stem=resolved.output_stem,
-                    format="ico",
-                    rel_path=rel,
-                    appearance=resolved.appearance,
-                    state=resolved.state,
-                    optical_size=resolved.optical_size,
-                    rtl=resolved.rtl,
-                    width=256,
-                    height=256,
-                    sha256=_sha256_file(staging / rel),
-                    size_bytes=(staging / rel).stat().st_size,
-                    entries=tuple(str(s) for s in ico_sizes),
+                icon_artifacts.append(_artifact(
+                    resolved, rel, 256, 256, (staging / rel).read_bytes(), tuple(map(str, ico_sizes)),
                 ))
             if "icns" in formats:
                 rel = f"icns/{resolved.output_stem}.icns"
                 icns_keys = write_icns(final_svg, staging / rel, DEFAULT_ICNS_SLOTS, png_cache=png_cache)
                 validate_icns_file(staging / rel, icns_keys)
-                icon_artifacts.append(ExportArtifact(
-                    icon_id=icon_id,
-                    selection_key=resolved.selection_key,
-                    output_stem=resolved.output_stem,
-                    format="icns",
-                    rel_path=rel,
-                    appearance=resolved.appearance,
-                    state=resolved.state,
-                    optical_size=resolved.optical_size,
-                    rtl=resolved.rtl,
-                    width=1024,
-                    height=1024,
-                    sha256=_sha256_file(staging / rel),
-                    size_bytes=(staging / rel).stat().st_size,
-                    entries=icns_keys,
+                icon_artifacts.append(_artifact(
+                    resolved, rel, 1024, 1024, (staging / rel).read_bytes(), icns_keys,
                 ))
             if "webp" in formats:
                 for wsz in (128, 256):
                     rel = f"webp/{wsz}/{resolved.output_stem}.webp"
                     write_webp(final_svg, staging / rel, wsz, png_cache=png_cache)
                     validate_webp_file(staging / rel, (wsz, wsz))
-                    icon_artifacts.append(ExportArtifact(
-                        icon_id=icon_id,
-                        selection_key=resolved.selection_key,
-                        output_stem=resolved.output_stem,
-                        format="webp",
-                        rel_path=rel,
-                        appearance=resolved.appearance,
-                        state=resolved.state,
-                        optical_size=resolved.optical_size,
-                        rtl=resolved.rtl,
-                        width=wsz,
-                        height=wsz,
-                        sha256=_sha256_file(staging / rel),
-                        size_bytes=(staging / rel).stat().st_size,
-                    ))
+                    icon_artifacts.append(_artifact(resolved, rel, wsz, wsz, (staging / rel).read_bytes()))
 
     entry = {
         "id": icon.id,

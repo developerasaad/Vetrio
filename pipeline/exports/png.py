@@ -61,8 +61,19 @@ def render_png_bytes(svg_bytes: bytes, width: int, height: int | None = None) ->
     return splice_license_text(raw)
 
 
-def write_png(svg_bytes: bytes, out_path: Path, size: int) -> bytes:
-    data = render_png_bytes(svg_bytes, size, size)
+def cached_png(svg_bytes: bytes, size: int, cache: dict[int, bytes] | None) -> bytes:
+    """Prefer the selection's prepared optical layers over a fresh SVG render."""
+    if cache is None:
+        return render_png_bytes(svg_bytes, size)
+    if size not in cache:
+        cache[size] = render_png_bytes(svg_bytes, size)
+    return cache[size]
+
+
+def write_png(
+    svg_bytes: bytes, out_path: Path, size: int, png_cache: dict[int, bytes] | None = None,
+) -> bytes:
+    data = cached_png(svg_bytes, size, png_cache)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_bytes(data)
     return data

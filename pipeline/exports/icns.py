@@ -9,7 +9,7 @@ from pathlib import Path
 
 import icnsutil
 
-from .png import render_png_bytes
+from .png import cached_png
 
 # Standard PNG-encoded ICNS slots supported natively without macOS tooling.
 DEFAULT_ICNS_SLOTS: tuple[tuple[str, int], ...] = (
@@ -32,12 +32,7 @@ def write_icns(
     icns = icnsutil.IcnsFile()
     keys: list[str] = []
     for key, sz in slots:
-        if png_cache is not None and sz in png_cache:
-            png_data = png_cache[sz]
-        else:
-            png_data = render_png_bytes(svg_bytes, sz, sz)
-            if png_cache is not None:
-                png_cache[sz] = png_data
+        png_data = cached_png(svg_bytes, sz, png_cache)
         icns.add_media(key=key, data=png_data)
         keys.append(key)
 

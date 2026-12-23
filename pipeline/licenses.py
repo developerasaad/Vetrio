@@ -10,7 +10,6 @@ COPYRIGHT = "Copyright (c) 2026 Asaad Khan"
 AUTHOR = "Asaad Khan"
 LICENSE_NAME = "Vetrio Community License 1.0"
 LICENSE_ID = "LicenseRef-Vetrio-Community-1.0"
-LICENSE_URL = "https://github.com/developerasaad/Vetrio/blob/main/LICENSE"
 
 # PNG tEXt fields embedded into every exported raster asset.
 PNG_TEXT_FIELDS = (

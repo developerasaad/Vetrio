@@ -447,3 +447,10 @@ leak detection.
 The full export passed the workflow's catalogue, renderer and WebP checks.
 The distribution checksums, artwork ZIP licensing check and archive checksum
 also passed.
+
+### Exporter cleanup
+
+After consolidating catalogue records and PNG cache handling, rebuilt 11 icons
+across all ten families. All 167 files and their catalogue records matched the
+previous export across SVG, PNG, ICO, ICNS and WebP. Checked Activity Monitor
+and Notes at 128 px in both appearances. The Python and native suites passed.

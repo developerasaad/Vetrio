@@ -10,7 +10,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from .png import render_png_bytes
+from .png import cached_png
 
 DEFAULT_ICO_SIZES: tuple[int, ...] = (16, 24, 32, 48, 64, 128, 256)
 
@@ -24,12 +24,7 @@ def write_ico(
     ordered = tuple(sorted(set(sizes)))
     frames: list[Image.Image] = []
     for sz in ordered:
-        if png_cache is not None and sz in png_cache:
-            raw = png_cache[sz]
-        else:
-            raw = render_png_bytes(svg_bytes, sz, sz)
-            if png_cache is not None:
-                png_cache[sz] = raw
+        raw = cached_png(svg_bytes, sz, png_cache)
         img = Image.open(io.BytesIO(raw)).convert("RGBA")
         frames.append(img)
 
