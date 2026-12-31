@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "status/flashlight",
+  "family": "status",
+  "title": "Flashlight",
+  "description": "Hand torch status indicator for the flashlight.",
+  "source": "artwork.svg",
+  "recolorable": true,
+  "provenance": "original",
+  "keywords": [
+    "flashlight",
+    "torch",
+    "light"
+  ]
+}

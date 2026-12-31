@@ -53,7 +53,7 @@ example, a PDA uses the phone drawing. The Linux map also contains
 desktop-specific names and symbolic aliases. The 1,379 keys therefore
 measure lookup coverage, not the number of drawings.
 
-The collection preserves the original 335 IDs and now contains 592.
+The collection preserves the original 335 IDs and now contains 593.
 Resolve installed applications through the [host](internet.md). Generic `web-browser` selects `application/browser`.
 
 ## Toolbar actions
@@ -109,7 +109,7 @@ with `play.svg` or `play--dark.svg`.
 ## Menu bar status
 
 Use the Linux name without its `.svg` suffix in `compatibility/linux-names.json`.
-The 64 status IDs select 275 states, each with a Default and Dark SVG.
+The 65 status IDs select 276 states, each with a Default and Dark SVG.
 Use the catalogue to find paths. For example, VPN now has separate states.
 Replace direct links to `vpn.svg` with the connected state or resolve `network-vpn`.
 

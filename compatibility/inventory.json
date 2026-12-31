@@ -2,7 +2,7 @@
   "schema": 1,
   "phase": 3,
   "designVersion": "3.0.0",
-  "canonicalIconCount": 592,
+  "canonicalIconCount": 593,
   "familyCounts": {
     "action": 243,
     "application": 38,
@@ -12,7 +12,7 @@
     "emblem": 28,
     "folder": 31,
     "settings": 51,
-    "status": 64,
+    "status": 65,
     "system-object": 4
   },
   "referenceSources": {
@@ -930,6 +930,7 @@
     "status/error",
     "status/ethernet",
     "status/firewall",
+    "status/flashlight",
     "status/focus",
     "status/headset",
     "status/hotspot",

@@ -5,7 +5,7 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 -->
 # Vetrio
 
-Vetrio is a collection of 592 original icons for Linux desktops, available
+Vetrio is a collection of 593 original icons for Linux desktops, available
 in Default and Dark. Use the exported SVG, PNG, ICO, ICNS or WebP files
 directly in your desktop or application.
 
@@ -65,7 +65,7 @@ Use `play.svg` or `play--dark.svg` in either reading direction. Use
   <img src="docs/images/action-expansion-default.png" width="100%" alt="The 85 toolbar actions added in Vetrio 3.0.4, including Extract Archive, Preview Pane and Reply to List">
 </picture>
 
-The [64 status icons](docs/coverage.md#menu-bar-status) cover 275 states in
+The [65 status icons](docs/coverage.md#menu-bar-status) cover 276 states in
 Default and Dark. The menu bar can distinguish a disabled radio from a
 disconnected network and show charging and power saver at the same time.
 
