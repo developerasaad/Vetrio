@@ -18,16 +18,10 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Vetrio v3.0.9 adds ten application categories and a User Identity
-medallion in Default and Dark. The new categories are All Applications,
-Featured, Community, Electronics, Health, Web Applications, Fonts,
-Languages, Mathematics and Interface Design.
+Vetrio v3.0.10 adds a `status/flashlight` menu bar symbol in Default and
+Dark.
 
-Install the updated compatibility maps alongside the artwork to use
-17 new Linux names. The Tilanux Dock can now request `user-trash-empty`
-and `user-trash-full` to select the corresponding Trash drawing.
-
-Download the [v3.0.9 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.9/Vetrio-3.0.9-assets.zip)
+Download the [v3.0.10 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.10/Vetrio-3.0.10-assets.zip)
 and extract it into a clean directory. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -110,7 +104,7 @@ The [51 documents](docs/documents.md) include 14 new illustrations for
 file types such as playlists, patches and virtual appliances. See the
 [file lookup changes](docs/document-plan.md) for MIME and Linux names.
 
-[Download Vetrio v3.0.9](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.9) for the stable artwork ZIP and its SHA256SUMS file.
+[Download Vetrio v3.0.10](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.10) for the stable artwork ZIP and its SHA256SUMS file.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -121,7 +115,7 @@ file types such as playlists, patches and virtual appliances. See the
 | Status indicators | 64 | Emblems | 28 |
 
 A full build produces 2,015 selections and three emblem compositions. The
-9,633 assets include 2,018 standalone SVGs, 6,883 PNGs, 183 ICO files, 183
+9,641 assets include 2,020 standalone SVGs, 6,889 PNGs, 183 ICO files, 183
 ICNS files and 366 lossless WebP images. Vector exports use portable effects.
 The raster profile uses sampled optics where artwork declares a surface.
 
@@ -144,7 +138,7 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The stable v3.0.9 artwork release uses Design 3.0.0. The Python pipeline
+The stable v3.0.10 artwork release uses Design 3.0.0. The Python pipeline
 has its own version (0.2.0).
 
 Use Python 3.11 or later. The compositor uses prebuilt NumPy and headless
