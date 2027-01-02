@@ -50,7 +50,7 @@ Of the 288 identifiers in the [Freedesktop naming specification](https://specifi
 266 have mappings. The remaining 21 emotes and the flag placeholder are
 outside this collection. Some names share a semantic equivalent. For
 example, a PDA uses the phone drawing. The Linux map also contains
-desktop-specific names and symbolic aliases. The 1,379 keys therefore
+desktop-specific names and symbolic aliases. The 1,414 keys therefore
 measure lookup coverage, not the number of drawings.
 
 The collection preserves the original 335 IDs and now contains 593.
@@ -182,7 +182,10 @@ Compact drawings omit the caption in both appearances.
 
 Use `folder/folder` for ordinary directories. The `open`, `drag-accept` and
 `important` states share that ID. Use `folder/locked` with `unlocked` for
-an open shackle. The original paths remain `folder.svg` and `locked.svg`.
+an open shackle. Every folder has an `empty` state. For example,
+`folder-downloads-empty` selects `folder/downloads` with state `empty`;
+`folder-open-empty` selects the empty open folder. The original paths
+remain `folder.svg` and `locked.svg`.
 For example, the Dark drop target is `svg/folder/folder--drag-accept--dark.svg`.
 Both appearances have PNGs at 16, 24, 32, 48, 64, 128 and 256 px.
 See [folder lookups](folder-plan.md) for all 12 additions.

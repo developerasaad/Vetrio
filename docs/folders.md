@@ -8,7 +8,9 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
 
 Start with [the shared folder](../design/geometry/folder-body.svg).
 Use its paints and panel in every closed folder. The tab, rear leaf,
-sheet edges, front face and shadow stay together. Keep the plain folder
+front face and shadow stay together. The shared `folder-contents` layer
+holds two visible sheets and can be hidden without changing the panel.
+Keep the plain folder
 unmarked. A special directory has one recessed mark on the front.
 
 ## Position and contrast
@@ -33,7 +35,13 @@ the same opening. Its center moves to (128, 162) with the lower panel.
 The host supplies the selection highlight. A flag on the closed panel
 means Important. The unlocked state changes the shackle on Locked.
 
-Review both appearances at 128, 32, 24 and 16 px. Check Saved Search
+Every folder has an `empty` state that hides the paper layer and retains
+the mark, the blue rear leaf and the exterior shadow. For an open empty
+folder, hide `open-contents` instead. There is no extra dark interior
+shadow. The four existing alternate states also have empty counterparts.
+Only the host can determine that a directory is empty.
+
+Review both appearances at 256, 128, 64, 48, 32, 24 and 16 px. Check Saved Search
 beside Favorites, Projects beside Archive, and the open shackle beside
 the closed one. Verify that ordinary folder requests keep the unsuffixed
-filename and older artwork. See [lookup decisions](folder-plan.md).
+filename and their front-panel geometry. See [lookup decisions](folder-plan.md).

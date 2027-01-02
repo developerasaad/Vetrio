@@ -482,3 +482,23 @@ Python 3.12, NumPy 2.3.5 and opencv-python-headless 4.10.0.84 passed all
 and three lookup maps. The archive passed licensing, checksum and WebP checks.
 After removing the native build, all 20 File Manager exports still matched.
 These results describe this toolchain and platform.
+
+
+## Empty folder states
+
+Extended the paper layers in the shared closed and open folder drawings.
+The 31 folder IDs and four existing alternate states now have 35 empty
+counterparts and corresponding Linux names. Empty states retain the mark,
+rear leaf, front panel and exterior shadow without an interior strip.
+
+Composed and optimized all 140 folder SVGs using the existing Python
+pipeline. Rendered them with librsvg and Cairo at 16, 24, 32, 48, 64,
+128 and 256 px (980 PNGs). All 490 populated/empty pairs differed.
+At 256 px, the differences between each pair and between each previous
+and updated populated drawing were confined to the upper paper area.
+All prior folder export names and Linux mappings were retained.
+Reviewed both appearance sheets at 128 and 32 px; the design was approved
+on 2 January 2027.
+
+The full pytest suite and production raster exporter were not run in this
+workspace. Live desktop selection of the empty state remains host work.

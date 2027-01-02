@@ -97,7 +97,8 @@ own states in both appearances. See [device lookups](docs/device-plan.md)
 for the new names and the change to `multimedia-player`.
 
 The [31 folders](docs/folders.md) share a blue front panel. Open, drag
-acceptance, important and unlocked states bring the family to 35 drawings.
+acceptance, important and unlocked states each have an empty counterpart.
+Every folder also has an empty state, bringing the family to 70 drawings.
 See [folder lookups](docs/folder-plan.md) for the new names and states.
 
 The [51 documents](docs/documents.md) include 14 new illustrations for
@@ -114,8 +115,8 @@ file types such as playlists, patches and virtual appliances. See the
 | Categories | 23 | Actions | 243 |
 | Status indicators | 64 | Emblems | 28 |
 
-A full build produces 2,015 selections and three emblem compositions. The
-9,641 assets include 2,020 standalone SVGs, 6,889 PNGs, 183 ICO files, 183
+A full build produces 2,087 selections and three emblem compositions. The
+10,201 assets include 2,090 standalone SVGs, 7,379 PNGs, 183 ICO files, 183
 ICNS files and 366 lossless WebP images. Vector exports use portable effects.
 The raster profile uses sampled optics where artwork declares a surface.
 
@@ -125,7 +126,7 @@ the application's original icon and any app-provided Dark variant. See
 [application lookups](docs/internet.md).
 
 Three compatibility maps resolve external names to Vetrio IDs. The maps
-include `compatibility/linux-names.json` (1,379 keys),
+include `compatibility/linux-names.json` (1,414 keys),
 `compatibility/mime-types.json` (748 keys, covering all 23 Shared MIME Info
 `<generic-icon>` classes) and `compatibility/tilanux-names.json` (142 keys).
 See `compatibility/inventory.json` for the pinned upstream reference sources

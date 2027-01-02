@@ -43,6 +43,40 @@
         "opened",
         "drop"
       ]
+    },
+    "empty": {
+      "description": "Empty folder.",
+      "hideLayers": [
+        "opened",
+        "drop",
+        "flag",
+        "folder-contents"
+      ]
+    },
+    "open-empty": {
+      "description": "Open folder; empty folder.",
+      "hideLayers": [
+        "closed",
+        "drop",
+        "flag",
+        "open-contents"
+      ]
+    },
+    "drag-accept-empty": {
+      "description": "Available drop target; empty folder.",
+      "hideLayers": [
+        "closed",
+        "flag",
+        "open-contents"
+      ]
+    },
+    "important-empty": {
+      "description": "Flagged folder; empty folder.",
+      "hideLayers": [
+        "opened",
+        "drop",
+        "folder-contents"
+      ]
     }
   }
 }

@@ -10,5 +10,17 @@
     "applications",
     "folder"
   ],
-  "layers": {}
+  "layers": {},
+  "defaultState": "default",
+  "states": {
+    "default": {
+      "description": "Folder with contents."
+    },
+    "empty": {
+      "description": "Empty folder.",
+      "hideLayers": [
+        "folder-contents"
+      ]
+    }
+  }
 }

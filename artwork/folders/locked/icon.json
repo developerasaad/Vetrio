@@ -24,6 +24,20 @@
       "hideLayers": [
         "mark"
       ]
+    },
+    "empty": {
+      "description": "Empty folder.",
+      "hideLayers": [
+        "unlocked",
+        "folder-contents"
+      ]
+    },
+    "unlocked-empty": {
+      "description": "Open shackle; empty folder.",
+      "hideLayers": [
+        "mark",
+        "folder-contents"
+      ]
     }
   }
 }

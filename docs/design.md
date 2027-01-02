@@ -180,10 +180,12 @@ the compact master and keep supports visible in both appearances.
 
 ## Folders
 
-All 31 closed folders share the blue tab, two narrow sheet edges, front panel
-and shadow in [folder-body.svg](../design/geometry/folder-body.svg).
+All 31 closed folders share the blue tab, front panel, exterior shadow
+and removable paper-content layer in [folder-body.svg](../design/geometry/folder-body.svg).
 Keep these surfaces together when changing the family. The plain folder
 has no mark. Special folders use a recessed symbol on the same blue face.
+Populated folders expose the two paper edges; empty folders hide both
+sheets, showing the blue rear leaf without an added interior shadow.
 
 Centre the symbol on the panel at (128, 148). The lower highlight is
 offset by 1.8 units before the mark group scales. Keep the highlight

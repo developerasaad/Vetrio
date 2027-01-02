@@ -756,7 +756,11 @@ def test_folder_states_and_dark_sizes(tmp_path):
     assert names["folder-saved-search"] == "folder/saved-search"
     assert names["folder-bookmark"] == "folder/favorites"
     assert names["folder-private"] == "folder/locked"
-    states = {"folder": ("open", "drag-accept", "important"), "locked": ("unlocked",)}
+    states = {
+        "folder": ("open", "drag-accept", "important", "empty", "open-empty",
+                   "drag-accept-empty", "important-empty"),
+        "locked": ("unlocked", "unlocked-empty"),
+    }
     out = tmp_path / "folders"
     build_all(REPO_ROOT, out, icon_ids=[f"folder/{k}" for k in states],
               formats=("svg", "png"), with_previews=False)
@@ -769,6 +773,46 @@ def test_folder_states_and_dark_sizes(tmp_path):
                 for size in design.families["folder"].default_png_sizes:
                     png = out / "png" / str(size) / "folder" / f"{stem}{suffix}.png"
                     assert png.read_bytes() == render_png_bytes(svg, size)
+
+
+def test_empty_folder_counterparts():
+    design = load_design_system(REPO_ROOT)
+    icons = discover_icons(REPO_ROOT, design)
+    names = load_compatibility_maps(REPO_ROOT, icons)["linux-names.json"]["mappings"]
+    checked = 0
+    for icon in icons.values():
+        if icon.family != "folder":
+            continue
+        slug = icon.id.split("/")[-1]
+        for state in icon.states:
+            if state.endswith("empty"):
+                continue
+            empty = "empty" if state == "default" else f"{state}-empty"
+            assert empty in icon.states, (icon.id, empty)
+            alias = (f"folder-{empty}" if slug == "folder" else
+                     f"folder-{slug}-empty" if state == "default" else
+                     f"folder-{empty}")
+            assert names[alias] == {"id": icon.id, "state": empty}
+            for appearance in icon.appearances:
+                normal_svg = compose_svg(resolve_selection(
+                    icon, design, appearance=appearance, state=state), design)
+                empty_svg = compose_svg(resolve_selection(
+                    icon, design, appearance=appearance, state=empty), design)
+                normal_root = etree.fromstring(normal_svg)
+                empty_root = etree.fromstring(empty_svg)
+                assert any(i.endswith(("-folder-contents", "-open-contents"))
+                           for i in normal_root.xpath("//@id"))
+                assert not any(i.endswith(("-folder-contents", "-open-contents"))
+                               for i in empty_root.xpath("//@id"))
+                for size in (16, 24, 32, 256):
+                    normal = Image.open(io.BytesIO(render_png_bytes(normal_svg, size))).convert("RGB")
+                    blank = Image.open(io.BytesIO(render_png_bytes(empty_svg, size))).convert("RGB")
+                    box = ImageChops.difference(normal, blank).getbbox()
+                    assert box is not None, (icon.id, state, appearance, size)
+                    if size == 256:
+                        assert box[3] <= 112, (icon.id, state, appearance, box)
+            checked += 1
+    assert checked == 35
 
 
 def test_document_formats_override_broad_desktop_hints():

@@ -31,8 +31,10 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <g id="folder-panel">
     <path d="M19 101Q19 78 42 78H214Q237 78 237 101V195Q237 219 213 219H43Q19 219 19 195Z" transform="translate(0 6)" fill="#0B345F" opacity=".24" filter="url(#lift)" data-dark-fill="#0B345F"/>
     <path d="M22 190V59Q22 37 44 37H91C110 37 109 56 128 56H212Q234 56 234 78V190Z" fill="url(#back)" stroke="#318EDA" data-dark-stroke="#357CC1"/>
-    <rect x="29" y="69" width="198" height="66" rx="14" fill="#E1F6FF" data-dark-fill="#93BEDD"/>
-    <rect x="26" y="73" width="204" height="66" rx="15" fill="#B3DFF9" data-dark-fill="#558FC7"/>
+    <g id="folder-contents">
+      <rect x="29" y="60" width="198" height="75" rx="14" fill="#E1F6FF" data-dark-fill="#93BEDD"/>
+      <rect x="26" y="66" width="204" height="73" rx="15" fill="#B3DFF9" data-dark-fill="#558FC7"/>
+    </g>
     <path d="M19 101Q19 78 42 78H214Q237 78 237 101V195Q237 219 213 219H43Q19 219 19 195Z" fill="url(#face)" stroke="url(#rim)" stroke-width="2"/>
     <path d="M19 101Q19 78 42 78H214Q237 78 237 101V195Q237 219 213 219H43Q19 219 19 195Z" fill="url(#glow)"/>
   </g>

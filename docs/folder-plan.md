@@ -40,6 +40,26 @@ Search previously returned Favorites. Use `folder-bookmark` or
 `folder-favorites` for the star. A saved query has its own identity.
 Use `folder-new` for the creation action and `folder` for the directory.
 
+## Empty folders
+
+All 31 canonical folders have a dedicated empty state. The generic folder
+uses `folder-empty`; special folders use `folder-<type>-empty`, such as
+`folder-downloads-empty`. All marks, including the closed lock, are
+retained. The host selects the empty state only when it knows the directory
+contains no entries. An unknown or inaccessible directory retains the
+normal state.
+
+| Request | ID | State |
+| --- | --- | --- |
+| `folder-open-empty` | `folder/folder` | `open-empty` |
+| `folder-drag-accept-empty` | `folder/folder` | `drag-accept-empty` |
+| `folder-important-empty` | `folder/folder` | `important-empty` |
+| `folder-unlocked-empty` | `folder/locked` | `unlocked-empty` |
+
+The 35 empty counterparts bring the family to 70 drawings. Both
+appearances use the existing folder export sizes. All normal paths and
+prior aliases remain valid.
+
 ## Boundaries
 
 Use the existing Cloud, Code, Locked, Public, Recent and Videos folders

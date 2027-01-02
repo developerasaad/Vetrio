@@ -9,8 +9,10 @@ SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
   <g id="opened">
     <path d="M12 129Q9 107 32 107H224Q247 107 244 129L232 198Q229 219 208 219H48Q27 219 24 198Z" transform="translate(0 6)" fill="#0B345F" opacity=".24" filter="url(#lift)" data-dark-fill="#0B345F"/>
     <path d="M22 190V59Q22 37 44 37H91C110 37 109 56 128 56H212Q234 56 234 78V190Z" fill="url(#back)" stroke="#318EDA" data-dark-stroke="#357CC1"/>
-    <rect x="29" y="69" width="198" height="66" rx="14" fill="#E1F6FF" data-dark-fill="#93BEDD"/>
-    <rect x="26" y="85" width="204" height="66" rx="15" fill="#B3DFF9" data-dark-fill="#558FC7"/>
+    <g id="open-contents">
+      <rect x="29" y="60" width="198" height="75" rx="14" fill="#E1F6FF" data-dark-fill="#93BEDD"/>
+      <rect x="26" y="78" width="204" height="73" rx="15" fill="#B3DFF9" data-dark-fill="#558FC7"/>
+    </g>
     <path d="M12 129Q9 107 32 107H224Q247 107 244 129L232 198Q229 219 208 219H48Q27 219 24 198Z" fill="url(#face)" stroke="url(#rim)" stroke-width="2"/>
     <path d="M12 129Q9 107 32 107H224Q247 107 244 129L232 198Q229 219 208 219H48Q27 219 24 198Z" fill="url(#glow)"/>
   </g>

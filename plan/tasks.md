@@ -34,6 +34,8 @@ on Tilanux before publication. Release and OS integration remain separate.
 - [x] Integrate the 14 status studies and 98 related drawings. Review both appearances.
 - [x] Redraw 43 devices, integrate 16 new devices and review both [alternate states](../docs/device-plan.md).
 - [x] Add 12 folders and four [states](../docs/folder-plan.md) while preserving existing designs.
+- [x] Add and review all 35 [empty folder counterparts](research/native-verification.md#empty-folder-states) in both appearances.
+- [ ] Run the full stock exporter and regression suite for the empty folder update.
 - [x] Add 14 document illustrations and verify MIME routing and compact exports.
 - [x] Extend [Settings and file emblems](../docs/settings-emblems.md) by five tiles and twelve overlays.
 - [x] Add ten categories, User Identity and the empty Dock Trash lookup.
