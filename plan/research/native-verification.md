@@ -502,3 +502,15 @@ on 2 January 2027.
 
 The full pytest suite and production raster exporter were not run in this
 workspace. Live desktop selection of the empty state remains host work.
+
+The [full CI run](https://github.com/developerasaad/Vetrio/actions/runs/53275661839)
+subsequently passed the tests, source validation, complete export and
+archive verification at 65d3962.
+
+## Release workflow
+
+Added manual publication from an exact successful main build. Checked YAML
+and shell syntax and exercised the version and notes checks, missing build,
+checksum mismatch, release collision, upload mismatch and successful draft
+publication using a fixture archive and mocked GitHub commands. The ZIP
+was unchanged by renaming. Live publication remains to be verified.

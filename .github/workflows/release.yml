@@ -1,0 +1,190 @@
+# Copyright (c) 2027 Asaad Khan
+# Author: Asaad Khan
+# SPDX-License-Identifier: LicenseRef-Vetrio-Community-1.0
+name: Publish Vetrio
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Artwork release version (e.g. 3.1.0)'
+        required: true
+        type: string
+      notes:
+        description: 'Release changes (Markdown; downloads and licensing are added automatically)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vetrio-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Publish verified artwork
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      actions: read
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+
+    steps:
+      - name: Check release request
+        env:
+          VERSION: ${{ inputs.version }}
+          NOTES: ${{ inputs.notes }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF" == refs/heads/main ]] || {
+            echo "::error::Run the release workflow from main."
+            exit 1
+          }
+          [[ "$VERSION" =~ ^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]] || {
+            echo "::error::Use a version such as 3.1.0 without a v prefix."
+            exit 1
+          }
+          [[ -n "${NOTES//[[:space:]]/}" ]] || {
+            echo "::error::Write the release notes before publishing."
+            exit 1
+          }
+
+      - name: Check out the selected source
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+
+      - name: Find the verified build
+        id: build
+        run: |
+          set -euo pipefail
+          run_id="$(gh run list --workflow build.yml --branch main \
+            --commit "$GITHUB_SHA" --status success --limit 100 \
+            --json databaseId,event \
+            --jq '[.[] | select(.event == "push" or .event == "workflow_dispatch")][0].databaseId // empty')"
+          [[ "$run_id" =~ ^[0-9]+$ ]] || {
+            echo "::error::No successful build.yml run for this commit. Run CI on main first."
+            exit 1
+          }
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+
+      - name: Download and verify the artwork
+        env:
+          RUN_ID: ${{ steps.build.outputs.run_id }}
+          VERSION: ${{ inputs.version }}
+          NOTES: ${{ inputs.notes }}
+        run: |
+          set -euo pipefail
+          release_dir="$RUNNER_TEMP/vetrio-release"
+          mkdir "$release_dir"
+          gh run download "$RUN_ID" --name vetrio-build-artifacts --dir "$release_dir"
+          (
+            cd "$release_dir"
+            sha256sum Vetrio-assets.zip | cmp - SHA256SUMS
+          )
+          python .github/verify_packages.py "$release_dir/Vetrio-assets.zip"
+          export RELEASE_DIR="$release_dir"
+          python - <<'PY'
+          import json
+          import os
+          import zipfile
+          from pathlib import Path
+
+          root = Path(os.environ["RELEASE_DIR"])
+          version = os.environ["VERSION"]
+          archive = f"Vetrio-{version}-assets.zip"
+          with zipfile.ZipFile(root / "Vetrio-assets.zip") as files:
+              catalogue = json.loads(files.read("catalogue.json"))
+              validation = json.loads(files.read("validation/summary.json"))
+              count = catalogue["counts"]["totalArtifacts"]
+              if (catalogue["buildScope"] != "full" or count <= 0
+                      or count != validation["totalArtifacts"]
+                      or count != validation["sha256Verified"]):
+                  raise SystemExit("The archive is not a fully verified collection.")
+          notes = os.environ["NOTES"].strip()
+          repo = os.environ["GITHUB_REPOSITORY"]
+          body = (
+              f"{notes}\n\n## Downloads\n\n"
+              f"- **{archive}** contains {count:,} SVG, PNG, WebP, ICO and ICNS "
+              "assets, the catalogue and compatibility maps. Start with "
+              "`catalogue.json` to select a file.\n"
+              "- **SHA256SUMS** verifies the artwork ZIP. Run "
+              "`sha256sum -c SHA256SUMS` beside the ZIP before extraction. "
+              "The archive includes a separate checksum list for its contents.\n\n"
+              f"See the [community license](https://github.com/{repo}/blob/v{version}/LICENSE) "
+              "before distribution. Commercial use requires written authorization.\n"
+          )
+          (root / "release-notes.md").write_text(body, encoding="utf-8")
+          PY
+          (
+            cd "$release_dir"
+            mv Vetrio-assets.zip "Vetrio-$VERSION-assets.zip"
+            sha256sum "Vetrio-$VERSION-assets.zip" > SHA256SUMS
+            sha256sum --strict -c SHA256SUMS
+          )
+
+      - name: Create and publish the release
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          tag="v$VERSION"
+          archive="Vetrio-$VERSION-assets.zip"
+          release_dir="$RUNNER_TEMP/vetrio-release"
+
+          # Never overwrite an existing tag, release or incomplete draft.
+          tags="$(git ls-remote --refs origin "refs/tags/$tag")"
+          releases="$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].tag_name')"
+          if [[ -n "$tags" ]] || grep -Fxq "$tag" <<< "$releases"; then
+            echo "::error::$tag already exists. Inspect it before trying another release."
+            exit 1
+          fi
+
+          # Upload to a draft first so an incomplete upload is not public.
+          gh release create "$tag" "$release_dir/$archive" "$release_dir/SHA256SUMS" \
+            --target "$GITHUB_SHA" --title "Vetrio $tag" \
+            --notes-file "$release_dir/release-notes.md" --draft
+
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+            --jq ".[] | select(.tag_name == \"$tag\")" > "$release_dir/release.json"
+          python - "$release_dir" "$archive" <<'PY'
+          import hashlib
+          import json
+          import os
+          import sys
+          from pathlib import Path
+
+          root, archive = Path(sys.argv[1]), sys.argv[2]
+          release = json.loads((root / "release.json").read_text())
+          expected = {name: (root / name).stat().st_size for name in (archive, "SHA256SUMS")}
+          assets = release["assets"]
+          if (not release["draft"] or release["target_commitish"] != os.environ["GITHUB_SHA"]
+                  or len(assets) != len(expected)
+                  or {a["name"]: a["size"] for a in assets} != expected
+                  or any(a["state"] != "uploaded" for a in assets)):
+              raise SystemExit("Release assets did not match the verified files.")
+          for asset in assets:
+              if asset.get("digest"):
+                  with (root / asset["name"]).open("rb") as stream:
+                      digest = hashlib.file_digest(stream, "sha256").hexdigest()
+                  if asset["digest"] != f"sha256:{digest}":
+                      raise SystemExit(f"Uploaded digest differs: {asset['name']}")
+          PY
+
+          draft_tag="$(git ls-remote --refs origin "refs/tags/$tag" | cut -f1)"
+          [[ -z "$draft_tag" || "$draft_tag" == "$GITHUB_SHA" ]] || {
+            echo "::error::The tag changed during upload; leaving the release as a draft."
+            exit 1
+          }
+          gh release edit "$tag" --draft=false --latest
+          published_sha="$(git ls-remote --refs origin "refs/tags/$tag" | cut -f1)"
+          [[ "$published_sha" == "$GITHUB_SHA" ]] || {
+            echo "::error::Published tag does not point to the verified source."
+            exit 1
+          }
+          gh release view "$tag" --json url --jq .url

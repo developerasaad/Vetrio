@@ -18,10 +18,7 @@ directly in your desktop or application.
 
 ## Using the icons
 
-Vetrio v3.0.10 adds a `status/flashlight` menu bar symbol in Default and
-Dark.
-
-Download the [v3.0.10 asset archive](https://github.com/developerasaad/Vetrio/releases/download/v3.0.10/Vetrio-3.0.10-assets.zip)
+Download the artwork ZIP from the [latest release](https://github.com/developerasaad/Vetrio/releases/latest)
 and extract it into a clean directory. Use `catalogue.json` to find the file for a given icon,
 appearance and size. For example, the PDF document has these SVG exports.
 
@@ -105,7 +102,7 @@ The [51 documents](docs/documents.md) include 14 new illustrations for
 file types such as playlists, patches and virtual appliances. See the
 [file lookup changes](docs/document-plan.md) for MIME and Linux names.
 
-[Download Vetrio v3.0.10](https://github.com/developerasaad/Vetrio/releases/tag/v3.0.10) for the stable artwork ZIP and its SHA256SUMS file.
+[Download the latest Vetrio release](https://github.com/developerasaad/Vetrio/releases/latest) for the stable artwork ZIP and its SHA256SUMS file.
 
 | Family | Icons | Family | Icons |
 | --- | ---: | --- | ---: |
@@ -139,8 +136,8 @@ the construction rules, appearances and optical sizes.
 
 ## Building and using Vetrio
 
-The stable v3.0.10 artwork release uses Design 3.0.0. The Python pipeline
-has its own version (0.2.0).
+The artwork uses Design 3.0.0. The Python pipeline has its own version
+(0.2.0), independent of artwork releases.
 
 Use Python 3.11 or later. The compositor uses prebuilt NumPy and headless
 OpenCV wheels. On Debian 13, run these commands from the repository root.
@@ -200,6 +197,7 @@ byte sizes for every artifact.
 - `engine/tests/` — reference pixels and integration tests.
 - `docs/` — public technical documentation.
 - `.github/workflows/build.yml` — CI build, validation and artifact upload.
+- `.github/workflows/release.yml` — manual publication of verified artwork.
 
 Generated files go to `dist/`. Reproduce them locally with
 `vetrio build --out dist` or extract the verified artwork ZIP from CI.

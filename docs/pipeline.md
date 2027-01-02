@@ -140,6 +140,26 @@ all WebP exports, and uploads the verified artwork ZIP and its checksum.
 A green run means the build is technically sound; it is not a visual
 approval or a release authorization.
 
+## Publishing artwork
+
+Run [Publish Vetrio](https://github.com/developerasaad/Vetrio/actions/workflows/release.yml)
+from `main` after approving the artwork and checking the build. Enter the
+artwork version without the `v` prefix (for example, `3.1.0`) and write the
+release changes in the notes field. The workflow adds the download and
+licensing instructions; it does not generate the changelog.
+
+The release selects a successful `build.yml` run for the exact dispatched
+commit on `main`. It downloads its verified artwork and checks the archive
+and distribution documents against that source. It publishes only
+`Vetrio-<version>-assets.zip` and `SHA256SUMS`, with the new checksum
+covering the versioned filename. The release tag points to the verified
+commit. Design and pipeline versions remain independent.
+
+The workflow uploads to a draft before publishing. It refuses existing
+tags and releases, including drafts. If uploading fails, inspect the draft
+and resolve the failure before retrying; nothing is overwritten automatically.
+Normal CI never publishes a release.
+
 ## Reproducibility and integrity
 
 Exports are deterministic by construction: no timestamps, no random ids, no
